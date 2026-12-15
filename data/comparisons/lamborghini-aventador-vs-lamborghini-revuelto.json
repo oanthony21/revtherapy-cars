@@ -1,0 +1,26 @@
+{
+  "a": "lamborghini-aventador",
+  "b": "lamborghini-revuelto",
+  "title": "Lamborghini Aventador vs Revuelto",
+  "question": "Pure V12 or hybrid V12?",
+  "intro": [
+    "The Aventador was the last Lamborghini V12 with no electric help. The Revuelto keeps the V12 and adds three electric motors.",
+    "Both are mid-engined, all-wheel-drive and have scissor doors. The question is whether the hybrid made it better or just faster."
+  ],
+  "a_wins": [
+    "Purity: no battery, no electric motors, just a V12 and a gearbox.",
+    "Weight and simplicity: fewer systems to go wrong as the car gets older.",
+    "Price: a used Aventador costs far less than a Revuelto."
+  ],
+  "b_wins": [
+    "Power: 1,015 CV combined, against 700 to 780 CV across the Aventador range.",
+    "Gearbox: an 8-speed dual-clutch replaces the Aventador's single-clutch.",
+    "Range of use: an electric mode for quiet starts and short trips."
+  ],
+  "verdict": [
+    "The Revuelto is better at almost everything you can measure, and its new gearbox fixes the Aventador's biggest weakness.",
+    "The Aventador will likely be remembered as the end of an era: the last pure Lamborghini V12. That kind of story tends to hold its value."
+  ],
+  "vote_id": "vault-aventador-vs-revuelto",
+  "updated": "2026-12-15"
+}

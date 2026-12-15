@@ -1,0 +1,27 @@
+{
+  "a": "ferrari-812-superfast",
+  "b": "lamborghini-aventador",
+  "title": "Ferrari 812 Superfast vs Lamborghini Aventador",
+  "question": "Which V12 sounds better?",
+  "intro": [
+    "This was our first Sound Battle: two naturally aspirated 6.5-litre V12s from Italy, built a short drive apart in Emilia-Romagna. Press play, then vote.",
+    "They share a cylinder count and a capacity, but not much else. The Ferrari puts its V12 up front and drives the rear wheels. The Lamborghini puts it behind the driver and drives all four."
+  ],
+  "a_wins": [
+    "Power: 800 cv against 700 CV for the original Aventador (780 CV for the final Ultimae).",
+    "Revs: peak power at 8,500 rpm, and 80% of its torque available from 3,500 rpm.",
+    "Gearbox: a fast dual-clutch, against the Aventador's harsher single-clutch."
+  ],
+  "b_wins": [
+    "Traction: all-wheel drive puts the power down from a standstill.",
+    "Theatre: mid-engine, scissor doors and the shape every kid draws.",
+    "Choice: eight versions from the LP 700-4 to the Ultimae, including the SVJ."
+  ],
+  "verdict": [
+    "The 812 is the more complete car: more powerful, smoother and easier to live with over a long drive.",
+    "The Aventador is the bigger event. People turn around before they even see it, and for a lot of buyers that is the point. On sound, you decide."
+  ],
+  "video": "https://www.tiktok.com/@rev.therapy/video/7718430390934867202",
+  "vote_id": "1",
+  "updated": "2026-12-15"
+}

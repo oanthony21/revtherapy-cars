@@ -1,0 +1,24 @@
+{
+  "name": "The Car Vault",
+  "brand": "Rev.Therapy",
+  "base_url": "https://cars.revtherapy.co",
+  "main_site": "https://www.revtherapy.co/",
+  "blog_url": "https://www.revtherapy.co/blog-index",
+  "gear_url": "https://www.revtherapy.co/gear",
+  "subscribe_url": "https://www.revtherapy.co/subscribe",
+  "contact_email": "contact.revtherapy@gmail.com",
+  "umami_id": "1e17a963-95de-4431-a020-7de53ec30127",
+  "vote_api": "https://script.google.com/macros/s/AKfycbyEoi7Lqpx5OzzZ1mHiWAUU-BJUhW0KEdK06CxCD9kJtPMSz2GWAnQaXA0nKAwpVndQ/exec",
+  "products_js": "https://oanthony21.github.io/revtherapy-assets/products.js",
+  "gear_picks": [
+    "Meguiar's Hybrid Ceramic Wax",
+    "NOCO Boost Plus GB40 Jump Starter",
+    "ANCEL AD410 OBD2 Scanner"
+  ],
+  "share_image": "https://oanthony21.github.io/revtherapy-assets/share-image.jpg",
+  "socials": {
+    "facebook": "https://www.facebook.com/rev.therapy",
+    "instagram": "https://www.instagram.com/rev.therapy",
+    "tiktok": "https://www.tiktok.com/@rev.therapy"
+  }
+}

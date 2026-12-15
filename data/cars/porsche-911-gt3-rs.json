@@ -1,0 +1,60 @@
+{
+  "make": "Porsche",
+  "model": "911 GT3 RS",
+  "slug": "911-gt3-rs",
+  "generation": "992",
+  "years": "2022–",
+  "year_start": 2022,
+  "body": "Coupé",
+  "origin": "Germany",
+  "category": "Track car",
+  "tags": ["Naturally aspirated", "Active aero", "Track"],
+  "tagline": "860 kg of downforce, a wing taller than the roof and a 9,000 rpm flat-six. The most track-focused road 911 Porsche makes.",
+  "specs": {
+    "engine": "4.0 L flat-six, naturally aspirated",
+    "displacement_cc": 3996,
+    "power": { "ps": 525, "rpm": "8,500" },
+    "torque": { "nm": 465, "rpm": "6,300" },
+    "redline": "9,000 rpm",
+    "transmission": "7-speed PDK",
+    "drivetrain": "RWD",
+    "layout": "Rear engine",
+    "zero_to_100": 3.2,
+    "top_speed": { "kmh": 296 }
+  },
+  "spec_note": "EU figures from Porsche for the 992 GT3 RS launched in 2022. 0–200 km/h takes 10.6 s.",
+  "hero": { "file": "Porsche 992 GT3 RS MYLE Festival 2025 DSC 9584 (cropped).jpg", "by": "Alexander Migl", "lic": "CC BY-SA 4.0" },
+  "gallery": [
+    { "file": "Porsche 992 GT3 RS Weissach SCD24.jpg", "by": "MrWalkr", "lic": "CC BY-SA 4.0" },
+    { "file": "Porsche 992 GT3 RS DSC 9055.jpg", "by": "Alexander Migl", "lic": "CC BY-SA 4.0" },
+    { "file": "Porsche 911 GT3 RS (2022) 1X7A7164.jpg", "by": "Alexander-93", "lic": "CC BY-SA 4.0" }
+  ],
+  "videos": [],
+  "overview": [
+    "Every 911 GT3 RS takes the GT3 and pushes it further towards a race car. The 992 version, revealed in August 2022, pushes harder than any before it, and most of the change is aerodynamic.",
+    "Porsche says the car makes 409 kg of downforce at 200 km/h and 860 kg at 285 km/h. That is twice the 991.2 GT3 RS and three times the 992 GT3. The swan-neck rear wing sits higher than the roofline, and the front of the car is shaped more like Porsche's GT3 R race car than a road 911.",
+    "The price for all that grip is top speed. The RS stops at 296 km/h, 22 km/h short of the GT3 it is based on. On a circuit it is the quicker car. On a long straight it is not."
+  ],
+  "engineering": [
+    "The 4.0-litre flat-six gains 15 PS over the GT3, mostly from new camshaft profiles, and keeps the single-throttle intake and rigid valve train from motorsport. It still revs to 9,000 rpm. There is no manual option: the RS is PDK only.",
+    "The front diffuser and both elements of the rear wing adjust automatically. The RS is also the first production Porsche with a drag reduction system (DRS), which flattens the wing at the press of a button for more speed on straights, the same idea as in Formula 1.",
+    "The 992 RS drops the usual front luggage compartment to make room for a single, centrally mounted radiator, as on the GT race cars. That frees the side intakes in the front bumper for aerodynamics instead of cooling."
+  ],
+  "variants": [
+    { "name": "911 GT3 RS (992)", "years": "2022–", "power": "525 PS", "note": "465 Nm, 0–100 km/h 3.2 s, 296 km/h" },
+    { "name": "With Weissach package", "years": "2022–", "power": "525 PS", "note": "Optional package with more carbon-fibre parts and a lighter build" },
+    { "name": "911 GT3", "years": "2021–", "power": "510 PS", "note": "Less aero, manual available, higher top speed. See its own page", "link": "/porsche/911-gt3/" }
+  ],
+  "facts": [
+    { "title": "Slower on paper", "text": "The RS has more power than the GT3 but a lower top speed (296 vs 318 km/h). Downforce creates drag, and the RS was built for corners." },
+    { "title": "DRS on a road car", "text": "It was the first production Porsche with a drag reduction system, the wing-flattening trick from Formula 1." },
+    { "title": "860 kg at 285 km/h", "text": "At high speed the aero pushes down with a force close to the weight of a small car." },
+    { "title": "Power from camshafts", "text": "The 15 PS gain over the GT3 comes mainly from new cam profiles, not from a new engine." }
+  ],
+  "sources": [
+    { "label": "Porsche Newsroom: 911 GT3 RS world premiere (2022)", "url": "https://newsroom.porsche.com/en/2022/products/porsche-911-gt3-rs-world-premiere-29177.html" },
+    { "label": "Porsche: 911 GT3 RS technical data", "url": "https://porsche.com/australia/models/911/911-gt3-rs" }
+  ],
+  "articles": [],
+  "updated": "2026-12-15"
+}

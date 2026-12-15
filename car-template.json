@@ -1,0 +1,44 @@
+{
+  "make": "BMW",
+  "model": "M3 Competition",
+  "slug": "m3-g80",
+  "generation": "G80",
+  "years": "From 2021",
+  "year_start": 2021,
+  "body": "Saloon",
+  "origin": "Germany",
+  "category": "Sports saloon",
+  "tags": ["Twin-turbo", "Inline-six"],
+  "tagline": "One or two sentences that make someone want to read the page.",
+  "specs": {
+    "engine": "3.0 L inline-six twin-turbo",
+    "displacement_cc": null,
+    "power": { "ps": null, "rpm": null },
+    "torque": { "nm": null, "rpm": null },
+    "redline": null,
+    "transmission": "8-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": null,
+    "top_speed": { "kmh": null }
+  },
+  "spec_note": "Say which market and model year these figures are for.",
+  "hero": { "file": "Exact Wikimedia Commons file name.jpg", "by": "Photographer", "lic": "CC BY-SA 4.0" },
+  "gallery": [
+    { "file": "Another file name.jpg", "by": "Photographer", "lic": "CC BY-SA 4.0" }
+  ],
+  "videos": [],
+  "overview": ["Paragraph 1: when it came out and why it matters.", "Paragraph 2: what changed over its life."],
+  "engineering": ["Paragraph about the engine.", "Paragraph about the chassis, gearbox or aero."],
+  "variants": [
+    { "name": "Version name", "years": "2021", "power": "510 PS", "note": "What is different" }
+  ],
+  "facts": [
+    { "title": "Short headline", "text": "One or two sentences." }
+  ],
+  "sources": [
+    { "label": "BMW press release (2020)", "url": "https://..." }
+  ],
+  "articles": [],
+  "updated": "2026-12-15"
+}

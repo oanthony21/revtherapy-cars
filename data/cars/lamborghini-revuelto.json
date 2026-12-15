@@ -1,0 +1,60 @@
+{
+  "make": "Lamborghini",
+  "model": "Revuelto",
+  "slug": "revuelto",
+  "generation": "",
+  "years": "From 2023",
+  "year_start": 2023,
+  "body": "Coupé",
+  "origin": "Italy",
+  "category": "Hybrid hypercar",
+  "tags": ["Plug-in hybrid", "V12", "AWD", "Scissor doors"],
+  "tagline": "The V12 survives, now with three electric motors and 1,015 CV. Lamborghini's first plug-in hybrid flagship.",
+  "specs": {
+    "engine": "6.5 L V12, naturally aspirated + 3 electric motors (plug-in hybrid)",
+    "displacement_cc": 6498.5,
+    "power": { "ps": 1015, "rpm": null },
+    "torque": { "nm": 725, "rpm": "6,750", "note": "engine only" },
+    "transmission": "8-speed dual-clutch (transverse)",
+    "drivetrain": "AWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.5,
+    "top_speed": { "kmh": 350, "plus": true }
+  },
+  "spec_note": "Lamborghini's figures. 1,015 CV is the combined output; the V12 alone makes 825 CV at 9,250 rpm. The 725 Nm torque figure is for the V12 alone.",
+  "hero": { "file": "Lamborghini Revuelto DSC 6985 (cropped).jpg", "by": "Alexander Migl", "lic": "CC BY-SA 4.0" },
+  "gallery": [
+    { "file": "Lamborghini Revuelto IMG 0562.jpg", "by": "Alexander-93", "lic": "CC BY-SA 4.0" },
+    { "file": "2024 Lamborghini Revuelto 15.jpg", "by": "Calreyn88", "lic": "CC BY-SA 4.0" },
+    { "file": "Lamborghini Revuelto Auto Zuerich 2023 1X7A1101.jpg", "by": "Alexander-93", "lic": "CC BY-SA 4.0" }
+  ],
+  "videos": [
+    { "title": "Lamborghini Revuelto", "url": "https://www.tiktok.com/@rev.therapy/video/7715084853695270166" }
+  ],
+  "overview": [
+    "Lamborghini revealed the Revuelto on 29 March 2023, in the brand's 60th anniversary year, as the successor to the Aventador. It keeps the two things fans feared it would lose: a naturally aspirated V12 and scissor doors.",
+    "What changed is everything around the engine. The Revuelto is a plug-in hybrid, which Lamborghini calls an HPEV (High Performance Electrified Vehicle). Three electric motors join the V12 for a combined 1,015 CV, the most of any Lamborghini at launch.",
+    "Lamborghini quotes 0 to 100 km/h in 2.5 seconds and a top speed above 350 km/h. The car can also run in fully electric mode for short distances."
+  ],
+  "engineering": [
+    "The 6.5-litre V12 is new, not carried over from the Aventador. It makes 825 CV at 9,250 rpm and 725 Nm at 6,750 rpm, and it is turned 180 degrees compared with the Aventador's engine.",
+    "It was turned around because of the gearbox. The new 8-speed dual-clutch sits crosswise behind the engine, which frees up the tunnel in the middle of the car for the battery. It is the first dual-clutch on a 12-cylinder Lamborghini, and the end of the Aventador's much-criticised single-clutch.",
+    "Two electric motors drive the front wheels and a third sits on the gearbox. Because the front axle is electric, the Revuelto stays all-wheel drive even in electric mode, and the front motors can vector torque between the wheels."
+  ],
+  "variants": [
+    { "name": "Revuelto", "years": "2023", "power": "1,015 CV", "note": "V12 825 CV + 3 electric motors" }
+  ],
+  "facts": [
+    { "title": "Named after a bull from 1880", "text": "Revuelto was a fighting bull that fought in Barcelona in 1880, according to Lamborghini's CEO." },
+    { "title": "The V12 turned around", "text": "The engine points the opposite way to the Aventador's, to make room for a transverse gearbox." },
+    { "title": "First dual-clutch V12 Lambo", "text": "After the Aventador's single-clutch ISR, the Revuelto finally got a dual-clutch gearbox." },
+    { "title": "AWD on electricity", "text": "With electric front motors, the car still drives all four wheels in EV mode." }
+  ],
+  "sources": [
+    { "label": "Lamborghini: Revuelto, the first super sports V12 hybrid HPEV (March 2023)", "url": "https://media.lamborghini.com/english/latest-news/all/lamborghini-revuelto--the-first-super-sports-v12-hybrid-hpev/s/a6dcb265-98ec-4a32-8969-2c9b761901c1" },
+    { "label": "Lamborghini: Revuelto technical specifications", "url": "https://www.lamborghini.com/en-en/models/revuelto" },
+    { "label": "CarExpert: Revuelto revealed", "url": "https://carexpert.com.au/car-news/lamborghini-revuelto-hybrid-v12-flagship-revealed" }
+  ],
+  "articles": [],
+  "updated": "2026-12-15"
+}

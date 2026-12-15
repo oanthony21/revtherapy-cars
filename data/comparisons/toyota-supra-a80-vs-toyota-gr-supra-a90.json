@@ -1,0 +1,26 @@
+{
+  "a": "toyota-supra-a80",
+  "b": "toyota-gr-supra-a90",
+  "title": "Toyota Supra A80 vs GR Supra A90",
+  "question": "Which Supra gets your vote?",
+  "intro": [
+    "Twenty-six years separate these two cars, and the same argument follows them everywhere: is the A90 a real Supra if it has a BMW engine?",
+    "Both are front-engined, rear-wheel-drive coupés with a turbocharged 3.0-litre straight-six. What they mean to people is very different."
+  ],
+  "a_wins": [
+    "Legend status: the 2JZ-GTE is one of the most famous tuning engines ever built.",
+    "Tuning headroom: its iron block and forged internals take huge boost on the stock bottom end.",
+    "Pure Toyota: an engine and car developed entirely in-house."
+  ],
+  "b_wins": [
+    "Torque: 500 Nm from 1,600 rpm in European spec, against 431 Nm at 3,600 rpm for the Japanese A80 turbo.",
+    "Modern speed: 0–100 km/h in 4.3 s with modern safety, brakes and electronics.",
+    "Price and running costs: a used A90 costs far less than a clean A80 Turbo today."
+  ],
+  "verdict": [
+    "As a car to drive every week, the A90 wins easily. It is quicker, safer and much cheaper to buy than a good A80 now.",
+    "As a car to own and build, the A80 is still the one. The prices show it: collectors are paying for the name, the engine and the 1990s, not for lap times."
+  ],
+  "vote_id": "vault-supra-a80-vs-a90",
+  "updated": "2026-12-15"
+}

@@ -1,0 +1,26 @@
+{
+  "a": "porsche-911-gt3",
+  "b": "porsche-911-gt3-rs",
+  "title": "Porsche 911 GT3 vs GT3 RS (992)",
+  "question": "Which one would you take?",
+  "intro": [
+    "Same badge, same 4.0-litre flat-six, same 9,000 rpm redline. On paper, the GT3 and GT3 RS look like two trims of one car. On track and on the road, they are two different philosophies.",
+    "The GT3 is the version you can drive to the circuit, lap all day and drive home in. The RS is closer to a race car with number plates, and it trades top speed and everyday comfort for grip."
+  ],
+  "a_wins": [
+    "Top speed: 318 km/h with PDK (320 km/h manual) against 296 km/h for the RS.",
+    "Choice: a 6-speed manual is available. The RS is PDK only.",
+    "Road life: less aero drag, a quieter look with the Touring option, and it is the cheaper of the two."
+  ],
+  "b_wins": [
+    "Aero: 860 kg of downforce at 285 km/h, about three times what the GT3 makes.",
+    "Pace: 15 PS more and 0–100 km/h in 3.2 s, against 3.4 s for the GT3 PDK.",
+    "Tech: DRS, adjustable wing and front diffuser, and a central radiator taken from GT racing."
+  ],
+  "verdict": [
+    "If you drive on public roads most of the time and want a manual, the GT3 is the better car. It is fast enough to embarrass almost anything, and you can actually use it.",
+    "If track days are the reason you are buying, the RS is the one. Its lower top speed doesn't matter on a circuit, where downforce is what makes lap times."
+  ],
+  "vote_id": "vault-911-gt3-vs-gt3-rs",
+  "updated": "2026-12-15"
+}

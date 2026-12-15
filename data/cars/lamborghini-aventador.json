@@ -1,0 +1,65 @@
+{
+  "make": "Lamborghini",
+  "model": "Aventador",
+  "slug": "aventador",
+  "generation": "",
+  "years": "2011–2022",
+  "year_start": 2011,
+  "year_end": 2022,
+  "body": "Coupé / roadster",
+  "origin": "Italy",
+  "category": "Supercar",
+  "tags": ["Naturally aspirated", "V12", "AWD", "Scissor doors"],
+  "tagline": "The last pure Lamborghini V12. Scissor doors, a carbon-fibre tub and an engine that sounds like nothing else on the road.",
+  "specs": {
+    "engine": "6.5 L V12, naturally aspirated",
+    "displacement_cc": 6498,
+    "power": { "ps": 700, "rpm": "8,250" },
+    "torque": { "nm": 690, "rpm": "5,500" },
+    "transmission": "7-speed ISR automated single-clutch",
+    "drivetrain": "AWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.9,
+    "top_speed": { "kmh": 350 }
+  },
+  "spec_note": "Lamborghini's figures for the original Aventador LP 700-4 (2011). Later versions are in the variants table.",
+  "hero": { "file": "Lamborghini Aventador LP700-4 IMG 0004.jpg", "by": "Alexander Migl", "lic": "CC BY-SA 4.0" },
+  "gallery": [
+    { "file": "2013 Lamborghini Aventador LP700-4 SCD 24.jpg", "by": "MrWalkr", "lic": "CC BY-SA 4.0" },
+    { "file": "Lamborghini Aventador LP700-4 Orange.jpg", "by": "MrWalkr", "lic": "CC BY-SA 4.0" },
+    { "file": "Lamborghini Aventador LP700-4 Pirelli Edition at Geneva International Motor Show 2015 01.jpg", "by": "Ank Kumar", "lic": "CC BY-SA 4.0" }
+  ],
+  "videos": [
+    { "title": "Sound Battle #1: Ferrari 812 Superfast vs Lamborghini Aventador", "url": "https://www.tiktok.com/@rev.therapy/video/7718430390934867202" }
+  ],
+  "overview": [
+    "The Aventador LP 700-4 debuted at the Geneva Motor Show in March 2011 as the replacement for the Murciélago. It brought a new V12, a carbon-fibre monocoque and a shape that became the poster car of the 2010s.",
+    "It was a huge success for Lamborghini. In its fifth year, deliveries reached 5,000, matching the Murciélago's entire production run. The 10,000th car was delivered in September 2020. By the end, 11,465 had been built, more than every earlier Lamborghini V12 model combined.",
+    "Production ended on 26 September 2022. The last car was an Aventador LP 780-4 Ultimae Roadster in a light-blue Ad Personam colour, built for a customer in Switzerland. It was the last Lamborghini V12 without any hybrid help. Its successor, the Revuelto, is a plug-in hybrid."
+  ],
+  "engineering": [
+    "The 6.5-litre V12 was new for the Aventador. In the first car it made 700 CV at 8,250 rpm and 690 Nm at 5,500 rpm, with no turbos. Later versions pushed it to 780 CV.",
+    "The passenger cell is a carbon-fibre monocoque with aluminium front and rear frames, which keeps the car rigid and fairly light for its size. Drive goes to all four wheels.",
+    "The gearbox is an automated single-clutch (ISR), not a dual-clutch. Shifts are brutal in the sportiest modes, which owners either love or hate. Its successor, the Revuelto, finally switched to a dual-clutch."
+  ],
+  "variants": [
+    { "name": "Aventador LP 700-4", "years": "2011", "power": "700 CV", "note": "690 Nm, coupé and roadster" },
+    { "name": "Aventador SV (LP 750-4)", "years": "2015", "power": "750 CV", "note": "Lighter 'Superveloce'" },
+    { "name": "Aventador S (LP 740-4)", "years": "2016", "power": "740 CV", "note": "Added four-wheel steering" },
+    { "name": "Aventador SVJ (LP 770-4)", "years": "2018", "power": "770 CV", "note": "720 Nm, active aero" },
+    { "name": "Aventador LP 780-4 Ultimae", "years": "2021", "power": "780 CV", "note": "Final edition: 350 coupés and 250 roadsters" }
+  ],
+  "facts": [
+    { "title": "LP 700-4 decoded", "text": "LP stands for longitudinale posteriore (engine mounted lengthways, behind the cabin), 700 is the power in CV, 4 is four-wheel drive." },
+    { "title": "11,465 built", "text": "Lamborghini built more Aventadors than all its earlier V12 models put together." },
+    { "title": "It ended twice", "text": "Some final cars were lost when the cargo ship Felicity Ace sank in 2022, so Lamborghini restarted the line to rebuild them." },
+    { "title": "Named after a bull", "text": "Like most Lamborghinis, the name comes from a fighting bull." }
+  ],
+  "sources": [
+    { "label": "Lamborghini: The Aventador, end of an era (Sept 2022)", "url": "https://media.lamborghini.com/english/corporate/the-lamborghini-aventador---end-of-an-era/s/3a90fdd3-f029-440f-88f1-221e497bfa5b" },
+    { "label": "Lamborghini: Aventador LP 700-4 technical data (2011)", "url": "https://www.autoblog.gr/wp-content/uploads/2011/02/lamborghini_aventador_lp_700-4_-_technical_data.pdf" },
+    { "label": "Motor1: Aventador production ends after 11,465 units", "url": "https://www.motor1.com/news/612525/lamborghini-aventador-production-ends-again/" }
+  ],
+  "articles": [],
+  "updated": "2026-12-15"
+}
