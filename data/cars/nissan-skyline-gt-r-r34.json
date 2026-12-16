@@ -9,13 +9,24 @@
   "body": "Coupé",
   "origin": "Japan",
   "category": "Sports car",
-  "tags": ["Twin-turbo", "AWD", "JDM", "Manual"],
+  "tags": [
+    "Twin-turbo",
+    "AWD",
+    "JDM",
+    "Manual"
+  ],
   "tagline": "The last Skyline GT-R. Officially 280 PS, a straight-six that loves boost, and a poster on a million bedroom walls.",
   "specs": {
     "engine": "2.6 L inline-six twin-turbo (RB26DETT)",
     "displacement_cc": 2568,
-    "power": { "ps": 280, "rpm": "6,800" },
-    "torque": { "nm": 392, "rpm": "4,400" },
+    "power": {
+      "ps": 280,
+      "rpm": "6,800"
+    },
+    "torque": {
+      "nm": 392,
+      "rpm": "4,400"
+    },
     "transmission": "6-speed manual",
     "drivetrain": "AWD",
     "layout": "Front engine",
@@ -23,13 +34,38 @@
     "top_speed": null
   },
   "spec_note": "Official Japanese-market figures from Nissan. Nissan didn't publish a 0–100 km/h time, and Japanese-market cars were speed-limited, so those boxes are blank.",
-  "hero": { "file": "The frontview of Nissan SKYLINE GT-R (BNR34).jpg", "by": "Tokumeigakarinoaoshima", "lic": "CC0" },
+  "hero": {
+    "file": "The frontview of Nissan SKYLINE GT-R (BNR34).jpg",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC0"
+  },
   "gallery": [
-    { "file": "The rearview of Nissan SKYLINE GT-R (BNR34).jpg", "by": "Tokumeigakarinoaoshima", "lic": "CC0" },
-    { "file": "Nissan SKYLINE GT-R (GF-BNR34).jpg", "by": "Tokumeigakarinoaoshima", "lic": "CC BY-SA 4.0" },
-    { "file": "Nissan Skyline R34 GT-R GF-BNR34 White (1).jpg", "by": "Damian B Oh", "lic": "CC BY-SA 4.0" }
+    {
+      "file": "The rearview of Nissan SKYLINE GT-R (BNR34).jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC0"
+    },
+    {
+      "file": "Nissan SKYLINE GT-R (GF-BNR34).jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Nissan Skyline R34 GT-R GF-BNR34 White (1).jpg",
+      "by": "Damian B Oh",
+      "lic": "CC BY-SA 4.0"
+    }
   ],
-  "videos": [],
+  "videos": [
+    {
+      "title": "Skyline GT-R",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7623680356419489046"
+    },
+    {
+      "title": "Skyline GT-R",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7573292431601372439"
+    }
+  ],
   "overview": [
     "The R34 Skyline GT-R went on sale in January 1999, the fifth car to wear the Skyline GT-R badge and the third of the modern generation that started with the R32 in 1989. It was shorter than the R33 it replaced, with a stiffer body and a squarer, more aggressive shape.",
     "Like the R32 and R33, it officially made 280 PS. That number was a voluntary ceiling that Japanese car makers agreed to at the time, and the RB26DETT was widely understood to make more than its rating. Nissan focused the R34's engine changes on torque, which rose to 392 Nm.",
@@ -41,23 +77,69 @@
     "The V-spec versions added an active rear limited-slip differential, a more aggressive aero package with a rear diffuser, and firmer suspension. The dashboard carried a multi-function display that showed boost, temperatures and g-forces, years before that was normal."
   ],
   "variants": [
-    { "name": "Skyline GT-R", "years": "1999–2002", "power": "280 PS", "note": "Standard car" },
-    { "name": "GT-R V-spec", "years": "1999–2000", "power": "280 PS", "note": "Aero parts, firmer suspension, active rear LSD" },
-    { "name": "GT-R V-spec II", "years": "2000–2002", "power": "280 PS", "note": "Updated V-spec with a carbon-fibre bonnet" },
-    { "name": "GT-R M-spec", "years": "2001–2002", "power": "280 PS", "note": "Softer, more comfortable road version" },
-    { "name": "V-spec II Nür / M-spec Nür", "years": "2002", "power": "280 PS", "note": "Final limited run, named after the Nürburgring" }
+    {
+      "name": "Skyline GT-R",
+      "years": "1999–2002",
+      "power": "280 PS",
+      "note": "Standard car"
+    },
+    {
+      "name": "GT-R V-spec",
+      "years": "1999–2000",
+      "power": "280 PS",
+      "note": "Aero parts, firmer suspension, active rear LSD"
+    },
+    {
+      "name": "GT-R V-spec II",
+      "years": "2000–2002",
+      "power": "280 PS",
+      "note": "Updated V-spec with a carbon-fibre bonnet"
+    },
+    {
+      "name": "GT-R M-spec",
+      "years": "2001–2002",
+      "power": "280 PS",
+      "note": "Softer, more comfortable road version"
+    },
+    {
+      "name": "V-spec II Nür / M-spec Nür",
+      "years": "2002",
+      "power": "280 PS",
+      "note": "Final limited run, named after the Nürburgring"
+    }
   ],
   "facts": [
-    { "title": "The 280 PS rule", "text": "Japanese makers agreed to cap advertised power at 280 PS, so the R34 was officially no more powerful than the R32 from 1989." },
-    { "title": "Nür means Nürburgring", "text": "The final 2002 editions were named after the German circuit where Nissan developed its GT-Rs." },
-    { "title": "500 PS in racing", "text": "The 1999 Japanese GT Championship-winning R34 (Pennzoil Nismo) made 500 PS from a 2.7-litre version of the engine." },
-    { "title": "Legal in the US at 25", "text": "The R34 was never sold new in the US. Under the 25-year import rule, early cars became eligible from 2024." }
+    {
+      "title": "The 280 PS rule",
+      "text": "Japanese makers agreed to cap advertised power at 280 PS, so the R34 was officially no more powerful than the R32 from 1989."
+    },
+    {
+      "title": "Nür means Nürburgring",
+      "text": "The final 2002 editions were named after the German circuit where Nissan developed its GT-Rs."
+    },
+    {
+      "title": "500 PS in racing",
+      "text": "The 1999 Japanese GT Championship-winning R34 (Pennzoil Nismo) made 500 PS from a 2.7-litre version of the engine."
+    },
+    {
+      "title": "Legal in the US at 25",
+      "text": "The R34 was never sold new in the US. Under the 25-year import rule, early cars became eligible from 2024."
+    }
   ],
   "sources": [
-    { "label": "Nissan Heritage Collection: Skyline GT-R M-spec Nür (BNR34)", "url": "https://www.nissan-global.com/EN/HERITAGE/306_skyline_gt-r_m-spec_nur.html" },
-    { "label": "Nissan Heritage Collection: Skyline GT-R V-spec II (BNR34)", "url": "https://www.nissan-global.com/EN/HERITAGE/280_skyline_gt-r_v-spec_ii.html" },
-    { "label": "Nissan Heritage Collection: 1999 JGTC Skyline GT-R", "url": "https://www.nissan-global.com/EN/HERITAGE%5FCOLLECTION/skyline_gt-r_1999.html" }
+    {
+      "label": "Nissan Heritage Collection: Skyline GT-R M-spec Nür (BNR34)",
+      "url": "https://www.nissan-global.com/EN/HERITAGE/306_skyline_gt-r_m-spec_nur.html"
+    },
+    {
+      "label": "Nissan Heritage Collection: Skyline GT-R V-spec II (BNR34)",
+      "url": "https://www.nissan-global.com/EN/HERITAGE/280_skyline_gt-r_v-spec_ii.html"
+    },
+    {
+      "label": "Nissan Heritage Collection: 1999 JGTC Skyline GT-R",
+      "url": "https://www.nissan-global.com/EN/HERITAGE%5FCOLLECTION/skyline_gt-r_1999.html"
+    }
   ],
   "articles": [],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }

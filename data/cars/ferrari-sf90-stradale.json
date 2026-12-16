@@ -8,30 +8,67 @@
   "body": "Coupé",
   "origin": "Italy",
   "category": "Hybrid hypercar",
-  "tags": ["Plug-in hybrid", "Twin-turbo", "V8", "AWD"],
+  "tags": [
+    "Plug-in hybrid",
+    "Twin-turbo",
+    "V8",
+    "AWD"
+  ],
   "tagline": "Ferrari's first plug-in hybrid: a twin-turbo V8, three electric motors and 1,000 cv. It drives silently in town and hits 100 km/h in 2.5 seconds.",
   "specs": {
     "engine": "4.0 L V8 twin-turbo + 3 electric motors (plug-in hybrid)",
     "displacement_cc": 3990,
-    "power": { "ps": 1000, "rpm": null },
-    "torque": { "nm": 800, "rpm": "6,000", "note": "engine only" },
+    "power": {
+      "ps": 1000,
+      "rpm": null
+    },
+    "torque": {
+      "nm": 800,
+      "rpm": "6,000",
+      "note": "engine only"
+    },
     "transmission": "8-speed F1 dual-clutch",
     "drivetrain": "AWD",
     "layout": "Mid engine",
     "zero_to_100": 2.5,
-    "top_speed": { "kmh": 340 },
+    "top_speed": {
+      "kmh": 340
+    },
     "weight_kg": 1570,
     "weight_note": "dry"
   },
   "spec_note": "Ferrari's figures. 1,000 cv is the combined output: 780 cv from the V8 at 7,500 rpm plus 220 cv from the electric motors. The 800 Nm torque figure is for the V8 alone. 0–200 km/h takes 6.7 s.",
-  "hero": { "file": "2025 Ferrari SF90 Stradale - 01.jpg", "by": "Oleg Yunakov", "lic": "CC BY-SA 4.0" },
+  "hero": {
+    "file": "2025 Ferrari SF90 Stradale - 01.jpg",
+    "by": "Oleg Yunakov",
+    "lic": "CC BY-SA 4.0"
+  },
   "gallery": [
-    { "file": "2021 Ferrari SF90 Stradale 3.jpg", "by": "Calreyn88", "lic": "CC BY-SA 4.0" },
-    { "file": "Ferrari SF90 Stradale Monaco.jpg", "by": "Calreyn88", "lic": "CC BY-SA 4.0" },
-    { "file": "Ferrari SF90, BAS 24, Brussels (P1170486-RR).jpg", "by": "Matti Blume", "lic": "CC BY-SA 4.0" }
+    {
+      "file": "2021 Ferrari SF90 Stradale 3.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Ferrari SF90 Stradale Monaco.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Ferrari SF90, BAS 24, Brussels (P1170486-RR).jpg",
+      "by": "Matti Blume",
+      "lic": "CC BY-SA 4.0"
+    }
   ],
   "videos": [
-    { "title": "Ferrari SF90", "url": "https://www.tiktok.com/@rev.therapy/video/7718024191911431446" }
+    {
+      "title": "Ferrari SF90",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7718024191911431446"
+    },
+    {
+      "title": "Ferrari SF90",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7607543059999427862"
+    }
   ],
   "overview": [
     "Ferrari revealed the SF90 Stradale on 29 May 2019. The name marks 90 years of Scuderia Ferrari, the racing team, and the car marked a big step for the brand: its first plug-in hybrid, and its first series-production road car with 1,000 cv.",
@@ -44,21 +81,57 @@
     "The gearbox has no reverse gear. The SF90 backs up using its electric motors only. Ferrari also says the rear of the car makes 390 kg of downforce at 250 km/h."
   ],
   "variants": [
-    { "name": "SF90 Stradale", "years": "2019", "power": "1,000 cv", "note": "Coupé" },
-    { "name": "SF90 Spider", "years": "2020", "power": "1,000 cv", "note": "Retractable hard top" },
-    { "name": "Assetto Fiorano package", "years": "2019", "power": "1,000 cv", "note": "Option: lighter parts and track-focused set-up" }
+    {
+      "name": "SF90 Stradale",
+      "years": "2019",
+      "power": "1,000 cv",
+      "note": "Coupé"
+    },
+    {
+      "name": "SF90 Spider",
+      "years": "2020",
+      "power": "1,000 cv",
+      "note": "Retractable hard top"
+    },
+    {
+      "name": "Assetto Fiorano package",
+      "years": "2019",
+      "power": "1,000 cv",
+      "note": "Option: lighter parts and track-focused set-up"
+    }
   ],
   "facts": [
-    { "title": "SF = Scuderia Ferrari", "text": "SF90 celebrates 90 years of Ferrari's racing team, founded in 1929." },
-    { "title": "No reverse gear", "text": "The gearbox has no reverse. The SF90 reverses on electric power only." },
-    { "title": "25 km on silence", "text": "Its battery is good for up to 25 km in electric mode, at up to 135 km/h." },
-    { "title": "1,000 cv, two power sources", "text": "780 cv come from the V8 and 220 cv from three electric motors." }
+    {
+      "title": "SF = Scuderia Ferrari",
+      "text": "SF90 celebrates 90 years of Ferrari's racing team, founded in 1929."
+    },
+    {
+      "title": "No reverse gear",
+      "text": "The gearbox has no reverse. The SF90 reverses on electric power only."
+    },
+    {
+      "title": "25 km on silence",
+      "text": "Its battery is good for up to 25 km in electric mode, at up to 135 km/h."
+    },
+    {
+      "title": "1,000 cv, two power sources",
+      "text": "780 cv come from the V8 and 220 cv from three electric motors."
+    }
   ],
   "sources": [
-    { "label": "InsideEVs: SF90 Stradale, Ferrari's first plug-in hybrid (Ferrari figures)", "url": "https://insideevs.com/news/352375/sf90-stradale-first-ferrari-plugin-hybrid/" },
-    { "label": "auto motor und sport: SF90 Stradale technical data", "url": "https://www.auto-motor-und-sport.de/fahrbericht/ferrari-sf90-stradale-video-plug-in-hybrid-1000-ps-sportwagen-rennstrecke-fiorano/technische-daten/" },
-    { "label": "Autocar Professional: Ferrari reveals SF90 Stradale", "url": "https://www.autocarpro.in/news-international/ferrari-reveals-its-most-powerful-road-car-sf90-stradale-hybrid-43147" }
+    {
+      "label": "InsideEVs: SF90 Stradale, Ferrari's first plug-in hybrid (Ferrari figures)",
+      "url": "https://insideevs.com/news/352375/sf90-stradale-first-ferrari-plugin-hybrid/"
+    },
+    {
+      "label": "auto motor und sport: SF90 Stradale technical data",
+      "url": "https://www.auto-motor-und-sport.de/fahrbericht/ferrari-sf90-stradale-video-plug-in-hybrid-1000-ps-sportwagen-rennstrecke-fiorano/technische-daten/"
+    },
+    {
+      "label": "Autocar Professional: Ferrari reveals SF90 Stradale",
+      "url": "https://www.autocarpro.in/news-international/ferrari-reveals-its-most-powerful-road-car-sf90-stradale-hybrid-43147"
+    }
   ],
   "articles": [],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }

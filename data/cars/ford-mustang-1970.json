@@ -1,0 +1,67 @@
+{
+  "make": "Ford",
+  "model": "Mustang (1970)",
+  "slug": "mustang-1970",
+  "generation": "1st gen",
+  "years": "1970 model year",
+  "year_start": 1970,
+  "year_end": 1970,
+  "body": "Fastback / hardtop / convertible",
+  "origin": "USA",
+  "category": "Muscle car",
+  "tags": ["V8", "RWD", "Classic", "Manual"],
+  "tagline": "Nine engines, from a 120 hp six to the 375 hp Boss 429. The last year of the classic Mustang shape before it grew for 1971.",
+  "specs": {
+    "engine": "4.9 L V8, Boss 302 (302 cu in)",
+    "displacement_cc": 4942,
+    "power": { "hp": 290, "rpm": "5,800" },
+    "torque": { "lbft": 290, "rpm": "4,300" },
+    "transmission": "4-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": null,
+    "top_speed": null
+  },
+  "spec_note": "Figures for the Boss 302, the 1970 Mustang built for Trans-Am racing. Power ratings from that era are gross SAE figures, measured without accessories, so they read higher than a modern rating would. The full engine line-up is in the variants table.",
+  "hero": { "file": "1970 Ford Mustang Mach-1.jpg", "by": "MrWalkr", "lic": "CC BY-SA 4.0" },
+  "gallery": [
+    { "file": "1970 Ford Mustang Boss 302 (15863840731).jpg", "by": "Sicnag", "lic": "CC BY 2.0" },
+    { "file": "1970-parnelli-jones-boss-302.jpg", "by": "Ford Motor Company", "lic": "CC BY-SA 4.0" },
+    { "file": "Ford Mustang Boss 302 1970.jpg", "by": "Sicnag", "lic": "CC BY 2.0" }
+  ],
+  "videos": [
+    { "title": "1970 Ford Mustang", "url": "https://www.tiktok.com/@rev.therapy/video/7577511002908937494" }
+  ],
+  "overview": [
+    "By 1970 the Mustang had grown from the small 1964 pony car into a full muscle car line-up. Ford offered it as a hardtop, a convertible and the SportsRoof fastback, in trims from the plush Grande to the Mach 1 and the race-bred Boss models.",
+    "Ford's brochure that year summed it up: the Mach 1 when you like it hot, the Grande when you like it rich, the Boss 302 when you like it quick. The Mach 1 was the most popular performance version, with almost 41,000 built.",
+    "1970 was the last year of this classic shape. For 1971 the Mustang became longer, wider and heavier, which is why many fans see the 1969–1970 cars as the peak of the first generation."
+  ],
+  "engineering": [
+    "The Boss 302 existed for racing. To enter the SCCA Trans-Am series, Ford had to sell road cars with the same engine, so it built a high-revving 302 cu in V8 with large-port heads and rated it at 290 hp. Most observers thought that number was conservative.",
+    "At the other end of the range, the 428 Cobra Jet was officially rated at 335 hp. That figure was widely seen as a big understatement for an engine with 440 lb-ft of torque, a practice often linked to keeping insurance costs down.",
+    "The Boss 429 was the extreme option: a racing V8 built so Ford could use it in NASCAR. It barely fitted in the Mustang's engine bay, and fewer than 500 were built for 1970."
+  ],
+  "variants": [
+    { "name": "200 / 250 six-cylinder", "years": "1970", "power": "120–155 hp", "note": "Base engines" },
+    { "name": "302 V8 2V", "years": "1970", "power": "220 hp", "note": "Two-barrel V8" },
+    { "name": "351 V8 (Windsor / Cleveland)", "years": "1970", "power": "250–300 hp", "note": "New 351 Cleveland 4V made 300 hp" },
+    { "name": "Boss 302", "years": "1970", "power": "290 hp", "note": "Trans-Am homologation special, 290 lb-ft" },
+    { "name": "428 Cobra Jet / Super Cobra Jet", "years": "1970", "power": "335 hp", "note": "440 lb-ft, optional Ram Air" },
+    { "name": "Boss 429", "years": "1970", "power": "375 hp", "note": "NASCAR engine, 450 lb-ft, under 500 built" }
+  ],
+  "facts": [
+    { "title": "Hot, rich or quick", "text": "Ford's 1970 brochure pitched the Mach 1 as hot, the Grande as rich and the Boss 302 as quick." },
+    { "title": "Trans-Am champion", "text": "With Parnelli Jones driving, the Boss 302 won Ford the 1970 Trans-Am title, beating the Camaro Z/28." },
+    { "title": "Underrated on purpose", "text": "The 428 Cobra Jet's 335 hp rating was widely believed to be far below its real output." },
+    { "title": "Last of the classic shape", "text": "The 1971 Mustang grew bigger and heavier, so 1970 was the final year of this body." }
+  ],
+  "sources": [
+    { "label": "Audrain Automobile Museum: 1970 Ford Mustang Boss 302", "url": "https://audrainautomuseum.org/muscle-car-madness/1970-ford-mustang-boss-302" },
+    { "label": "Muscle Car Facts: 1970 Mustang engines and Ford brochure", "url": "https://www.musclecarfacts.com/?p=270" },
+    { "label": "Mustang Attitude: 1970 Mustang data", "url": "https://mustangattitude.com/mustang/1970dttrans.shtml" },
+    { "label": "Unique Cars and Parts: 1970 Mustang production figures", "url": "https://www.uniquecarsandparts.com/car_info_ford_mustang_1970.htm" }
+  ],
+  "articles": [],
+  "updated": "2026-12-16"
+}

@@ -1,0 +1,69 @@
+{
+  "make": "Chevrolet",
+  "model": "Corvette Z06",
+  "slug": "corvette-z06-c6",
+  "generation": "C6",
+  "years": "2006–2013",
+  "year_start": 2006,
+  "year_end": 2013,
+  "body": "Coupé",
+  "origin": "USA",
+  "category": "Sports car",
+  "tags": ["Naturally aspirated", "V8", "RWD", "Manual"],
+  "tagline": "A 7.0-litre V8 with titanium con-rods, an aluminium frame and a six-speed manual. And for 2011, a Carbon Limited Edition with ZR1 parts.",
+  "specs": {
+    "engine": "7.0 L V8, naturally aspirated (LS7)",
+    "displacement_cc": 7011,
+    "power": { "hp": 505, "rpm": "6,300" },
+    "torque": { "lbft": 470, "rpm": "4,800" },
+    "redline": "7,000 rpm",
+    "transmission": "6-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front-mid engine",
+    "zero_to_100": null,
+    "zero_to_60": 3.7,
+    "top_speed": { "mph": 198 },
+    "weight_kg": 1421,
+    "weight_note": "about 3,132 lb, GM figure"
+  },
+  "spec_note": "US figures from GM (SAE hp). GM quoted 0–60 mph in 3.7 s, not 0–100 km/h. The 198 mph top speed was recorded on Germany's Autobahn.",
+  "hero": { "file": "Chevrolet Corvette C6 Z06.jpg", "by": "Calreyn88", "lic": "CC BY-SA 4.0" },
+  "gallery": [
+    { "file": "2011 Chevrolet Corvette C6 Z06 (19897612358).jpg", "by": "Jeremy from Sydney, Australia", "lic": "CC BY 2.0" },
+    { "file": "2006 Chevrolet Corvette C6 Z06 2.jpg", "by": "Calreyn88", "lic": "CC BY-SA 4.0" },
+    { "file": "2007 Chevrolet Corvette C6 Z06 BS O24.jpg", "by": "MrWalkr", "lic": "CC BY-SA 4.0" }
+  ],
+  "videos": [
+    { "title": "Corvette C6 Z06 Carbon", "url": "https://www.tiktok.com/@rev.therapy/video/7719809894613830934" }
+  ],
+  "overview": [
+    "Chevrolet revealed the C6 Z06 at the 2005 Detroit auto show and put it on sale for the 2006 model year. GM called it the fastest, most powerful production car it had ever built. It brought back the famous 427 cubic-inch number to the Corvette, this time as a 7.0-litre small-block V8.",
+    "The Z06 is not just a Corvette with a bigger engine. It has its own aluminium frame, carbon-fibre front fenders, wider bodywork and a dry-sump engine taken from what Chevrolet learned in endurance racing with the C5-R and C6.R. GM quoted 0–60 mph in 3.7 seconds and 198 mph flat out.",
+    "For 2011, Chevrolet added the Z06 Carbon Limited Edition to mark 50 years since the Corvette's first race at Le Mans. It took the ZR1's chassis parts and carbon bodywork but kept the Z06's naturally aspirated engine. Chevrolet planned 500 cars in Inferno Orange or Supersonic Blue. GM Authority later reported that only 252 were built."
+  ],
+  "engineering": [
+    "The LS7 is a pushrod V8, but built like a racing engine: titanium connecting rods and intake valves, a forged steel crankshaft, CNC-ported aluminium heads and a dry-sump oil system so it doesn't starve on long corners. Each engine was hand-assembled. It makes 505 hp at 6,300 rpm and revs to 7,000 rpm.",
+    "Where the standard C6 uses a steel frame, the Z06 has a hydroformed aluminium frame and a magnesium engine cradle. Power goes to the rear wheels through a 6-speed manual only. There was no automatic Z06.",
+    "The Carbon Limited Edition added the ZR1's carbon-ceramic brakes, its Magnetic Selective Ride Control dampers, a raised carbon-fibre bonnet and carbon rockers and front splitter. Inside, it got ebony leather and suede with orange or blue stitching to match the paint."
+  ],
+  "variants": [
+    { "name": "Corvette Z06", "years": "2006–2013", "power": "505 hp", "note": "7.0 L LS7, 6-speed manual" },
+    { "name": "Z06 Carbon Limited Edition", "years": "2011", "power": "505 hp", "note": "ZR1 brakes and dampers, carbon bonnet. 500 planned, 252 reported built" },
+    { "name": "Z07 package", "years": "2011–2013", "power": "505 hp", "note": "Option for the regular Z06 with the Carbon's chassis upgrades" },
+    { "name": "Corvette ZR1", "years": "2009–2013", "power": "638 hp", "note": "Supercharged 6.2 L LS9, the C6 flagship" }
+  ],
+  "facts": [
+    { "title": "427 is back", "text": "7.0 litres is 427 cubic inches, a legendary Corvette number from the 1960s, now in a small-block V8." },
+    { "title": "Titanium inside", "text": "The LS7 uses titanium connecting rods and intake valves, parts more common in racing engines." },
+    { "title": "The rarest Z06", "text": "Chevrolet announced 500 Carbon Limited Editions, but only 252 were reportedly built." },
+    { "title": "A Le Mans anniversary", "text": "The Carbon edition marked 50 years since the Corvette's first race at the 24 Hours of Le Mans." }
+  ],
+  "sources": [
+    { "label": "GM press release: 2006 Corvette Z06 (via Corvette Action Center)", "url": "https://corvetteactioncenter.com/specs/c6/2006/z06/2006z06press.html" },
+    { "label": "GM: 2007 Corvette specifications (via Corvette Action Center)", "url": "https://www.corvetteactioncenter.com/specs/c6/2007/2007specs.html" },
+    { "label": "GM press release: 2011 Corvette Z06 Carbon Limited Edition (via Corvette Action Center)", "url": "https://www.corvetteactioncenter.com/specs/c6/2011-corvette/2011-carbon-z06.html" },
+    { "label": "GM Authority: Z06 Carbon Limited Edition production", "url": "https://gmauthority.com/blog/2020/07/rare-brand-new-2011-corvette-z06-carbon-limited-edition-finds-a-buyer/amp/" }
+  ],
+  "articles": [],
+  "updated": "2026-12-16"
+}

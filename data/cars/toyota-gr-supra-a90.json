@@ -9,27 +9,70 @@
   "body": "Coupé",
   "origin": "Japan / Austria",
   "category": "Sports car",
-  "tags": ["Turbo", "RWD", "Manual available"],
+  "tags": [
+    "Turbo",
+    "RWD",
+    "Manual available"
+  ],
   "tagline": "The Supra came back with a BMW heart. A turbo straight-six, a short wheelbase and, from 2022, a six-speed manual.",
   "specs": {
     "engine": "3.0 L inline-six, twin-scroll turbo (BMW B58)",
     "displacement_cc": 2998,
-    "power": { "ps": 340 },
-    "torque": { "nm": 500, "rpm": "1,600–4,500" },
+    "power": {
+      "ps": 340
+    },
+    "torque": {
+      "nm": 500,
+      "rpm": "1,600–4,500"
+    },
     "transmission": "8-speed automatic or 6-speed manual",
     "drivetrain": "RWD",
     "layout": "Front engine",
     "zero_to_100": 4.3,
-    "top_speed": { "kmh": 250, "limited": true }
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
   },
   "spec_note": "European figures for the GR Supra 3.0 (340 PS). Top speed is electronically limited. Japan and the US had stronger versions of the same engine. See the variants table.",
-  "hero": { "file": "Dülmen, Auto Bertels, Toyota GR Supra -- 2021 -- 9537.jpg", "by": "Dietmar Rabich", "lic": "CC BY-SA 4.0" },
+  "hero": {
+    "file": "Dülmen, Auto Bertels, Toyota GR Supra -- 2021 -- 9537.jpg",
+    "by": "Dietmar Rabich",
+    "lic": "CC BY-SA 4.0"
+  },
   "gallery": [
-    { "file": "Dülmen, Auto Bertels, Toyota GR Supra -- 2021 -- 9545.jpg", "by": "Dietmar Rabich", "lic": "CC BY-SA 4.0" },
-    { "file": "Dülmen, Auto Bertels, Toyota GR Supra -- 2021 -- 9555.jpg", "by": "Dietmar Rabich", "lic": "CC BY-SA 4.0" },
-    { "file": "Dülmen, Auto Bertels, Toyota GR Supra -- 2021 -- 9564.jpg", "by": "Dietmar Rabich", "lic": "CC BY-SA 4.0" }
+    {
+      "file": "Dülmen, Auto Bertels, Toyota GR Supra -- 2021 -- 9545.jpg",
+      "by": "Dietmar Rabich",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Dülmen, Auto Bertels, Toyota GR Supra -- 2021 -- 9555.jpg",
+      "by": "Dietmar Rabich",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Dülmen, Auto Bertels, Toyota GR Supra -- 2021 -- 9564.jpg",
+      "by": "Dietmar Rabich",
+      "lic": "CC BY-SA 4.0"
+    }
   ],
-  "videos": [],
+  "videos": [
+    {
+      "title": "GR Supra",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7583692606425779459"
+    },
+    {
+      "title": "GR Supra",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7640578962896276758"
+    }
+  ],
+  "wallpaper": {
+    "name": "Legend Reborn",
+    "page": "https://walls.revtherapy.co/toyota-supra-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/toyota-supra-wallpaper.jpg",
+    "text": "A black GR Supra at a sunset car meet."
+  },
   "overview": [
     "The fifth-generation Supra made its world debut at the Detroit auto show in January 2019, 17 years after the A80 left production. Toyota developed it alongside the BMW Z4: the two cars share a platform and engines, and both were built by Magna Steyr in Graz, Austria.",
     "That partnership divided fans at launch. The Supra name is tied to Toyota's own straight-six, and this one had a BMW engine. Reviews of the car itself were mostly positive, and the arrival of a six-speed manual in 2022 won over a lot of the doubters.",
@@ -41,23 +84,67 @@
     "An active rear differential manages how power is split between the rear wheels. In some markets a 2.0-litre four-cylinder version with 258 PS was also offered."
   ],
   "variants": [
-    { "name": "GR Supra 2.0", "years": "2019–2026", "power": "258 PS", "note": "Four-cylinder turbo, 400 Nm (Europe, Japan)" },
-    { "name": "GR Supra 3.0 (Europe)", "years": "2019–2026", "power": "340 PS", "note": "500 Nm, 0–100 km/h 4.3 s, 250 km/h limited" },
-    { "name": "GR Supra RZ (Japan, updated)", "years": "2020–2026", "power": "387 PS", "note": "500 Nm" },
-    { "name": "A90 Final Edition (Europe, Japan)", "years": "2025", "power": "435 PS", "note": "570 Nm, upgraded suspension and brakes" }
+    {
+      "name": "GR Supra 2.0",
+      "years": "2019–2026",
+      "power": "258 PS",
+      "note": "Four-cylinder turbo, 400 Nm (Europe, Japan)"
+    },
+    {
+      "name": "GR Supra 3.0 (Europe)",
+      "years": "2019–2026",
+      "power": "340 PS",
+      "note": "500 Nm, 0–100 km/h 4.3 s, 250 km/h limited"
+    },
+    {
+      "name": "GR Supra RZ (Japan, updated)",
+      "years": "2020–2026",
+      "power": "387 PS",
+      "note": "500 Nm"
+    },
+    {
+      "name": "A90 Final Edition (Europe, Japan)",
+      "years": "2025",
+      "power": "435 PS",
+      "note": "570 Nm, upgraded suspension and brakes"
+    }
   ],
   "facts": [
-    { "title": "Built in Austria", "text": "The A90 Supra was assembled by Magna Steyr in Graz, Austria, on the same line as the BMW Z4." },
-    { "title": "A 1.55 golden ratio", "text": "Toyota designed the wheelbase-to-track ratio at 1.55 to make the car feel agile." },
-    { "title": "The manual came later", "text": "At launch the Supra was automatic only. A six-speed manual for the 3.0 arrived in 2022." },
-    { "title": "435 PS to finish", "text": "The A90 Final Edition sold in Europe and Japan was the most powerful factory Supra ever." }
+    {
+      "title": "Built in Austria",
+      "text": "The A90 Supra was assembled by Magna Steyr in Graz, Austria, on the same line as the BMW Z4."
+    },
+    {
+      "title": "A 1.55 golden ratio",
+      "text": "Toyota designed the wheelbase-to-track ratio at 1.55 to make the car feel agile."
+    },
+    {
+      "title": "The manual came later",
+      "text": "At launch the Supra was automatic only. A six-speed manual for the 3.0 arrived in 2022."
+    },
+    {
+      "title": "435 PS to finish",
+      "text": "The A90 Final Edition sold in Europe and Japan was the most powerful factory Supra ever."
+    }
   ],
   "sources": [
-    { "label": "Toyota Ireland: GR Supra specifications", "url": "https://www.toyota.ie/discover-toyota/toyota-gazoo-racing/gr-supra/specifications" },
-    { "label": "Toyota Germany: GR Supra brochure", "url": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/update_100524/Toyota_MB_GR_SUPRA_04_24_e.pdf" },
-    { "label": "Toyota Global: Supra upgrade and A90 Final Edition", "url": "https://global.toyota/en/newsroom/toyota/41894560.html" },
-    { "label": "Carscoops: Toyota confirms the end of Supra production", "url": "https://www.carscoops.com/2025/10/toyota-confirms-when-the-gr-supra-will-leave-production-for-good/" }
+    {
+      "label": "Toyota Ireland: GR Supra specifications",
+      "url": "https://www.toyota.ie/discover-toyota/toyota-gazoo-racing/gr-supra/specifications"
+    },
+    {
+      "label": "Toyota Germany: GR Supra brochure",
+      "url": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/update_100524/Toyota_MB_GR_SUPRA_04_24_e.pdf"
+    },
+    {
+      "label": "Toyota Global: Supra upgrade and A90 Final Edition",
+      "url": "https://global.toyota/en/newsroom/toyota/41894560.html"
+    },
+    {
+      "label": "Carscoops: Toyota confirms the end of Supra production",
+      "url": "https://www.carscoops.com/2025/10/toyota-confirms-when-the-gr-supra-will-leave-production-for-good/"
+    }
   ],
   "articles": [],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }

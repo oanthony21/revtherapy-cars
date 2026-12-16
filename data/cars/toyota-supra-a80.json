@@ -9,13 +9,24 @@
   "body": "Coupé / targa",
   "origin": "Japan",
   "category": "Sports car",
-  "tags": ["Twin-turbo", "RWD", "JDM", "Manual"],
+  "tags": [
+    "Twin-turbo",
+    "RWD",
+    "JDM",
+    "Manual"
+  ],
   "tagline": "The 2JZ. Sequential twin turbos, a straight-six that shrugs off huge boost, and the car that made a whole generation care about Japanese tuning.",
   "specs": {
     "engine": "3.0 L inline-six, sequential twin-turbo (2JZ-GTE)",
     "displacement_cc": 2997,
-    "power": { "ps": 280, "rpm": "5,600" },
-    "torque": { "nm": 431, "rpm": "3,600" },
+    "power": {
+      "ps": 280,
+      "rpm": "5,600"
+    },
+    "torque": {
+      "nm": 431,
+      "rpm": "3,600"
+    },
     "transmission": "6-speed manual or 4-speed automatic",
     "drivetrain": "RWD",
     "layout": "Front engine",
@@ -23,12 +34,37 @@
     "top_speed": null
   },
   "spec_note": "Toyota's official figures for the Japanese-market turbo (GZ / RZ) at launch (280 PS, 44.0 kgm). Export cars were rated higher. See the variants table.",
-  "hero": { "file": "Toyota E-JZA80 Supra (16042321034).jpg", "by": "Jacob Frey 4A", "lic": "CC BY 2.0" },
+  "hero": {
+    "file": "Toyota E-JZA80 Supra (16042321034).jpg",
+    "by": "Jacob Frey 4A",
+    "lic": "CC BY 2.0"
+  },
   "gallery": [
-    { "file": "Toyota Supra RZ (JZA80) front.JPG", "by": "Tokumeigakarinoaoshima", "lic": "CC0" },
-    { "file": "1993 Toyota Supra (JZA80) Coupe.jpg", "by": "Coolalabright", "lic": "CC BY 4.0" }
+    {
+      "file": "Toyota Supra RZ (JZA80) front.JPG",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC0"
+    },
+    {
+      "file": "1993 Toyota Supra (JZA80) Coupe.jpg",
+      "by": "Coolalabright",
+      "lic": "CC BY 4.0"
+    }
   ],
-  "videos": [],
+  "videos": [
+    {
+      "title": "Toyota Supra",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7624148301562072342"
+    },
+    {
+      "title": "Toyota Supra",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7614422314146385174"
+    },
+    {
+      "title": "Toyota Supra",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7615166985508261142"
+    }
+  ],
   "overview": [
     "Toyota launched the fourth-generation Supra in Japan in May 1993. It was a clean break from the boxy third generation: rounder, lighter in spirit, and built around two new 3.0-litre straight-sixes. Toyota's UK arm called it the most powerful production car Toyota had built.",
     "It was sold in the US from 1993 to 1998 and in Japan until 2002. Sales were never huge. A strong yen pushed prices up, and the market for expensive sports cars was shrinking in the late 1990s.",
@@ -40,22 +76,63 @@
     "Turbo cars came with a 6-speed manual or a 4-speed automatic, both driving the rear wheels. In the US, Toyota's own chronology notes the six-speed manual was dropped for 1996 because of emissions rules."
   ],
   "variants": [
-    { "name": "Supra SZ / SZ-R (Japan, non-turbo)", "years": "1993–2002", "power": "225 PS", "note": "2JZ-GE, 29.0 kgm" },
-    { "name": "Supra GZ / RZ (Japan, turbo)", "years": "1993–2002", "power": "280 PS", "note": "2JZ-GTE, 44.0 kgm (431 Nm)" },
-    { "name": "Supra Turbo (US)", "years": "1993–1998", "power": "320 hp", "note": "Higher export rating" },
-    { "name": "Supra Turbo (UK)", "years": "1993–1996", "power": "326 bhp", "note": "Per Toyota UK's archive" }
+    {
+      "name": "Supra SZ / SZ-R (Japan, non-turbo)",
+      "years": "1993–2002",
+      "power": "225 PS",
+      "note": "2JZ-GE, 29.0 kgm"
+    },
+    {
+      "name": "Supra GZ / RZ (Japan, turbo)",
+      "years": "1993–2002",
+      "power": "280 PS",
+      "note": "2JZ-GTE, 44.0 kgm (431 Nm)"
+    },
+    {
+      "name": "Supra Turbo (US)",
+      "years": "1993–1998",
+      "power": "320 hp",
+      "note": "Higher export rating"
+    },
+    {
+      "name": "Supra Turbo (UK)",
+      "years": "1993–1996",
+      "power": "326 bhp",
+      "note": "Per Toyota UK's archive"
+    }
   ],
   "facts": [
-    { "title": "Two turbos, one at a time", "text": "The 2JZ-GTE's twins work in sequence: one for low-rev response, both together for top-end power." },
-    { "title": "Toyota's most powerful", "text": "At launch it was the most powerful production car Toyota had built." },
-    { "title": "Rated differently by country", "text": "The same engine was rated 280 PS in Japan, 320 hp in the US and 326 bhp in the UK." },
-    { "title": "Back after 17 years", "text": "The Supra name left production in 2002 and didn't return until the GR Supra in 2019." }
+    {
+      "title": "Two turbos, one at a time",
+      "text": "The 2JZ-GTE's twins work in sequence: one for low-rev response, both together for top-end power."
+    },
+    {
+      "title": "Toyota's most powerful",
+      "text": "At launch it was the most powerful production car Toyota had built."
+    },
+    {
+      "title": "Rated differently by country",
+      "text": "The same engine was rated 280 PS in Japan, 320 hp in the US and 326 bhp in the UK."
+    },
+    {
+      "title": "Back after 17 years",
+      "text": "The Supra name left production in 2002 and didn't return until the GR Supra in 2019."
+    }
   ],
   "sources": [
-    { "label": "Toyota Global: fourth-generation Supra launch (May 1993)", "url": "https://global.toyota/en/detail/7868203" },
-    { "label": "Toyota UK media archive: Supra 4th generation", "url": "https://media.toyota.co.uk/vehicles/supra-archive-1993/" },
-    { "label": "Toyota USA pressroom: Supra series chronology", "url": "https://pressroom.toyota.com/?p=47349" }
+    {
+      "label": "Toyota Global: fourth-generation Supra launch (May 1993)",
+      "url": "https://global.toyota/en/detail/7868203"
+    },
+    {
+      "label": "Toyota UK media archive: Supra 4th generation",
+      "url": "https://media.toyota.co.uk/vehicles/supra-archive-1993/"
+    },
+    {
+      "label": "Toyota USA pressroom: Supra series chronology",
+      "url": "https://pressroom.toyota.com/?p=47349"
+    }
   ],
   "articles": [],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }

@@ -1,6 +1,7 @@
 /* Rev.Therapy — The Car Vault. Velocity Brutalism: #0d0d0d, red #E03E2D, Bebas Neue + Barlow. */
 :root{--r:#E03E2D;--k:#0d0d0d;--k2:#151515;--w:#fff;--m:rgba(255,255,255,.62);--l:rgba(255,255,255,.1)}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--k);color:var(--w);font-family:Barlow,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
@@ -118,7 +119,7 @@ h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.03
 .chip:hover{border-color:var(--r)}.chip.on{background:var(--r);border-color:var(--r)}
 
 /* video */
-.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:980px}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(0,250px));gap:20px}
 .vid{position:relative;aspect-ratio:9/16;border:1px solid var(--l);background:#151515;overflow:hidden}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
 .vid-re{position:absolute;top:8px;right:8px;z-index:4;width:30px;height:30px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;cursor:pointer;font-size:16px}
@@ -138,6 +139,12 @@ figcaption,.credits{font-size:12px;color:rgba(255,255,255,.45);margin-top:8px}
 .lb img{max-width:100%;max-height:84vh;object-fit:contain}
 .lb p{font-size:12px;color:rgba(255,255,255,.6)}
 .lb-x{position:absolute;top:14px;right:20px;background:none;border:0;color:#fff;font-size:44px;cursor:pointer;line-height:1}
+
+/* wallpaper */
+.wp{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;align-items:center}
+.wp-phone{display:block;aspect-ratio:1080/2340;border-radius:30px;overflow:hidden;border:6px solid #222;box-shadow:0 30px 60px -20px rgba(224,62,45,.45);transition:transform .4s}
+.wp-phone:hover{transform:translateY(-6px) rotate(-1deg)}
+.wp-phone img{width:100%;height:100%;object-fit:cover}
 
 /* facts */
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
@@ -251,6 +258,8 @@ figcaption,.credits{font-size:12px;color:rgba(255,255,255,.45);margin-top:8px}
   .vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -18px;padding:0 18px 6px}
   .vid{flex:0 0 70%;scroll-snap-align:center}
   .gal{grid-template-columns:1fr}
+  .wp{grid-template-columns:1fr;gap:28px}
+  .wp-phone{width:62%;margin:0 auto}
   .vote-row{grid-template-columns:1fr;gap:6px}
   .battle{grid-template-columns:1fr;gap:28px}
   .battle .vid{width:72%;margin:0 auto}

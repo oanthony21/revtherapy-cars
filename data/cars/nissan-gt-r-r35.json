@@ -9,26 +9,59 @@
   "body": "Coupé (2+2)",
   "origin": "Japan",
   "category": "Supercar",
-  "tags": ["Twin-turbo", "AWD", "JDM"],
+  "tags": [
+    "Twin-turbo",
+    "AWD",
+    "JDM"
+  ],
   "tagline": "Godzilla. A twin-turbo V6, all-wheel drive and 18 years of embarrassing cars that cost three times as much.",
   "specs": {
     "engine": "3.8 L V6 twin-turbo (VR38DETT)",
     "displacement_cc": 3799,
-    "power": { "ps": 570, "rpm": "6,800" },
-    "torque": { "nm": 637, "rpm": "3,300" },
+    "power": {
+      "ps": 570,
+      "rpm": "6,800"
+    },
+    "torque": {
+      "nm": 637,
+      "rpm": "3,300"
+    },
     "transmission": "6-speed dual-clutch (rear transaxle)",
     "drivetrain": "AWD",
     "layout": "Front-mid engine",
     "zero_to_100": null,
-    "top_speed": { "kmh": 315 }
+    "top_speed": {
+      "kmh": 315
+    }
   },
   "spec_note": "European figures for the 2017-onward GT-R (570 PS). Nissan's 0–100 km/h claims varied by year and market, so we leave it blank. Earlier outputs are in the variants table.",
-  "hero": { "file": "Nissan R35 GT-R in Nottingham.jpg", "by": "MrWalkr", "lic": "CC BY-SA 4.0" },
+  "hero": {
+    "file": "Nissan R35 GT-R in Nottingham.jpg",
+    "by": "MrWalkr",
+    "lic": "CC BY-SA 4.0"
+  },
   "gallery": [
-    { "file": "NISSAN GT-R (R35) China.jpg", "by": "Dinkun Chen", "lic": "CC BY-SA 4.0" },
-    { "file": "Nissan GT-R R35 Black Edition.JPG", "by": "Joshua Spence", "lic": "CC BY-SA 4.0" }
+    {
+      "file": "NISSAN GT-R (R35) China.jpg",
+      "by": "Dinkun Chen",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Nissan GT-R R35 Black Edition.JPG",
+      "by": "Joshua Spence",
+      "lic": "CC BY-SA 4.0"
+    }
   ],
-  "videos": [],
+  "videos": [
+    {
+      "title": "Nissan GT-R",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7575472152296606998"
+    },
+    {
+      "title": "Nissan GT-R",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7589364936518683926"
+    }
+  ],
   "overview": [
     "Nissan showed a GT-R concept at the 2001 Tokyo Motor Show, a GT-R Proto in 2005, and the production car on 24 October 2007. It went on sale in Japan that December. For the first time, the GT-R was a model of its own instead of a version of the Skyline.",
     "The launch car made 480 PS, which was 200 PS more than the 280 PS ceiling Japanese makers had kept to for years. Nissan's pitch was a supercar 'for anyone, anywhere, at any time': fast on a circuit, but also usable in the rain, in town and every day.",
@@ -40,25 +73,77 @@
     "The all-wheel-drive system sends power to the rear in normal driving and moves it forward when the rear starts to slip. That is why a GT-R launches so hard from a standstill."
   ],
   "variants": [
-    { "name": "GT-R (launch)", "years": "2007", "power": "480 PS", "note": "588 Nm" },
-    { "name": "GT-R (2011 model year)", "years": "2010", "power": "530 PS", "note": "612 Nm" },
-    { "name": "GT-R (2012 model year)", "years": "2011", "power": "550 PS", "note": "632 Nm" },
-    { "name": "GT-R Nismo", "years": "2014 on", "power": "600 PS", "note": "652 Nm, turbos from the GT3 race car" },
-    { "name": "GT-R (2017 model year on)", "years": "2016–2025", "power": "570 PS", "note": "637 Nm, 315 km/h" }
+    {
+      "name": "GT-R (launch)",
+      "years": "2007",
+      "power": "480 PS",
+      "note": "588 Nm"
+    },
+    {
+      "name": "GT-R (2011 model year)",
+      "years": "2010",
+      "power": "530 PS",
+      "note": "612 Nm"
+    },
+    {
+      "name": "GT-R (2012 model year)",
+      "years": "2011",
+      "power": "550 PS",
+      "note": "632 Nm"
+    },
+    {
+      "name": "GT-R Nismo",
+      "years": "2014 on",
+      "power": "600 PS",
+      "note": "652 Nm, turbos from the GT3 race car"
+    },
+    {
+      "name": "GT-R (2017 model year on)",
+      "years": "2016–2025",
+      "power": "570 PS",
+      "note": "637 Nm, 315 km/h"
+    }
   ],
   "facts": [
-    { "title": "Built by nine hands", "text": "Every R35 engine was hand-assembled by one Takumi master craftsman, out of a team of only nine." },
-    { "title": "7:38 in 2007", "text": "A production GT-R lapped the Nürburgring Nordschleife in 7 minutes 38 seconds in 2007, partly on a damp track." },
-    { "title": "7:08.679 for the Nismo", "text": "In 2013 a GT-R Nismo with track options set a lap of 7:08.679, which Nissan called the record for a volume production car." },
-    { "title": "48,000 Godzillas", "text": "Roughly 48,000 R35s were built in 18 years, the longest production run of any GT-R." }
+    {
+      "title": "Built by nine hands",
+      "text": "Every R35 engine was hand-assembled by one Takumi master craftsman, out of a team of only nine."
+    },
+    {
+      "title": "7:38 in 2007",
+      "text": "A production GT-R lapped the Nürburgring Nordschleife in 7 minutes 38 seconds in 2007, partly on a damp track."
+    },
+    {
+      "title": "7:08.679 for the Nismo",
+      "text": "In 2013 a GT-R Nismo with track options set a lap of 7:08.679, which Nissan called the record for a volume production car."
+    },
+    {
+      "title": "48,000 Godzillas",
+      "text": "Roughly 48,000 R35s were built in 18 years, the longest production run of any GT-R."
+    }
   ],
   "sources": [
-    { "label": "Nissan: GT-R launch press release (2007)", "url": "https://global.nissannews.com/en/releases/071024-01-e" },
-    { "label": "Nissan: farewell to the R35 GT-R (2025)", "url": "https://global.nissannews.com/en/releases/nissan-bids-fond-farewell-to-r35-gt-r-as-final-vehicle-rolls-off-the-line" },
-    { "label": "Nissan: GT-R Nismo and 7:08.679 lap (2013)", "url": "https://global.nissannews.com/en/releases/131119-02-e" },
-    { "label": "Nissan: 2012 model year GT-R (550 PS)", "url": "https://newsroom.nissan-global.com/releases/111107-01-e?lang=en-US" },
-    { "label": "Nissan Austria: GT-R brochure (570 PS, 637 Nm)", "url": "https://www.nissan.at/content/dam/Nissan/at/brochures/pkw/gt-r-broschuere-preisliste.pdf" }
+    {
+      "label": "Nissan: GT-R launch press release (2007)",
+      "url": "https://global.nissannews.com/en/releases/071024-01-e"
+    },
+    {
+      "label": "Nissan: farewell to the R35 GT-R (2025)",
+      "url": "https://global.nissannews.com/en/releases/nissan-bids-fond-farewell-to-r35-gt-r-as-final-vehicle-rolls-off-the-line"
+    },
+    {
+      "label": "Nissan: GT-R Nismo and 7:08.679 lap (2013)",
+      "url": "https://global.nissannews.com/en/releases/131119-02-e"
+    },
+    {
+      "label": "Nissan: 2012 model year GT-R (550 PS)",
+      "url": "https://newsroom.nissan-global.com/releases/111107-01-e?lang=en-US"
+    },
+    {
+      "label": "Nissan Austria: GT-R brochure (570 PS, 637 Nm)",
+      "url": "https://www.nissan.at/content/dam/Nissan/at/brochures/pkw/gt-r-broschuere-preisliste.pdf"
+    }
   ],
   "articles": [],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }

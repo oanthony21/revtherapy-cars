@@ -5,33 +5,77 @@
   "generation": "",
   "years": "From 2017",
   "year_start": 2017,
-    "body": "Coupé",
+  "body": "Coupé",
   "origin": "Italy",
   "category": "Grand tourer",
-  "tags": ["Naturally aspirated", "V12", "RWD"],
+  "tags": [
+    "Naturally aspirated",
+    "V12",
+    "RWD"
+  ],
   "tagline": "800 cv from 12 cylinders and no turbos, revving past 8,500 rpm. The name is the spec sheet.",
   "specs": {
     "engine": "6.5 L V12, naturally aspirated",
     "displacement_cc": 6496,
-    "power": { "ps": 800, "rpm": "8,500" },
-    "torque": { "nm": 718, "rpm": "7,000" },
+    "power": {
+      "ps": 800,
+      "rpm": "8,500"
+    },
+    "torque": {
+      "nm": 718,
+      "rpm": "7,000"
+    },
     "transmission": "7-speed F1 dual-clutch",
     "drivetrain": "RWD",
     "layout": "Front-mid engine",
     "zero_to_100": 2.9,
-    "top_speed": { "kmh": 340, "plus": true },
+    "top_speed": {
+      "kmh": 340,
+      "plus": true
+    },
     "weight_kg": 1525,
     "weight_note": "dry"
   },
   "spec_note": "Ferrari's official figures (800 cv includes a 5 cv ram-air effect). Weight is dry weight, without fluids. Weight distribution is 47:53 front to rear.",
-  "hero": { "file": "Ferrari 812 Superfast IMG 8829.jpg", "by": "Alexander-93", "lic": "CC BY-SA 4.0" },
+  "hero": {
+    "file": "Ferrari 812 Superfast IMG 8829.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
   "gallery": [
-    { "file": "Ferrari 812 Superfast, GIMS 2019, Le Grand-Saconnex (GIMS1324).jpg", "by": "Matti Blume", "lic": "CC BY-SA 4.0" },
-    { "file": "2019 Ferrari 812 Superfast 8.jpg", "by": "Calreyn88", "lic": "CC BY-SA 4.0" },
-    { "file": "Ferrari 812 Superfast at the 2026 Adelaide Motorsport Festival (DSCF2566).jpg", "by": "Yu Chu Chin", "lic": "CC BY-SA 4.0" }
+    {
+      "file": "Ferrari 812 Superfast, GIMS 2019, Le Grand-Saconnex (GIMS1324).jpg",
+      "by": "Matti Blume",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2019 Ferrari 812 Superfast 8.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Ferrari 812 Superfast at the 2026 Adelaide Motorsport Festival (DSCF2566).jpg",
+      "by": "Yu Chu Chin",
+      "lic": "CC BY-SA 4.0"
+    }
   ],
   "videos": [
-    { "title": "Sound Battle #1: Ferrari 812 Superfast vs Lamborghini Aventador", "url": "https://www.tiktok.com/@rev.therapy/video/7718430390934867202" }
+    {
+      "title": "Sound Battle #1: Ferrari 812 Superfast vs Lamborghini Aventador",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7718430390934867202"
+    },
+    {
+      "title": "Ferrari 812 Superfast",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7564505476260547862"
+    },
+    {
+      "title": "Ferrari 812 Superfast",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7571517949853371670"
+    },
+    {
+      "title": "Ferrari 812 Superfast",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7584164062401940739"
+    }
   ],
   "overview": [
     "The 812 Superfast replaced the F12berlinetta in 2017 as Ferrari's front-engined V12 flagship. Its name is its headline: 800 cv and 12 cylinders. At launch Ferrari called it the most powerful and fastest road-going Ferrari ever built, apart from the limited-series hypercars.",
@@ -44,21 +88,59 @@
     "Power goes through a 7-speed dual-clutch gearbox mounted at the rear, which helps balance the weight: 47% front, 53% rear."
   ],
   "variants": [
-    { "name": "812 Superfast", "years": "From 2017", "power": "800 cv", "note": "Coupé, 718 Nm, >340 km/h" },
-    { "name": "812 GTS", "years": "From 2019", "power": "800 cv", "note": "Retractable hard top" },
-    { "name": "Monza SP1 / SP2", "years": "2018", "power": "810 cv", "note": "Limited open-cockpit specials on the 812 platform" },
-    { "name": "812 Competizione / Competizione A", "years": "From 2021", "power": "830 cv", "note": "Lighter, track-focused, limited" }
+    {
+      "name": "812 Superfast",
+      "years": "From 2017",
+      "power": "800 cv",
+      "note": "Coupé, 718 Nm, >340 km/h"
+    },
+    {
+      "name": "812 GTS",
+      "years": "From 2019",
+      "power": "800 cv",
+      "note": "Retractable hard top"
+    },
+    {
+      "name": "Monza SP1 / SP2",
+      "years": "2018",
+      "power": "810 cv",
+      "note": "Limited open-cockpit specials on the 812 platform"
+    },
+    {
+      "name": "812 Competizione / Competizione A",
+      "years": "From 2021",
+      "power": "830 cv",
+      "note": "Lighter, track-focused, limited"
+    }
   ],
   "facts": [
-    { "title": "812 isn't random", "text": "8 for 800 cv, 12 for twelve cylinders. Ferrari named the car after its own spec sheet." },
-    { "title": "A 1960s name", "text": "'Superfast' revives a name Ferrari used on its 1960s 500 Superfast, also a V12 grand tourer." },
-    { "title": "80% at 3,500 rpm", "text": "Peak torque comes at 7,000 rpm, but most of it is available at less than half that." },
-    { "title": "First Ferrari with electric steering", "text": "It was the first Ferrari with electric power steering, paired with rear-wheel steering." }
+    {
+      "title": "812 isn't random",
+      "text": "8 for 800 cv, 12 for twelve cylinders. Ferrari named the car after its own spec sheet."
+    },
+    {
+      "title": "A 1960s name",
+      "text": "'Superfast' revives a name Ferrari used on its 1960s 500 Superfast, also a V12 grand tourer."
+    },
+    {
+      "title": "80% at 3,500 rpm",
+      "text": "Peak torque comes at 7,000 rpm, but most of it is available at less than half that."
+    },
+    {
+      "title": "First Ferrari with electric steering",
+      "text": "It was the first Ferrari with electric power steering, paired with rear-wheel steering."
+    }
   ],
   "sources": [
-    { "label": "Ferrari: 812 Superfast, new extreme performance V12 berlinetta", "url": "https://corporate.ferrari.com/en/ferrari-812-superfast-new-extreme-performance-v12-berlinetta" },
-    { "label": "Ferrari: 812 Superfast microsite", "url": "https://812superfast.ferrari.com" }
+    {
+      "label": "Ferrari: 812 Superfast, new extreme performance V12 berlinetta",
+      "url": "https://corporate.ferrari.com/en/ferrari-812-superfast-new-extreme-performance-v12-berlinetta"
+    },
+    {
+      "label": "Ferrari: 812 Superfast microsite",
+      "url": "https://812superfast.ferrari.com"
+    }
   ],
   "articles": [],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }

@@ -8,28 +8,61 @@
   "body": "Coupé",
   "origin": "Germany",
   "category": "Sports car",
-  "tags": ["Naturally aspirated", "Manual available", "Track"],
+  "tags": [
+    "Naturally aspirated",
+    "Manual available",
+    "Track"
+  ],
   "tagline": "A 4.0-litre engine from a race car, a 9,000 rpm redline and a choice of six-speed manual. The 911 for people who count laps.",
   "specs": {
     "engine": "4.0 L flat-six, naturally aspirated",
     "displacement_cc": 3996,
-    "power": { "ps": 510, "rpm": "8,400" },
-    "torque": { "nm": 470, "rpm": "6,100" },
+    "power": {
+      "ps": 510,
+      "rpm": "8,400"
+    },
+    "torque": {
+      "nm": 470,
+      "rpm": "6,100"
+    },
     "redline": "9,000 rpm",
     "transmission": "7-speed PDK or 6-speed manual",
     "drivetrain": "RWD",
     "layout": "Rear engine",
     "zero_to_100": 3.4,
-    "top_speed": { "kmh": 318 }
+    "top_speed": {
+      "kmh": 318
+    }
   },
   "spec_note": "EU figures for the 2021 launch car (992.1) with PDK. The manual does 0–100 km/h in 3.9 s and tops out at 320 km/h. The 2024 update is in the variants table.",
-  "hero": { "file": "Porsche 992 GT3 1X7A0323.jpg", "by": "Alexander Migl", "lic": "CC BY-SA 4.0" },
+  "hero": {
+    "file": "Porsche 992 GT3 1X7A0323.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
   "gallery": [
-    { "file": "Porsche 911 992 GT3.jpg", "by": "MrWalkr", "lic": "CC BY-SA 4.0" },
-    { "file": "Porsche 911 992 GT3 Rear.jpg", "by": "MrWalkr", "lic": "CC BY-SA 4.0" },
-    { "file": "Porsche 911 GT3 4.0 (992) 1X7A7256.jpg", "by": "Alexander-93", "lic": "CC BY-SA 4.0" }
+    {
+      "file": "Porsche 911 992 GT3.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Porsche 911 992 GT3 Rear.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Porsche 911 GT3 4.0 (992) 1X7A7256.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    }
   ],
-  "videos": [],
+  "videos": [
+    {
+      "title": "911 GT3",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7592995415767797014"
+    }
+  ],
   "overview": [
     "The GT3 is the 911 Porsche builds for the track first and the road second. It started in 1999 with the 996-generation car, whose 3.6-litre engine made 360 PS, or 100 PS per litre. It was also the first road-approved production car to lap the Nürburgring Nordschleife in under eight minutes.",
     "The 992 generation arrived in 2021 as the seventh GT3. Porsche kept the recipe simple: no turbos, rear-wheel drive only, and a manual gearbox still on the order sheet. The engine is derived from the one in the 911 GT3 R race car, and the top speed of 318 km/h (320 km/h with the manual) made it faster than the previous GT3 RS.",
@@ -41,22 +74,64 @@
     "Buyers choose between the 7-speed PDK dual-clutch, which is quicker (3.4 s to 100 km/h), and a 6-speed manual, which is slower (3.9 s) but is the reason many people buy this car instead of a Turbo."
   ],
   "variants": [
-    { "name": "911 GT3 (992.1)", "years": "2021–2024", "power": "510 PS", "note": "470 Nm, 318 km/h (PDK) / 320 km/h (manual)" },
-    { "name": "911 GT3 Touring", "years": "2021–", "power": "510 PS", "note": "Same engine, no fixed rear wing, a more discreet look" },
-    { "name": "911 GT3 (992.2)", "years": "2024–", "power": "510 PS", "note": "450 Nm, 311 km/h (PDK) / 313 km/h (manual)" },
-    { "name": "911 GT3 RS", "years": "2022–", "power": "525 PS", "note": "PDK only, extreme aero. See its own page", "link": "/porsche/911-gt3-rs/" }
+    {
+      "name": "911 GT3 (992.1)",
+      "years": "2021–2024",
+      "power": "510 PS",
+      "note": "470 Nm, 318 km/h (PDK) / 320 km/h (manual)"
+    },
+    {
+      "name": "911 GT3 Touring",
+      "years": "2021–",
+      "power": "510 PS",
+      "note": "Same engine, no fixed rear wing, a more discreet look"
+    },
+    {
+      "name": "911 GT3 (992.2)",
+      "years": "2024–",
+      "power": "510 PS",
+      "note": "450 Nm, 311 km/h (PDK) / 313 km/h (manual)"
+    },
+    {
+      "name": "911 GT3 RS",
+      "years": "2022–",
+      "power": "525 PS",
+      "note": "PDK only, extreme aero. See its own page",
+      "link": "/porsche/911-gt3-rs/"
+    }
   ],
   "facts": [
-    { "title": "100 PS per litre", "text": "The first GT3 in 1999 squeezed 360 PS out of 3.6 litres without a turbo. That ratio was rare for a road car at the time." },
-    { "title": "Under eight minutes", "text": "That same 1999 GT3 was the first road-approved production car to lap the Nordschleife in less than eight minutes." },
-    { "title": "Faster than the old RS", "text": "The 992 GT3 reaches 320 km/h with the manual, which is quicker at the top end than the previous-generation GT3 RS." },
-    { "title": "The manual is slower, and people still buy it", "text": "PDK gets to 100 km/h half a second sooner. Porsche still offers the 6-speed manual because GT3 buyers keep asking for it." }
+    {
+      "title": "100 PS per litre",
+      "text": "The first GT3 in 1999 squeezed 360 PS out of 3.6 litres without a turbo. That ratio was rare for a road car at the time."
+    },
+    {
+      "title": "Under eight minutes",
+      "text": "That same 1999 GT3 was the first road-approved production car to lap the Nordschleife in less than eight minutes."
+    },
+    {
+      "title": "Faster than the old RS",
+      "text": "The 992 GT3 reaches 320 km/h with the manual, which is quicker at the top end than the previous-generation GT3 RS."
+    },
+    {
+      "title": "The manual is slower, and people still buy it",
+      "text": "PDK gets to 100 km/h half a second sooner. Porsche still offers the 6-speed manual because GT3 buyers keep asking for it."
+    }
   ],
   "sources": [
-    { "label": "Porsche Newsroom: 911 GT3 (992) press kit", "url": "https://media.porsche.com/mediakit/911-gt3/en/the-new-911-gt3/the-model" },
-    { "label": "Porsche Newsroom: 911 GT3 powertrain and performance (2024 update)", "url": "https://newsroom.porsche.com/en/press-kits/911-GT3/Powertrain-and-performance.html" },
-    { "label": "Porsche: 911 GT3 technical data", "url": "https://porsche.com/pap/models/911/911-gt3-models" }
+    {
+      "label": "Porsche Newsroom: 911 GT3 (992) press kit",
+      "url": "https://media.porsche.com/mediakit/911-gt3/en/the-new-911-gt3/the-model"
+    },
+    {
+      "label": "Porsche Newsroom: 911 GT3 powertrain and performance (2024 update)",
+      "url": "https://newsroom.porsche.com/en/press-kits/911-GT3/Powertrain-and-performance.html"
+    },
+    {
+      "label": "Porsche: 911 GT3 technical data",
+      "url": "https://porsche.com/pap/models/911/911-gt3-models"
+    }
   ],
   "articles": [],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }

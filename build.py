@@ -113,20 +113,25 @@ def torque(s):
 
 def topspeed(s):
     t = s.get("top_speed") or {}
+    pre = ">" if t.get("plus") else ""
     if t.get("kmh"):
         k = t["kmh"]
+        main, sub = f"{pre}{fmt_int(k)} km/h", f"{pre}{fmt_int(k * 0.621371)} mph"
     elif t.get("mph"):
         k = t["mph"] / 0.621371
+        main, sub = f"{pre}{fmt_int(t['mph'])} mph", f"≈{pre}{fmt_int(k)} km/h"
     else:
         return None, None, None
-    pre = ">" if t.get("plus") else ""
-    main = f"{pre}{fmt_int(k)} km/h"
-    sub = f"{pre}{fmt_int(k * 0.621371)} mph" + (" · limited" if t.get("limited") else "")
+    sub += " · limited" if t.get("limited") else ""
     return k, main, sub
 
 def accel(s):
     z = s.get("zero_to_100")
     return (z, f"{z:g} s", "0–100 km/h") if z else (None, None, None)
+
+def accel60(s):
+    z = s.get("zero_to_60")
+    return f"{z:g} s" if z else None
 
 def car_numbers(c):
     s = c["specs"]
@@ -135,7 +140,7 @@ def car_numbers(c):
     kmh, v_main, v_sub = topspeed(s)
     z, z_main, z_sub = accel(s)
     return dict(ps=ps, p_main=p_main, p_sub=p_sub, nm=nm, t_main=t_main, t_sub=t_sub,
-                kmh=kmh, v_main=v_main, v_sub=v_sub, z=z, z_main=z_main)
+                kmh=kmh, v_main=v_main, v_sub=v_sub, z=z, z_main=z_main, z60=accel60(s))
 
 # ---------------------------------------------------------------- load data
 def load_cars():
@@ -168,7 +173,7 @@ def load_comparisons(by_id):
 def nav(active=""):
     m = SITE["main_site"].rstrip("/")
     links = [("Car Vault", "/", "vault"), ("Compare", "/compare/", "compare"),
-             ("Videos", m + "/#rt-videos", ""), ("Wallpapers", m + "/#rt-walls", ""),
+             ("Videos", m + "/#rt-videos", ""), ("Wallpapers", SITE.get("walls_url") or m + "/#rt-walls", ""),
              ("Blog", SITE["blog_url"], ""), ("Gear", SITE["gear_url"], "")]
     items = "".join(f'<a href="{e(h)}"{" class=on" if k and k == active else ""}>{e(t)}</a>' for t, h, k in links)
     return (f'<div class="prog"></div><nav class="nav"><div class="wrap">'
@@ -236,7 +241,7 @@ def crumbs_html(items):
 
 def card(c):
     n = c["n"]
-    pool = [(n["p_main"], "Power"), (n["z_main"], "0–100"), (n["v_main"], "Top speed"),
+    pool = [(n["p_main"], "Power"), (n["z_main"], "0–100"), (n["z60"], "0–60 mph"), (n["v_main"], "Top speed"),
             (n["t_main"], "Torque"), (c["specs"].get("drivetrain"), "Drive")]
     stats = "".join(f"<span><b>{e(v)}</b>{e(l)}</span>" for v, l in [x for x in pool if x[0]][:3])
     search = f'{c["make"]} {c["model"]} {c.get("generation","")} {c.get("category","")} {" ".join(c.get("tags",[]))}'.lower()
@@ -263,6 +268,19 @@ def video_block(videos):
                 for x in videos if embed_src(x["url"]))
     return f'<section class="sec"><div class="wrap"><div class="kicker">Watch</div><h2 class="h">Videos</h2><div class="vids">{v}</div></div></section>'
 
+def wallpaper_block(c):
+    w = c.get("wallpaper")
+    if not w:
+        return ""
+    allw = SITE.get("walls_url", "")
+    return (f'<section class="sec"><div class="wrap wp"><a class="wp-phone" href="{e(w["page"])}" target="_blank" rel="noopener" data-wall="{e(w["name"])}">'
+            f'<img src="{e(w["img"])}" alt="{e(w["name"])}: {e(c["full"])} phone wallpaper" loading="lazy"></a>'
+            f'<div><div class="kicker">Free 4K wallpaper</div><h2 class="h">{e(w["name"])}</h2>'
+            f'<p class="lead">{e(w.get("text", ""))} Made for your phone\'s lock screen, free to download.</p>'
+            f'<div class="row"><a class="btn" href="{e(w["page"])}" target="_blank" rel="noopener" data-wall="{e(w["name"])}">&#8595; Get it free</a>'
+            + (f'<a class="btn ghost" href="{e(allw)}" target="_blank" rel="noopener">All wallpapers</a>' if allw else "") +
+            '</div></div></div></section>')
+
 def gear_block():
     return ('<section class="sec gear-sec" hidden><div class="wrap"><div class="sechead"><div><div class="kicker">Garage gear</div>'
             '<h2 class="h">Keep yours sharp</h2></div><a class="link" href="' + e(SITE["gear_url"]) + '">All gear</a></div>'
@@ -281,6 +299,7 @@ SPEC_ROWS = [
     ("Torque", lambda c, n: (n["t_main"], n["t_sub"]) if n["t_main"] else None),
     ("Redline", lambda c, n: c["specs"].get("redline")),
     ("0–100 km/h", lambda c, n: n["z_main"]),
+    ("0–60 mph", lambda c, n: n["z60"]),
     ("Top speed", lambda c, n: (n["v_main"], n["v_sub"]) if n["v_main"] else None),
     ("Transmission", lambda c, n: c["specs"].get("transmission")),
     ("Drivetrain", lambda c, n: c["specs"].get("drivetrain")),
@@ -311,7 +330,8 @@ def car_page(c, cars, comps):
     hero_img = photo(c["hero"], 1920)
     quick = "".join(f'<div><b>{e(v)}</b><span>{e(l)}</span></div>' for v, l in
                     [(n["p_main"] or "—", "Power"), (n["t_main"] or "—", "Torque"),
-                     (n["z_main"] or "—", "0–100 km/h"), (n["v_main"] or "—", "Top speed")])
+                     (n["z_main"] or n["z60"] or "—", "0–100 km/h" if n["z_main"] or not n["z60"] else "0–60 mph"),
+                     (n["v_main"] or "—", "Top speed")])
     variants = ""
     if c.get("variants"):
         def vname(v):
@@ -367,7 +387,7 @@ def car_page(c, cars, comps):
   <div class="side"><div class="kicker">Overview</div><h2 class="h">The story</h2>{paras(c.get("overview"))}</div>
 </div></section>
 <section class="sec"><div class="wrap narrow"><div class="kicker">Under the skin</div><h2 class="h">Performance &amp; engineering</h2>{paras(c.get("engineering"))}</div></section>
-{variants}{video_block(c.get("videos"))}{gallery}{facts}{comps_sec}{arts}{gear_block()}{more_sec}
+{variants}{video_block(c.get("videos"))}{gallery}{wallpaper_block(c)}{facts}{comps_sec}{arts}{gear_block()}{more_sec}
 <section class="sec src"><div class="wrap narrow"><div class="kicker">Sources</div><h2 class="h">Where the numbers come from</h2>
 <ul>{sources}</ul><p class="note">Last checked {e(c.get("updated", ""))}. Figures can differ between markets and model years.</p></div></section>"""
     desc_bits = [x for x in [c["specs"].get("engine"), n["p_main"], f'0–100 km/h in {n["z_main"]}' if n["z_main"] else None, n["v_main"]] if x]

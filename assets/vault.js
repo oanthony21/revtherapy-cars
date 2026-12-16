@@ -74,6 +74,8 @@
     addEventListener("keydown", function (ev) { if (ev.key === "Escape") { lb.hidden = true; if (pop) pop.hidden = true; } });
   }
 
+  $$("a[data-wall]").forEach(function (a) { a.addEventListener("click", function () { track("wallpaper-click", { name: a.getAttribute("data-wall"), page: location.pathname }); }); });
+
   /* ---------- vault index: search + make filter ---------- */
   var q = $("#q"), grid = $("#grid");
   if (q && grid) {
