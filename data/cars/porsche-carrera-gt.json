@@ -1,0 +1,59 @@
+{
+  "make": "Porsche",
+  "model": "Carrera GT",
+  "slug": "carrera-gt",
+  "generation": "980",
+  "years": "2004–2006",
+  "year_start": 2004,
+  "year_end": 2006,
+  "body": "Targa roadster",
+  "origin": "Germany",
+  "category": "V10 hypercar",
+  "tags": ["V10", "RWD", "Manual", "Analog icon"],
+  "tagline": "A race-bred 5.7 V10 with a six-speed manual and no electronic safety net. Raw, analog and widely regarded as one of the greatest driver's cars ever built.",
+  "specs": {
+    "engine": "5.7 L V10, naturally aspirated (M80/01)",
+    "displacement_cc": 5733,
+    "power": { "ps": 612, "rpm": "8,000" },
+    "torque": { "nm": 590, "rpm": "5,750" },
+    "transmission": "6-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 3.9,
+    "top_speed": { "kmh": 330 },
+    "weight_kg": 1380,
+    "weight_note": "kerb"
+  },
+  "spec_note": "Porsche's figures. The 5.7-litre V10 makes 612 PS (450 kW) at 8,000 rpm and 590 Nm at 5,750 rpm, revving to an 8,400 rpm redline. Porsche quoted 0–100 km/h in 3.9 s and a 330 km/h top speed. 1,270 cars were built at the Leipzig factory. The V10 traces back to an abandoned Porsche Le Mans / Formula 1 engine project.",
+  "hero": { "file": "Porsche Carrera GT (2004) (52874600814).jpg", "by": "Charles (Port Chester, NY)", "lic": "CC BY 2.0" },
+  "gallery": [
+    { "file": "Porsche Carrera GT 2.jpg", "by": "Cars en travel", "lic": "Public domain" }
+  ],
+  "videos": [],
+  "overview": [
+    "The Carrera GT is Porsche's analog hypercar — a mid-engined, open-top two-seater with a screaming V10 and a six-speed manual gearbox at a time when rivals were moving to paddle shifts. It has no stability control and no driver aids to hide behind.",
+    "Its engine began life as a racing unit: a V10 developed for a stillborn Porsche Le Mans and Formula 1 programme, then enlarged to 5.7 litres for the road. The result revs to 8,400 rpm and makes 612 PS, driving the rear wheels through a tiny, high-mounted gearbox and a ceramic clutch.",
+    "Only 1,270 were built between 2004 and 2006. The Carrera GT has become one of the most revered — and most demanding — driver's cars ever made, prized exactly because it offers so little margin for error."
+  ],
+  "engineering": [
+    "The 5.7-litre V10 makes 612 PS at 8,000 rpm with a redline of 8,400 rpm, mounted amidships in a full carbon-fibre monocoque and subframe — advanced construction for a road car of its era.",
+    "Drive goes to the rear wheels only through a 6-speed manual with a very small, lightweight ceramic composite clutch (PCCC), mounted low to keep the centre of gravity down. The clutch is famously tricky to use smoothly.",
+    "There is no electronic stability control. A beechwood gearknob — a nod to Porsche's 917 Le Mans racer — tops the stubby shifter, and the car uses carbon-ceramic brakes and a removable two-piece targa roof."
+  ],
+  "variants": [
+    { "name": "Carrera GT", "years": "2004–2006", "power": "612 PS", "note": "1,270 built at Leipzig" }
+  ],
+  "facts": [
+    { "title": "A racing engine", "text": "Its V10 came from an abandoned Porsche Le Mans / Formula 1 project, enlarged for the road." },
+    { "title": "No stability control", "text": "The Carrera GT has no ESC and no driver aids — part of why it's so revered and so demanding." },
+    { "title": "Beechwood gearknob", "text": "The shifter is topped with a laminated beechwood knob, a tribute to the Le Mans-winning 917." },
+    { "title": "Only 1,270 made", "text": "Porsche initially planned 1,500 but ended production at 1,270 cars." }
+  ],
+  "sources": [
+    { "label": "Porsche Newsroom: Carrera GT technical data", "url": "https://newsroom.porsche.com/pdf/b35258ff-49a8-4710-8b61-f894949e3407" },
+    { "label": "Wikipedia: Porsche Carrera GT", "url": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT" },
+    { "label": "Porsche Classic: Carrera GT", "url": "https://www.porsche.com/australia/accessoriesandservice/classic/models/980/980/" }
+  ],
+  "articles": [],
+  "updated": "2026-12-16"
+}

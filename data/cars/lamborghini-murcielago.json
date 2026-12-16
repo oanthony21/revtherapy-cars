@@ -1,0 +1,61 @@
+{
+  "make": "Lamborghini",
+  "model": "Murciélago",
+  "slug": "murcielago",
+  "generation": "",
+  "years": "2001–2010",
+  "year_start": 2001,
+  "year_end": 2010,
+  "body": "Coupé",
+  "origin": "Italy",
+  "category": "V12 supercar",
+  "tags": ["V12", "AWD", "Scissor doors", "Naturally aspirated"],
+  "tagline": "The V12 flagship that carried Lamborghini into the Audi era. 580 CV, scissor doors and an unmistakable wedge — the Diablo's successor.",
+  "specs": {
+    "engine": "6.2 L V12, naturally aspirated",
+    "displacement_cc": 6192,
+    "power": { "ps": 580, "rpm": "7,500" },
+    "torque": { "nm": 650, "rpm": "5,400" },
+    "transmission": "6-speed manual or e-gear",
+    "drivetrain": "AWD",
+    "layout": "Mid engine",
+    "zero_to_100": 3.8,
+    "top_speed": { "kmh": 330 },
+    "weight_kg": 1650,
+    "weight_note": "dry"
+  },
+  "spec_note": "Figures for the launch 6.2-litre V12 (2001–2006). It makes 580 CV at 7,500 rpm and 650 Nm at 5,400 rpm, with 0–100 km/h in about 3.8 s and a top speed of 330 km/h. The 2006 LP640 moved to a 6.5-litre, 640 CV V12; the limited LP670-4 SuperVeloce made 670 CV.",
+  "hero": { "file": "Lamborghini Murcielago Orange.jpg", "by": "MrWalkr", "lic": "CC BY-SA 4.0" },
+  "gallery": [
+    { "file": "Lamborghini Murcielago LP670-4.jpg", "by": "MrWalkr", "lic": "CC BY-SA 4.0" }
+  ],
+  "videos": [],
+  "overview": [
+    "The Murciélago replaced the Diablo in 2001 as Lamborghini's V12 flagship, and was the first all-new V12 model designed under Audi ownership. Styled by Luc Donckerwolke, its sharp wedge shape, cooling scoops and scissor doors made it an instant poster car.",
+    "At launch it used a 6.2-litre V12 making 580 CV, driving all four wheels. It kept the dramatic, slightly intimidating character Lamborghini flagships are known for, while adding the build quality and reliability that Audi brought to the company.",
+    "Over a decade it grew into the 640 CV LP640 and the wild, limited-run LP670-4 SuperVeloce, and became a pop-culture icon — including a starring role as a Batman road car. It was replaced by the Aventador in 2011."
+  ],
+  "engineering": [
+    "The 6.2-litre V12 traces its roots back to Lamborghini's original 1960s engine, enlarged and modernised to make 580 CV at 7,500 rpm. Power goes to all four wheels through a viscous centre differential.",
+    "Buyers could choose a traditional 6-speed manual with the open metal gate, or the automated single-clutch 'e-gear'. The cooling scoops behind the doors open and close automatically with engine temperature.",
+    "In 2006 the LP640 update brought a bigger 6.5-litre, 640 CV V12 and revised styling; the final LP670-4 SuperVeloce stripped weight and pushed power to 670 CV for the model's send-off."
+  ],
+  "variants": [
+    { "name": "Murciélago (6.2)", "years": "2001–2006", "power": "580 CV", "note": "Launch V12; coupé and roadster" },
+    { "name": "Murciélago LP640", "years": "2006–2010", "power": "640 CV", "note": "6.5-litre V12, revised styling" },
+    { "name": "Murciélago LP670-4 SuperVeloce", "years": "2009–2010", "power": "670 CV", "note": "Lightweight limited edition, ~350 built" }
+  ],
+  "facts": [
+    { "title": "Named after a bull", "text": "Murciélago was a legendary fighting bull that survived 24 sword strokes in an 1879 bullfight." },
+    { "title": "First Audi-era V12", "text": "It was the first all-new V12 Lamborghini designed after Audi took over the company." },
+    { "title": "Self-opening scoops", "text": "The air scoops behind the doors open and close automatically depending on engine temperature." },
+    { "title": "A Batman car", "text": "A Murciélago famously served as Bruce Wayne's personal car in The Dark Knight." }
+  ],
+  "sources": [
+    { "label": "auto-data: Lamborghini Murciélago 6.2 V12 (580 Hp)", "url": "https://www.auto-data.net/en/lamborghini-murcielago-6.2-v12-48v-580hp-3098" },
+    { "label": "lambocars: Murciélago 6.2 specs & performance", "url": "https://lambocars.com/murcielago-6-2-specs-performance/" },
+    { "label": "Wikipedia: Lamborghini Murciélago", "url": "https://en.wikipedia.org/wiki/Lamborghini_Murci%C3%A9lago" }
+  ],
+  "articles": [],
+  "updated": "2026-12-16"
+}

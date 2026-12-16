@@ -1,0 +1,62 @@
+{
+  "make": "Ferrari",
+  "model": "F40",
+  "slug": "f40",
+  "generation": "",
+  "years": "1987–1992",
+  "year_start": 1987,
+  "year_end": 1992,
+  "body": "Coupé",
+  "origin": "Italy",
+  "category": "Twin-turbo supercar",
+  "tags": ["Twin-turbo", "V8", "RWD", "Analog icon"],
+  "tagline": "Enzo Ferrari's last car, and the first road Ferrari built to pass 200 mph. A stripped-out, twin-turbo V8 legend — the poster car for a generation.",
+  "specs": {
+    "engine": "2.9 L V8 twin-turbo (Tipo F120A)",
+    "displacement_cc": 2936,
+    "power": { "ps": 478, "rpm": "7,000" },
+    "torque": { "nm": 577, "rpm": "4,000" },
+    "transmission": "5-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 4.1,
+    "top_speed": { "kmh": 324 },
+    "weight_kg": 1100,
+    "weight_note": "dry"
+  },
+  "spec_note": "Ferrari's figures. The F40 was presented as the first road-going production car able to exceed 320 km/h (200 mph); Ferrari quoted a 324 km/h top speed and 0–100 km/h in 4.1 s. US-spec cars were rated at 484 PS. Dry weight is 1,100 kg — there are no carpets, no door handles and no stereo.",
+  "hero": { "file": "Red Ferrari F40 Side View.jpg", "by": "MrWalkr", "lic": "CC BY-SA 4.0" },
+  "gallery": [
+    { "file": "Ferrari F40 - Flickr - exfordy(1).jpg", "by": "Brian Snelson", "lic": "CC BY 2.0" },
+    { "file": "Ferrari F40 - red - show in ireland.jpg", "by": "Miguel Mendez", "lic": "CC BY 2.0" }
+  ],
+  "videos": [],
+  "overview": [
+    "The F40 was built to mark Ferrari's 40th anniversary, and it was the last car personally signed off by Enzo Ferrari before his death in 1988. Based on the earlier 288 GTO, it stripped the idea of a supercar back to the bone: a carbon-and-Kevlar body, Lexan windows, pull-cord door releases and almost no comfort features.",
+    "Ferrari presented it as the fastest, most powerful road car it had ever made, and the first production car it claimed would break the 200 mph barrier — a top speed of 324 km/h (201 mph) at a time when that was almost mythical.",
+    "More than any spec, the F40 is famous for how it feels: no driver aids, no ABS, violent turbo boost and a chassis that demands respect. It became the poster on millions of bedroom walls and is still, for many, the definitive Ferrari."
+  ],
+  "engineering": [
+    "The 2.9-litre twin-turbo V8 makes 478 PS at 7,000 rpm and 577 Nm at 4,000 rpm. Twin IHI turbochargers with intercoolers deliver almost 160 PS per litre — a huge figure for 1987 — but the boost arrives abruptly, which is a big part of the car's character.",
+    "Power goes through a 5-speed manual gearbox to the rear wheels only, with no electronic traction control, no ABS and no power steering. The driver manages everything.",
+    "The body is a composite of carbon fibre, Kevlar and aluminium over a tubular steel frame. At 1,100 kg dry, the F40 has a power-to-weight ratio that still embarrasses many modern cars."
+  ],
+  "variants": [
+    { "name": "F40", "years": "1987–1992", "power": "478 PS", "note": "Road car, roughly 1,300 built" },
+    { "name": "F40 LM", "years": "1989–1994", "power": "up to ~720 PS", "note": "Competition version for IMSA / GT racing" },
+    { "name": "F40 Competizione", "years": "1989", "power": "~700 PS", "note": "Very limited track-focused evolution of the LM" }
+  ],
+  "facts": [
+    { "title": "40 for 40 years", "text": "The F40 was built to celebrate Ferrari's 40th anniversary, in 1987." },
+    { "title": "Enzo's last car", "text": "It was the last new Ferrari approved by Enzo Ferrari himself before he died in 1988." },
+    { "title": "First past 200 mph", "text": "Ferrari presented it as the first production car able to exceed 200 mph, quoting 324 km/h." },
+    { "title": "Stripped to the bone", "text": "No carpets, no door handles, pull-cord door releases and Lexan windows — all to save weight." }
+  ],
+  "sources": [
+    { "label": "Wikipedia: Ferrari F40 (manufacturer figures)", "url": "https://en.wikipedia.org/wiki/Ferrari_F40" },
+    { "label": "Ferrari history: Enzo's dream (F40)", "url": "https://www.ferrari.com/en-EN/history/moments/1987/enzos-dream" },
+    { "label": "evo: Ferrari F40 buying guide", "url": "https://www.evo.co.uk/ferrari/f40/6214/ferrari-f40-buying-guide" }
+  ],
+  "articles": [],
+  "updated": "2026-12-16"
+}
