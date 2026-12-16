@@ -1,0 +1,135 @@
+{
+  "make": "BMW",
+  "model": "M5",
+  "slug": "m5-g90",
+  "generation": "G90",
+  "years": "2024–",
+  "year_start": 2024,
+  "body": "Saloon",
+  "origin": "Germany",
+  "category": "Sports saloon",
+  "tags": [
+    "Plug-in hybrid",
+    "V8",
+    "AWD"
+  ],
+  "tagline": "The first hybrid M5: a twin-turbo V8 plus an electric motor for 727 PS and 1,000 Nm. Also available as an estate again.",
+  "specs": {
+    "engine": "4.4 L V8 twin-turbo + electric motor (plug-in hybrid)",
+    "displacement_cc": 4395,
+    "power": {
+      "ps": 727
+    },
+    "torque": {
+      "nm": 1000,
+      "note": "combined system torque"
+    },
+    "redline": "7,200 rpm",
+    "transmission": "8-speed M Steptronic with integrated electric motor",
+    "drivetrain": "AWD (switchable to RWD)",
+    "layout": "Front engine",
+    "zero_to_100": 3.5,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "BMW's figures for the M5 Saloon. Power and torque are combined system figures: the V8 alone makes 585 PS and 750 Nm, the electric motor up to 197 PS. The M Driver's Package raises the limiter to 305 km/h.",
+  "hero": {
+    "file": "BMW M5 (G90) IMG 3266.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "BMW M5 (G90) MYLE Festival 2025 DSC 9765.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "BMW M5 (G90) MYLE Festival 2025 DSC 9581.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "BMW M5 (G90) MYLE Festival 2025 DSC 9764.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "BMW M5",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7687706723615870230"
+    },
+    {
+      "title": "BMW M5",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7664592304497364246"
+    }
+  ],
+  "overview": [
+    "BMW revealed the seventh-generation M5, the G90, in June 2024, and showed it to the public at the Goodwood Festival of Speed in July. Production started at BMW's Dingolfing plant the same month, and an M5 Touring estate arrived alongside the saloon.",
+    "It is the first M5 with electrified drive. A 4.4-litre twin-turbo V8 works with an electric motor built into the gearbox, for a combined 727 PS and 1,000 Nm. BMW says the set-up follows the same principle as its M Hybrid V8 endurance race car.",
+    "The hybrid hardware adds a lot of weight, and the new M5 weighs more than 2.4 tonnes. It still reaches 100 km/h in 3.5 seconds, and it can drive up to about 69 km on electricity alone."
+  ],
+  "engineering": [
+    "The V8 makes 585 PS and 750 Nm and revs to 7,200 rpm. The electric motor adds up to 197 PS. Its 280 Nm is raised to 450 Nm at the gearbox input by a pre-gearing stage.",
+    "An 18.6 kWh (usable) battery sits low in the car. It allows electric driving at up to 140 km/h and charges at up to 7.4 kW.",
+    "M xDrive is rear-biased. With stability control off, a 2WD mode sends all the drive to the rear wheels, as in the previous M5, and an Active M Differential manages the rear axle."
+  ],
+  "variants": [
+    {
+      "name": "M5 Saloon",
+      "years": "2024",
+      "power": "727 PS",
+      "note": "1,000 Nm, 0–100 km/h 3.5 s"
+    },
+    {
+      "name": "M5 Touring",
+      "years": "2024",
+      "power": "727 PS",
+      "note": "The M5 estate returns, same hybrid drive"
+    },
+    {
+      "name": "M5 (F90)",
+      "years": "2017–2024",
+      "power": "600–635 PS",
+      "note": "Previous generation, V8 without hybrid",
+      "link": "/bmw/m5-f90/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Most powerful M5 yet",
+      "text": "At 727 PS, the G90 has 92 PS more than the F90 M5 CS, the strongest M5 before it."
+    },
+    {
+      "title": "140 km/h on electricity",
+      "text": "With the V8 switched off, the M5 can still drive at up to 140 km/h on battery power alone."
+    },
+    {
+      "title": "Race car principle",
+      "text": "BMW says the way the V8 and electric motor work together follows the same principle as its BMW M Hybrid V8 endurance racer."
+    },
+    {
+      "title": "Over 2.4 tonnes",
+      "text": "The plug-in hybrid system is the main reason the G90 is much heavier than any M5 before it."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BMW Group PressClub: The all-new BMW M5",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0443252EN/the-all-new-bmw-m5"
+    },
+    {
+      "label": "BMW Group PressClub USA: The all-new 2025 BMW M5",
+      "url": "https://www.press.bmwgroup.com/usa/article/detail/T0443395EN_US/the-all-new-2025-bmw-m5"
+    },
+    {
+      "label": "Motor1: BMW M5 (2024) debuts with 727 PS",
+      "url": "https://www.motor1.com/news/724536/bmw-m5-2024-debut/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-16"
+}

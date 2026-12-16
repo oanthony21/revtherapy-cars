@@ -9,29 +9,64 @@
   "body": "Saloon",
   "origin": "Germany",
   "category": "Sports saloon",
-  "tags": ["Twin-turbo", "V8", "AWD"],
+  "tags": [
+    "Twin-turbo",
+    "V8",
+    "AWD"
+  ],
   "tagline": "The first M5 with all-wheel drive, and a button that turns it off. 600 PS, 750 Nm and room for four.",
   "specs": {
     "engine": "4.4 L V8 twin-turbo (S63)",
     "displacement_cc": 4395,
-    "power": { "ps": 600, "rpm": "5,600–6,700" },
-    "torque": { "nm": 750, "rpm": "1,800–5,600" },
+    "power": {
+      "ps": 600,
+      "rpm": "5,600–6,700"
+    },
+    "torque": {
+      "nm": 750,
+      "rpm": "1,800–5,600"
+    },
     "transmission": "8-speed M Steptronic automatic",
     "drivetrain": "AWD (switchable to RWD)",
     "layout": "Front engine",
     "zero_to_100": 3.4,
-    "top_speed": { "kmh": 250, "limited": true }
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
   },
   "spec_note": "BMW's figures for the launch M5 (2017). 0–200 km/h takes 11.1 s. With the M Driver's Package the limiter is raised to 305 km/h. Competition and CS versions are in the variants table.",
-  "hero": { "file": "BMW M5 (F90) 1X7A6242.jpg", "by": "Alexander Migl", "lic": "CC BY-SA 4.0" },
+  "hero": {
+    "file": "BMW M5 (F90) 1X7A6242.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
   "gallery": [
-    { "file": "BMW M5 (F90) Washington DC Metro Area, USA (6).jpg", "by": "OWS Photography", "lic": "CC BY 4.0" },
-    { "file": "BMW M5 F90 Competition BMW Individual Tanzanite Blue Metallic.jpg", "by": "Ethan Llamas", "lic": "CC BY-SA 4.0" },
-    { "file": "BMW M5 F90 without licence plate (rear).jpg", "by": "Elveres", "lic": "CC BY-SA 4.0" }
+    {
+      "file": "BMW M5 (F90) Washington DC Metro Area, USA (6).jpg",
+      "by": "OWS Photography",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "BMW M5 F90 Competition BMW Individual Tanzanite Blue Metallic.jpg",
+      "by": "Ethan Llamas",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "BMW M5 F90 without licence plate (rear).jpg",
+      "by": "Elveres",
+      "lic": "CC BY-SA 4.0"
+    }
   ],
   "videos": [
-    { "title": "BMW M5", "url": "https://www.tiktok.com/@rev.therapy/video/7577737265468722454" },
-    { "title": "BMW M5 at night", "url": "https://www.tiktok.com/@rev.therapy/video/7578258342997445910" }
+    {
+      "title": "BMW M5",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7577737265468722454"
+    },
+    {
+      "title": "BMW M5 at night",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7578258342997445910"
+    }
   ],
   "overview": [
     "BMW revealed the sixth-generation M5 in August 2017 and showed it at the Frankfurt motor show (IAA) that September. It was the biggest change in the M5's history: for the first time, the original super saloon sent its power to all four wheels.",
@@ -44,22 +79,73 @@
     "BMW replaced the previous M5's dual-clutch gearbox with an 8-speed M Steptronic automatic with Drivelogic, so you can choose between smooth shifts in town and fast, firm ones on a track."
   ],
   "variants": [
-    { "name": "M5", "years": "2017", "power": "600 PS", "note": "750 Nm, 0–100 km/h 3.4 s" },
-    { "name": "M5 Competition", "years": "2018", "power": "625 PS", "note": "0–100 km/h 3.3 s, firmer chassis" },
-    { "name": "M5 / M5 Competition (update)", "years": "2020", "power": "600 / 625 PS", "note": "Facelift with new lights and screens" },
-    { "name": "M5 CS", "years": "2021", "power": "635 PS", "note": "About 70 kg lighter, 0–100 km/h 3.0 s, four bucket seats" }
+    {
+      "name": "M5",
+      "years": "2017",
+      "power": "600 PS",
+      "note": "750 Nm, 0–100 km/h 3.4 s"
+    },
+    {
+      "name": "M5 Competition",
+      "years": "2018",
+      "power": "625 PS",
+      "note": "0–100 km/h 3.3 s, firmer chassis"
+    },
+    {
+      "name": "M5 / M5 Competition (update)",
+      "years": "2020",
+      "power": "600 / 625 PS",
+      "note": "Facelift with new lights and screens"
+    },
+    {
+      "name": "M5 CS",
+      "years": "2021",
+      "power": "635 PS",
+      "note": "About 70 kg lighter, 0–100 km/h 3.0 s, four bucket seats"
+    },
+    {
+      "name": "M5 (G90)",
+      "years": "2024–",
+      "power": "727 PS",
+      "note": "Next generation, plug-in hybrid V8",
+      "link": "/bmw/m5-g90/"
+    }
   ],
   "facts": [
-    { "title": "AWD with an off switch", "text": "The F90 was the first M5 with all-wheel drive, but a 2WD mode makes it rear-wheel drive again." },
-    { "title": "750 Nm from 1,800 rpm", "text": "Peak torque is available from just above idle and stays flat until 5,600 rpm." },
-    { "title": "Quicker than a 911 Turbo S", "text": "The M5 Competition's 3.3 s to 100 km/h matched the previous-generation Porsche 911 Turbo S." },
-    { "title": "The CS record", "text": "At launch, the M5 CS was the most powerful production car BMW had ever built." }
+    {
+      "title": "AWD with an off switch",
+      "text": "The F90 was the first M5 with all-wheel drive, but a 2WD mode makes it rear-wheel drive again."
+    },
+    {
+      "title": "750 Nm from 1,800 rpm",
+      "text": "Peak torque is available from just above idle and stays flat until 5,600 rpm."
+    },
+    {
+      "title": "Quicker than a 911 Turbo S",
+      "text": "The M5 Competition's 3.3 s to 100 km/h matched the previous-generation Porsche 911 Turbo S."
+    },
+    {
+      "title": "The CS record",
+      "text": "At launch, the M5 CS was the most powerful production car BMW had ever built."
+    }
   ],
   "sources": [
-    { "label": "BMW Group PressClub: The new BMW M5 (2017)", "url": "https://www.press.bmwgroup.com/global/article/detail/T0273540EN/the-new-bmw-m5" },
-    { "label": "BMW Group PressClub: The new BMW M5 and M5 Competition (2020)", "url": "https://www.press.bmwgroup.com/global/article/detail/T0309233EN/the-new-bmw-m5-and-bmw-m5-competition" },
-    { "label": "BMW Group PressClub: The new BMW M5 CS", "url": "https://www.press.bmwgroup.com/canada/article/detail/T0325150EN/the-new-bmw-m5-cs" },
-    { "label": "BMW M: The BMW M5 F90 from 2017", "url": "https://www.bmw-m.com/en/topics/magazine-article-pool/der-bmw-m5-f90-von-2017.html.html" }
+    {
+      "label": "BMW Group PressClub: The new BMW M5 (2017)",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0273540EN/the-new-bmw-m5"
+    },
+    {
+      "label": "BMW Group PressClub: The new BMW M5 and M5 Competition (2020)",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0309233EN/the-new-bmw-m5-and-bmw-m5-competition"
+    },
+    {
+      "label": "BMW Group PressClub: The new BMW M5 CS",
+      "url": "https://www.press.bmwgroup.com/canada/article/detail/T0325150EN/the-new-bmw-m5-cs"
+    },
+    {
+      "label": "BMW M: The BMW M5 F90 from 2017",
+      "url": "https://www.bmw-m.com/en/topics/magazine-article-pool/der-bmw-m5-f90-von-2017.html.html"
+    }
   ],
   "articles": [],
   "updated": "2026-12-16"

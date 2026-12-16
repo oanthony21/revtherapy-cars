@@ -1,0 +1,141 @@
+{
+  "make": "Porsche",
+  "model": "911 Turbo S",
+  "slug": "911-turbo-s",
+  "generation": "992",
+  "years": "2020–",
+  "year_start": 2020,
+  "body": "Coupé",
+  "origin": "Germany",
+  "category": "Sports car",
+  "tags": [
+    "Twin-turbo",
+    "Hybrid",
+    "AWD"
+  ],
+  "tagline": "The 911 for every road and every weather. 711 PS, all-wheel drive and 0–100 km/h in 2.5 seconds: the most powerful production 911 so far.",
+  "specs": {
+    "engine": "3.6 L flat-six twin-turbo, T-Hybrid",
+    "displacement_cc": null,
+    "power": {
+      "ps": 711,
+      "rpm": "6,500–7,000"
+    },
+    "torque": {
+      "nm": 800,
+      "rpm": "2,300–6,000"
+    },
+    "transmission": "8-speed PDK with integrated electric motor",
+    "drivetrain": "AWD",
+    "layout": "Rear engine",
+    "zero_to_100": 2.5,
+    "top_speed": {
+      "kmh": 322
+    }
+  },
+  "spec_note": "Porsche's figures for the 2025 update (992.2) Coupé. Power and torque are system figures. 0–200 km/h takes 8.4 s. The 2020 launch car (650 PS, 2.7 s, 330 km/h) is in the variants table.",
+  "hero": {
+    "file": "2025 Porsche 992 Turbo S coupes IAA 2025 DSC 1836.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2022 Porsche 911 992 Turbo S.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Porsche 992 Turbo S IMG 3352.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 Porsche 911 Turbo S 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY 4.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Porsche 911 Turbo S",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7656786606141082902"
+    },
+    {
+      "title": "Porsche 911 Turbo S",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7576999890543283478"
+    }
+  ],
+  "overview": [
+    "Porsche revealed the 992-generation 911 Turbo S in 2020 with a new 3.8-litre twin-turbo flat-six making 650 PS, 70 PS more than the model before. It reached 100 km/h in 2.7 seconds and 330 km/h flat out.",
+    "In September 2025 Porsche showed the updated Turbo S at the IAA Mobility show in Munich. It switched to a 3.6-litre engine with T-Hybrid technology and became the most powerful production 911 so far, with 711 PS.",
+    "The Turbo S has always been the 911 built to be fast everywhere: all-wheel drive, an automatic gearbox and long-distance comfort, with performance close to Porsche's track cars. Porsche calls the new one the all-rounder among sports cars."
+  ],
+  "engineering": [
+    "The 992.2 uses two electric turbochargers (eTurbos), where the Carrera GTS has one. An electric motor in the eight-speed PDK and a 1.9 kWh battery run on a 400-volt system.",
+    "Peak torque of 800 Nm runs from 2,300 to 6,000 rpm, and peak power from 6,500 to 7,000 rpm. 0–200 km/h now takes 8.4 seconds, half a second quicker than before.",
+    "Active aerodynamics include vertical cooling flaps, an active front diffuser, an adaptive front spoiler and a rear wing that extends and tilts. The ceramic brakes measure 420 mm at the front and 410 mm at the rear."
+  ],
+  "variants": [
+    {
+      "name": "911 Turbo S (992.1)",
+      "years": "2020",
+      "power": "650 PS",
+      "note": "3.8 L twin-turbo, 800 Nm, 0–100 km/h 2.7 s, 330 km/h"
+    },
+    {
+      "name": "911 Turbo S (992.2)",
+      "years": "2025",
+      "power": "711 PS",
+      "note": "T-Hybrid, 0–100 km/h 2.5 s, 322 km/h"
+    },
+    {
+      "name": "911 GT3 (992)",
+      "years": "2021–",
+      "power": "510 PS",
+      "note": "The naturally aspirated track 911",
+      "link": "/porsche/911-gt3/"
+    },
+    {
+      "name": "911 GT3 RS (992)",
+      "years": "2022–",
+      "power": "525 PS",
+      "note": "The GT3 with race-car aero",
+      "link": "/porsche/911-gt3-rs/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "7:03.92 at the Ring",
+      "text": "Jörg Bergmeister lapped the Nordschleife in the new Turbo S in 7:03.92, about 14 seconds quicker than the previous model."
+    },
+    {
+      "title": "Wet mode",
+      "text": "In wet mode, the front cooling flaps close to keep water spray off the front brake discs."
+    },
+    {
+      "title": "Heavier but quicker",
+      "text": "The 992.2 is 85 kg heavier than the car it replaces, yet 0.2 seconds quicker to 100 km/h."
+    },
+    {
+      "title": "500 Nm to the front",
+      "text": "In the 2020 Turbo S, Porsche's all-wheel drive could send up to 500 Nm to the front wheels."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Porsche Newsroom: Porsche 911 Turbo S (2020)",
+      "url": "https://newsroom.porsche.com/en/2020/products/porsche-new-911-turbo-s-coupe-cabriolet-top-of-the-range-premiere-20110.html"
+    },
+    {
+      "label": "Porsche Newsroom: 911 Turbo S press kit (2025)",
+      "url": "https://newsroom.porsche.com/en/press-kits/pfv-porsche-911-turbo-s/Summary.html"
+    },
+    {
+      "label": "Porsche Newsroom: The superior all-rounder among sports cars (2025)",
+      "url": "https://newsroom.porsche.com/en/2025/products/porsche-911-turbo-s-top-of-the-range-model-twin-turbo-performance-hybrid-40446.html"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-16"
+}

@@ -127,11 +127,11 @@ def topspeed(s):
 
 def accel(s):
     z = s.get("zero_to_100")
-    return (z, f"{z:g} s", "0–100 km/h") if z else (None, None, None)
+    return (z, f"{z:.1f} s", "0–100 km/h") if z else (None, None, None)
 
 def accel60(s):
     z = s.get("zero_to_60")
-    return f"{z:g} s" if z else None
+    return f"{z:.1f} s" if z else None
 
 def car_numbers(c):
     s = c["specs"]

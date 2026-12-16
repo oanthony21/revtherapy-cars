@@ -1,0 +1,165 @@
+{
+  "make": "BMW",
+  "model": "M4",
+  "slug": "m4-g82",
+  "generation": "G82",
+  "years": "2020–",
+  "year_start": 2020,
+  "body": "Coupé",
+  "origin": "Germany",
+  "category": "Sports car",
+  "tags": [
+    "Twin-turbo",
+    "Inline-six",
+    "AWD"
+  ],
+  "tagline": "The two-door M3. Up to 550 PS, a choice of manual or all-wheel drive, and the fastest BMW ever around the Nürburgring.",
+  "specs": {
+    "engine": "3.0 L inline-six twin-turbo (S58)",
+    "displacement_cc": 2993,
+    "power": {
+      "ps": 530,
+      "rpm": "6,250"
+    },
+    "torque": {
+      "nm": 650,
+      "rpm": "2,750–5,730"
+    },
+    "redline": "7,200 rpm",
+    "transmission": "8-speed M Steptronic",
+    "drivetrain": "AWD (M xDrive)",
+    "layout": "Front engine",
+    "zero_to_100": 3.5,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "BMW's figures for the M4 Competition Coupé with M xDrive after the 2024 update. The Convertible (G83) takes 3.7 s to 100 km/h. Rear-drive and special versions are in the variants table.",
+  "hero": {
+    "file": "BMW M4 Competition Coupé G82 front view.jpg",
+    "by": "Alexandre Prevot",
+    "lic": "CC BY-SA 2.0"
+  },
+  "gallery": [
+    {
+      "file": "2021 BMW M4 Competition Automatic 3.0 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "BMW M4 Competition Coupē (G82) rear.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "BMW M4 (G82) Competition 1X7A0305.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "BMW M4",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7674156453980114198"
+    }
+  ],
+  "overview": [
+    "BMW revealed the G82 M4 alongside the G80 M3 in September 2020. Since the previous generation, the coupé and convertible carry the M4 name, while M3 is kept for the four-door.",
+    "It shares its 3.0-litre twin-turbo six with the M3: 480 PS with a manual and rear-wheel drive, 510 PS in the Competition, and 530 PS in the Competition M xDrive after the 2024 update, which also brought new headlights and laser-enhanced taillights.",
+    "Two faster special editions followed, both with 550 PS: the lightweight M4 CSL in 2022 and the M4 CS in 2024."
+  ],
+  "engineering": [
+    "The M4 CSL was about 100 kg lighter than the M4 Competition. It lost its rear seats, stayed rear-wheel drive and kept 650 Nm of torque, available from 2,750 to 5,950 rpm.",
+    "Since the 2024 update, the most powerful 530 PS engine comes only with M xDrive all-wheel drive, which gets the coupé to 100 km/h in 3.5 seconds.",
+    "The convertible, called G83, uses the same engines. The Competition M xDrive Convertible reaches 100 km/h in 3.7 seconds."
+  ],
+  "variants": [
+    {
+      "name": "M4",
+      "years": "2020",
+      "power": "480 PS",
+      "note": "6-speed manual, rear-wheel drive"
+    },
+    {
+      "name": "M4 Competition",
+      "years": "2020",
+      "power": "510 PS",
+      "note": "8-speed automatic, 0–100 km/h 3.9 s"
+    },
+    {
+      "name": "M4 CSL",
+      "years": "2022",
+      "power": "550 PS",
+      "note": "About 100 kg lighter, two seats, rear-wheel drive"
+    },
+    {
+      "name": "M4 Competition M xDrive (update)",
+      "years": "2024",
+      "power": "530 PS",
+      "note": "New lights and screens, 0–100 km/h 3.5 s"
+    },
+    {
+      "name": "M4 CS",
+      "years": "2024",
+      "power": "550 PS",
+      "note": "0–100 km/h 3.4 s, Nordschleife 7:21.989"
+    },
+    {
+      "name": "M3 (G80)",
+      "years": "2020–",
+      "power": "480–550 PS",
+      "note": "The four-door version",
+      "link": "/bmw/m3-g80/"
+    },
+    {
+      "name": "M2 (G87)",
+      "years": "2022–",
+      "power": "460–530 PS",
+      "note": "The smaller coupé",
+      "link": "/bmw/m2-g87/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Fastest BMW at the Ring",
+      "text": "The M4 CSL lapped the Nordschleife in 7:18.137, the best time BMW has recorded for one of its production cars."
+    },
+    {
+      "title": "CSL is back",
+      "text": "Before the M4 CSL, BMW last used the CSL badge on the E46 M3 CSL of 2003."
+    },
+    {
+      "title": "Race-car engine",
+      "text": "The upgraded six-cylinder also serves as the basis for the engine in the BMW M4 GT3 race car."
+    },
+    {
+      "title": "Big grille, big debate",
+      "text": "The tall kidney grille shared with the M3 is the quickest way to tell the G82 from the older F82 M4."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BMW Group PressClub: The new BMW M3 and M4 (2020)",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0316649EN/"
+    },
+    {
+      "label": "BMW Group PressClub: The new BMW M4 Competition with M xDrive (2024)",
+      "url": "https://www.press.bmwgroup.com/united-kingdom/article/detail/T0439398EN_GB/the-new-bmw-m4-competition-coup%20-with-m-xdrive-and-the-new-bmw-m4-competition-convertible-with-m"
+    },
+    {
+      "label": "BMW Group PressClub: The BMW M4 CSL",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0386533EN/"
+    },
+    {
+      "label": "BMW Group PressClub: The all-new BMW M4 CS",
+      "url": "https://www.press.bmwgroup.com/united-kingdom/article/detail/T0441761EN_GB/the-all-new-bmw-m4-cs"
+    },
+    {
+      "label": "Goodwood: BMW launches new 550 PS M4 CSL",
+      "url": "https://www.goodwood.com/grr/road/news/bmw-launches-new-550ps-m4-csl/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-16"
+}

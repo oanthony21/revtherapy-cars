@@ -1,0 +1,143 @@
+{
+  "make": "BMW",
+  "model": "M2",
+  "slug": "m2-g87",
+  "generation": "G87",
+  "years": "2022–",
+  "year_start": 2022,
+  "body": "Coupé",
+  "origin": "Germany",
+  "category": "Sports car",
+  "tags": [
+    "Twin-turbo",
+    "Inline-six",
+    "Manual available"
+  ],
+  "tagline": "The smallest full M car: a two-door coupé with rear-wheel drive, 480 PS and a manual gearbox if you want one.",
+  "specs": {
+    "engine": "3.0 L inline-six twin-turbo (S58)",
+    "displacement_cc": 2993,
+    "power": {
+      "ps": 480,
+      "rpm": "6,250"
+    },
+    "torque": {
+      "nm": 600,
+      "rpm": "2,650–6,130",
+      "note": "550 Nm with the manual"
+    },
+    "redline": "7,200 rpm",
+    "transmission": "8-speed M Steptronic or 6-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 4.0,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "BMW's figures for the 2024 update with the 8-speed automatic. The manual does 0–100 km/h in 4.2 s. The M Driver's Package raises the limiter to 285 km/h. The 2022 launch car and the M2 CS are in the variants table.",
+  "hero": {
+    "file": "2024 BMW M2.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2024 BMW M2 G87, front left, 05-31-2024.jpg",
+      "by": "Ethan Llamas",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 BMW M2 Auto 4.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "BMW M2 (G87) DSC 7397.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "BMW M2",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7595121715198299414"
+    }
+  ],
+  "overview": [
+    "BMW revealed the second-generation M2 in 2022, the year BMW M turned 50. Known internally as the G87, it is the entry point to BMW's full M cars: a compact two-door coupé with rear-wheel drive and the option of a manual gearbox.",
+    "It uses a version of the same 3.0-litre twin-turbo straight-six as the M3 and M4. At launch it made 460 PS. A 2024 update raised that to 480 PS, with 600 Nm when paired with the automatic, and cut 0–100 km/h to 4.0 seconds.",
+    "In 2025 BMW added the limited M2 CS with 530 PS and 650 Nm, the same outputs as the M3 and M4 Competition M xDrive, but in a smaller car that still drives only the rear wheels."
+  ],
+  "engineering": [
+    "The engine makes its peak power at 6,250 rpm and revs to 7,200 rpm. Peak torque is spread from 2,650 to 6,130 rpm, so the M2 pulls hard from low revs without losing its high-revving character.",
+    "Buyers choose between a six-speed manual and an eight-speed M Steptronic automatic with Drivelogic. The automatic gets 50 Nm more torque (600 instead of 550 Nm) and is quicker to 100 km/h: 4.0 seconds against 4.2.",
+    "An Active M Differential at the rear axle is standard. It can lock up to 100 per cent when needed, helping the rear tyres put the power down out of corners."
+  ],
+  "variants": [
+    {
+      "name": "M2",
+      "years": "2022",
+      "power": "460 PS",
+      "note": "550 Nm, 0–100 km/h 4.1 s (auto) / 4.3 s (manual)"
+    },
+    {
+      "name": "M2 (update)",
+      "years": "2024",
+      "power": "480 PS",
+      "note": "600 Nm with the automatic, 0–100 km/h 4.0 s"
+    },
+    {
+      "name": "M2 CS",
+      "years": "2025",
+      "power": "530 PS",
+      "note": "650 Nm, automatic only, 0–100 km/h 3.8 s, 302 km/h limited"
+    },
+    {
+      "name": "M4 (G82)",
+      "years": "2020–",
+      "power": "480–550 PS",
+      "note": "The bigger coupé with the same engine family",
+      "link": "/bmw/m4-g82/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Built in Mexico",
+      "text": "BMW builds the M2 at its San Luis Potosí plant in Mexico, alongside the 2 Series Coupé."
+    },
+    {
+      "title": "Manual still offered",
+      "text": "The M2 can still be ordered with a six-speed manual. The manual car is limited to 550 Nm, 50 Nm less than the automatic."
+    },
+    {
+      "title": "7:25.5 at the Ring",
+      "text": "The M2 CS lapped the Nürburgring Nordschleife in 7:25.5, eight seconds quicker than the previous best time for a compact car."
+    },
+    {
+      "title": "Race-car engine family",
+      "text": "BMW says the six-cylinder in the M2 CS is the basis for the engine in its M4 GT3 EVO race car."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BMW Group PressClub: The all-new BMW M2 (2022)",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0404444EN/"
+    },
+    {
+      "label": "BMW Group: The new BMW M2 (2024 update)",
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-m2"
+    },
+    {
+      "label": "BMW Group PressClub: The new BMW M2 CS",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0450299EN/the-new-bmw-m2-cs"
+    },
+    {
+      "label": "BMW Group PressClub: M2 CS Nordschleife record",
+      "url": "https://www.press.bmwgroup.com/united-kingdom/article/detail/T0451123EN_GB/the-bmw-m2-cs-sets-a-new-record-of-7:25-5-minutes-on-the-nuerburgring-nordschleife"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-16"
+}

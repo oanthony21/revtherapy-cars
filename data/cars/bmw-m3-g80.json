@@ -1,0 +1,168 @@
+{
+  "make": "BMW",
+  "model": "M3",
+  "slug": "m3-g80",
+  "generation": "G80",
+  "years": "2020–",
+  "year_start": 2020,
+  "body": "Saloon",
+  "origin": "Germany",
+  "category": "Sports saloon",
+  "tags": [
+    "Twin-turbo",
+    "Inline-six",
+    "AWD"
+  ],
+  "tagline": "Four doors, a 3.0-litre twin-turbo six and up to 530 PS. The first M3 with all-wheel drive, and the first sold as an estate.",
+  "specs": {
+    "engine": "3.0 L inline-six twin-turbo (S58)",
+    "displacement_cc": 2993,
+    "power": {
+      "ps": 530,
+      "rpm": "6,250"
+    },
+    "torque": {
+      "nm": 650,
+      "rpm": "2,750–5,730"
+    },
+    "redline": "7,200 rpm",
+    "transmission": "8-speed M Steptronic",
+    "drivetrain": "AWD (M xDrive)",
+    "layout": "Front engine",
+    "zero_to_100": 3.5,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "BMW's figures for the M3 Competition Saloon with M xDrive after the 2024 update. 0–200 km/h takes 11.8 s, and the M Driver's Package raises the limiter to 290 km/h. The rear-drive, Touring and CS versions are in the variants table.",
+  "hero": {
+    "file": "2022 BMW M3 Competition xDrive FOS22.jpg",
+    "by": "MrWalkr",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2023 BMW M3 Competition M xDrive Auto.jpg",
+      "by": "Calreyn88",
+      "lic": "CC0"
+    },
+    {
+      "file": "BMW M3 Competition (G80) 1X7A0170.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "BMW M3 Competition (G80) IMG 4041.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "BMW M3",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7681276504394714390"
+    },
+    {
+      "title": "BMW M3",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7684287720977583363"
+    }
+  ],
+  "overview": [
+    "BMW revealed the sixth-generation M3 in September 2020, 35 years after the first one. Known as the G80, it was the first M3 offered with all-wheel drive, and in 2022 it became the first M3 sold as an estate, the M3 Touring.",
+    "Its large vertical kidney grille made it instantly recognisable. Underneath is a new 3.0-litre twin-turbo straight-six: 480 PS in the base car, 510 PS in the Competition, 530 PS in the all-wheel-drive versions after the 2024 update and 550 PS in the limited M3 CS.",
+    "The base M3 kept a six-speed manual and rear-wheel drive. The Competition models use an eight-speed automatic, and the quickest of them reach 100 km/h in 3.5 seconds."
+  ],
+  "engineering": [
+    "The S58 engine is a new design, not an update of the previous M3's S55. In Competition form it delivers 650 Nm, 100 Nm more than the previous M3 Competition.",
+    "M xDrive is rear-biased. Since the 2024 update it is the only way to get the most powerful 530 PS version, and the M3 Touring is sold only in that form.",
+    "Weight-saving options include carbon-ceramic brakes, about 14 kg lighter than the standard M Compound brakes, and M Carbon bucket seats that save 9.6 kg."
+  ],
+  "variants": [
+    {
+      "name": "M3",
+      "years": "2020",
+      "power": "480 PS",
+      "note": "6-speed manual, rear-wheel drive, 550 Nm"
+    },
+    {
+      "name": "M3 Competition",
+      "years": "2020",
+      "power": "510 PS",
+      "note": "8-speed automatic, 650 Nm, 0–100 km/h 3.9 s"
+    },
+    {
+      "name": "M3 Competition M xDrive",
+      "years": "2021",
+      "power": "510 PS",
+      "note": "First M3 with all-wheel drive"
+    },
+    {
+      "name": "M3 Competition Touring M xDrive",
+      "years": "2022",
+      "power": "510 PS",
+      "note": "First M3 estate"
+    },
+    {
+      "name": "M3 CS",
+      "years": "2023",
+      "power": "550 PS",
+      "note": "Limited run, 0–100 km/h 3.4 s, 302 km/h limited"
+    },
+    {
+      "name": "M3 Competition M xDrive (update)",
+      "years": "2024",
+      "power": "530 PS",
+      "note": "New lights and screens, 0–100 km/h 3.5 s"
+    },
+    {
+      "name": "M4 (G82)",
+      "years": "2020–",
+      "power": "480–550 PS",
+      "note": "The two-door coupé version",
+      "link": "/bmw/m4-g82/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "35 years after the first",
+      "text": "The G80 was presented 35 years after the original E30 M3 first appeared."
+    },
+    {
+      "title": "First M3 estate",
+      "text": "The M3 Touring, launched in 2022, was the first estate car in the M3's history."
+    },
+    {
+      "title": "Fastest estate at the Ring",
+      "text": "The M3 CS Touring lapped the Nordschleife in 7:29.490, which BMW says is the fastest time ever for an estate."
+    },
+    {
+      "title": "Built in Munich",
+      "text": "BMW builds the M3 Saloon at its Munich plant, next to the company's headquarters."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BMW Group PressClub: The new BMW M3 and M4 (2020)",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0316649EN/"
+    },
+    {
+      "label": "BMW Group PressClub: The new BMW M3 Sedan (2024 update)",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0442275EN"
+    },
+    {
+      "label": "BMW Group PressClub: The all-new BMW M3 CS",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0407668EN/the-all-new-bmw-m3-cs"
+    },
+    {
+      "label": "BMW Group PressClub: M3 CS Touring Nordschleife record",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0451587EN"
+    },
+    {
+      "label": "mobile.de: BMW M3/M4 (G80) overview",
+      "url": "https://www.mobile.de/magazin/artikel/bmw-m3-m4-2020-g80-preis-daten-bilder-marktstart-39818"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-16"
+}
