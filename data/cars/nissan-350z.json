@@ -9,26 +9,53 @@
   "body": "Coupé",
   "origin": "Japan",
   "category": "Sports coupe",
-  "tags": ["V6", "RWD", "JDM", "Z-car"],
+  "tags": [
+    "V6",
+    "RWD",
+    "JDM",
+    "Z-car"
+  ],
   "tagline": "The car that revived the Z. A naturally aspirated 3.5 V6, rear-wheel drive and a short, muscular shape — affordable, tunable and a tuner-scene icon.",
   "specs": {
     "engine": "3.5 L V6, naturally aspirated (VQ35DE)",
     "displacement_cc": 3498,
-    "power": { "hp": 287, "rpm": "6,200" },
-    "torque": { "lbft": 274, "rpm": "4,800" },
+    "power": {
+      "hp": 287,
+      "rpm": "6,200"
+    },
+    "torque": {
+      "lbft": 274,
+      "rpm": "4,800"
+    },
     "transmission": "6-speed manual or 5-speed automatic",
     "drivetrain": "RWD",
     "layout": "Front-mid engine",
     "zero_to_100": null,
     "zero_to_60": 5.4,
-    "top_speed": { "mph": 155, "limited": true },
+    "top_speed": {
+      "mph": 155,
+      "limited": true
+    },
     "weight_kg": 1470,
     "weight_note": "about 3,230 lb"
   },
   "spec_note": "US-market figures. The launch 2003 VQ35DE 3.5-litre V6 made 287 hp; output rose over the run — about 300 hp in 2005, then 306 hp with the revised VQ35HR engine from 2007. Torque is 274 lb-ft. Top speed is electronically limited to roughly 155 mph.",
-  "hero": { "file": "2003 Nissan 350Z (Z33) Track coupe (2012-10-26).jpg", "by": "OSX", "lic": "Public domain" },
+  "value": {
+    "eur": 20000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
+  "hero": {
+    "file": "2003 Nissan 350Z (Z33) Track coupe (2012-10-26).jpg",
+    "by": "OSX",
+    "lic": "Public domain"
+  },
   "gallery": [
-    { "file": "2003 Nissan 350Z (Z33) Track coupe (19471915930).jpg", "by": "Jeremy (Sydney)", "lic": "CC BY 2.0" }
+    {
+      "file": "2003 Nissan 350Z (Z33) Track coupe (19471915930).jpg",
+      "by": "Jeremy (Sydney)",
+      "lic": "CC BY 2.0"
+    }
   ],
   "videos": [],
   "overview": [
@@ -42,20 +69,56 @@
     "The 2007 facelift introduced the VQ35HR ('High Revolution') engine, which revs higher and makes 306 hp, along with a stronger gearbox — the most sought-after version for enthusiasts."
   ],
   "variants": [
-    { "name": "350Z (VQ35DE)", "years": "2003–2006", "power": "287–300 hp", "note": "Launch engine; coupé and roadster" },
-    { "name": "350Z (VQ35HR)", "years": "2007–2009", "power": "306 hp", "note": "Higher-revving facelift engine" },
-    { "name": "NISMO 350Z", "years": "2007–2008", "power": "306 hp", "note": "Factory-tuned, aero and chassis upgrades" }
+    {
+      "name": "350Z (VQ35DE)",
+      "years": "2003–2006",
+      "power": "287–300 hp",
+      "note": "Launch engine; coupé and roadster"
+    },
+    {
+      "name": "350Z (VQ35HR)",
+      "years": "2007–2009",
+      "power": "306 hp",
+      "note": "Higher-revving facelift engine"
+    },
+    {
+      "name": "NISMO 350Z",
+      "years": "2007–2008",
+      "power": "306 hp",
+      "note": "Factory-tuned, aero and chassis upgrades"
+    }
   ],
   "facts": [
-    { "title": "The Z returns", "text": "The 350Z revived the Nissan Z-car line in 2002, succeeding the 300ZX (Z32)." },
-    { "title": "Front-mid layout", "text": "Its V6 sits behind the front axle for a near-ideal weight balance." },
-    { "title": "Tuner favourite", "text": "Cheap, rear-drive and tunable, it became a cornerstone of the 2000s drift and tuning scene." },
-    { "title": "The HR is the one", "text": "The 2007 VQ35HR engine revs higher and makes 306 hp — the version enthusiasts chase." }
+    {
+      "title": "The Z returns",
+      "text": "The 350Z revived the Nissan Z-car line in 2002, succeeding the 300ZX (Z32)."
+    },
+    {
+      "title": "Front-mid layout",
+      "text": "Its V6 sits behind the front axle for a near-ideal weight balance."
+    },
+    {
+      "title": "Tuner favourite",
+      "text": "Cheap, rear-drive and tunable, it became a cornerstone of the 2000s drift and tuning scene."
+    },
+    {
+      "title": "The HR is the one",
+      "text": "The 2007 VQ35HR engine revs higher and makes 306 hp — the version enthusiasts chase."
+    }
   ],
   "sources": [
-    { "label": "Wikipedia: Nissan 350Z", "url": "https://en.wikipedia.org/wiki/Nissan_350Z" },
-    { "label": "Vivid Racing: Nissan 350Z horsepower breakdown", "url": "https://www.vividracing.com/blog/horsepower-nissan-350z-breakdown" },
-    { "label": "auto-data: Nissan 350Z (Z33) 3.5 V6", "url": "https://www.auto-data.net/en/nissan-350z-z33-3.5-i-v6-24v-283hp-568" }
+    {
+      "label": "Wikipedia: Nissan 350Z",
+      "url": "https://en.wikipedia.org/wiki/Nissan_350Z"
+    },
+    {
+      "label": "Vivid Racing: Nissan 350Z horsepower breakdown",
+      "url": "https://www.vividracing.com/blog/horsepower-nissan-350z-breakdown"
+    },
+    {
+      "label": "auto-data: Nissan 350Z (Z33) 3.5 V6",
+      "url": "https://www.auto-data.net/en/nissan-350z-z33-3.5-i-v6-24v-283hp-568"
+    }
   ],
   "articles": [],
   "updated": "2026-12-16"

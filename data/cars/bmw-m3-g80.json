@@ -36,6 +36,11 @@
     }
   },
   "spec_note": "BMW's figures for the M3 Competition Saloon with M xDrive after the 2024 update. 0–200 km/h takes 11.8 s, and the M Driver's Package raises the limiter to 290 km/h. The rear-drive, Touring and CS versions are in the variants table.",
+  "value": {
+    "eur": 95000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
   "hero": {
     "file": "2022 BMW M3 Competition xDrive FOS22.jpg",
     "by": "MrWalkr",

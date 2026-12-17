@@ -34,6 +34,11 @@
     }
   },
   "spec_note": "Porsche's figures for the 2025 update (992.2) Coupé. Power and torque are system figures. 0–200 km/h takes 8.4 s. The 2020 launch car (650 PS, 2.7 s, 330 km/h) is in the variants table.",
+  "value": {
+    "eur": 260000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
   "hero": {
     "file": "2025 Porsche 992 Turbo S coupes IAA 2025 DSC 1836.jpg",
     "by": "Alexander-93",

@@ -34,6 +34,11 @@
     "top_speed": null
   },
   "spec_note": "Official Japanese-market figures from Nissan. Nissan didn't publish a 0–100 km/h time, and Japanese-market cars were speed-limited, so those boxes are blank.",
+  "value": {
+    "eur": 180000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (auction/market data)."
+  },
   "hero": {
     "file": "The frontview of Nissan SKYLINE GT-R (BNR34).jpg",
     "by": "Tokumeigakarinoaoshima",

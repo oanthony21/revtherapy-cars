@@ -9,25 +9,52 @@
   "body": "Coupé",
   "origin": "Italy",
   "category": "V10 supercar",
-  "tags": ["V10", "AWD", "Naturally aspirated", "Best-seller"],
+  "tags": [
+    "V10",
+    "AWD",
+    "Naturally aspirated",
+    "Best-seller"
+  ],
   "tagline": "Lamborghini's V10 best-seller and the Gallardo's successor. A 610 CV naturally aspirated ten-cylinder, all-wheel drive, 0–100 in 3.2 seconds.",
   "specs": {
     "engine": "5.2 L V10, naturally aspirated",
     "displacement_cc": 5204,
-    "power": { "ps": 610, "rpm": "8,000" },
-    "torque": { "nm": 560, "rpm": "6,500" },
+    "power": {
+      "ps": 610,
+      "rpm": "8,000"
+    },
+    "torque": {
+      "nm": 560,
+      "rpm": "6,500"
+    },
     "transmission": "7-speed LDF dual-clutch",
     "drivetrain": "AWD",
     "layout": "Mid engine",
     "zero_to_100": 3.2,
-    "top_speed": { "kmh": 325, "plus": true },
+    "top_speed": {
+      "kmh": 325,
+      "plus": true
+    },
     "weight_kg": 1422,
     "weight_note": "dry"
   },
   "spec_note": "Lamborghini's figures for the launch LP 610-4 (2014). The 5.2-litre V10 makes 610 CV at 8,000 rpm and 560 Nm at 6,500 rpm. Lamborghini quoted 0–100 km/h in 3.2 s, 0–200 km/h in 9.9 s and a top speed over 325 km/h. Dry weight is 1,422 kg. 'LP 610-4' means longitudinale posteriore, 610 CV, 4-wheel drive.",
-  "hero": { "file": "Lamborghini Huracán LP610-4 Coupé (ABA-ZFCSJ) front.jpg", "by": "Tokumeigakarinoaoshima", "lic": "CC BY-SA 4.0" },
+  "value": {
+    "eur": 230000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
+  "hero": {
+    "file": "Lamborghini Huracán LP610-4 Coupé (ABA-ZFCSJ) front.jpg",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC BY-SA 4.0"
+  },
   "gallery": [
-    { "file": "2018 Lamborghini Huracan LP 610-4 S-A (WX18 DMO).jpg", "by": "Carfanatic2019", "lic": "CC BY-SA 4.0" }
+    {
+      "file": "2018 Lamborghini Huracan LP 610-4 S-A (WX18 DMO).jpg",
+      "by": "Carfanatic2019",
+      "lic": "CC BY-SA 4.0"
+    }
   ],
   "videos": [],
   "overview": [
@@ -41,22 +68,68 @@
     "The chassis is a hybrid of carbon fibre and aluminium, keeping dry weight to 1,422 kg. Later variants added rear-wheel steering, more aggressive aero and, on the STO, a heavy focus on track performance."
   ],
   "variants": [
-    { "name": "Huracán LP 610-4", "years": "2014–2019", "power": "610 CV", "note": "Launch coupé, AWD" },
-    { "name": "Huracán LP 580-2", "years": "2015–2019", "power": "580 CV", "note": "Rear-wheel-drive version" },
-    { "name": "Huracán Performante", "years": "2017–2019", "power": "640 CV", "note": "Track-focused, active aero (ALA), Nürburgring record at launch" },
-    { "name": "Huracán EVO", "years": "2019–2023", "power": "640 CV", "note": "Mid-life update with rear steering" },
-    { "name": "Huracán STO", "years": "2021–2024", "power": "640 CV", "note": "Rear-drive, race-derived road car" }
+    {
+      "name": "Huracán LP 610-4",
+      "years": "2014–2019",
+      "power": "610 CV",
+      "note": "Launch coupé, AWD"
+    },
+    {
+      "name": "Huracán LP 580-2",
+      "years": "2015–2019",
+      "power": "580 CV",
+      "note": "Rear-wheel-drive version"
+    },
+    {
+      "name": "Huracán Performante",
+      "years": "2017–2019",
+      "power": "640 CV",
+      "note": "Track-focused, active aero (ALA), Nürburgring record at launch"
+    },
+    {
+      "name": "Huracán EVO",
+      "years": "2019–2023",
+      "power": "640 CV",
+      "note": "Mid-life update with rear steering"
+    },
+    {
+      "name": "Huracán STO",
+      "years": "2021–2024",
+      "power": "640 CV",
+      "note": "Rear-drive, race-derived road car"
+    }
   ],
   "facts": [
-    { "title": "Best-selling Lamborghini", "text": "The Huracán became the highest-selling model in Lamborghini's history." },
-    { "title": "Named after a bull", "text": "Huracán is named after a fighting bull, continuing Lamborghini's bullfighting theme." },
-    { "title": "R8 cousin", "text": "It shares its platform and V10 with the Audi R8, both built within the Volkswagen Group." },
-    { "title": "The last pure V10", "text": "Its successor, the Temerario, is a turbo hybrid — making the Huracán the last naturally aspirated 'baby' Lambo." }
+    {
+      "title": "Best-selling Lamborghini",
+      "text": "The Huracán became the highest-selling model in Lamborghini's history."
+    },
+    {
+      "title": "Named after a bull",
+      "text": "Huracán is named after a fighting bull, continuing Lamborghini's bullfighting theme."
+    },
+    {
+      "title": "R8 cousin",
+      "text": "It shares its platform and V10 with the Audi R8, both built within the Volkswagen Group."
+    },
+    {
+      "title": "The last pure V10",
+      "text": "Its successor, the Temerario, is a turbo hybrid — making the Huracán the last naturally aspirated 'baby' Lambo."
+    }
   ],
   "sources": [
-    { "label": "Lamborghini media: Huracán LP 610-4 press kit", "url": "https://media.lamborghini.com/english/models/hurac-n-coup-/s/bb218c78-ed43-4ddf-a8af-4ecdbac62144" },
-    { "label": "PistonHeads: Lamborghini Huracán full press pack", "url": "https://www.pistonheads.com/news/general-pistonheads/lamborghini-huracan--full-press-pack/29540" },
-    { "label": "Wikipedia: Lamborghini Huracán", "url": "https://en.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n" }
+    {
+      "label": "Lamborghini media: Huracán LP 610-4 press kit",
+      "url": "https://media.lamborghini.com/english/models/hurac-n-coup-/s/bb218c78-ed43-4ddf-a8af-4ecdbac62144"
+    },
+    {
+      "label": "PistonHeads: Lamborghini Huracán full press pack",
+      "url": "https://www.pistonheads.com/news/general-pistonheads/lamborghini-huracan--full-press-pack/29540"
+    },
+    {
+      "label": "Wikipedia: Lamborghini Huracán",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n"
+    }
   ],
   "articles": [],
   "updated": "2026-12-16"

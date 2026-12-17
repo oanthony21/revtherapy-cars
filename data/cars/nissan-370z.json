@@ -9,26 +9,53 @@
   "body": "Coupé",
   "origin": "Japan",
   "category": "Sports coupe",
-  "tags": ["V6", "RWD", "JDM", "Z-car"],
+  "tags": [
+    "V6",
+    "RWD",
+    "JDM",
+    "Z-car"
+  ],
   "tagline": "Shorter, sharper and more powerful than the 350Z. A 332 hp 3.7 V6, rear-wheel drive and the clever SynchroRev Match manual — the last of the old-school Zs.",
   "specs": {
     "engine": "3.7 L V6, naturally aspirated (VQ37VHR)",
     "displacement_cc": 3696,
-    "power": { "hp": 332, "rpm": "7,000" },
-    "torque": { "lbft": 270, "rpm": "5,200" },
+    "power": {
+      "hp": 332,
+      "rpm": "7,000"
+    },
+    "torque": {
+      "lbft": 270,
+      "rpm": "5,200"
+    },
     "transmission": "6-speed manual or 7-speed automatic",
     "drivetrain": "RWD",
     "layout": "Front-mid engine",
     "zero_to_100": null,
     "zero_to_60": 5.1,
-    "top_speed": { "mph": 155, "limited": true },
+    "top_speed": {
+      "mph": 155,
+      "limited": true
+    },
     "weight_kg": 1496,
     "weight_note": "about 3,300 lb"
   },
   "spec_note": "US-market figures. The VQ37VHR 3.7-litre V6 makes 332 hp at 7,000 rpm and 270 lb-ft at 5,200 rpm. 0–60 mph takes about 5.1 s; top speed is electronically limited to roughly 155 mph. The NISMO version makes up to 350 hp. Production ran 2009–2020 before the Z (RZ34) replaced it.",
-  "hero": { "file": "Nissan 370Z Z34 Magnetic Black (12).jpg", "by": "Damian B Oh", "lic": "CC BY-SA 4.0" },
+  "value": {
+    "eur": 32000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
+  "hero": {
+    "file": "Nissan 370Z Z34 Magnetic Black (12).jpg",
+    "by": "Damian B Oh",
+    "lic": "CC BY-SA 4.0"
+  },
   "gallery": [
-    { "file": "2013 Nissan 370Z (Z34 MY13.5) coupe (2015-06-18) 01.jpg", "by": "OSX", "lic": "Public domain" }
+    {
+      "file": "2013 Nissan 370Z (Z34 MY13.5) coupe (2015-06-18) 01.jpg",
+      "by": "OSX",
+      "lic": "Public domain"
+    }
   ],
   "videos": [],
   "overview": [
@@ -42,20 +69,56 @@
     "Compared with the 350Z, the 370Z rides on a 100 mm shorter wheelbase and uses more aluminium in the body and suspension, making it stiffer and more agile."
   ],
   "variants": [
-    { "name": "370Z", "years": "2009–2020", "power": "332 hp", "note": "Coupé; also sold as a roadster" },
-    { "name": "370Z NISMO", "years": "2009–2020", "power": "up to 350 hp", "note": "Factory-tuned, aero and chassis upgrades" },
-    { "name": "370Z 50th Anniversary", "years": "2020", "power": "332 hp", "note": "Heritage two-tone livery for the Z's 50th year" }
+    {
+      "name": "370Z",
+      "years": "2009–2020",
+      "power": "332 hp",
+      "note": "Coupé; also sold as a roadster"
+    },
+    {
+      "name": "370Z NISMO",
+      "years": "2009–2020",
+      "power": "up to 350 hp",
+      "note": "Factory-tuned, aero and chassis upgrades"
+    },
+    {
+      "name": "370Z 50th Anniversary",
+      "years": "2020",
+      "power": "332 hp",
+      "note": "Heritage two-tone livery for the Z's 50th year"
+    }
   ],
   "facts": [
-    { "title": "SynchroRev Match", "text": "Its manual gearbox auto-blips the throttle on downshifts — a first for an affordable sports car." },
-    { "title": "Shorter than the 350Z", "text": "The 370Z rides on a wheelbase about 100 mm shorter than the 350Z for sharper handling." },
-    { "title": "A very long run", "text": "It stayed in production largely unchanged from 2009 to 2020." },
-    { "title": "The last analog Z", "text": "Naturally aspirated and rear-driven, it gave way to the turbocharged Nissan Z (RZ34)." }
+    {
+      "title": "SynchroRev Match",
+      "text": "Its manual gearbox auto-blips the throttle on downshifts — a first for an affordable sports car."
+    },
+    {
+      "title": "Shorter than the 350Z",
+      "text": "The 370Z rides on a wheelbase about 100 mm shorter than the 350Z for sharper handling."
+    },
+    {
+      "title": "A very long run",
+      "text": "It stayed in production largely unchanged from 2009 to 2020."
+    },
+    {
+      "title": "The last analog Z",
+      "text": "Naturally aspirated and rear-driven, it gave way to the turbocharged Nissan Z (RZ34)."
+    }
   ],
   "sources": [
-    { "label": "Nissan press kit: 2017 370Z Coupe (332 hp)", "url": "https://canada.nissannews.com/en-CA/releases/ca-2017-nissan-370z-coupe-press-kit" },
-    { "label": "Wikipedia: Nissan 370Z", "url": "https://en.wikipedia.org/wiki/Nissan_370Z" },
-    { "label": "auto-data: Nissan 370Z 3.7 V6 (332 Hp)", "url": "https://auto-data.net/en/nissan-370z-details-document-206" }
+    {
+      "label": "Nissan press kit: 2017 370Z Coupe (332 hp)",
+      "url": "https://canada.nissannews.com/en-CA/releases/ca-2017-nissan-370z-coupe-press-kit"
+    },
+    {
+      "label": "Wikipedia: Nissan 370Z",
+      "url": "https://en.wikipedia.org/wiki/Nissan_370Z"
+    },
+    {
+      "label": "auto-data: Nissan 370Z 3.7 V6 (332 Hp)",
+      "url": "https://auto-data.net/en/nissan-370z-details-document-206"
+    }
   ],
   "articles": [],
   "updated": "2026-12-16"

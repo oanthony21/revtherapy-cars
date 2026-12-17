@@ -37,6 +37,11 @@
     "weight_note": "dry"
   },
   "spec_note": "Ferrari's official figures (800 cv includes a 5 cv ram-air effect). Weight is dry weight, without fluids. Weight distribution is 47:53 front to rear.",
+  "value": {
+    "eur": 320000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
   "hero": {
     "file": "Ferrari 812 Superfast IMG 8829.jpg",
     "by": "Alexander-93",

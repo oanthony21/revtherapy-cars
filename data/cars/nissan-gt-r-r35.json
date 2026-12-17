@@ -35,6 +35,11 @@
     }
   },
   "spec_note": "European figures for the 2017-onward GT-R (570 PS). Nissan's 0–100 km/h claims varied by year and market, so we leave it blank. Earlier outputs are in the variants table.",
+  "value": {
+    "eur": 120000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
   "hero": {
     "file": "Nissan R35 GT-R in Nottingham.jpg",
     "by": "MrWalkr",

@@ -35,6 +35,11 @@
     }
   },
   "spec_note": "BMW's figures for the M5 Saloon. Power and torque are combined system figures: the V8 alone makes 585 PS and 750 Nm, the electric motor up to 197 PS. The M Driver's Package raises the limiter to 305 km/h.",
+  "value": {
+    "eur": 145000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
   "hero": {
     "file": "BMW M5 (G90) IMG 3266.jpg",
     "by": "Alexander Migl",

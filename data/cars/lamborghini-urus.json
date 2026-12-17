@@ -8,31 +8,67 @@
   "body": "SUV",
   "origin": "Italy",
   "category": "Super SUV",
-  "tags": ["Twin-turbo", "V8", "AWD"],
+  "tags": [
+    "Twin-turbo",
+    "V8",
+    "AWD"
+  ],
   "tagline": "A twin-turbo V8, five doors and a Lamborghini badge. The SUV that became the best-selling car Sant'Agata has ever made.",
   "specs": {
     "engine": "4.0 L V8 twin-turbo",
     "displacement_cc": 3996,
-    "power": { "ps": 650, "rpm": "6,000" },
-    "torque": { "nm": 850, "rpm": "2,250–4,500" },
+    "power": {
+      "ps": 650,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 850,
+      "rpm": "2,250–4,500"
+    },
     "redline": "6,800 rpm",
     "transmission": "8-speed automatic",
     "drivetrain": "AWD",
     "layout": "Front engine",
     "zero_to_100": 3.6,
-    "top_speed": { "kmh": 305 },
+    "top_speed": {
+      "kmh": 305
+    },
     "weight_kg": 2200,
     "weight_note": "Lamborghini figure"
   },
   "spec_note": "Lamborghini's figures for the original Urus (2018). 0–200 km/h takes 12.8 s. The later S, Performante and plug-in hybrid SE are in the variants table.",
-  "hero": { "file": "Lamborghini Urus 19.09.20 JM (2).jpg", "by": "Johannes Maximilian", "lic": "CC BY-SA 4.0" },
+  "value": {
+    "eur": 230000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
+  "hero": {
+    "file": "Lamborghini Urus 19.09.20 JM (2).jpg",
+    "by": "Johannes Maximilian",
+    "lic": "CC BY-SA 4.0"
+  },
   "gallery": [
-    { "file": "Lamborghini Urus front view dllu.jpg", "by": "Dllu", "lic": "CC BY-SA 4.0" },
-    { "file": "Lamborghini Urus rear view dllu.jpg", "by": "Dllu", "lic": "CC BY-SA 4.0" },
-    { "file": "Lamborghini Urus Performante 1X7A6803.jpg", "by": "Alexander-93", "lic": "CC BY-SA 4.0" }
+    {
+      "file": "Lamborghini Urus front view dllu.jpg",
+      "by": "Dllu",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Lamborghini Urus rear view dllu.jpg",
+      "by": "Dllu",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Lamborghini Urus Performante 1X7A6803.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    }
   ],
   "videos": [
-    { "title": "Lamborghini Urus", "url": "https://www.tiktok.com/@rev.therapy/video/7576800052908182806" }
+    {
+      "title": "Lamborghini Urus",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7576800052908182806"
+    }
   ],
   "overview": [
     "Lamborghini launched the Urus in December 2017 and called it the world's first Super Sport Utility Vehicle. It was the brand's first turbocharged engine and its first SUV since the LM002 of the 1980s.",
@@ -45,23 +81,72 @@
     "It stops as hard as it accelerates. Carbon-ceramic brakes with 440 mm front discs, among the largest fitted to a production car at the time, bring it from 100 km/h to a halt in 33.7 metres, according to Lamborghini."
   ],
   "variants": [
-    { "name": "Urus", "years": "2018", "power": "650 CV", "note": "850 Nm, 0–100 km/h 3.6 s, 305 km/h" },
-    { "name": "Urus S", "years": "2022", "power": "666 CV", "note": "Replaced the original Urus" },
-    { "name": "Urus Performante", "years": "2022", "power": "666 CV", "note": "47 kg lighter, 0–100 km/h 3.3 s, 306 km/h, Rally mode" },
-    { "name": "Urus SE", "years": "2024", "power": "800 CV", "note": "Plug-in hybrid, 0–100 km/h 3.4 s, 312 km/h" },
-    { "name": "Urus SE Performante", "years": "2026", "power": "812 CV", "note": "Plug-in hybrid, 0–100 km/h 3.3 s, 312 km/h" }
+    {
+      "name": "Urus",
+      "years": "2018",
+      "power": "650 CV",
+      "note": "850 Nm, 0–100 km/h 3.6 s, 305 km/h"
+    },
+    {
+      "name": "Urus S",
+      "years": "2022",
+      "power": "666 CV",
+      "note": "Replaced the original Urus"
+    },
+    {
+      "name": "Urus Performante",
+      "years": "2022",
+      "power": "666 CV",
+      "note": "47 kg lighter, 0–100 km/h 3.3 s, 306 km/h, Rally mode"
+    },
+    {
+      "name": "Urus SE",
+      "years": "2024",
+      "power": "800 CV",
+      "note": "Plug-in hybrid, 0–100 km/h 3.4 s, 312 km/h"
+    },
+    {
+      "name": "Urus SE Performante",
+      "years": "2026",
+      "power": "812 CV",
+      "note": "Plug-in hybrid, 0–100 km/h 3.3 s, 312 km/h"
+    }
   ],
   "facts": [
-    { "title": "Not the first Lambo SUV", "text": "The LM002 off-roader of the 1980s came first. The Urus is the first Lamborghini SUV built for the road and the track." },
-    { "title": "Turbos in the V", "text": "Both turbochargers sit inside the V of the engine, a 'hot-vee' layout that shortens the path from exhaust to turbo." },
-    { "title": "33.7 m to stop", "text": "Lamborghini says the original Urus stops from 100 km/h in 33.7 metres, thanks to carbon-ceramic brakes." },
-    { "title": "Named after a wild ox", "text": "The urus, or aurochs, was the ancestor of domestic cattle, a fitting name for a bull-badged SUV." }
+    {
+      "title": "Not the first Lambo SUV",
+      "text": "The LM002 off-roader of the 1980s came first. The Urus is the first Lamborghini SUV built for the road and the track."
+    },
+    {
+      "title": "Turbos in the V",
+      "text": "Both turbochargers sit inside the V of the engine, a 'hot-vee' layout that shortens the path from exhaust to turbo."
+    },
+    {
+      "title": "33.7 m to stop",
+      "text": "Lamborghini says the original Urus stops from 100 km/h in 33.7 metres, thanks to carbon-ceramic brakes."
+    },
+    {
+      "title": "Named after a wild ox",
+      "text": "The urus, or aurochs, was the ancestor of domestic cattle, a fitting name for a bull-badged SUV."
+    }
   ],
   "sources": [
-    { "label": "Lamborghini press release: the new Urus (Dec 2017)", "url": "https://preview.thenewsmarket.com/Previews/lamb/DocumentAssets/493417.pdf" },
-    { "label": "Lamborghini: Urus Performante, raising the bar on the Super SUV", "url": "https://media.lamborghini.com/english/latest-news/the-lamborghini-urus-performante---raising-the-bar-on-the-super-suv/s/47ee8d0a-3aa1-4585-be65-50d579242c8f" },
-    { "label": "Lamborghini: Urus SE", "url": "https://lamborghini.com/en-en/models/urus/urus-se" },
-    { "label": "Lamborghini: Urus SE Performante", "url": "https://www.lamborghini.com/en-en/models/urus/urus-se-performante" }
+    {
+      "label": "Lamborghini press release: the new Urus (Dec 2017)",
+      "url": "https://preview.thenewsmarket.com/Previews/lamb/DocumentAssets/493417.pdf"
+    },
+    {
+      "label": "Lamborghini: Urus Performante, raising the bar on the Super SUV",
+      "url": "https://media.lamborghini.com/english/latest-news/the-lamborghini-urus-performante---raising-the-bar-on-the-super-suv/s/47ee8d0a-3aa1-4585-be65-50d579242c8f"
+    },
+    {
+      "label": "Lamborghini: Urus SE",
+      "url": "https://lamborghini.com/en-en/models/urus/urus-se"
+    },
+    {
+      "label": "Lamborghini: Urus SE Performante",
+      "url": "https://www.lamborghini.com/en-en/models/urus/urus-se-performante"
+    }
   ],
   "articles": [],
   "updated": "2026-12-16"

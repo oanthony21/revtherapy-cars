@@ -9,25 +9,53 @@
   "body": "Coupé",
   "origin": "Italy",
   "category": "Hybrid hypercar",
-  "tags": ["Hybrid", "V12", "HY-KERS", "Limited series"],
+  "tags": [
+    "Hybrid",
+    "V12",
+    "HY-KERS",
+    "Limited series"
+  ],
   "tagline": "Ferrari's first hybrid hypercar: an 800 CV V12 plus an F1-derived electric motor for 963 CV total. Part of the 'holy trinity' with the McLaren P1 and Porsche 918.",
   "specs": {
     "engine": "6.3 L V12 + HY-KERS electric motor (hybrid)",
     "displacement_cc": 6262,
-    "power": { "ps": 963, "rpm": "9,000" },
-    "torque": { "nm": 900, "rpm": null, "note": "combined, over 900 Nm" },
+    "power": {
+      "ps": 963,
+      "rpm": "9,000"
+    },
+    "torque": {
+      "nm": 900,
+      "rpm": null,
+      "note": "combined, over 900 Nm"
+    },
     "transmission": "7-speed F1 dual-clutch",
     "drivetrain": "RWD",
     "layout": "Mid engine",
     "zero_to_100": 2.6,
-    "top_speed": { "kmh": 350, "plus": true },
+    "top_speed": {
+      "kmh": 350,
+      "plus": true
+    },
     "weight_kg": null,
     "weight_note": "Ferrari did not publish an official weight; the V12 alone makes 800 CV at 9,000 rpm"
   },
   "spec_note": "Ferrari's figures. Total system power is 963 CV: 800 CV from the 6.3-litre V12 at 9,000 rpm plus 163 CV from the HY-KERS electric motor. Combined torque is over 900 Nm. Ferrari quoted 0–100 km/h in under 3 seconds (independent tests have recorded about 2.6 s) and a top speed over 350 km/h. 499 coupés were built, plus 210 open Aperta cars.",
-  "hero": { "file": "LaFerrari in Beverly Hills (14563979888).jpg", "by": "Axion23", "lic": "CC BY 2.0" },
+  "value": {
+    "eur": 5000000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (auction/market data)."
+  },
+  "hero": {
+    "file": "LaFerrari in Beverly Hills (14563979888).jpg",
+    "by": "Axion23",
+    "lic": "CC BY 2.0"
+  },
   "gallery": [
-    { "file": "LaFerrari front.jpg", "by": "Yanko Malinov", "lic": "CC BY-SA 4.0" }
+    {
+      "file": "LaFerrari front.jpg",
+      "by": "Yanko Malinov",
+      "lic": "CC BY-SA 4.0"
+    }
   ],
   "videos": [],
   "overview": [
@@ -41,20 +69,56 @@
     "The hybrid system is coupled to a 7-speed dual-clutch gearbox driving the rear wheels, fed by a small battery that is charged under braking and cornering, Formula 1-style, rather than plugged in."
   ],
   "variants": [
-    { "name": "LaFerrari", "years": "2013–2016", "power": "963 CV", "note": "Coupé, 499 built" },
-    { "name": "LaFerrari Aperta", "years": "2016–2017", "power": "963 CV", "note": "Open-top version, 210 built" },
-    { "name": "FXX-K", "years": "2014–2017", "power": "~1,050 CV", "note": "Track-only client programme derived from LaFerrari" }
+    {
+      "name": "LaFerrari",
+      "years": "2013–2016",
+      "power": "963 CV",
+      "note": "Coupé, 499 built"
+    },
+    {
+      "name": "LaFerrari Aperta",
+      "years": "2016–2017",
+      "power": "963 CV",
+      "note": "Open-top version, 210 built"
+    },
+    {
+      "name": "FXX-K",
+      "years": "2014–2017",
+      "power": "~1,050 CV",
+      "note": "Track-only client programme derived from LaFerrari"
+    }
   ],
   "facts": [
-    { "title": "'The Ferrari'", "text": "The name LaFerrari means 'The Ferrari' — Maranello's claim that this was the definitive Ferrari." },
-    { "title": "The holy trinity", "text": "It launched alongside the McLaren P1 and Porsche 918 Spyder as the hybrid-hypercar trio of the 2010s." },
-    { "title": "Not an EV", "text": "Unlike the 918, LaFerrari cannot drive on electric power alone — the motor only boosts the V12." },
-    { "title": "9,250 rpm V12", "text": "The hybrid system lets the V12 be tuned purely for top-end power, so it revs to a sensational 9,250 rpm." }
+    {
+      "title": "'The Ferrari'",
+      "text": "The name LaFerrari means 'The Ferrari' — Maranello's claim that this was the definitive Ferrari."
+    },
+    {
+      "title": "The holy trinity",
+      "text": "It launched alongside the McLaren P1 and Porsche 918 Spyder as the hybrid-hypercar trio of the 2010s."
+    },
+    {
+      "title": "Not an EV",
+      "text": "Unlike the 918, LaFerrari cannot drive on electric power alone — the motor only boosts the V12."
+    },
+    {
+      "title": "9,250 rpm V12",
+      "text": "The hybrid system lets the V12 be tuned purely for top-end power, so it revs to a sensational 9,250 rpm."
+    }
   ],
   "sources": [
-    { "label": "Ferrari: LaFerrari (manufacturer page)", "url": "https://www.ferrari.com/en-EN/auto/laferrari" },
-    { "label": "Ferrari magazine: The definitive Ferrari — LaFerrari", "url": "https://www.ferrari.com/magazine/articles/the-definitive-ferrari-laferrari" },
-    { "label": "Wikipedia: LaFerrari", "url": "https://en.wikipedia.org/wiki/LaFerrari" }
+    {
+      "label": "Ferrari: LaFerrari (manufacturer page)",
+      "url": "https://www.ferrari.com/en-EN/auto/laferrari"
+    },
+    {
+      "label": "Ferrari magazine: The definitive Ferrari — LaFerrari",
+      "url": "https://www.ferrari.com/magazine/articles/the-definitive-ferrari-laferrari"
+    },
+    {
+      "label": "Wikipedia: LaFerrari",
+      "url": "https://en.wikipedia.org/wiki/LaFerrari"
+    }
   ],
   "articles": [],
   "updated": "2026-12-16"

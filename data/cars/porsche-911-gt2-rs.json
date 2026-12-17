@@ -9,26 +9,56 @@
   "body": "Coupé",
   "origin": "Germany",
   "category": "Track-focused supercar",
-  "tags": ["Twin-turbo", "Flat-6", "RWD", "Nürburgring record"],
+  "tags": [
+    "Twin-turbo",
+    "Flat-6",
+    "RWD",
+    "Nürburgring record"
+  ],
   "tagline": "The most extreme 911 of its era: a 700 PS twin-turbo flat-six driving only the rear wheels. The modern 'widowmaker', and a Nürburgring record-holder.",
   "specs": {
     "engine": "3.8 L flat-6 twin-turbo",
     "displacement_cc": 3800,
-    "power": { "ps": 700, "rpm": "7,000" },
-    "torque": { "nm": 750, "rpm": "2,500–4,500" },
+    "power": {
+      "ps": 700,
+      "rpm": "7,000"
+    },
+    "torque": {
+      "nm": 750,
+      "rpm": "2,500–4,500"
+    },
     "transmission": "7-speed PDK dual-clutch",
     "drivetrain": "RWD",
     "layout": "Rear engine",
     "zero_to_100": 2.8,
-    "top_speed": { "kmh": 340 },
+    "top_speed": {
+      "kmh": 340
+    },
     "weight_kg": 1470,
     "weight_note": "DIN, with a full tank; the Weissach package is lighter"
   },
   "spec_note": "Porsche's figures. The 3.8-litre twin-turbo flat-six makes 700 PS (515 kW) at 7,000 rpm and 750 Nm from 2,500–4,500 rpm, making it the most powerful 911 of its time. Porsche quoted 0–100 km/h in 2.8 s and a 340 km/h top speed. In 2017 it set a Nürburgring production-car lap record of 6:47.3; a Manthey-tuned 'MR' later cut that to 6:40.3.",
-  "hero": { "file": "Porsche GT2 RS.jpg", "by": "BootlessMeerkat", "lic": "CC BY-SA 4.0" },
+  "value": {
+    "eur": 480000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (auction/market data)."
+  },
+  "hero": {
+    "file": "Porsche GT2 RS.jpg",
+    "by": "BootlessMeerkat",
+    "lic": "CC BY-SA 4.0"
+  },
   "gallery": [
-    { "file": "2018 Porsche 911 (991.2) GT2 RS MR.jpg", "by": "MrWalkr", "lic": "CC BY-SA 4.0" },
-    { "file": "2018 Porsche 911 GT2 RS MR 1.jpg", "by": "Calreyn88", "lic": "CC BY-SA 4.0" }
+    {
+      "file": "2018 Porsche 911 (991.2) GT2 RS MR.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2018 Porsche 911 GT2 RS MR 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
   ],
   "videos": [],
   "wallpaper": {
@@ -48,20 +78,56 @@
     "Weight is kept to 1,470 kg with carbon-fibre body panels and a titanium exhaust that saves about 7 kg over the Turbo's. The optional Weissach package adds carbon and magnesium parts to shed more."
   ],
   "variants": [
-    { "name": "911 GT2 RS (991.2)", "years": "2017–2019", "power": "700 PS", "note": "Standard car" },
-    { "name": "911 GT2 RS Weissach Package", "years": "2017–2019", "power": "700 PS", "note": "Lightweight carbon/magnesium option" },
-    { "name": "911 GT2 RS Clubsport", "years": "2019", "power": "700 PS", "note": "Track-only, roll cage; 200 built" }
+    {
+      "name": "911 GT2 RS (991.2)",
+      "years": "2017–2019",
+      "power": "700 PS",
+      "note": "Standard car"
+    },
+    {
+      "name": "911 GT2 RS Weissach Package",
+      "years": "2017–2019",
+      "power": "700 PS",
+      "note": "Lightweight carbon/magnesium option"
+    },
+    {
+      "name": "911 GT2 RS Clubsport",
+      "years": "2019",
+      "power": "700 PS",
+      "note": "Track-only, roll cage; 200 built"
+    }
   ],
   "facts": [
-    { "title": "Most powerful 911 of its day", "text": "At 700 PS, the 991 GT2 RS was the most powerful road-going 911 Porsche had ever built." },
-    { "title": "Nürburgring record", "text": "It lapped the Nordschleife in 6:47.3 at launch; the Manthey 'MR' version later ran 6:40.3." },
-    { "title": "Water injection", "text": "It was the first 911 to use water injection, spraying water to cool the intake charge for more power." },
-    { "title": "The 'widowmaker'", "text": "Big turbo power plus rear-wheel drive earns the GT2 its long-standing 'widowmaker' nickname." }
+    {
+      "title": "Most powerful 911 of its day",
+      "text": "At 700 PS, the 991 GT2 RS was the most powerful road-going 911 Porsche had ever built."
+    },
+    {
+      "title": "Nürburgring record",
+      "text": "It lapped the Nordschleife in 6:47.3 at launch; the Manthey 'MR' version later ran 6:40.3."
+    },
+    {
+      "title": "Water injection",
+      "text": "It was the first 911 to use water injection, spraying water to cool the intake charge for more power."
+    },
+    {
+      "title": "The 'widowmaker'",
+      "text": "Big turbo power plus rear-wheel drive earns the GT2 its long-standing 'widowmaker' nickname."
+    }
   ],
   "sources": [
-    { "label": "Porsche US press kit: 2018 911 GT2 RS", "url": "https://newsroom.porsche.com/dam/jcr:7b4d72bf-075f-4af0-bdbc-88491ef75b14/PCNA18_0106_us.pdf.PDF" },
-    { "label": "PistonHeads: 911 GT2 RS (991) buying guide", "url": "https://www.pistonheads.com/news/ph-buying-guides/porsche-911-gt2-rs-991--ph-used-buying-guide/46856" },
-    { "label": "stuttcars: Porsche 911 GT2 RS (991)", "url": "https://www.stuttcars.com/porsche-911-gt2-rs-991-2018-2019/" }
+    {
+      "label": "Porsche US press kit: 2018 911 GT2 RS",
+      "url": "https://newsroom.porsche.com/dam/jcr:7b4d72bf-075f-4af0-bdbc-88491ef75b14/PCNA18_0106_us.pdf.PDF"
+    },
+    {
+      "label": "PistonHeads: 911 GT2 RS (991) buying guide",
+      "url": "https://www.pistonheads.com/news/ph-buying-guides/porsche-911-gt2-rs-991--ph-used-buying-guide/46856"
+    },
+    {
+      "label": "stuttcars: Porsche 911 GT2 RS (991)",
+      "url": "https://www.stuttcars.com/porsche-911-gt2-rs-991-2018-2019/"
+    }
   ],
   "articles": [],
   "updated": "2026-12-16"

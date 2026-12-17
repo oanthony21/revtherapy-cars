@@ -36,6 +36,11 @@
     }
   },
   "spec_note": "BMW's figures for the launch M5 (2017). 0–200 km/h takes 11.1 s. With the M Driver's Package the limiter is raised to 305 km/h. Competition and CS versions are in the variants table.",
+  "value": {
+    "eur": 75000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
   "hero": {
     "file": "BMW M5 (F90) 1X7A6242.jpg",
     "by": "Alexander Migl",

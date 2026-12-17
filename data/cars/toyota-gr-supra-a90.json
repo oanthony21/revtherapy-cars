@@ -35,6 +35,11 @@
     }
   },
   "spec_note": "European figures for the GR Supra 3.0 (340 PS). Top speed is electronically limited. Japan and the US had stronger versions of the same engine. See the variants table.",
+  "value": {
+    "eur": 65000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
   "hero": {
     "file": "Dülmen, Auto Bertels, Toyota GR Supra -- 2021 -- 9537.jpg",
     "by": "Dietmar Rabich",

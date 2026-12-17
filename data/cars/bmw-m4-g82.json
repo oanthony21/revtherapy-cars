@@ -36,6 +36,11 @@
     }
   },
   "spec_note": "BMW's figures for the M4 Competition Coupé with M xDrive after the 2024 update. The Convertible (G83) takes 3.7 s to 100 km/h. Rear-drive and special versions are in the variants table.",
+  "value": {
+    "eur": 100000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
   "hero": {
     "file": "BMW M4 Competition Coupé G82 front view.jpg",
     "by": "Alexandre Prevot",

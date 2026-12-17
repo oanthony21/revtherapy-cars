@@ -35,6 +35,11 @@
     }
   },
   "spec_note": "EU figures for the 2021 launch car (992.1) with PDK. The manual does 0–100 km/h in 3.9 s and tops out at 320 km/h. The 2024 update is in the variants table.",
+  "value": {
+    "eur": 190000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
   "hero": {
     "file": "Porsche 992 GT3 1X7A0323.jpg",
     "by": "Alexander Migl",

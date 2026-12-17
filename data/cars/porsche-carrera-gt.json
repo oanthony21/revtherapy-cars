@@ -9,25 +9,51 @@
   "body": "Targa roadster",
   "origin": "Germany",
   "category": "V10 hypercar",
-  "tags": ["V10", "RWD", "Manual", "Analog icon"],
+  "tags": [
+    "V10",
+    "RWD",
+    "Manual",
+    "Analog icon"
+  ],
   "tagline": "A race-bred 5.7 V10 with a six-speed manual and no electronic safety net. Raw, analog and widely regarded as one of the greatest driver's cars ever built.",
   "specs": {
     "engine": "5.7 L V10, naturally aspirated (M80/01)",
     "displacement_cc": 5733,
-    "power": { "ps": 612, "rpm": "8,000" },
-    "torque": { "nm": 590, "rpm": "5,750" },
+    "power": {
+      "ps": 612,
+      "rpm": "8,000"
+    },
+    "torque": {
+      "nm": 590,
+      "rpm": "5,750"
+    },
     "transmission": "6-speed manual",
     "drivetrain": "RWD",
     "layout": "Mid engine",
     "zero_to_100": 3.9,
-    "top_speed": { "kmh": 330 },
+    "top_speed": {
+      "kmh": 330
+    },
     "weight_kg": 1380,
     "weight_note": "kerb"
   },
   "spec_note": "Porsche's figures. The 5.7-litre V10 makes 612 PS (450 kW) at 8,000 rpm and 590 Nm at 5,750 rpm, revving to an 8,400 rpm redline. Porsche quoted 0–100 km/h in 3.9 s and a 330 km/h top speed. 1,270 cars were built at the Leipzig factory. The V10 traces back to an abandoned Porsche Le Mans / Formula 1 engine project.",
-  "hero": { "file": "Porsche Carrera GT (2004) (52874600814).jpg", "by": "Charles (Port Chester, NY)", "lic": "CC BY 2.0" },
+  "value": {
+    "eur": 3000000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (auction/market data)."
+  },
+  "hero": {
+    "file": "Porsche Carrera GT (2004) (52874600814).jpg",
+    "by": "Charles (Port Chester, NY)",
+    "lic": "CC BY 2.0"
+  },
   "gallery": [
-    { "file": "Porsche Carrera GT 2.jpg", "by": "Cars en travel", "lic": "Public domain" }
+    {
+      "file": "Porsche Carrera GT 2.jpg",
+      "by": "Cars en travel",
+      "lic": "Public domain"
+    }
   ],
   "videos": [],
   "overview": [
@@ -41,18 +67,44 @@
     "There is no electronic stability control. A beechwood gearknob — a nod to Porsche's 917 Le Mans racer — tops the stubby shifter, and the car uses carbon-ceramic brakes and a removable two-piece targa roof."
   ],
   "variants": [
-    { "name": "Carrera GT", "years": "2004–2006", "power": "612 PS", "note": "1,270 built at Leipzig" }
+    {
+      "name": "Carrera GT",
+      "years": "2004–2006",
+      "power": "612 PS",
+      "note": "1,270 built at Leipzig"
+    }
   ],
   "facts": [
-    { "title": "A racing engine", "text": "Its V10 came from an abandoned Porsche Le Mans / Formula 1 project, enlarged for the road." },
-    { "title": "No stability control", "text": "The Carrera GT has no ESC and no driver aids — part of why it's so revered and so demanding." },
-    { "title": "Beechwood gearknob", "text": "The shifter is topped with a laminated beechwood knob, a tribute to the Le Mans-winning 917." },
-    { "title": "Only 1,270 made", "text": "Porsche initially planned 1,500 but ended production at 1,270 cars." }
+    {
+      "title": "A racing engine",
+      "text": "Its V10 came from an abandoned Porsche Le Mans / Formula 1 project, enlarged for the road."
+    },
+    {
+      "title": "No stability control",
+      "text": "The Carrera GT has no ESC and no driver aids — part of why it's so revered and so demanding."
+    },
+    {
+      "title": "Beechwood gearknob",
+      "text": "The shifter is topped with a laminated beechwood knob, a tribute to the Le Mans-winning 917."
+    },
+    {
+      "title": "Only 1,270 made",
+      "text": "Porsche initially planned 1,500 but ended production at 1,270 cars."
+    }
   ],
   "sources": [
-    { "label": "Porsche Newsroom: Carrera GT technical data", "url": "https://newsroom.porsche.com/pdf/b35258ff-49a8-4710-8b61-f894949e3407" },
-    { "label": "Wikipedia: Porsche Carrera GT", "url": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT" },
-    { "label": "Porsche Classic: Carrera GT", "url": "https://www.porsche.com/australia/accessoriesandservice/classic/models/980/980/" }
+    {
+      "label": "Porsche Newsroom: Carrera GT technical data",
+      "url": "https://newsroom.porsche.com/pdf/b35258ff-49a8-4710-8b61-f894949e3407"
+    },
+    {
+      "label": "Wikipedia: Porsche Carrera GT",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT"
+    },
+    {
+      "label": "Porsche Classic: Carrera GT",
+      "url": "https://www.porsche.com/australia/accessoriesandservice/classic/models/980/980/"
+    }
   ],
   "articles": [],
   "updated": "2026-12-16"

@@ -34,6 +34,11 @@
     "top_speed": null
   },
   "spec_note": "Toyota's official figures for the Japanese-market turbo (GZ / RZ) at launch (280 PS, 44.0 kgm). Export cars were rated higher. See the variants table.",
+  "value": {
+    "eur": 90000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (auction/market data)."
+  },
   "hero": {
     "file": "Toyota E-JZA80 Supra (16042321034).jpg",
     "by": "Jacob Frey 4A",

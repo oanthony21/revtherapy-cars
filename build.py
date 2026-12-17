@@ -527,6 +527,57 @@ def make_pages(cars, comps):
         out.append(f"/{slug}/")
     return out
 
+# Canonical class keys for filtering (Dream Garage, Guess The Car). The free-text
+# `category` stays the display label; `class` is the stable key features filter on.
+# Add new categories here as the Vault grows — unmapped ones fall back to a slug and warn.
+CATEGORY_CLASS = {
+    "hybrid hypercar": "hypercar", "v12 hypercar": "hypercar", "v10 hypercar": "hypercar",
+    "supercar": "supercar", "v10 supercar": "supercar", "v12 supercar": "supercar",
+    "twin-turbo supercar": "supercar", "track-focused supercar": "supercar",
+    "sports car": "sports-car", "sports coupe": "sports-car", "track car": "sports-car",
+    "muscle car": "muscle", "sports saloon": "saloon", "grand tourer": "gt", "super suv": "suv",
+}
+_unmapped_cats = set()
+
+def car_class(c):
+    cat = (c.get("category") or "").strip().lower()
+    if not cat:
+        return None
+    if cat in CATEGORY_CLASS:
+        return CATEGORY_CLASS[cat]
+    _unmapped_cats.add(c.get("category"))
+    return slugify(cat)
+
+# Engine configuration (V8, V12, Flat-6…) for the "guess from engine" quiz mode.
+# Prefer an explicit specs.config, else read it off the tags, else leave it blank.
+_CONFIG_TAGS = {"v6": "V6", "v8": "V8", "v10": "V10", "v12": "V12",
+                "inline-six": "Inline-6", "flat-6": "Flat-6", "flat-six": "Flat-6"}
+
+def engine_config(c):
+    explicit = c["specs"].get("config")
+    if explicit:
+        return explicit
+    for t in c.get("tags", []):
+        key = t.strip().lower()
+        if key in _CONFIG_TAGS:
+            return _CONFIG_TAGS[key]
+    # fall back to the engine description: "V8", "inline-six", "flat-six"…
+    eng = (c["specs"].get("engine") or "").lower()
+    m = re.search(r"\bv(6|8|10|12)\b", eng)
+    if m:
+        return "V" + m.group(1)
+    if "inline-six" in eng or "straight-six" in eng or "inline-6" in eng:
+        return "Inline-6"
+    if "flat-six" in eng or "flat-6" in eng:
+        return "Flat-6"
+    return None
+
+def price_eur(c):
+    # Optional estimated market value. Null-safe: a car with no value just omits it,
+    # so missing data never breaks a feature or shows an invented number.
+    v = c.get("value") or {}
+    return v.get("eur")
+
 def data_json(cars, comps):
     rows = []
     for c in cars:
@@ -535,9 +586,15 @@ def data_json(cars, comps):
                      "img": photo(c["hero"], 960), "engine": s.get("engine"), "transmission": s.get("transmission"),
                      "drivetrain": s.get("drivetrain"), "layout": s.get("layout"),
                      "ps": n["ps"], "power": n["p_main"], "nm": n["nm"], "torque": n["t_main"],
-                     "z": n["z"], "zero100": n["z_main"], "kmh": n["kmh"], "top": n["v_main"]})
+                     "z": n["z"], "zero100": n["z_main"], "kmh": n["kmh"], "top": n["v_main"],
+                     # feature-facing fields (Dream Garage / Guess The Car):
+                     "category": c.get("category"), "class": car_class(c), "config": engine_config(c),
+                     "origin": c.get("origin"), "body": c.get("body"), "tags": c.get("tags", []),
+                     "year_start": c.get("year_start"), "price_eur": price_eur(c)})
     pairs = {f'{k["a"]}|{k["b"]}': {"url": k["url"], "vote": k.get("vote_id") or k["id"]} for k in comps}
     (OUT / "cars.json").write_text(json.dumps({"cars": rows, "comparisons": pairs}, ensure_ascii=False), encoding="utf-8")
+    if _unmapped_cats:
+        print(f"  note: {len(_unmapped_cats)} category(ies) not in CATEGORY_CLASS, using slug fallback: {sorted(_unmapped_cats)}")
 
 def not_found(cars):
     body = (f'<header class="page-hero"><div class="wrap"><div class="kicker">404</div><h1 class="h">Wrong <span>turn</span></h1>'

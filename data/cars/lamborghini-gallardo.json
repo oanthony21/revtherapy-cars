@@ -9,26 +9,56 @@
   "body": "Coupé",
   "origin": "Italy",
   "category": "V10 supercar",
-  "tags": ["V10", "AWD", "Naturally aspirated", "Best-seller"],
+  "tags": [
+    "V10",
+    "AWD",
+    "Naturally aspirated",
+    "Best-seller"
+  ],
   "tagline": "The car that made Lamborghini mainstream. A 500 CV V10, all-wheel drive, and over 14,000 built — the best-selling Lamborghini until the Huracán.",
   "specs": {
     "engine": "5.0 L V10, naturally aspirated",
     "displacement_cc": 4961,
-    "power": { "ps": 500, "rpm": "7,800" },
-    "torque": { "nm": 510, "rpm": "4,500" },
+    "power": {
+      "ps": 500,
+      "rpm": "7,800"
+    },
+    "torque": {
+      "nm": 510,
+      "rpm": "4,500"
+    },
     "transmission": "6-speed manual or e-gear",
     "drivetrain": "AWD",
     "layout": "Mid engine",
     "zero_to_100": 4.2,
-    "top_speed": { "kmh": 309 },
+    "top_speed": {
+      "kmh": 309
+    },
     "weight_kg": 1520,
     "weight_note": "DIN kerb weight; dry weight about 1,430 kg"
   },
   "spec_note": "Figures for the launch 5.0-litre V10 (2003–2005). It makes 500 CV at 7,800 rpm and 510 Nm at 4,500 rpm, with 0–100 km/h in 4.2 s and a top speed of about 309 km/h. Later 5.0 cars rose to 520 CV and the 2008 LP560-4 moved to a 5.2-litre, 560 CV V10. Over the model's life about 14,000 were built.",
-  "hero": { "file": "2010 Lamborghini Gallardo (L140) LP550-2 coupe (2016-01-05) 01.jpg", "by": "EurovisionNim", "lic": "CC BY-SA 4.0" },
+  "value": {
+    "eur": 95000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (auction/market data)."
+  },
+  "hero": {
+    "file": "2010 Lamborghini Gallardo (L140) LP550-2 coupe (2016-01-05) 01.jpg",
+    "by": "EurovisionNim",
+    "lic": "CC BY-SA 4.0"
+  },
   "gallery": [
-    { "file": "2005 Lamborghini Gallardo (3952806385).jpg", "by": "Spanish Coches", "lic": "CC BY 2.0" },
-    { "file": "Lamborghini Gallardo at Legendy 2014.JPG", "by": "Jiří Sedláček", "lic": "CC BY-SA 4.0" }
+    {
+      "file": "2005 Lamborghini Gallardo (3952806385).jpg",
+      "by": "Spanish Coches",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Lamborghini Gallardo at Legendy 2014.JPG",
+      "by": "Jiří Sedláček",
+      "lic": "CC BY-SA 4.0"
+    }
   ],
   "videos": [],
   "overview": [
@@ -42,22 +72,68 @@
     "The lightweight Superleggera versions stripped weight with carbon-fibre parts; the final LP570-4 Superleggera made 570 CV and cut 0–100 km/h to about 3.4 seconds."
   ],
   "variants": [
-    { "name": "Gallardo (5.0)", "years": "2003–2008", "power": "500–520 CV", "note": "Launch V10; manual or e-gear" },
-    { "name": "Gallardo Superleggera", "years": "2007–2008", "power": "530 CV", "note": "Lightweight 5.0 edition" },
-    { "name": "Gallardo LP560-4", "years": "2008–2012", "power": "560 CV", "note": "New 5.2-litre V10, direct injection" },
-    { "name": "Gallardo LP570-4 Superleggera", "years": "2010–2013", "power": "570 CV", "note": "Lightest, most focused Gallardo" },
-    { "name": "Gallardo LP550-2", "years": "2010–2013", "power": "550 CV", "note": "Rear-wheel-drive version (incl. the Balboni edition)" }
+    {
+      "name": "Gallardo (5.0)",
+      "years": "2003–2008",
+      "power": "500–520 CV",
+      "note": "Launch V10; manual or e-gear"
+    },
+    {
+      "name": "Gallardo Superleggera",
+      "years": "2007–2008",
+      "power": "530 CV",
+      "note": "Lightweight 5.0 edition"
+    },
+    {
+      "name": "Gallardo LP560-4",
+      "years": "2008–2012",
+      "power": "560 CV",
+      "note": "New 5.2-litre V10, direct injection"
+    },
+    {
+      "name": "Gallardo LP570-4 Superleggera",
+      "years": "2010–2013",
+      "power": "570 CV",
+      "note": "Lightest, most focused Gallardo"
+    },
+    {
+      "name": "Gallardo LP550-2",
+      "years": "2010–2013",
+      "power": "550 CV",
+      "note": "Rear-wheel-drive version (incl. the Balboni edition)"
+    }
   ],
   "facts": [
-    { "title": "The volume Lamborghini", "text": "Over 14,000 Gallardos were built — the best-seller in the brand's history until the Huracán." },
-    { "title": "First under Audi", "text": "It was the first all-new Lamborghini developed after Audi took over the company in 1998." },
-    { "title": "Named after a bull", "text": "Gallardo is named after a historic breed of Spanish fighting bull." },
-    { "title": "Police duty", "text": "The Italian State Police famously run Gallardos as high-speed patrol and organ-transport cars." }
+    {
+      "title": "The volume Lamborghini",
+      "text": "Over 14,000 Gallardos were built — the best-seller in the brand's history until the Huracán."
+    },
+    {
+      "title": "First under Audi",
+      "text": "It was the first all-new Lamborghini developed after Audi took over the company in 1998."
+    },
+    {
+      "title": "Named after a bull",
+      "text": "Gallardo is named after a historic breed of Spanish fighting bull."
+    },
+    {
+      "title": "Police duty",
+      "text": "The Italian State Police famously run Gallardos as high-speed patrol and organ-transport cars."
+    }
   ],
   "sources": [
-    { "label": "Wikipedia: Lamborghini Gallardo", "url": "https://en.wikipedia.org/wiki/Lamborghini_Gallardo" },
-    { "label": "lambocars: Gallardo 5.0 specs & performance", "url": "https://www.lambocars.com/gallardo-5-0-specs-performance/" },
-    { "label": "auto-data: Lamborghini Gallardo 5.0 V10 (500 Hp)", "url": "https://www.auto-data.net/en/lamborghini-gallardo-coupe-5.0-v10-500hp-awd-3077" }
+    {
+      "label": "Wikipedia: Lamborghini Gallardo",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Gallardo"
+    },
+    {
+      "label": "lambocars: Gallardo 5.0 specs & performance",
+      "url": "https://www.lambocars.com/gallardo-5-0-specs-performance/"
+    },
+    {
+      "label": "auto-data: Lamborghini Gallardo 5.0 V10 (500 Hp)",
+      "url": "https://www.auto-data.net/en/lamborghini-gallardo-coupe-5.0-v10-500hp-awd-3077"
+    }
   ],
   "articles": [],
   "updated": "2026-12-16"

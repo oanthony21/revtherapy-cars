@@ -38,6 +38,11 @@
     "weight_note": "dry"
   },
   "spec_note": "Ferrari's figures. 1,000 cv is the combined output: 780 cv from the V8 at 7,500 rpm plus 220 cv from the electric motors. The 800 Nm torque figure is for the V8 alone. 0–200 km/h takes 6.7 s.",
+  "value": {
+    "eur": 400000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
   "hero": {
     "file": "2025 Ferrari SF90 Stradale - 01.jpg",
     "by": "Oleg Yunakov",

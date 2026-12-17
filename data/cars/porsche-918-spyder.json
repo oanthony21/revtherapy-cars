@@ -9,25 +9,52 @@
   "body": "Roadster",
   "origin": "Germany",
   "category": "Hybrid hypercar",
-  "tags": ["Plug-in hybrid", "V8", "AWD", "Limited series"],
+  "tags": [
+    "Plug-in hybrid",
+    "V8",
+    "AWD",
+    "Limited series"
+  ],
   "tagline": "Porsche's plug-in hybrid hypercar: an 887 PS V8-electric system, all-wheel drive, and the first production car to lap the Nürburgring in under seven minutes.",
   "specs": {
     "engine": "4.6 L V8 + 2 electric motors (plug-in hybrid)",
     "displacement_cc": 4593,
-    "power": { "ps": 887, "rpm": "8,600" },
-    "torque": { "nm": 1280, "rpm": null, "note": "combined system torque" },
+    "power": {
+      "ps": 887,
+      "rpm": "8,600"
+    },
+    "torque": {
+      "nm": 1280,
+      "rpm": null,
+      "note": "combined system torque"
+    },
     "transmission": "7-speed PDK dual-clutch",
     "drivetrain": "AWD",
     "layout": "Mid engine",
     "zero_to_100": 2.6,
-    "top_speed": { "kmh": 345 },
+    "top_speed": {
+      "kmh": 345
+    },
     "weight_kg": 1674,
     "weight_note": "kerb (DIN)"
   },
   "spec_note": "Porsche's figures. System output is 887 PS (652 kW): 608 PS from the 4.6-litre V8 at 8,600 rpm plus two electric motors, for a combined 1,280 Nm. Porsche quoted 0–100 km/h in 2.6 s and a 345 km/h top speed, with up to about 30 km of electric-only range. 918 cars were built. It lapped the Nürburgring Nordschleife in 6:57 — the first production car under seven minutes.",
-  "hero": { "file": "Porsche 918 Spyder at 2014 NY Auto Show.jpg", "by": "Maxim Pierre", "lic": "CC BY 2.0" },
+  "value": {
+    "eur": 2500000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (auction/market data)."
+  },
+  "hero": {
+    "file": "Porsche 918 Spyder at 2014 NY Auto Show.jpg",
+    "by": "Maxim Pierre",
+    "lic": "CC BY 2.0"
+  },
   "gallery": [
-    { "file": "Porsche 918 Spyder Weissach Package (49866095302).jpg", "by": "Alexandre Prévot", "lic": "CC BY-SA 2.0" }
+    {
+      "file": "Porsche 918 Spyder Weissach Package (49866095302).jpg",
+      "by": "Alexandre Prévot",
+      "lic": "CC BY-SA 2.0"
+    }
   ],
   "videos": [],
   "overview": [
@@ -41,19 +68,50 @@
     "Power reaches the road through a 7-speed PDK dual-clutch gearbox. The battery recharges by plugging in or through regeneration, allowing short electric-only running at up to about 150 km/h."
   ],
   "variants": [
-    { "name": "918 Spyder", "years": "2013–2015", "power": "887 PS", "note": "918 built" },
-    { "name": "918 Spyder with Weissach Package", "years": "2013–2015", "power": "887 PS", "note": "Lightweight option; set the 6:57 Nürburgring record" }
+    {
+      "name": "918 Spyder",
+      "years": "2013–2015",
+      "power": "887 PS",
+      "note": "918 built"
+    },
+    {
+      "name": "918 Spyder with Weissach Package",
+      "years": "2013–2015",
+      "power": "887 PS",
+      "note": "Lightweight option; set the 6:57 Nürburgring record"
+    }
   ],
   "facts": [
-    { "title": "First under 7 minutes", "text": "A 918 Weissach lapped the Nürburgring Nordschleife in 6:57, the first production car under seven minutes." },
-    { "title": "918 built", "text": "Production was capped at exactly 918 cars, matching the model name." },
-    { "title": "Le Mans engine", "text": "Its 4.6-litre V8 is derived from Porsche's RS Spyder sports-prototype racing engine." },
-    { "title": "The holy trinity", "text": "It launched alongside the McLaren P1 and LaFerrari as the hybrid hypercar trio of the 2010s." }
+    {
+      "title": "First under 7 minutes",
+      "text": "A 918 Weissach lapped the Nürburgring Nordschleife in 6:57, the first production car under seven minutes."
+    },
+    {
+      "title": "918 built",
+      "text": "Production was capped at exactly 918 cars, matching the model name."
+    },
+    {
+      "title": "Le Mans engine",
+      "text": "Its 4.6-litre V8 is derived from Porsche's RS Spyder sports-prototype racing engine."
+    },
+    {
+      "title": "The holy trinity",
+      "text": "It launched alongside the McLaren P1 and LaFerrari as the hybrid hypercar trio of the 2010s."
+    }
   ],
   "sources": [
-    { "label": "Porsche Newsroom: 918 Spyder (system output 887 PS)", "url": "https://newsroom.porsche.com/en/products/918-spyder-10713.html" },
-    { "label": "Wikipedia: Porsche 918 Spyder", "url": "https://en.wikipedia.org/wiki/Porsche_918_Spyder" },
-    { "label": "Edmunds: 2015 Porsche 918 Spyder first drive", "url": "https://www.edmunds.com/car-reviews/features/2015-porsche-918-spyder-first-drive.html" }
+    {
+      "label": "Porsche Newsroom: 918 Spyder (system output 887 PS)",
+      "url": "https://newsroom.porsche.com/en/products/918-spyder-10713.html"
+    },
+    {
+      "label": "Wikipedia: Porsche 918 Spyder",
+      "url": "https://en.wikipedia.org/wiki/Porsche_918_Spyder"
+    },
+    {
+      "label": "Edmunds: 2015 Porsche 918 Spyder first drive",
+      "url": "https://www.edmunds.com/car-reviews/features/2015-porsche-918-spyder-first-drive.html"
+    }
   ],
   "articles": [],
   "updated": "2026-12-16"

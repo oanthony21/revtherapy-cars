@@ -12,6 +12,7 @@
   "tagline": "One or two sentences that make someone want to read the page.",
   "specs": {
     "engine": "3.0 L inline-six twin-turbo",
+    "config": "Inline-6",
     "displacement_cc": null,
     "power": { "ps": null, "rpm": null },
     "torque": { "nm": null, "rpm": null },
@@ -23,6 +24,8 @@
     "top_speed": { "kmh": null }
   },
   "spec_note": "Say which market and model year these figures are for.",
+  "value": { "eur": null, "as_of": "", "note": "Estimated market value in euros. Leave eur null if unknown — never guess." },
+  "quiz": { "silhouette": "", "closeup": "", "sound": "", "note": "Optional, for Guess The Car. Commons file names or URLs; add later, nothing breaks if empty." },
   "hero": { "file": "Exact Wikimedia Commons file name.jpg", "by": "Photographer", "lic": "CC BY-SA 4.0" },
   "gallery": [
     { "file": "Another file name.jpg", "by": "Photographer", "lic": "CC BY-SA 4.0" }

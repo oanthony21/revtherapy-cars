@@ -8,13 +8,24 @@
   "body": "Coupé",
   "origin": "USA",
   "category": "Muscle car",
-  "tags": ["Naturally aspirated", "V8", "RWD", "Manual available"],
+  "tags": [
+    "Naturally aspirated",
+    "V8",
+    "RWD",
+    "Manual available"
+  ],
   "tagline": "500 horsepower from a naturally aspirated 5.0 V8, a Tremec six-speed and a name Ford hadn't used before. The track Mustang of the seventh generation.",
   "specs": {
     "engine": "5.0 L V8, naturally aspirated (Gen-4 Coyote)",
     "displacement_cc": 5038,
-    "power": { "hp": 500, "rpm": "7,250" },
-    "torque": { "lbft": 418, "rpm": "4,900" },
+    "power": {
+      "hp": 500,
+      "rpm": "7,250"
+    },
+    "torque": {
+      "lbft": 418,
+      "rpm": "4,900"
+    },
     "transmission": "6-speed Tremec manual or 10-speed automatic",
     "drivetrain": "RWD",
     "layout": "Front engine",
@@ -22,14 +33,38 @@
     "top_speed": null
   },
   "spec_note": "US figures from Ford (SAE, 93-octane fuel). Ford didn't publish official acceleration or top-speed figures, so those boxes are blank. PS and Nm are converted.",
-  "hero": { "file": "2024 Ford Mustang Dark Horse.jpg", "by": "UltraTech66", "lic": "CC BY-SA 4.0" },
+  "value": {
+    "eur": 70000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
+  "hero": {
+    "file": "2024 Ford Mustang Dark Horse.jpg",
+    "by": "UltraTech66",
+    "lic": "CC BY-SA 4.0"
+  },
   "gallery": [
-    { "file": "2024 Mustang Dark Horse Rear.jpg", "by": "UltraTech66", "lic": "CC BY-SA 4.0" },
-    { "file": "Ford Mustang Dark Horse Rutesheimer Autoschau 2025 DSC 9225.jpg", "by": "Alexander Migl", "lic": "CC BY-SA 4.0" },
-    { "file": "2025 Ford Mustang Dark Horse 1.jpg", "by": "Calreyn88", "lic": "CC BY-SA 4.0" }
+    {
+      "file": "2024 Mustang Dark Horse Rear.jpg",
+      "by": "UltraTech66",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Ford Mustang Dark Horse Rutesheimer Autoschau 2025 DSC 9225.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2025 Ford Mustang Dark Horse 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
   ],
   "videos": [
-    { "title": "Mustang Dark Horse", "url": "https://www.tiktok.com/@rev.therapy/video/7707733381404052758" }
+    {
+      "title": "Mustang Dark Horse",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7707733381404052758"
+    }
   ],
   "overview": [
     "Ford revealed the seventh-generation Mustang at the 2022 Detroit auto show, and the Dark Horse was the surprise of the launch: a new top model, built for track days, sitting above the Mustang GT.",
@@ -42,19 +77,50 @@
     "Up front are six-piston Brembo calipers with larger discs. The rear axle uses a Torsen limited-slip differential, and the car has an electronic line-lock to warm the rear tyres at the track."
   ],
   "variants": [
-    { "name": "Mustang GT", "years": "2024–", "power": "480 hp", "note": "486 hp with the active exhaust" },
-    { "name": "Mustang Dark Horse", "years": "2024–", "power": "500 hp", "note": "418 lb-ft (567 Nm), track hardware" }
+    {
+      "name": "Mustang GT",
+      "years": "2024–",
+      "power": "480 hp",
+      "note": "486 hp with the active exhaust"
+    },
+    {
+      "name": "Mustang Dark Horse",
+      "years": "2024–",
+      "power": "500 hp",
+      "note": "418 lb-ft (567 Nm), track hardware"
+    }
   ],
   "facts": [
-    { "title": "GT500 parts inside", "text": "The Dark Horse V8 uses forged connecting rods taken from the supercharged Shelby GT500." },
-    { "title": "500 hp, no boost", "text": "Ford called it the most powerful 5.0-litre V8 it had ever built for a production car." },
-    { "title": "A pony car since 1964", "text": "The Mustang was revealed in April 1964 at the New York World's Fair and created the pony-car class." },
-    { "title": "Line-lock from the factory", "text": "An electronic line-lock holds the front brakes so you can heat the rear tyres before a launch on track." }
+    {
+      "title": "GT500 parts inside",
+      "text": "The Dark Horse V8 uses forged connecting rods taken from the supercharged Shelby GT500."
+    },
+    {
+      "title": "500 hp, no boost",
+      "text": "Ford called it the most powerful 5.0-litre V8 it had ever built for a production car."
+    },
+    {
+      "title": "A pony car since 1964",
+      "text": "The Mustang was revealed in April 1964 at the New York World's Fair and created the pony-car class."
+    },
+    {
+      "title": "Line-lock from the factory",
+      "text": "An electronic line-lock holds the front brakes so you can heat the rear tyres before a launch on track."
+    }
   ],
   "sources": [
-    { "label": "Ford Performance: Mustang Dark Horse delivers 500 horsepower (Dec 2022)", "url": "https://performance.ford.com/enthusiasts/media-room/2022/12/mustang-ho-ho-ho-horsepower.html" },
-    { "label": "Ford: 2025 Mustang performance specs", "url": "https://www.ford.com/cars/mustang/2025/performance/" },
-    { "label": "Ford: 2026 Mustang Dark Horse", "url": "https://www.ford.com/cars/mustang/2026/models/dark-horse" }
+    {
+      "label": "Ford Performance: Mustang Dark Horse delivers 500 horsepower (Dec 2022)",
+      "url": "https://performance.ford.com/enthusiasts/media-room/2022/12/mustang-ho-ho-ho-horsepower.html"
+    },
+    {
+      "label": "Ford: 2025 Mustang performance specs",
+      "url": "https://www.ford.com/cars/mustang/2025/performance/"
+    },
+    {
+      "label": "Ford: 2026 Mustang Dark Horse",
+      "url": "https://www.ford.com/cars/mustang/2026/models/dark-horse"
+    }
   ],
   "articles": [],
   "updated": "2026-12-15"

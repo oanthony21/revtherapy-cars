@@ -35,6 +35,11 @@
     }
   },
   "spec_note": "EU figures from Porsche for the 992 GT3 RS launched in 2022. 0–200 km/h takes 10.6 s.",
+  "value": {
+    "eur": 250000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
   "hero": {
     "file": "Porsche 992 GT3 RS MYLE Festival 2025 DSC 9584 (cropped).jpg",
     "by": "Alexander Migl",

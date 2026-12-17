@@ -36,6 +36,11 @@
     }
   },
   "spec_note": "Lamborghini's figures for the original Aventador LP 700-4 (2011). Later versions are in the variants table.",
+  "value": {
+    "eur": 400000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
   "hero": {
     "file": "Lamborghini Aventador LP700-4 IMG 0004.jpg",
     "by": "Alexander Migl",

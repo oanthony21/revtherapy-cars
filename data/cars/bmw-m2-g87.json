@@ -37,6 +37,11 @@
     }
   },
   "spec_note": "BMW's figures for the 2024 update with the 8-speed automatic. The manual does 0–100 km/h in 4.2 s. The M Driver's Package raises the limiter to 285 km/h. The 2022 launch car and the M2 CS are in the variants table.",
+  "value": {
+    "eur": 75000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
   "hero": {
     "file": "2024 BMW M2.jpg",
     "by": "Calreyn88",

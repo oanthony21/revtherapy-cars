@@ -9,25 +9,51 @@
   "body": "Coupé",
   "origin": "Italy",
   "category": "V12 hypercar",
-  "tags": ["V12", "F1-derived", "RWD", "Limited series"],
+  "tags": [
+    "V12",
+    "F1-derived",
+    "RWD",
+    "Limited series"
+  ],
   "tagline": "The hypercar Ferrari named after its own founder. A 660 CV naturally aspirated V12, F1-derived carbon construction, and just 400 built.",
   "specs": {
     "engine": "6.0 L V12, naturally aspirated (F140B)",
     "displacement_cc": 5998,
-    "power": { "ps": 660, "rpm": "7,800" },
-    "torque": { "nm": 657, "rpm": "5,500" },
+    "power": {
+      "ps": 660,
+      "rpm": "7,800"
+    },
+    "torque": {
+      "nm": 657,
+      "rpm": "5,500"
+    },
     "transmission": "6-speed F1 automated manual",
     "drivetrain": "RWD",
     "layout": "Mid engine",
     "zero_to_100": 3.65,
-    "top_speed": { "kmh": 350 },
+    "top_speed": {
+      "kmh": 350
+    },
     "weight_kg": 1255,
     "weight_note": "dry (curb ~1,365 kg)"
   },
   "spec_note": "Ferrari's figures. The 6.0-litre V12 makes 660 CV at 7,800 rpm and 657 Nm at 5,500 rpm. Ferrari quoted 0–100 km/h in 3.65 s and a top speed over 350 km/h. Dry weight is 1,255 kg; kerb weight is about 1,365 kg.",
-  "hero": { "file": "2003 Enzo Ferrari at Greenwich 2018, front right.jpg", "by": "Mr.choppers", "lic": "CC BY-SA 3.0" },
+  "value": {
+    "eur": 10000000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (auction/market data)."
+  },
+  "hero": {
+    "file": "2003 Enzo Ferrari at Greenwich 2018, front right.jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
   "gallery": [
-    { "file": "RedEnzo.jpg", "by": "Karrmann", "lic": "CC BY-SA 3.0" }
+    {
+      "file": "RedEnzo.jpg",
+      "by": "Karrmann",
+      "lic": "CC BY-SA 3.0"
+    }
   ],
   "videos": [],
   "overview": [
@@ -41,20 +67,56 @@
     "The chassis is a carbon-fibre and aluminium-honeycomb monocoque with carbon-ceramic brakes. Active aerodynamics adjust downforce with speed — Ferrari quoted a drop from about 775 kg to 585 kg of downforce above 300 km/h to allow the 350 km/h top speed."
   ],
   "variants": [
-    { "name": "Enzo", "years": "2002–2004", "power": "660 CV", "note": "400 built (a 400th car was later auctioned for charity)" },
-    { "name": "Maserati MC12", "years": "2004–2005", "power": "630 CV", "note": "Sister car built on the Enzo's platform for GT racing homologation" },
-    { "name": "FXX", "years": "2005–2006", "power": "800 CV", "note": "Track-only client programme derived from the Enzo" }
+    {
+      "name": "Enzo",
+      "years": "2002–2004",
+      "power": "660 CV",
+      "note": "400 built (a 400th car was later auctioned for charity)"
+    },
+    {
+      "name": "Maserati MC12",
+      "years": "2004–2005",
+      "power": "630 CV",
+      "note": "Sister car built on the Enzo's platform for GT racing homologation"
+    },
+    {
+      "name": "FXX",
+      "years": "2005–2006",
+      "power": "800 CV",
+      "note": "Track-only client programme derived from the Enzo"
+    }
   ],
   "facts": [
-    { "title": "Named after the founder", "text": "The Enzo is named after Enzo Ferrari, who founded the company in 1947." },
-    { "title": "F1 technology", "text": "Its carbon monocoque, paddle gearbox and ceramic brakes came straight from Ferrari's Formula 1 programme." },
-    { "title": "Only 400 built", "text": "Ferrari planned 349, then 399, then 400 cars; a final one was built in 2005 and auctioned for tsunami relief." },
-    { "title": "Active aero, no wing", "text": "Instead of a fixed wing, the Enzo uses active flaps and a moving rear spoiler to manage downforce." }
+    {
+      "title": "Named after the founder",
+      "text": "The Enzo is named after Enzo Ferrari, who founded the company in 1947."
+    },
+    {
+      "title": "F1 technology",
+      "text": "Its carbon monocoque, paddle gearbox and ceramic brakes came straight from Ferrari's Formula 1 programme."
+    },
+    {
+      "title": "Only 400 built",
+      "text": "Ferrari planned 349, then 399, then 400 cars; a final one was built in 2005 and auctioned for tsunami relief."
+    },
+    {
+      "title": "Active aero, no wing",
+      "text": "Instead of a fixed wing, the Enzo uses active flaps and a moving rear spoiler to manage downforce."
+    }
   ],
   "sources": [
-    { "label": "Wikipedia / auto-data: Ferrari Enzo 6.0 V12 (660 Hp)", "url": "https://www.auto-data.net/en/ferrari-enzo-6.0-v12-660hp-6543" },
-    { "label": "Classic Driver: Ferrari Enzo — from race to road", "url": "https://www.classicdriver.com/en/article/ferrari-enzo" },
-    { "label": "supercars.net: 2002 Ferrari Enzo", "url": "https://www.supercars.net/blog/2002-ferrari-enzo/" }
+    {
+      "label": "Wikipedia / auto-data: Ferrari Enzo 6.0 V12 (660 Hp)",
+      "url": "https://www.auto-data.net/en/ferrari-enzo-6.0-v12-660hp-6543"
+    },
+    {
+      "label": "Classic Driver: Ferrari Enzo — from race to road",
+      "url": "https://www.classicdriver.com/en/article/ferrari-enzo"
+    },
+    {
+      "label": "supercars.net: 2002 Ferrari Enzo",
+      "url": "https://www.supercars.net/blog/2002-ferrari-enzo/"
+    }
   ],
   "articles": [],
   "updated": "2026-12-16"

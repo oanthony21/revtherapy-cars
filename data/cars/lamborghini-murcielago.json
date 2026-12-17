@@ -9,25 +9,51 @@
   "body": "Coupé",
   "origin": "Italy",
   "category": "V12 supercar",
-  "tags": ["V12", "AWD", "Scissor doors", "Naturally aspirated"],
+  "tags": [
+    "V12",
+    "AWD",
+    "Scissor doors",
+    "Naturally aspirated"
+  ],
   "tagline": "The V12 flagship that carried Lamborghini into the Audi era. 580 CV, scissor doors and an unmistakable wedge — the Diablo's successor.",
   "specs": {
     "engine": "6.2 L V12, naturally aspirated",
     "displacement_cc": 6192,
-    "power": { "ps": 580, "rpm": "7,500" },
-    "torque": { "nm": 650, "rpm": "5,400" },
+    "power": {
+      "ps": 580,
+      "rpm": "7,500"
+    },
+    "torque": {
+      "nm": 650,
+      "rpm": "5,400"
+    },
     "transmission": "6-speed manual or e-gear",
     "drivetrain": "AWD",
     "layout": "Mid engine",
     "zero_to_100": 3.8,
-    "top_speed": { "kmh": 330 },
+    "top_speed": {
+      "kmh": 330
+    },
     "weight_kg": 1650,
     "weight_note": "dry"
   },
   "spec_note": "Figures for the launch 6.2-litre V12 (2001–2006). It makes 580 CV at 7,500 rpm and 650 Nm at 5,400 rpm, with 0–100 km/h in about 3.8 s and a top speed of 330 km/h. The 2006 LP640 moved to a 6.5-litre, 640 CV V12; the limited LP670-4 SuperVeloce made 670 CV.",
-  "hero": { "file": "Lamborghini Murcielago Orange.jpg", "by": "MrWalkr", "lic": "CC BY-SA 4.0" },
+  "value": {
+    "eur": 300000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (auction/market data)."
+  },
+  "hero": {
+    "file": "Lamborghini Murcielago Orange.jpg",
+    "by": "MrWalkr",
+    "lic": "CC BY-SA 4.0"
+  },
   "gallery": [
-    { "file": "Lamborghini Murcielago LP670-4.jpg", "by": "MrWalkr", "lic": "CC BY-SA 4.0" }
+    {
+      "file": "Lamborghini Murcielago LP670-4.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    }
   ],
   "videos": [],
   "overview": [
@@ -41,20 +67,56 @@
     "In 2006 the LP640 update brought a bigger 6.5-litre, 640 CV V12 and revised styling; the final LP670-4 SuperVeloce stripped weight and pushed power to 670 CV for the model's send-off."
   ],
   "variants": [
-    { "name": "Murciélago (6.2)", "years": "2001–2006", "power": "580 CV", "note": "Launch V12; coupé and roadster" },
-    { "name": "Murciélago LP640", "years": "2006–2010", "power": "640 CV", "note": "6.5-litre V12, revised styling" },
-    { "name": "Murciélago LP670-4 SuperVeloce", "years": "2009–2010", "power": "670 CV", "note": "Lightweight limited edition, ~350 built" }
+    {
+      "name": "Murciélago (6.2)",
+      "years": "2001–2006",
+      "power": "580 CV",
+      "note": "Launch V12; coupé and roadster"
+    },
+    {
+      "name": "Murciélago LP640",
+      "years": "2006–2010",
+      "power": "640 CV",
+      "note": "6.5-litre V12, revised styling"
+    },
+    {
+      "name": "Murciélago LP670-4 SuperVeloce",
+      "years": "2009–2010",
+      "power": "670 CV",
+      "note": "Lightweight limited edition, ~350 built"
+    }
   ],
   "facts": [
-    { "title": "Named after a bull", "text": "Murciélago was a legendary fighting bull that survived 24 sword strokes in an 1879 bullfight." },
-    { "title": "First Audi-era V12", "text": "It was the first all-new V12 Lamborghini designed after Audi took over the company." },
-    { "title": "Self-opening scoops", "text": "The air scoops behind the doors open and close automatically depending on engine temperature." },
-    { "title": "A Batman car", "text": "A Murciélago famously served as Bruce Wayne's personal car in The Dark Knight." }
+    {
+      "title": "Named after a bull",
+      "text": "Murciélago was a legendary fighting bull that survived 24 sword strokes in an 1879 bullfight."
+    },
+    {
+      "title": "First Audi-era V12",
+      "text": "It was the first all-new V12 Lamborghini designed after Audi took over the company."
+    },
+    {
+      "title": "Self-opening scoops",
+      "text": "The air scoops behind the doors open and close automatically depending on engine temperature."
+    },
+    {
+      "title": "A Batman car",
+      "text": "A Murciélago famously served as Bruce Wayne's personal car in The Dark Knight."
+    }
   ],
   "sources": [
-    { "label": "auto-data: Lamborghini Murciélago 6.2 V12 (580 Hp)", "url": "https://www.auto-data.net/en/lamborghini-murcielago-6.2-v12-48v-580hp-3098" },
-    { "label": "lambocars: Murciélago 6.2 specs & performance", "url": "https://lambocars.com/murcielago-6-2-specs-performance/" },
-    { "label": "Wikipedia: Lamborghini Murciélago", "url": "https://en.wikipedia.org/wiki/Lamborghini_Murci%C3%A9lago" }
+    {
+      "label": "auto-data: Lamborghini Murciélago 6.2 V12 (580 Hp)",
+      "url": "https://www.auto-data.net/en/lamborghini-murcielago-6.2-v12-48v-580hp-3098"
+    },
+    {
+      "label": "lambocars: Murciélago 6.2 specs & performance",
+      "url": "https://lambocars.com/murcielago-6-2-specs-performance/"
+    },
+    {
+      "label": "Wikipedia: Lamborghini Murciélago",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Murci%C3%A9lago"
+    }
   ],
   "articles": [],
   "updated": "2026-12-16"

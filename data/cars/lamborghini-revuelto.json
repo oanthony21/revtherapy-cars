@@ -37,6 +37,11 @@
     }
   },
   "spec_note": "Lamborghini's figures. 1,015 CV is the combined output; the V12 alone makes 825 CV at 9,250 rpm. The 725 Nm torque figure is for the V12 alone.",
+  "value": {
+    "eur": 550000,
+    "as_of": "2026",
+    "note": "Estimated market value, 2026 (approx. MSRP/used)."
+  },
   "hero": {
     "file": "Lamborghini Revuelto DSC 6985 (cropped).jpg",
     "by": "Alexander Migl",
