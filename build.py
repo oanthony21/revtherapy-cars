@@ -536,6 +536,7 @@ CATEGORY_CLASS = {
     "twin-turbo supercar": "supercar", "track-focused supercar": "supercar",
     "sports car": "sports-car", "sports coupe": "sports-car", "track car": "sports-car",
     "muscle car": "muscle", "sports saloon": "saloon", "grand tourer": "gt", "super suv": "suv",
+    "performance suv": "suv", "hot hatch": "hot-hatch", "performance estate": "estate", "electric grand tourer": "gt",
 }
 _unmapped_cats = set()
 
