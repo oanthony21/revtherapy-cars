@@ -1,0 +1,115 @@
+{
+  "make": "Volkswagen",
+  "model": "ID. Polo GTI",
+  "slug": "id-polo-gti",
+  "generation": "",
+  "years": "2026–",
+  "year_start": 2026,
+  "body": "Hatchback",
+  "origin": "Germany",
+  "category": "Hot hatch",
+  "tags": [
+    "Electric",
+    "FWD"
+  ],
+  "tagline": "The first electric GTI: 226 PS, front-wheel drive with a differential lock, and up to 431 km of range.",
+  "specs": {
+    "engine": "Electric motor (front)",
+    "config": "Electric",
+    "displacement_cc": null,
+    "power": {
+      "ps": 226
+    },
+    "torque": {
+      "nm": 290
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "FWD (electronic front differential lock)",
+    "layout": "Front motor",
+    "zero_to_100": 6.8
+  },
+  "spec_note": "Volkswagen's figures from the 2026 launch. Volkswagen has not published the top speed or battery size yet.",
+  "hero": {
+    "file": "Volkswagen ID.Polo GTI Auto Zuerich 2026 IMG 9218.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Volkswagen ID.Polo GTI Auto Zuerich 2026 IMG 9222.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Volkswagen ID.Polo GTI Auto Zuerich 2026 IMG 9220.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Wiener-Rathausplatz-ID.Polo-GTI-Außen.jpg",
+      "by": "DerKaiserschmarren",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Volkswagen presented the ID. Polo GTI on 15 May 2026 at the Nürburgring 24 Hours, as part of the GTI's 50th birthday. It is the first all-electric model to wear the GTI badge.",
+    "It has 226 PS and 290 Nm, reaches 100 km/h in 6.8 seconds, and has a WLTP range of up to 431 km. Pre-sales started in October 2026, from €39,995 in Germany.",
+    "The ID. Polo GTI sits on Volkswagen's MEB+ platform. The ID. Polo range is built at SEAT & CUPRA's Martorell plant in Spain."
+  ],
+  "engineering": [
+    "Power goes to the front wheels, which get an electronically controlled differential lock as standard, like the petrol Golf GTI.",
+    "GTI touches include sports suspension, GTI design details and a GTI-specific driving sound.",
+    "Despite its size it offers up to 441 litres of boot space."
+  ],
+  "variants": [
+    {
+      "name": "ID. Polo GTI",
+      "years": "2026",
+      "power": "226 PS",
+      "note": "290 Nm, 0–100 km/h 6.8 s, up to 431 km"
+    },
+    {
+      "name": "Golf GTI (Mk8)",
+      "years": "2020–",
+      "power": "245–325 PS",
+      "note": "The petrol GTI",
+      "link": "/volkswagen/golf-gti-mk8/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "First electric GTI",
+      "text": "The ID. Polo GTI is the first fully electric Volkswagen to carry the GTI name."
+    },
+    {
+      "title": "Born at the Ring",
+      "text": "It was unveiled at the 2026 Nürburgring 24 Hours, during the GTI's 50th-anniversary celebrations."
+    },
+    {
+      "title": "431 km range",
+      "text": "Volkswagen quotes a WLTP range of up to 431 km."
+    },
+    {
+      "title": "Under €40,000",
+      "text": "Pre-sales opened at €39,995 in Germany."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Volkswagen Newsroom: The all-new electric ID. Polo GTI",
+      "url": "https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-polo-gti-19785"
+    },
+    {
+      "label": "Volkswagen Newsroom: 50 years of GTI (2026)",
+      "url": "https://www.volkswagen-newsroom.com/en/50-years-of-gti-2026-20018"
+    }
+  ],
+  "value": {
+    "eur": 39995,
+    "as_of": "2026",
+    "note": "German pre-sale price, 2026."
+  },
+  "articles": [],
+  "updated": "2026-12-18"
+}

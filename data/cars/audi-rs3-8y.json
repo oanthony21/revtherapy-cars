@@ -1,0 +1,165 @@
+{
+  "make": "Audi",
+  "model": "RS 3",
+  "slug": "rs3-8y",
+  "generation": "8Y",
+  "years": "2021–",
+  "year_start": 2021,
+  "body": "Hatchback / Saloon",
+  "origin": "Germany",
+  "category": "Hot hatch",
+  "tags": [
+    "Turbo",
+    "Inline-5",
+    "AWD"
+  ],
+  "tagline": "Audi's five-cylinder hot hatch: 400 PS, a torque splitter that lets it drift, and the compact-class lap record at the Nürburgring.",
+  "specs": {
+    "engine": "2.5 L inline-five turbo (2.5 TFSI)",
+    "config": "Inline-5",
+    "displacement_cc": 2480,
+    "power": {
+      "ps": 400
+    },
+    "torque": {
+      "nm": 500,
+      "rpm": "2,250–5,600"
+    },
+    "transmission": "7-speed S tronic",
+    "drivetrain": "AWD (quattro, RS Torque Splitter)",
+    "layout": "Front engine",
+    "zero_to_100": 3.8,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Audi's figures for the 2024 update, Sportback and Sedan. The top speed can be raised to 290 km/h as an option.",
+  "hero": {
+    "file": "Audi RS3 8Y IMG 9723.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2025 Audi RS3 Carbon Black TFSi Quattro.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Audi RS3 8Y IMG 8400.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Audi RS3 8Y Sedan 1X7A0309.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Audi RS 3",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7710229767928220950"
+    },
+    {
+      "title": "Audi RS 3",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7680634882002783510"
+    },
+    {
+      "title": "Audi RS line-up",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7675635233164643606"
+    },
+    {
+      "title": "Audi RS line-up",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7655974577272818946"
+    }
+  ],
+  "wallpaper": {
+    "name": "Last Light",
+    "page": "https://walls.revtherapy.co/audi-rs3-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/audi-rs3-wallpaper.jpg",
+    "text": "A red Audi RS 3 Sportback on a mountain pass at dusk, as a free phone wallpaper."
+  },
+  "overview": [
+    "The current RS 3 arrived in 2021 as a five-door Sportback and a four-door Sedan. It keeps Audi's famous 2.5-litre five-cylinder turbo, here with 400 PS and 500 Nm, and sends the power to all four wheels through a seven-speed S tronic.",
+    "Its party trick is the RS Torque Splitter, introduced on the RS 3 in 2021. Instead of a conventional rear differential it uses two clutches, so it can push all of the rear axle's torque to the outside wheel in a corner.",
+    "Audi updated the car in August 2024 with a sharper look, a retuned chassis and a louder engine sound. The updated RS 3 then set a new compact-class lap record at the Nürburgring Nordschleife."
+  ],
+  "engineering": [
+    "The 2.5 TFSI delivers its 500 Nm between 2,250 and 5,600 rpm. The odd number of cylinders and the 1-2-4-5-3 firing order give it the warbling sound five-cylinder Audis are known for.",
+    "Sending torque to the outside rear wheel helps the car turn in and fights understeer. Audi also gives the RS 3 drive modes that let the rear slide, making it easy to drift.",
+    "The 2024 update added brake torque vectoring and a fresh chassis set-up. Audi says it lapped the Nordschleife more than seven seconds faster than the pre-update car."
+  ],
+  "variants": [
+    {
+      "name": "RS 3 Sportback / Sedan",
+      "years": "2021",
+      "power": "400 PS",
+      "note": "Launch of the 8Y, first RS 3 with the Torque Splitter"
+    },
+    {
+      "name": "RS 3 (update)",
+      "years": "2024",
+      "power": "400 PS",
+      "note": "New look, retuned chassis, 0–100 km/h 3.8 s"
+    },
+    {
+      "name": "RS Q3",
+      "years": "2020–2025",
+      "power": "400 PS",
+      "note": "The SUV with the same five-cylinder",
+      "link": "/audi/rs-q3-f3/"
+    },
+    {
+      "name": "Golf R (Mk8)",
+      "years": "2020–",
+      "power": "333 PS",
+      "note": "Its Volkswagen rival",
+      "link": "/volkswagen/golf-r-mk8/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "7:33.123 at the Ring",
+      "text": "The updated RS 3 lapped the Nordschleife in 7:33.123, a record for the compact class."
+    },
+    {
+      "title": "290 km/h hot hatch",
+      "text": "With the optional speed limit raise, the RS 3 tops out at 290 km/h."
+    },
+    {
+      "title": "Five-cylinder sound",
+      "text": "The 1-2-4-5-3 firing order is what gives the 2.5 TFSI its distinctive warble."
+    },
+    {
+      "title": "Built to drift",
+      "text": "Thanks to the Torque Splitter, all of the rear torque can go to the outside wheel alone."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Audi MediaCenter: The new Audi RS 3 (2021)",
+      "url": "https://www.audi-mediacenter.com/en/press-releases/the-new-audi-rs-3-unmatched-sportiness-suitable-for-everyday-use-14096"
+    },
+    {
+      "label": "Audi MediaCenter: Upgrade for the Audi RS 3 (2024)",
+      "url": "https://audi-mediacenter.com/en/press-releases/a-feast-for-the-senses-upgrade-for-the-audi-rs-3-16140"
+    },
+    {
+      "label": "Audi MediaCenter: A winning formula, the RS 3",
+      "url": "https://www.audi.com/en/media-releases/a-winning-formulaemotional-driving-in-the-audi-rs-3-16684"
+    },
+    {
+      "label": "CAR magazine: Audi RS3 facelifted for 2024",
+      "url": "https://carmagazine.co.uk/car-news/first-official-pictures/audi/rs3"
+    }
+  ],
+  "value": {
+    "eur": 70000,
+    "as_of": "2026",
+    "note": "Approx. new price, 2026."
+  },
+  "articles": [],
+  "updated": "2026-12-18"
+}

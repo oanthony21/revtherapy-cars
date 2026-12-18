@@ -1,0 +1,148 @@
+{
+  "make": "Audi",
+  "model": "RS 5",
+  "slug": "rs5-b10",
+  "generation": "B10",
+  "years": "2026–",
+  "year_start": 2026,
+  "body": "Saloon / Estate",
+  "origin": "Germany",
+  "category": "Sports saloon",
+  "tags": [
+    "Twin-turbo",
+    "V6",
+    "Plug-in hybrid",
+    "AWD"
+  ],
+  "tagline": "The first plug-in hybrid RS: a twin-turbo V6 plus an electric motor for 639 PS, as a Sedan or an Avant.",
+  "specs": {
+    "engine": "2.9 L V6 twin-turbo + electric motor (plug-in hybrid)",
+    "config": "V6",
+    "displacement_cc": null,
+    "power": {
+      "ps": 639
+    },
+    "torque": {
+      "nm": 825,
+      "note": "combined system torque"
+    },
+    "transmission": "8-speed tiptronic with integrated electric motor",
+    "drivetrain": "AWD (quattro, rear torque vectoring)",
+    "layout": "Front engine",
+    "zero_to_100": 3.6,
+    "top_speed": {
+      "kmh": 285
+    },
+    "weight_kg": 2355,
+    "weight_note": "Sedan, kerb weight (Avant 2,370 kg)"
+  },
+  "spec_note": "Audi's figures for the 2026 RS 5 Sedan and Avant. Power and torque are system figures. The 285 km/h top speed needs the optional Audi Sport package; Audi doesn't state the standard figure.",
+  "hero": {
+    "file": "Audi RS 5 Avant (B10) – f 21082026.jpg",
+    "by": "M 93",
+    "lic": "CC BY-SA 3.0 de"
+  },
+  "gallery": [
+    {
+      "file": "Audi RS5 Avant B10 IMG 7172.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Audi RS5 B10 IMG 7170.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Audi RS 5 Avant (B10) – h 21082026.jpg",
+      "by": "M 93",
+      "lic": "CC BY-SA 3.0 de"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Audi RS 5",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7653092587628236054"
+    },
+    {
+      "title": "Audi RS line-up",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7675635233164643606"
+    },
+    {
+      "title": "Audi RS line-up",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7655974577272818946"
+    }
+  ],
+  "wallpaper": {
+    "name": "High Ground",
+    "page": "https://walls.revtherapy.co/audi-rs5-avant-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/audi-rs5-avant-wallpaper.jpg",
+    "text": "A red Audi RS 5 Avant on a rooftop at night, as a free phone wallpaper."
+  },
+  "overview": [
+    "Audi revealed the new RS 5 in February 2026, as a Sedan and an Avant estate. It is Audi Sport's first high-performance plug-in hybrid, and Audi Sport's boss called it the start of a new era for RS models.",
+    "A 2.9-litre twin-turbo V6 works with an electric motor built into the gearbox, for a combined 639 PS and 825 Nm. It reaches 100 km/h in 3.6 seconds and can drive up to 84 km on electricity alone.",
+    "The car is built in Neckarsulm, Germany. European order books opened in the first quarter of 2026, with deliveries from summer 2026."
+  ],
+  "engineering": [
+    "The V6 alone makes 510 PS and 600 Nm, 44 kW more than in the previous generation. The electric motor adds 177 PS and 460 Nm, fed by a 25.9 kWh battery (22 kWh usable) under the boot floor.",
+    "At the rear sits what Audi calls a production-car first: electro-mechanical torque vectoring that can create a torque difference of up to 2,000 Nm between the rear wheels, reacting in 15 milliseconds.",
+    "The quattro centre differential varies the split between 70/30 and 15/85 front to rear. 20-inch wheels and steel brakes are standard; 21-inch wheels and ceramic brakes are options."
+  ],
+  "variants": [
+    {
+      "name": "RS 5 Sedan",
+      "years": "2026",
+      "power": "639 PS",
+      "note": "From €106,200 in Germany"
+    },
+    {
+      "name": "RS 5 Avant",
+      "years": "2026",
+      "power": "639 PS",
+      "note": "From €107,850 in Germany"
+    },
+    {
+      "name": "RS 6 Avant (C8)",
+      "years": "2019–",
+      "power": "600–630 PS",
+      "note": "The bigger V8 estate",
+      "link": "/audi/rs6-avant-c8/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "First plug-in RS",
+      "text": "Audi calls the RS 5 the first production RS model with a modular electrified powertrain."
+    },
+    {
+      "title": "84 km on electricity",
+      "text": "The RS 5 can cover up to 84 km in electric mode, and up to 87 km in the city."
+    },
+    {
+      "title": "Ur-quattro nod",
+      "text": "The sculpted wheel arches are Audi's homage to the original 1980 quattro."
+    },
+    {
+      "title": "Heavy hitter",
+      "text": "The hybrid hardware brings the Sedan to 2,355 kg and the Avant to 2,370 kg."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Audi: The new Audi RS 5, high performance in a hybrid (2026)",
+      "url": "https://www.audi.com/en/media-releases/the-new-audi-rs-5-high-performance-in-a-hybrid-17012"
+    },
+    {
+      "label": "Audi MediaCenter: Audi RS 5 Sedan",
+      "url": "https://www.audi-mediacenter.com/en/audi-rs-5-sedan-16991"
+    }
+  ],
+  "value": {
+    "eur": 106200,
+    "as_of": "2026",
+    "note": "Approx. German list price, 2026."
+  },
+  "articles": [],
+  "updated": "2026-12-18"
+}

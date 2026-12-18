@@ -1,0 +1,165 @@
+{
+  "make": "Audi",
+  "model": "RS 7 Sportback",
+  "slug": "rs7-sportback-c8",
+  "generation": "C8",
+  "years": "2019–",
+  "year_start": 2019,
+  "body": "Five-door coupé",
+  "origin": "Germany",
+  "category": "Sports saloon",
+  "tags": [
+    "Twin-turbo",
+    "V8",
+    "AWD"
+  ],
+  "tagline": "The RS 6's V8 in a sleek five-door coupé: 630 PS, five seats and up to 305 km/h.",
+  "specs": {
+    "engine": "4.0 L V8 twin-turbo (mild hybrid)",
+    "config": "V8",
+    "displacement_cc": 3996,
+    "power": {
+      "ps": 630,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 850,
+      "rpm": "2,300–4,500"
+    },
+    "transmission": "8-speed tiptronic",
+    "drivetrain": "AWD (quattro)",
+    "layout": "Front engine",
+    "zero_to_100": 3.4,
+    "top_speed": {
+      "kmh": 280
+    }
+  },
+  "spec_note": "Audi's figures for the RS 7 Sportback performance. The RS Dynamic package (280 km/h) is standard on the performance; the RS Dynamic plus package raises the limit to 305 km/h. The base RS 7 is in the variants table.",
+  "hero": {
+    "file": "Audi RS7 (99652).jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Audi RS 7 Sportback (C8) – f 06082021.jpg",
+      "by": "M 93",
+      "lic": "CC BY-SA 3.0 de"
+    },
+    {
+      "file": "Audi RS7 (4K8) Washington DC Metro Area, USA (2.1).jpg",
+      "by": "OWS Photography",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "Audi RS7 C8 IMG 2068.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Audi RS 7",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7665337672612777238"
+    },
+    {
+      "title": "Audi RS 7",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7661988976915647746"
+    },
+    {
+      "title": "Audi RS 7",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7677317098346990870"
+    },
+    {
+      "title": "Audi RS line-up",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7675635233164643606"
+    },
+    {
+      "title": "Audi RS line-up",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7655974577272818946"
+    }
+  ],
+  "wallpaper": {
+    "name": "Storm Front",
+    "page": "https://walls.revtherapy.co/audi-rs7-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/audi-rs7-wallpaper.jpg",
+    "text": "A black Audi RS 7 Sportback in the rain and red smoke, as a free phone wallpaper."
+  },
+  "overview": [
+    "The second-generation RS 7 Sportback arrived in 2019 alongside the RS 6 Avant. It shares the RS 6's 4.0-litre twin-turbo V8 but wraps it in a fastback five-door body, and it seats five.",
+    "The base RS 7 makes 600 PS and a constant 800 Nm from 2,050 to 4,500 rpm, enough for 0–100 km/h in 3.6 seconds.",
+    "Since late 2022 the RS 7 Sportback performance adds 30 PS and 50 Nm, for 630 PS and 850 Nm, and gets the RS Dynamic package as standard."
+  ],
+  "engineering": [
+    "Larger turbochargers and boost raised from 2.4 to 2.6 bar give the performance its extra power. 0–100 km/h drops to 3.4 seconds.",
+    "The engine's oil supply is designed to cope with the high cornering and braking forces the car can produce.",
+    "Like the RS 6, the RS 7 uses a 48-volt mild-hybrid system and can shut down four cylinders at light loads to save fuel."
+  ],
+  "variants": [
+    {
+      "name": "RS 7 Sportback",
+      "years": "2019",
+      "power": "600 PS",
+      "note": "800 Nm, 0–100 km/h 3.6 s"
+    },
+    {
+      "name": "RS 7 Sportback performance",
+      "years": "2022",
+      "power": "630 PS",
+      "note": "850 Nm, 0–100 km/h 3.4 s, from €135,000"
+    },
+    {
+      "name": "RS 6 Avant (C8)",
+      "years": "2019–",
+      "power": "600–630 PS",
+      "note": "Same V8, estate body",
+      "link": "/audi/rs6-avant-c8/"
+    },
+    {
+      "name": "RS e-tron GT",
+      "years": "2021–",
+      "power": "Up to 925 PS",
+      "note": "Audi's electric four-door coupé",
+      "link": "/audi/rs-e-tron-gt/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Five seats",
+      "text": "Audi offers the RS 7 Sportback as a five-seater, making it a coupé you can share."
+    },
+    {
+      "title": "305 km/h",
+      "text": "With the RS Dynamic plus package, the top speed is limited at 305 km/h."
+    },
+    {
+      "title": "Same price as the RS 6",
+      "text": "The RS 6 Avant performance and RS 7 Sportback performance both started at €135,000 in Germany."
+    },
+    {
+      "title": "Wide torque band",
+      "text": "The base RS 7 holds its 800 Nm peak from 2,050 all the way to 4,500 rpm."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Audi MediaCenter: RS 6 Avant performance and RS 7 Sportback performance",
+      "url": "https://audi-mediacenter.com/en/press-releases/dynamic-power-meets-expressive-designthe-audi-rs-6-avant-performance-and-rs-7-sportback-performance-15055"
+    },
+    {
+      "label": "Audi: RS 7 Sportback engine data",
+      "url": "https://www.audi.com/en/the-new-audi-rs-7-sportback-high-performance-at-its-most-beautiful-12082/engine-12090"
+    },
+    {
+      "label": "Audi MediaCenter: RS 6 Avant performance and RS 7 Sportback performance press kit",
+      "url": "https://audi-mediacenter.com/en/presskits/audi-rs-6-avant-performance-and-audi-rs-7-sportback-performance-15332"
+    }
+  ],
+  "value": {
+    "eur": 135000,
+    "as_of": "2026",
+    "note": "German list price at the performance's launch."
+  },
+  "articles": [],
+  "updated": "2026-12-18"
+}

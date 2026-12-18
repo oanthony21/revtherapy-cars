@@ -1,0 +1,151 @@
+{
+  "make": "Audi",
+  "model": "RS Q8",
+  "slug": "rs-q8",
+  "generation": "4M",
+  "years": "2019–",
+  "year_start": 2019,
+  "body": "SUV coupé",
+  "origin": "Germany",
+  "category": "Performance SUV",
+  "tags": [
+    "Twin-turbo",
+    "V8",
+    "AWD"
+  ],
+  "tagline": "Audi Sport's most powerful petrol car: a 640 PS V8 SUV that holds the SUV lap record at the Nürburgring.",
+  "specs": {
+    "engine": "4.0 L V8 twin-turbo (mild hybrid)",
+    "config": "V8",
+    "displacement_cc": 3996,
+    "power": {
+      "ps": 640,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 850,
+      "rpm": "2,300–4,500"
+    },
+    "transmission": "8-speed tiptronic",
+    "drivetrain": "AWD (quattro)",
+    "layout": "Front engine",
+    "zero_to_100": 3.6,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Audi's figures for the RS Q8 performance (2024 update). The limiter can be raised to 280 or 305 km/h as an option. The regular RS Q8 is in the variants table.",
+  "hero": {
+    "file": "Audi RS Q8 (4M, Facelift) – f 28022026.jpg",
+    "by": "M 93",
+    "lic": "CC BY-SA 3.0 de"
+  },
+  "gallery": [
+    {
+      "file": "Audi RSQ8 IMG 8865.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Audi RSQ8 Facelift IMG 9393.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Audi RSQ8 DSC 7463.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Audi RS Q8",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7662641258237611286"
+    },
+    {
+      "title": "Audi RS line-up",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7675635233164643606"
+    },
+    {
+      "title": "Audi RS line-up",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7655974577272818946"
+    }
+  ],
+  "overview": [
+    "The RS Q8 arrived in 2019 as Audi's flagship SUV, with a 600 PS twin-turbo V8 in a coupé-style body.",
+    "With the 2024 update Audi added the RS Q8 performance. Its 640 PS and 850 Nm make it the most powerful series-production combustion model in the history of Audi Sport GmbH.",
+    "To prove it, Frank Stippler lapped the Nürburgring Nordschleife in 7:36.698, a new best time for production SUVs. In Germany the RS Q8 started at €141,900 and the performance at €155,700."
+  ],
+  "engineering": [
+    "The performance makes 640 PS at 6,000 rpm and 850 Nm from 2,300 to 4,500 rpm. The regular RS Q8 has 600 PS and 800 Nm.",
+    "Lightweight 23-inch wheels are available only on the RS Q8 performance.",
+    "Even at around 2.4 tonnes, the performance reaches 100 km/h in 3.6 seconds."
+  ],
+  "variants": [
+    {
+      "name": "RS Q8",
+      "years": "2019",
+      "power": "600 PS",
+      "note": "800 Nm"
+    },
+    {
+      "name": "RS Q8 (update)",
+      "years": "2024",
+      "power": "600 PS",
+      "note": "From €141,900 in Germany"
+    },
+    {
+      "name": "RS Q8 performance",
+      "years": "2024",
+      "power": "640 PS",
+      "note": "850 Nm, 0–100 km/h 3.6 s, from €155,700"
+    },
+    {
+      "name": "Lamborghini Urus",
+      "years": "2018–",
+      "power": "650–666 PS",
+      "note": "Its Italian cousin from the same group",
+      "link": "/lamborghini/urus/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "SUV lap record",
+      "text": "7:36.698 on the Nordschleife was a new best time for a production SUV."
+    },
+    {
+      "title": "Strongest petrol Audi Sport",
+      "text": "Audi calls the RS Q8 performance the most powerful series-produced combustion model in Audi Sport's history."
+    },
+    {
+      "title": "23-inch wheels",
+      "text": "Weight-reduced 23-inch alloys are offered only on the performance."
+    },
+    {
+      "title": "305 km/h option",
+      "text": "With the right options, the RS Q8 is limited at 305 km/h."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Audi: The new RS Q8 performance and the updated RS Q8 (2024)",
+      "url": "https://www.audi.com/en/media-releases/audi-sport-gmbhs-most-powerful-suvs-the-new-rs-q8-performance-and-the-updated-rs-q8-16058"
+    },
+    {
+      "label": "Audi MediaCenter: RS Q8 technical data",
+      "url": "https://www.audi-mediacenter.com/en/search?query=q8"
+    },
+    {
+      "label": "auto motor und sport: Audi RS Q8 Nordschleife record",
+      "url": "https://www.auto-motor-und-sport.de/fahrbericht/audi-rs-q8-rekord-suv-nordschleife/"
+    }
+  ],
+  "value": {
+    "eur": 155700,
+    "as_of": "2026",
+    "note": "Approx. German list price, 2026."
+  },
+  "articles": [],
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,157 @@
+{
+  "make": "Audi",
+  "model": "RS e-tron GT",
+  "slug": "rs-e-tron-gt",
+  "generation": "",
+  "years": "2021–",
+  "year_start": 2021,
+  "body": "Four-door coupé",
+  "origin": "Germany",
+  "category": "Electric grand tourer",
+  "tags": [
+    "Electric",
+    "AWD"
+  ],
+  "tagline": "The most powerful car Audi has ever built: an electric four-door coupé with up to 925 PS and 0–100 km/h in 2.5 seconds.",
+  "specs": {
+    "engine": "Two electric motors (front + rear)",
+    "config": "Electric",
+    "displacement_cc": null,
+    "power": {
+      "ps": 925
+    },
+    "torque": {
+      "nm": 1027,
+      "note": "system torque, measured by auto motor und sport"
+    },
+    "transmission": "1-speed front, 2-speed rear",
+    "drivetrain": "AWD",
+    "layout": "Dual motor",
+    "zero_to_100": 2.5,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Audi's figures for the RS e-tron GT performance (2024 update), with launch-control boost. The regular RS e-tron GT (856 PS, 2.8 s) is in the variants table. Battery: 105 kWh gross, 97 kWh usable.",
+  "hero": {
+    "file": "Audi RS e-tron GT IMG 5019.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Audi RS e-tron GT IMG 4182.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Audi RS e-tron GT 2024.jpg",
+      "by": "Y.Leclercq",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2022 Audi e-tron GT RS.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Audi RS line-up",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7675635233164643606"
+    },
+    {
+      "title": "Audi RS line-up",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7655974577272818946"
+    }
+  ],
+  "overview": [
+    "The e-tron GT went on sale in 2021 as Audi's electric gran turismo, built at Audi Sport's Böllinger Höfe site near Neckarsulm, where the R8 was also made. It shares its technology with the Porsche Taycan.",
+    "A big update in 2024 raised the RS e-tron GT to 856 PS and added a new top model, the RS e-tron GT performance, with up to 925 PS. Audi says it is the most powerful production car it has ever built.",
+    "The performance reaches 100 km/h in 2.5 seconds and has a WLTP range of up to 592 km. In Germany it started at €160,500."
+  ],
+  "engineering": [
+    "A new battery cell chemistry brings capacity to 105 kWh gross (97 kWh usable) and allows higher charging and driving currents. A 10–80 per cent charge takes about 18 minutes at a fast charger.",
+    "The top output is a 10-second boost available with launch control. Both axles run at up to 600 amps in the performance, and brake energy recovery reaches 400 kW.",
+    "The rear motor drives through a two-speed gearbox. In the performance's RS performance mode, the car holds first gear as long as possible for maximum acceleration."
+  ],
+  "variants": [
+    {
+      "name": "RS e-tron GT",
+      "years": "2021",
+      "power": "646 PS",
+      "note": "Launch version, peak output with boost"
+    },
+    {
+      "name": "RS e-tron GT (update)",
+      "years": "2024",
+      "power": "856 PS",
+      "note": "0–100 km/h 2.8 s, from €147,500"
+    },
+    {
+      "name": "RS e-tron GT performance",
+      "years": "2024",
+      "power": "925 PS",
+      "note": "0–100 km/h 2.5 s, from €160,500"
+    },
+    {
+      "name": "RS 7 Sportback (C8)",
+      "years": "2019–",
+      "power": "600–630 PS",
+      "note": "The V8 alternative",
+      "link": "/audi/rs7-sportback-c8/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Most powerful Audi",
+      "text": "With up to 925 PS, the RS e-tron GT performance is the most powerful production car Audi has built."
+    },
+    {
+      "title": "18-minute charge",
+      "text": "At a high-power charger the battery goes from 10 to 80 per cent in about 18 minutes."
+    },
+    {
+      "title": "Built with the R8",
+      "text": "The e-tron GT is made at the Böllinger Höfe, the small Audi Sport plant that also built the R8."
+    },
+    {
+      "title": "Taycan cousin",
+      "text": "Under the skin the e-tron GT shares its technology with the Porsche Taycan."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Audi: The new RS e-tron GT performance (2024)",
+      "url": "https://www.audi.com/en/media-releases/audis-most-powerful-production-vehicle-the-new-rs-e-tron-gt-performance-16222"
+    },
+    {
+      "label": "Audi: RS e-tron GT performance technical data",
+      "url": "https://www.audi.com/en/audi-rs-e-tron-gt-performance-16050"
+    },
+    {
+      "label": "Audi MediaCenter: RS e-tron GT technical data",
+      "url": "https://www.audi-mediacenter.com/en/audi-rs-e-tron-gt-13660"
+    },
+    {
+      "label": "auto motor und sport: RS e-tron GT performance test data",
+      "url": "https://www.auto-motor-und-sport.de/test/audi-e-tron-gt-rs-quattro/technische-daten/"
+    },
+    {
+      "label": "Motor1: Audi e-tron GT (2024) facelift",
+      "url": "https://www.motor1.com/news/723646/audi-etron-gt-2024-facelift-debut/"
+    },
+    {
+      "label": "TechRadar: RS e-tron GT performance",
+      "url": "https://techradar.com/vehicle-tech/hybrid-electric-vehicles/audis-new-rs-e-tron-gt-performance-is-the-most-powerful-production-road-car-it-has-ever-made"
+    }
+  ],
+  "value": {
+    "eur": 160500,
+    "as_of": "2026",
+    "note": "Approx. German list price, 2026."
+  },
+  "articles": [],
+  "updated": "2026-12-18"
+}

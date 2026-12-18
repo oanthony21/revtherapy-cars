@@ -1,0 +1,161 @@
+{
+  "make": "Audi",
+  "model": "RS Q3",
+  "slug": "rs-q3-f3",
+  "generation": "F3",
+  "years": "2020–2025",
+  "year_start": 2020,
+  "year_end": 2025,
+  "body": "SUV / SUV coupé",
+  "origin": "Germany",
+  "category": "Performance SUV",
+  "tags": [
+    "Turbo",
+    "Inline-5",
+    "AWD"
+  ],
+  "tagline": "The compact SUV with the five-cylinder: 400 PS, 0–100 km/h in 4.5 seconds, and the first RS Q3 Sportback.",
+  "specs": {
+    "engine": "2.5 L inline-five turbo (2.5 TFSI)",
+    "config": "Inline-5",
+    "displacement_cc": 2480,
+    "power": {
+      "ps": 400,
+      "rpm": "5,850–7,000"
+    },
+    "torque": {
+      "nm": 480,
+      "rpm": "2,250–5,850"
+    },
+    "transmission": "7-speed S tronic",
+    "drivetrain": "AWD (quattro)",
+    "layout": "Front engine",
+    "zero_to_100": 4.5,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    },
+    "weight_kg": 1715,
+    "weight_note": "RS Q3, kerb weight without driver (Germany)"
+  },
+  "spec_note": "Audi's figures for the RS Q3 and RS Q3 Sportback. The top speed could be raised to 280 km/h as an option.",
+  "hero": {
+    "file": "Audi RS Q3 Sportback F3 Java Green Uni (1).jpg",
+    "by": "Damian B Oh",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Audi RS Q3 F3 1X7A7091.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Audi RS Q3 Sportback F3 Java Green Uni (4).jpg",
+      "by": "Damian B Oh",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Audi RS Q3 F3 1X7A0887.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Audi RS line-up",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7675635233164643606"
+    },
+    {
+      "title": "Audi RS line-up",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7655974577272818946"
+    }
+  ],
+  "wallpaper": {
+    "name": "Acid Rain",
+    "page": "https://walls.revtherapy.co/audi-rsq3-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/audi-rsq3-wallpaper.jpg",
+    "text": "A green Audi RS Q3 Sportback on a foggy forest road, as a free phone wallpaper."
+  },
+  "overview": [
+    "Audi Sport launched the second-generation RS Q3 in 2020, and for the first time added a coupé-style RS Q3 Sportback next to the regular SUV.",
+    "Both use the 2.5-litre five-cylinder turbo with 400 PS and 480 Nm, about 17 per cent more power than the previous RS Q3 from the same displacement. 0–100 km/h takes 4.5 seconds.",
+    "Audi now lists this RS Q3 as built until 2025. The third-generation Q3 arrived in 2025, and Audi had not shown an RS version of it by late 2026."
+  ],
+  "engineering": [
+    "Peak power arrives between 5,850 and 7,000 rpm, and the 480 Nm are available from 2,250 to 5,850 rpm.",
+    "The five-cylinder fires in the order 1-2-4-5-3, which gives it its distinctive sound. A dual-branch RS exhaust is standard, with a louder RS sport exhaust as an option.",
+    "Wheel arches flared by 10 mm making the RS models look wider than a regular Q3."
+  ],
+  "variants": [
+    {
+      "name": "RS Q3",
+      "years": "2020–2025",
+      "power": "400 PS",
+      "note": "SUV body"
+    },
+    {
+      "name": "RS Q3 Sportback",
+      "years": "2020–2025",
+      "power": "400 PS",
+      "note": "First coupé-style RS Q3"
+    },
+    {
+      "name": "RS 3 (8Y)",
+      "years": "2021–",
+      "power": "400 PS",
+      "note": "The hot hatch with the same engine",
+      "link": "/audi/rs3-8y/"
+    },
+    {
+      "name": "RS Q8",
+      "years": "2019–",
+      "power": "600–640 PS",
+      "note": "The big V8 RS SUV",
+      "link": "/audi/rs-q8/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Engine of the Year",
+      "text": "By 2020 the 2.5 TFSI had won the International Engine of the Year award nine times in a row."
+    },
+    {
+      "title": "17 per cent more",
+      "text": "The engine made about 17 per cent more power than in the previous RS Q3, from the same 2,480 cc."
+    },
+    {
+      "title": "First RS Q3 Sportback",
+      "text": "This generation added the coupé-style Sportback, a completely new RS model."
+    },
+    {
+      "title": "280 km/h option",
+      "text": "The 250 km/h limit could be raised to 280 km/h as an option."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Audi MediaCenter: The new Audi RS Q3 and RS Q3 Sportback",
+      "url": "https://www.audi-mediacenter.com/en/the-new-audi-rs-q3-and-the-new-audi-rs-q3-sportback-compact-power-packs-12492/the-new-audi-rs-q3-and-the-new-audi-rs-q3-sportback-12493"
+    },
+    {
+      "label": "Audi: RS Q3 engine data",
+      "url": "https://www.audi.com/en/the-new-audi-rs-q3-and-the-new-audi-rs-q3-sportback-compact-power-packs-12492/engine-12496"
+    },
+    {
+      "label": "Audi: RS Q3 Sportback (until 2025)",
+      "url": "https://www.audi.com/en/audi-rs-q3-sportback-12104"
+    },
+    {
+      "label": "Motor1: The new Audi Q3 (2025)",
+      "url": "https://www.motor1.com/news/762818/2026-audi-q3-debut-specs/"
+    }
+  ],
+  "value": {
+    "eur": 60000,
+    "as_of": "2026",
+    "note": "Approx. used value, 2026 (production ended 2025)."
+  },
+  "articles": [],
+  "updated": "2026-12-18"
+}

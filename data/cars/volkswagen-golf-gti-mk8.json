@@ -1,0 +1,167 @@
+{
+  "make": "Volkswagen",
+  "model": "Golf GTI",
+  "slug": "golf-gti-mk8",
+  "generation": "Mk8",
+  "years": "2020–",
+  "year_start": 2020,
+  "body": "Hatchback",
+  "origin": "Germany",
+  "category": "Hot hatch",
+  "tags": [
+    "Turbo",
+    "Inline-4",
+    "FWD"
+  ],
+  "tagline": "The original hot hatch turned 50 in 2026. The Mk8 GTI has 265 PS, and the Edition 50 is the fastest front-wheel-drive car around the Nürburgring.",
+  "specs": {
+    "engine": "2.0 L inline-four turbo (EA888 evo4)",
+    "config": "Inline-4",
+    "displacement_cc": 1984,
+    "power": {
+      "ps": 265
+    },
+    "torque": {
+      "nm": 370,
+      "rpm": "1,600–4,590"
+    },
+    "transmission": "7-speed DSG",
+    "drivetrain": "FWD (electronic front differential lock)",
+    "layout": "Front engine",
+    "zero_to_100": 5.9,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Volkswagen's figures for the 2024 update. The Clubsport and Edition 50 are in the variants table. Since the 2024 update, the GTI is sold only with the DSG.",
+  "hero": {
+    "file": "VW Golf GTI (VIII, Facelift) – f 22022025.jpg",
+    "by": "M 93",
+    "lic": "CC BY-SA 3.0 de"
+  },
+  "gallery": [
+    {
+      "file": "Volkswagen Golf GTI VIII.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "VW Golf GTI (VIII, Facelift) – h 22022025.jpg",
+      "by": "M 93",
+      "lic": "CC BY-SA 3.0 de"
+    },
+    {
+      "file": "VOLKSWAGEN GOLF GTI (Mk8 CD1) China.jpg",
+      "by": "Dinkun Chen",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Volkswagen Golf GTI",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7585890846730456342"
+    }
+  ],
+  "overview": [
+    "The Golf GTI is the car that started the hot-hatch idea in 1976, and Volkswagen celebrates 50 years of GTI in 2026. More than 2.5 million have been built.",
+    "The eighth-generation GTI was updated in 2024: power rose from 245 to 265 PS, 0–100 km/h dropped to 5.9 seconds, and the manual gearbox was dropped. The GTI Clubsport, revealed at the 2024 Nürburgring 24 Hours, has 300 PS.",
+    "For the anniversary Volkswagen built the Golf GTI EDITION 50, the most powerful production GTI so far, with 325 PS and a top speed of 270 km/h."
+  ],
+  "engineering": [
+    "The fourth generation of the EA888 engine injects fuel at 350 bar. In the GTI it delivers 370 Nm from 1,600 to 4,590 rpm to the front wheels, which are managed by an electronic differential lock.",
+    "The Clubsport gets 400 Nm and reaches 100 km/h in 5.6 seconds. The EDITION 50 has 420 Nm, does 0–100 km/h in 5.3 seconds and has a specific chassis set-up for the track.",
+    "The red stripe across the front has been part of the GTI look since the Golf V GTI. On cars with LED matrix lights, it now runs across the headlights too."
+  ],
+  "variants": [
+    {
+      "name": "Golf GTI",
+      "years": "2020",
+      "power": "245 PS",
+      "note": "Launch of the Mk8, manual or DSG"
+    },
+    {
+      "name": "Golf GTI (update)",
+      "years": "2024",
+      "power": "265 PS",
+      "note": "370 Nm, 0–100 km/h 5.9 s, DSG only"
+    },
+    {
+      "name": "Golf GTI Clubsport",
+      "years": "2024",
+      "power": "300 PS",
+      "note": "400 Nm, 0–100 km/h 5.6 s, up to 267 km/h"
+    },
+    {
+      "name": "Golf GTI EDITION 50",
+      "years": "2025",
+      "power": "325 PS",
+      "note": "420 Nm, 0–100 km/h 5.3 s, 270 km/h"
+    },
+    {
+      "name": "Golf R (Mk8)",
+      "years": "2020–",
+      "power": "320–333 PS",
+      "note": "The all-wheel-drive Golf",
+      "link": "/volkswagen/golf-r-mk8/"
+    },
+    {
+      "name": "ID. Polo GTI",
+      "years": "2026–",
+      "power": "226 PS",
+      "note": "The first electric GTI",
+      "link": "/volkswagen/id-polo-gti/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Fastest FWD at the Ring",
+      "text": "The EDITION 50 lapped the Nordschleife in 7:44.523, the fastest time for a front-wheel-drive production car."
+    },
+    {
+      "title": "Fastest VW ever",
+      "text": "On the Nordschleife the EDITION 50 is faster than every previous Volkswagen production model."
+    },
+    {
+      "title": "50 years of GTI",
+      "text": "The first Golf GTI appeared in 1976. More than 2.5 million GTIs have been built since."
+    },
+    {
+      "title": "24-hour racer",
+      "text": "Volkswagen also ran a 348 PS Golf GTI Clubsport 24h in the 2024 Nürburgring 24 Hours."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Volkswagen Newsroom: The new Golf GTI and Golf GTI Clubsport (2024)",
+      "url": "https://volkswagen-newsroom.com/en/the-new-golf-gti-and-golf-gti-clubsport-18404/the-legendary-gti-turbocharged-engine-in-two-output-levels-18408"
+    },
+    {
+      "label": "Volkswagen Newsroom: Pre-sales of the new, more powerful Golf GTI",
+      "url": "https://volkswagen-newsroom.com/en/press-releases/volkswagen-starts-pre-sales-of-the-new-more-powerful-golf-gti-18394/download"
+    },
+    {
+      "label": "Volkswagen Newsroom: Golf GTI EDITION 50 Nordschleife record",
+      "url": "https://www.volkswagen-newsroom.com/en/press-releases/golf-gti-edition-50-is-the-fastest-frontwheel-drive-production-model-on-the-nuerburgring-nordschleife-20365"
+    },
+    {
+      "label": "Volkswagen Newsroom: Golf GTI EDITION 50 media drive",
+      "url": "https://www.volkswagen-newsroom.com/en/the-new-golf-gti-edition-50-international-media-drive-20143"
+    },
+    {
+      "label": "Volkswagen Newsroom: 50 years of GTI magazine",
+      "url": "https://www.volkswagen-newsroom.com/en/publications/magazines/50-years-of-gti-3140/download"
+    },
+    {
+      "label": "Volkswagen Newsroom: Golf GTI and Golf GTI Clubsport",
+      "url": "https://www.volkswagen-newsroom.com/de/golf-gti-und-golf-gti-clubsport-18410"
+    }
+  ],
+  "value": {
+    "eur": 45000,
+    "as_of": "2026",
+    "note": "Approx. new price, 2026 (estimate)."
+  },
+  "articles": [],
+  "updated": "2026-12-18"
+}

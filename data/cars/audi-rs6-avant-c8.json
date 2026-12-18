@@ -1,0 +1,161 @@
+{
+  "make": "Audi",
+  "model": "RS 6 Avant",
+  "slug": "rs6-avant-c8",
+  "generation": "C8",
+  "years": "2019–",
+  "year_start": 2019,
+  "body": "Estate",
+  "origin": "Germany",
+  "category": "Performance estate",
+  "tags": [
+    "Twin-turbo",
+    "V8",
+    "AWD"
+  ],
+  "tagline": "The family estate with a 630 PS twin-turbo V8: 0–100 km/h in 3.4 seconds and room for the dog.",
+  "specs": {
+    "engine": "4.0 L V8 twin-turbo (mild hybrid)",
+    "config": "V8",
+    "displacement_cc": 3996,
+    "power": {
+      "ps": 630,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 850,
+      "rpm": "2,300–4,500"
+    },
+    "transmission": "8-speed tiptronic",
+    "drivetrain": "AWD (quattro)",
+    "layout": "Front engine",
+    "zero_to_100": 3.4,
+    "top_speed": {
+      "kmh": 280
+    }
+  },
+  "spec_note": "Audi's figures for the RS 6 Avant performance. The RS Dynamic package (280 km/h) is standard on the performance; the RS Dynamic plus package raises the limit to 305 km/h. The base RS 6 Avant is in the variants table.",
+  "hero": {
+    "file": "Audi RS6 1.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2021 Audi RS6 Avant in Nardo Grey, Front Right, 09-04-2022.jpg",
+      "by": "Elise240SX",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2021 Audi RS6 Avant Nogaro Edition TFSi MHEV Quattro 4.0 Rear.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Audi RS6 Avant C8 at IAA 2019 IMG 0194.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Audi RS 6 Avant",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7665252468460195094"
+    },
+    {
+      "title": "Audi RS line-up",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7675635233164643606"
+    },
+    {
+      "title": "Audi RS line-up",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7655974577272818946"
+    }
+  ],
+  "wallpaper": {
+    "name": "Center Stage",
+    "page": "https://walls.revtherapy.co/audi-rs6-avant-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/audi-rs6-avant-wallpaper.jpg",
+    "text": "A black Audi RS 6 Avant with a yellow stripe under a studio spotlight, as a free phone wallpaper."
+  },
+  "overview": [
+    "Audi presented the fourth-generation RS 6, the C8, at the end of 2019. It is sold only as an Avant estate, with a 4.0-litre twin-turbo V8 making 600 PS and 800 Nm.",
+    "In late 2022 Audi added the RS 6 Avant performance. Bigger turbochargers and more boost raise output to 630 PS and 850 Nm, making it the most powerful RS 6 so far, from €135,000 in Germany.",
+    "Wide fenders, a 0–100 km/h time of 3.4 seconds and a boot of 565 litres are why the RS 6 is the reference for fast estates."
+  ],
+  "engineering": [
+    "In the performance, boost pressure rises from 2.4 to 2.6 bar. Peak torque runs from 2,300 to 4,500 rpm and peak power arrives at 6,000 rpm.",
+    "A 48-volt mild-hybrid system recovers energy when braking, and cylinder on demand can shut down half of the V8 at light loads.",
+    "The base car takes 3.6 seconds to 100 km/h and 12 seconds to 200 km/h. The performance cuts the 0–100 km/h time by 0.2 seconds."
+  ],
+  "variants": [
+    {
+      "name": "RS 6 Avant",
+      "years": "2019",
+      "power": "600 PS",
+      "note": "800 Nm, 0–100 km/h 3.6 s"
+    },
+    {
+      "name": "RS 6 Avant performance",
+      "years": "2022",
+      "power": "630 PS",
+      "note": "850 Nm, 0–100 km/h 3.4 s, from €135,000"
+    },
+    {
+      "name": "RS 7 Sportback (C8)",
+      "years": "2019–",
+      "power": "600–630 PS",
+      "note": "Same V8, five-door coupé body",
+      "link": "/audi/rs7-sportback-c8/"
+    },
+    {
+      "name": "RS 5 (B10)",
+      "years": "2026–",
+      "power": "639 PS",
+      "note": "The new plug-in hybrid RS estate",
+      "link": "/audi/rs5-b10/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Strongest RS 6 yet",
+      "text": "At 630 PS and 850 Nm, the performance is the most powerful RS 6 Audi has built."
+    },
+    {
+      "title": "305 km/h estate",
+      "text": "With the RS Dynamic plus package, the RS 6 Avant performance is limited at 305 km/h."
+    },
+    {
+      "title": "Matte colours",
+      "text": "The performance added Ascari blue (metallic or matte) and matte Tau silver to a choice of 16 colours."
+    },
+    {
+      "title": "565 litres",
+      "text": "Behind the rear seats there are 565 litres of boot space."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Audi MediaCenter: RS 6 Avant performance and RS 7 Sportback performance",
+      "url": "https://audi-mediacenter.com/en/press-releases/dynamic-power-meets-expressive-designthe-audi-rs-6-avant-performance-and-rs-7-sportback-performance-15055"
+    },
+    {
+      "label": "Audi: RS 6 Avant engine data",
+      "url": "https://www.audi.com/en/the-audi-rs-6-avant-and-the-new-audi-rs-6-avant-performance-12345/engine-12348"
+    },
+    {
+      "label": "auto motor und sport: RS 6 und RS 7 performance",
+      "url": "https://www.auto-motor-und-sport.de/fahrbericht/audi-rs-6-und-rs-7-performance/"
+    },
+    {
+      "label": "AUTO BILD: Audi RS 6 / RS 7 performance (2022)",
+      "url": "https://www.autobild.de/artikel/audi-rs-6---rs-7-performance-2022-preis-ps-leistung-kaufen-bestellen-22303691.html"
+    }
+  ],
+  "value": {
+    "eur": 135000,
+    "as_of": "2026",
+    "note": "German list price at the performance's launch."
+  },
+  "articles": [],
+  "updated": "2026-12-18"
+}
