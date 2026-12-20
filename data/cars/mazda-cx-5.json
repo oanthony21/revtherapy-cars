@@ -1,0 +1,125 @@
+{
+  "make": "Mazda",
+  "model": "CX-5",
+  "slug": "cx-5",
+  "generation": "3rd gen",
+  "years": "2025–",
+  "year_start": 2025,
+  "body": "SUV",
+  "origin": "Japan",
+  "category": "Compact SUV",
+  "tags": [
+    "Mild hybrid",
+    "Inline-4"
+  ],
+  "tagline": "The third CX-5: bigger, roomier, and in Europe a 2.5-litre petrol mild hybrid with 141 PS.",
+  "specs": {
+    "engine": "2.5 L inline-four (e-Skyactiv G, 24V mild hybrid)",
+    "config": "Inline-4",
+    "displacement_cc": 2488,
+    "power": {
+      "ps": 141
+    },
+    "torque": {
+      "nm": 238
+    },
+    "transmission": "6-speed automatic",
+    "drivetrain": "FWD or AWD",
+    "layout": "Front engine",
+    "zero_to_100": 10.5
+  },
+  "spec_note": "Mazda's European figures. Other markets get the 2.5 without mild hybrid, with 187 hp in the US.",
+  "value": {
+    "eur": 35000,
+    "as_of": "2026",
+    "note": "Approx. German starting price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Mazda CX-5 (KM) IMG 6688.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Mazda CX-5 (KM) IMG 6693.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mazda CX-5 (KI) Auto Zuerich 2025 DSC 3167.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mazda CX-5 (KI) Auto Zuerich 2025 DSC 3472.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Mazda revealed the third-generation CX-5 on 10 July 2025. It went on sale in Europe at the end of 2025, with other markets following in 2026.",
+    "The first two generations sold about 4.5 million cars, making the CX-5 one of Mazda's most important models.",
+    "In Europe a 2.5-litre petrol mild hybrid replaces the old 2.0. Mazda says a new full hybrid with its SKYACTIV-Z engine will follow by the end of 2027."
+  ],
+  "engineering": [
+    "The European engine makes 141 PS and 238 Nm, with 24-volt mild-hybrid help and brake-by-wire.",
+    "The car is 4,690 mm long and the wheelbase grew by 11.5 cm, which mostly benefits the rear seats and the boot.",
+    "Inside, a 15.6-inch touchscreen with Google built in replaces Mazda's old rotary controller."
+  ],
+  "variants": [
+    {
+      "name": "CX-5 e-Skyactiv G 2.5 (Europe)",
+      "years": "2025–",
+      "power": "141 PS",
+      "note": "Mild hybrid, FWD or AWD"
+    },
+    {
+      "name": "CX-5 2.5 (US)",
+      "years": "2025–",
+      "power": "187 hp",
+      "note": "No mild hybrid, AWD"
+    },
+    {
+      "name": "CX-5 (2nd gen)",
+      "years": "2017–2025",
+      "power": "—",
+      "note": "Previous generation"
+    }
+  ],
+  "facts": [
+    {
+      "title": "4.5 million",
+      "text": "That's how many CX-5s the first two generations sold."
+    },
+    {
+      "title": "Longer wheelbase",
+      "text": "The new car's wheelbase is 11.5 cm longer than before."
+    },
+    {
+      "title": "Hybrid coming",
+      "text": "Mazda plans a full hybrid with its new SKYACTIV-Z engine by the end of 2027."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mazda: All-new MAZDA CX-5 debut (European model)",
+      "url": "https://newsroom.mazda.com/en/publicity/release/2025/202507/250710a.html"
+    },
+    {
+      "label": "Automotive World: Mazda unveils the all-new CX-5 in Europe",
+      "url": "https://www.automotiveworld.com/news/a-new-era-begins-mazda-unveils-the-all-new-cx-5-in-europe/"
+    },
+    {
+      "label": "Carscoops: the new Mazda CX-5",
+      "url": "https://www.carscoops.com/2025/07/mazdas-best-selling-crossover-just-got-a-stylish-hybrid-redesign/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

@@ -537,6 +537,8 @@ CATEGORY_CLASS = {
     "sports car": "sports-car", "sports coupe": "sports-car", "track car": "sports-car",
     "muscle car": "muscle", "sports saloon": "saloon", "grand tourer": "gt", "super suv": "suv",
     "performance suv": "suv", "hot hatch": "hot-hatch", "performance estate": "estate", "electric grand tourer": "gt",
+    "pickup truck": "pickup", "compact pickup truck": "pickup", "compact suv": "suv", "family suv": "suv", "electric suv": "suv",
+    "electric sports saloon": "saloon", "family car": "family", "family saloon": "family", "city car": "city", "electric city car": "city",
 }
 _unmapped_cats = set()
 

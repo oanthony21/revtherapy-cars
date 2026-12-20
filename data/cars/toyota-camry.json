@@ -1,0 +1,118 @@
+{
+  "make": "Toyota",
+  "model": "Camry",
+  "slug": "camry",
+  "generation": "XV80",
+  "years": "2024–",
+  "year_start": 2024,
+  "body": "Saloon",
+  "origin": "Japan",
+  "category": "Family saloon",
+  "tags": [
+    "Hybrid",
+    "Inline-4"
+  ],
+  "tagline": "The ninth Camry is hybrid-only: 225 hp, or 232 hp with all-wheel drive.",
+  "specs": {
+    "engine": "2.5 L inline-four + electric motors (fifth-generation hybrid)",
+    "config": "Inline-4",
+    "displacement_cc": 2487,
+    "power": {
+      "hp": 232
+    },
+    "transmission": "e-CVT",
+    "drivetrain": "AWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Toyota's US figures for the 2025 Camry with AWD (225 hp with FWD).",
+  "value": {
+    "eur": 42000,
+    "as_of": "2026",
+    "note": "Approx. European starting price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2025 Toyota Camry Hybrid XSE AWD (United States) front view.png",
+    "by": "Autosdeprimera",
+    "lic": "CC BY 3.0"
+  },
+  "gallery": [
+    {
+      "file": "2025 Toyota Camry Hybrid XSE (United States) rear view.png",
+      "by": "Autosdeprimera",
+      "lic": "CC BY 3.0"
+    },
+    {
+      "file": "2024 Toyota Camry HEV Premium Luxury.jpg",
+      "by": "Chanokchon",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 Toyota Camry HEV Premium Luxury (Rear).jpg",
+      "by": "Chanokchon",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Camry name dates back to 1982. The XV80 generation arrived for 2025 and is one of America's best-selling saloons.",
+    "Every new Camry is a hybrid, using Toyota's fifth-generation system with a 2.5-litre four.",
+    "It makes 225 hp with front-wheel drive or 232 hp with all-wheel drive. In the US it starts at $28,400."
+  ],
+  "engineering": [
+    "AWD versions add an electric motor on the rear axle, with no driveshaft.",
+    "The fifth-generation hybrid is lighter and more powerful than the system it replaced.",
+    "The sporty SE and XSE trims bring firmer suspension and a sportier look."
+  ],
+  "variants": [
+    {
+      "name": "Camry Hybrid FWD",
+      "years": "2024–",
+      "power": "225 hp",
+      "note": ""
+    },
+    {
+      "name": "Camry Hybrid AWD",
+      "years": "2024–",
+      "power": "232 hp",
+      "note": "Electric rear axle"
+    },
+    {
+      "name": "Corolla",
+      "years": "2018–",
+      "power": "140–196 PS",
+      "note": "The smaller Toyota",
+      "link": "/toyota/corolla/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Hybrid only",
+      "text": "The XV80 Camry has no petrol-only version."
+    },
+    {
+      "title": "Since 1982",
+      "text": "The Camry name has been around for more than 40 years."
+    },
+    {
+      "title": "$28,400",
+      "text": "The US starting price of the 2025 Camry."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Toyota USA newsroom",
+      "url": "https://pressroom.toyota.com/"
+    },
+    {
+      "label": "Wikipedia: Toyota Camry (XV80)",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Camry_(XV80)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

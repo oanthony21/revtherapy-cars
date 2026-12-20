@@ -1,0 +1,149 @@
+{
+  "make": "Renault",
+  "model": "Mégane IV R.S.",
+  "slug": "megane-4-rs",
+  "generation": "IV",
+  "years": "2018–2023",
+  "year_start": 2018,
+  "year_end": 2023,
+  "body": "Hatchback (5-door)",
+  "origin": "France",
+  "category": "Hot hatch",
+  "tags": [
+    "Turbo",
+    "Inline-4",
+    "FWD",
+    "4Control"
+  ],
+  "tagline": "The last Renault Sport Mégane: a 1.8 turbo with up to 300 PS, rear-wheel steering, and a Nordschleife record with the Trophy-R.",
+  "specs": {
+    "engine": "1.8 L inline-four turbo",
+    "config": "Inline-4",
+    "displacement_cc": 1798,
+    "power": {
+      "ps": 300
+    },
+    "torque": {
+      "nm": 420,
+      "note": "EDC; 400 Nm with the manual"
+    },
+    "transmission": "6-speed manual or 6-speed EDC dual-clutch",
+    "drivetrain": "FWD (4Control rear-wheel steering)",
+    "layout": "Front engine",
+    "zero_to_100": 5.7,
+    "top_speed": {
+      "kmh": 260,
+      "note": "manual"
+    }
+  },
+  "spec_note": "Renault's figures for the Mégane R.S. Trophy (from 2019). The first R.S. of 2018 had 280 PS and 390 Nm.",
+  "value": {
+    "eur": 28000,
+    "as_of": "2026",
+    "note": "Approx. used price of a Trophy in France, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Renault Mégane RS IV (41805696690).jpg",
+    "by": "Guillaume Vachey",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "2018 Renault Mégane R.S. (2).jpg",
+      "by": "Sherwin",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Osaka Auto Messe 2018 (446) - Renault NEW MEGANE R.S.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Renault Mégane IV RS (41760815121).jpg",
+      "by": "Guillaume Vachey",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Renault Mégane IV R.S.",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7697233168880962838"
+    }
+  ],
+  "overview": [
+    "The fourth Mégane R.S. went on sale in February 2018, only as a five-door, with a 280 PS 1.8-litre turbo and a choice of a six-speed manual or the EDC dual-clutch.",
+    "The Trophy followed early in 2019 with 300 PS, after a debut at the Paris motor show in October 2018. In April 2019 the lightweight Trophy-R lapped the Nürburgring Nordschleife in 7:40.100, a record for a front-wheel-drive production car.",
+    "Production ended in 2023, which made it the last Mégane built by Renault Sport."
+  ],
+  "engineering": [
+    "4Control rear-wheel steering is standard. At low speed the rear wheels turn against the fronts for agility; above 60 km/h (100 km/h in Race mode) they turn the same way for stability.",
+    "For the Trophy the turbo got ceramic ball bearings and more boost, 1.9 bar instead of 1.7 bar, for 300 PS and up to 420 Nm.",
+    "The Cup chassis adds stiffer springs and dampers and a mechanical Torsen limited-slip differential."
+  ],
+  "variants": [
+    {
+      "name": "Mégane R.S. 280",
+      "years": "2018–2020",
+      "power": "280 PS",
+      "note": "390 Nm, manual or EDC, Sport or Cup chassis"
+    },
+    {
+      "name": "Mégane R.S. Trophy",
+      "years": "2019–2023",
+      "power": "300 PS",
+      "note": "400 Nm manual / 420 Nm EDC, Cup chassis as standard"
+    },
+    {
+      "name": "Mégane R.S. Trophy-R",
+      "years": "2019",
+      "power": "300 PS",
+      "note": "Limited edition, lighter, no rear seats; about €55,000 in Germany"
+    },
+    {
+      "name": "Golf GTI (Mk8)",
+      "years": "2020–",
+      "power": "245–325 PS",
+      "note": "A front-wheel-drive rival",
+      "link": "/volkswagen/golf-gti-mk8/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "7:40.100",
+      "text": "The Trophy-R's Nordschleife lap on 5 April 2019 set a record for front-wheel-drive production cars."
+    },
+    {
+      "title": "Rear-wheel steering",
+      "text": "4Control is standard on every Mégane R.S., a rare feature in a hot hatch."
+    },
+    {
+      "title": "Ceramic bearings",
+      "text": "The Trophy's turbo spins on ceramic ball bearings for quicker response."
+    },
+    {
+      "title": "The last one",
+      "text": "Production ended in 2023; there is no Renault Sport Mégane after it."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Renault Group: Mégane R.S. & R.S. Trophy eBrochure (UK)",
+      "url": "https://cdn.group.renault.com/ren/gb/transversal-assets/brochures/car-ebrochures/MEGANE-Renault-Sport-eBrochure.pdf.asset.pdf/71732c2d30.pdf"
+    },
+    {
+      "label": "Wikipedia: Renault Mégane IV",
+      "url": "https://en.wikipedia.org/wiki/Renault_Mégane_IV"
+    },
+    {
+      "label": "Wikipedia: Renault Sport",
+      "url": "https://en.wikipedia.org/wiki/Renault_Sport"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

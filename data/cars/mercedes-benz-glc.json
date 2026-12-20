@@ -1,0 +1,137 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "GLC",
+  "slug": "glc-x254",
+  "generation": "X254",
+  "years": "2022–",
+  "year_start": 2022,
+  "body": "SUV",
+  "origin": "Germany",
+  "category": "Compact SUV",
+  "tags": [
+    "Mild hybrid",
+    "Inline-4",
+    "AWD"
+  ],
+  "tagline": "Mercedes' best-selling SUV, from a 48-volt mild hybrid up to the 680 PS AMG GLC 63 S E PERFORMANCE.",
+  "specs": {
+    "engine": "2.0 L inline-four turbo + 48V mild hybrid (GLC 300 4MATIC)",
+    "config": "Inline-4",
+    "displacement_cc": 1999,
+    "power": {
+      "ps": 258
+    },
+    "transmission": "9-speed 9G-TRONIC",
+    "drivetrain": "AWD (4MATIC)",
+    "layout": "Front engine",
+    "top_speed": {
+      "kmh": 240
+    }
+  },
+  "spec_note": "German-market GLC 300 4MATIC: 258 PS from the engine plus a 23 PS mild-hybrid boost. The AMG versions are in the variants table.",
+  "value": {
+    "eur": 66000,
+    "as_of": "2026",
+    "note": "Approx. German list price of the GLC 300 4MATIC, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Mercedes-Benz GLC 220 d 4MATIC (X254) front.jpg",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Mercedes-Benz GLC 220 d 4MATIC (X254) rear.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 Mercedes-Benz GLC 300 4MATIC (hire car) front.jpg",
+      "by": "LuvsMG481",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 Mercedes-Benz GLC, front 11.11.23.jpg",
+      "by": "Kevauto",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second GLC (X254) arrived in 2022, with a GLC Coupé (C254) following in 2023. Every version is electrified, from 48-volt mild hybrids to plug-in hybrids.",
+    "The plug-in GLC 300 e and 400 e have 313 and 381 PS. The AMG GLC 63 S E PERFORMANCE pairs a 2.0 turbo with an electric motor for 680 PS and 1,020 Nm.",
+    "An electric GLC with EQ Technology joined the range in 2026."
+  ],
+  "engineering": [
+    "The AMG GLC 63's M139l four-cylinder makes 476 PS on its own; the rear electric motor and a 6.1 kWh battery bring the total to 680 PS. It reaches 100 km/h in 3.5 seconds.",
+    "That AMG was Mercedes-AMG's first performance hybrid SUV. It later made way for the GLC 53, which uses a six-cylinder instead of the hybrid four.",
+    "The GLC 300 4MATIC sends its power through a 9-speed automatic to all four wheels."
+  ],
+  "variants": [
+    {
+      "name": "GLC 200 4MATIC",
+      "years": "2022–",
+      "power": "204 PS (+23)",
+      "note": "Mild hybrid"
+    },
+    {
+      "name": "GLC 300 4MATIC",
+      "years": "2022–",
+      "power": "258 PS (+23)",
+      "note": "Mild hybrid, 240 km/h"
+    },
+    {
+      "name": "GLC 300 e / 400 e 4MATIC",
+      "years": "2023–",
+      "power": "313 / 381 PS",
+      "note": "Plug-in hybrids"
+    },
+    {
+      "name": "AMG GLC 63 S E PERFORMANCE",
+      "years": "2023–2026",
+      "power": "680 PS",
+      "note": "2.0 turbo plug-in hybrid, 1,020 Nm, 0–100 km/h 3.5 s"
+    },
+    {
+      "name": "AMG GLC 53 4MATIC+",
+      "years": "2026–",
+      "power": "449 PS (+23)",
+      "note": "Six-cylinder mild hybrid"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Four cylinders, 680 PS",
+      "text": "The AMG GLC 63 S E PERFORMANCE made 680 PS from a 2.0-litre engine and an electric motor."
+    },
+    {
+      "title": "F1-derived battery",
+      "text": "AMG says its high-performance battery uses technology proven in its Formula 1 cars."
+    },
+    {
+      "title": "Back to six",
+      "text": "The AMG GLC 53 brought a six-cylinder back to the range."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ADAC: Mercedes-Benz GLC 63 S E PERFORMANCE data",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/glc/254/341652/"
+    },
+    {
+      "label": "angurten.de: Mercedes-Benz GLC (X 254) engines and prices",
+      "url": "https://www.angurten.de/is/alternativen10/Mercedes-GLC-GLC+63+S+E-Performance+%28680+PS%29-350-kW-476-PS-2084-19321.html"
+    },
+    {
+      "label": "Wikipedia: Mercedes-Benz GLC",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

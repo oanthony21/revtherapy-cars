@@ -1,0 +1,135 @@
+{
+  "make": "Chevrolet",
+  "model": "Silverado 1500",
+  "slug": "silverado-1500",
+  "generation": "4th gen (T1)",
+  "years": "2019–",
+  "year_start": 2019,
+  "body": "Pickup truck",
+  "origin": "United States",
+  "category": "Pickup truck",
+  "tags": [
+    "V8",
+    "4x4"
+  ],
+  "tagline": "Chevy's full-size pickup, with a 420 hp 6.2-litre V8 at the top of a range that also includes a diesel and a turbo four.",
+  "specs": {
+    "engine": "6.2 L V8 (EcoTec3)",
+    "config": "V8",
+    "displacement_cc": 6162,
+    "power": {
+      "hp": 420,
+      "rpm": "5,600"
+    },
+    "torque": {
+      "lbft": 460,
+      "rpm": "4,100"
+    },
+    "transmission": "10-speed automatic",
+    "drivetrain": "4x4",
+    "layout": "Front engine"
+  },
+  "spec_note": "Chevrolet's US figures for the 6.2 V8.",
+  "value": {
+    "eur": 35000,
+    "as_of": "2026",
+    "note": "Approx. US starting price converted to euros; not sold in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2019 Chevrolet Silverado Z71 à 4 portes au SIAM 2019.jpg",
+    "by": "Bull-Doser",
+    "lic": "Public domain"
+  },
+  "gallery": [
+    {
+      "file": "2020 Chevrolet Silverado 1500 6.2 V8 High Country (51769097941).jpg",
+      "by": "Rutger van der Maar",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "2019 Chevrolet Silverado 1500 Crew Cab LT (rear), 10.20.19.jpg",
+      "by": "Ghostofakina",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2019 Chevrolet Silverado LT Trail Boss front NYIAS 2019.jpg",
+      "by": "Kevauto",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The fourth-generation Silverado 1500 arrived for 2019, with a bigger update for 2022. It is Chevrolet's full-size pickup and the main rival to the Ford F-150 and the Ram 1500.",
+    "Buyers can choose a 2.7 TurboMax four-cylinder (310 hp, 430 lb-ft), a 3.0 Duramax diesel six (305 hp, 495 lb-ft) or V8s, topped by the 6.2 with 420 hp.",
+    "The ZR2 is the off-road version, with special dampers and locking differentials. The truck is built at Fort Wayne, Indiana, among other plants."
+  ],
+  "engineering": [
+    "The 6.2 V8 makes 420 hp at 5,600 rpm and 460 lb-ft at 4,100 rpm, with a 10-speed automatic.",
+    "The V8s can shut down cylinders when cruising to save fuel.",
+    "The Silverado shares its frame and engines with the GMC Sierra 1500."
+  ],
+  "variants": [
+    {
+      "name": "Silverado 1500 TurboMax",
+      "years": "2024–",
+      "power": "310 hp",
+      "note": "2.7 turbo four, 430 lb-ft"
+    },
+    {
+      "name": "Silverado 1500 Duramax",
+      "years": "2020–",
+      "power": "305 hp",
+      "note": "3.0 diesel six, 495 lb-ft"
+    },
+    {
+      "name": "Silverado 1500 6.2 V8",
+      "years": "2019–",
+      "power": "420 hp",
+      "note": "460 lb-ft"
+    },
+    {
+      "name": "Silverado ZR2",
+      "years": "2022–",
+      "power": "420 hp",
+      "note": "Off-road version with the 6.2 V8"
+    },
+    {
+      "name": "GMC Sierra 1500",
+      "years": "2019–",
+      "power": "310–420 hp",
+      "note": "Its GMC twin",
+      "link": "/gmc/sierra-1500/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Twin brother",
+      "text": "The Silverado and GMC Sierra share their frame and engines."
+    },
+    {
+      "title": "Diesel option",
+      "text": "The 3.0 Duramax six makes 495 lb-ft, more torque than the V8."
+    },
+    {
+      "title": "Big Three",
+      "text": "With the F-150 and Ram 1500, it is one of America's three big full-size pickups."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Chevrolet: Silverado 1500",
+      "url": "https://www.chevrolet.com/trucks/silverado/1500"
+    },
+    {
+      "label": "Wikipedia: Chevrolet Silverado",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

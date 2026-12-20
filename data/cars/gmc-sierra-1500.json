@@ -1,0 +1,135 @@
+{
+  "make": "GMC",
+  "model": "Sierra 1500",
+  "slug": "sierra-1500",
+  "generation": "4th gen (T1)",
+  "years": "2019–",
+  "year_start": 2019,
+  "body": "Pickup truck",
+  "origin": "United States",
+  "category": "Pickup truck",
+  "tags": [
+    "V8",
+    "4x4"
+  ],
+  "tagline": "The upmarket twin of the Silverado: the same 420 hp 6.2 V8, with Denali luxury and AT4X off-road versions.",
+  "specs": {
+    "engine": "6.2 L V8",
+    "config": "V8",
+    "displacement_cc": 6162,
+    "power": {
+      "hp": 420,
+      "rpm": "5,600"
+    },
+    "torque": {
+      "lbft": 460,
+      "rpm": "4,100"
+    },
+    "transmission": "10-speed automatic",
+    "drivetrain": "4x4",
+    "layout": "Front engine"
+  },
+  "spec_note": "GMC's US figures for the 6.2 V8.",
+  "value": {
+    "eur": 37000,
+    "as_of": "2026",
+    "note": "Approx. US starting price converted to euros; not sold in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2021 GMC Sierra 1500 AT4, Front Left, 03-26-2021.jpg",
+    "by": "SsmIntrigue",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2023 Cleveland Auto Show (52790034934).jpg",
+      "by": "Erik Drost",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "2022 GMC Sierra Denali rear view.jpg",
+      "by": "Deathpallie325",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2019 GMC Sierra 1500 Denali au SIAM 2019.jpg",
+      "by": "Bull-Doser",
+      "lic": "Public domain"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The fourth-generation Sierra 1500 arrived for 2019. It shares its frame and engines with the Chevrolet Silverado but has its own body and a more upmarket cabin.",
+    "The Denali trims are the luxury versions; the Denali Ultimate costs $84,200. The AT4 and AT4X are built for off-road.",
+    "On 25 June 2026 GMC announced a redesigned 2027 Sierra with new 5.7 and 6.6 V8s."
+  ],
+  "engineering": [
+    "The 6.2 V8 makes 420 hp and 460 lb-ft and drives through a 10-speed automatic.",
+    "The MultiPro tailgate folds in several ways to make a step, a work table or a load stop.",
+    "Some versions offer a CarbonPro bed made of carbon-fibre composite instead of steel."
+  ],
+  "variants": [
+    {
+      "name": "Sierra 1500 (2.7 TurboMax)",
+      "years": "2024–",
+      "power": "310 hp",
+      "note": "Turbo four"
+    },
+    {
+      "name": "Sierra 1500 (3.0 Duramax)",
+      "years": "2020–",
+      "power": "305 hp",
+      "note": "Diesel six"
+    },
+    {
+      "name": "Sierra 1500 Denali Ultimate",
+      "years": "2022–",
+      "power": "420 hp",
+      "note": "6.2 V8, $84,200"
+    },
+    {
+      "name": "Sierra 1500 AT4X",
+      "years": "2022–",
+      "power": "420 hp",
+      "note": "Off-road, 6.2 V8"
+    },
+    {
+      "name": "Chevrolet Silverado 1500",
+      "years": "2019–",
+      "power": "305–420 hp",
+      "note": "Its Chevrolet twin",
+      "link": "/chevrolet/silverado-1500/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Carbon bed",
+      "text": "The CarbonPro bed swaps steel for carbon-fibre composite."
+    },
+    {
+      "title": "$84,200 pickup",
+      "text": "That is the price of the Sierra Denali Ultimate."
+    },
+    {
+      "title": "New one coming",
+      "text": "A redesigned 2027 Sierra was announced on 25 June 2026."
+    }
+  ],
+  "sources": [
+    {
+      "label": "GMC: Sierra 1500",
+      "url": "https://www.gmc.com/trucks/sierra/1500"
+    },
+    {
+      "label": "Wikipedia: GMC Sierra",
+      "url": "https://en.wikipedia.org/wiki/GMC_Sierra"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

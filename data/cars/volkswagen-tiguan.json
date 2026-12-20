@@ -1,0 +1,134 @@
+{
+  "make": "Volkswagen",
+  "model": "Tiguan",
+  "slug": "tiguan-3",
+  "generation": "3rd gen",
+  "years": "2024–",
+  "year_start": 2024,
+  "body": "SUV",
+  "origin": "Germany",
+  "category": "Compact SUV",
+  "tags": [
+    "Plug-in hybrid",
+    "Inline-4"
+  ],
+  "tagline": "Volkswagen's best-seller in its third generation: up to 265 PS, and plug-in hybrids with about 100 km of electric range.",
+  "specs": {
+    "engine": "1.5 L inline-four turbo + electric motor (eHybrid)",
+    "config": "Inline-4",
+    "displacement_cc": 1498,
+    "power": {
+      "ps": 272
+    },
+    "transmission": "6-speed DSG",
+    "drivetrain": "FWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Volkswagen's figures for the Tiguan eHybrid 200 kW (system power). Electric range about 100 km (WLTP).",
+  "value": {
+    "eur": 48655,
+    "as_of": "2026",
+    "note": "German starting price of the eHybrid at launch."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Volkswagen Tiguan III IMG 8388.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Volkswagen Tiguan III IMG 9444.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Volkswagen Tiguan III 1X7A2497.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Volkswagen Tiguan III IMG 8823.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Volkswagen revealed the third Tiguan on 19 September 2023 and launched it in February 2024. The Tiguan has sold more than 8 million cars, and Volkswagen builds over half a million a year.",
+    "It sits on the MQB evo platform and comes with eight engines: mild-hybrid petrols, plug-in hybrids, petrols and diesels. There is no manual gearbox any more.",
+    "The two plug-in hybrids, with 204 and 272 PS, can drive about 100 km on electricity and more than 800 km in total."
+  ],
+  "engineering": [
+    "The eHybrid's battery grew from 10.6 to 19.7 kWh (net), and it can charge at up to 50 kW on a DC charger.",
+    "The 2.0 TSI petrols, with 204 and 265 PS, always come with 4MOTION all-wheel drive and a DSG gearbox.",
+    "Prices in Germany started at €36,600 for the 130 PS 1.5 eTSI mild hybrid."
+  ],
+  "variants": [
+    {
+      "name": "Tiguan 1.5 eTSI",
+      "years": "2024–",
+      "power": "130 / 150 PS",
+      "note": "48V mild hybrid"
+    },
+    {
+      "name": "Tiguan 2.0 TDI",
+      "years": "2024–",
+      "power": "150 / 193 PS",
+      "note": "193 PS with 4MOTION"
+    },
+    {
+      "name": "Tiguan eHybrid",
+      "years": "2024–",
+      "power": "204 / 272 PS",
+      "note": "Plug-in hybrid, about 100 km electric"
+    },
+    {
+      "name": "Tiguan 2.0 TSI 4MOTION",
+      "years": "2024–",
+      "power": "204 / 265 PS",
+      "note": "Petrol, all-wheel drive"
+    },
+    {
+      "name": "Golf R (Mk8)",
+      "years": "2020–",
+      "power": "333 PS",
+      "note": "VW's performance car",
+      "link": "/volkswagen/golf-r-mk8/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "8 million",
+      "text": "The Tiguan has sold more than 8 million cars across its generations."
+    },
+    {
+      "title": "100 km electric",
+      "text": "The new eHybrids roughly doubled the old battery and its electric range."
+    },
+    {
+      "title": "No manual",
+      "text": "The third Tiguan dropped the manual gearbox."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Volkswagen Newsroom: The all-new Tiguan",
+      "url": "https://www.volkswagen-newsroom.com/en/tiguan-17320"
+    },
+    {
+      "label": "Volkswagen Newsroom: plug-in hybrid Tiguan now available to order",
+      "url": "https://www.volkswagen-newsroom.com/en/press-releases/now-available-to-order-long-range-plug-in-hybrid-drives-for-the-tiguan-from-48655-euro-18182"
+    },
+    {
+      "label": "auto motor und sport: new VW Tiguan engines",
+      "url": "https://www.auto-motor-und-sport.de/neuheiten/neuer-vw-tiguan-neue-suv-generation-erwischt/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

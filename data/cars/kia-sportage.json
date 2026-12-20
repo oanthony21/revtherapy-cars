@@ -1,0 +1,119 @@
+{
+  "make": "Kia",
+  "model": "Sportage",
+  "slug": "sportage",
+  "generation": "NQ5",
+  "years": "2021–",
+  "year_start": 2021,
+  "body": "SUV",
+  "origin": "South Korea",
+  "category": "Compact SUV",
+  "tags": [
+    "Hybrid",
+    "Turbo",
+    "Inline-4"
+  ],
+  "tagline": "Kia's best-selling car in Europe, with a shorter body made for European roads and up to 288 PS.",
+  "specs": {
+    "engine": "1.6 L inline-four turbo + electric motor (T-GDI hybrid)",
+    "config": "Inline-4",
+    "displacement_cc": 1598,
+    "power": {
+      "ps": 239
+    },
+    "transmission": "6-speed automatic",
+    "drivetrain": "FWD or AWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Kia's European figures for the Sportage Hybrid after the 2025 update (215 PS before).",
+  "value": {
+    "eur": 35190,
+    "as_of": "2026",
+    "note": "German starting price after the 2025 update."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2025 Kia Sportage (NQ5) Automesse Ludwigsburg 2025 DSC 2539.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2021 Kia Sportage GT-Line ISG.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2022 Kia Sportage GT-Line ISG 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 Kia Sportage X-Line AWD, front right, 12-08-2022.jpg",
+      "by": "MercurySable99",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The fifth Sportage (NQ5) arrived in 2021. Europe gets its own shorter version, designed and engineered for European roads.",
+    "European cars are built in Žilina, Slovakia. The range covers mild hybrids, a full hybrid and a plug-in hybrid.",
+    "The 2025 update brought a new face, and the full hybrid went from 215 to 239 PS."
+  ],
+  "engineering": [
+    "It shares its 1.6 turbo hybrid systems with the Hyundai Tucson.",
+    "The plug-in hybrid makes 288 PS.",
+    "All the hybrids use a 6-speed automatic rather than a CVT."
+  ],
+  "variants": [
+    {
+      "name": "Sportage Hybrid",
+      "years": "2021–",
+      "power": "239 PS (since 2025)",
+      "note": "Was 215 PS"
+    },
+    {
+      "name": "Sportage Plug-in Hybrid",
+      "years": "2022–",
+      "power": "288 PS",
+      "note": ""
+    },
+    {
+      "name": "Hyundai Tucson",
+      "years": "2020–",
+      "power": "up to 288 PS",
+      "note": "Its Hyundai cousin",
+      "link": "/hyundai/tucson/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Made for Europe",
+      "text": "The European Sportage is shorter than the one sold in other markets."
+    },
+    {
+      "title": "Built in Slovakia",
+      "text": "European Sportages come from Kia's plant in Žilina."
+    },
+    {
+      "title": "More power",
+      "text": "The 2025 update raised the hybrid from 215 to 239 PS."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Kia Europe newsroom",
+      "url": "https://press.kia.com/eu/en/home.html"
+    },
+    {
+      "label": "Wikipedia: Kia Sportage",
+      "url": "https://en.wikipedia.org/wiki/Kia_Sportage"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

@@ -1,0 +1,145 @@
+{
+  "make": "Ford",
+  "model": "Maverick",
+  "slug": "maverick",
+  "generation": "1st gen",
+  "years": "2022–",
+  "year_start": 2022,
+  "body": "Pickup truck",
+  "origin": "United States",
+  "category": "Compact pickup truck",
+  "tags": [
+    "Turbo",
+    "Inline-4",
+    "AWD",
+    "Hybrid"
+  ],
+  "tagline": "Ford's compact unibody pickup: a hybrid as standard, a 250 hp EcoBoost option, and the street-truck Lobo.",
+  "specs": {
+    "engine": "2.0 L inline-four turbo (EcoBoost)",
+    "config": "Inline-4",
+    "power": {
+      "hp": 250,
+      "rpm": "5,500"
+    },
+    "torque": {
+      "lbft": 277,
+      "rpm": "3,000"
+    },
+    "transmission": "7-speed automatic",
+    "drivetrain": "AWD (twin-clutch rear differential)",
+    "layout": "Front engine",
+    "zero_to_60": 5.8,
+    "top_speed": {
+      "mph": 111,
+      "limited": true
+    }
+  },
+  "spec_note": "Ford's US figures for the 2025 Maverick Lobo. 0–60 mph and top speed are Car and Driver's test results (Edmunds measured 6.9 s).",
+  "value": {
+    "eur": 27000,
+    "as_of": "2026",
+    "note": "Approx. US starting price converted to euros; not sold in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2022 Ford Maverick Lariat FWD Ecoboost.jpg",
+    "by": "Zoz0716",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Ford Maverick Hybrid Lariat 2023.jpg",
+      "by": "RL GNZLZ",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2022 Ford Maverick XL, front 5.4.22.jpg",
+      "by": "Kevauto",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Ford Maverick Lariat FX4 2024 (53408495684).jpg",
+      "by": "RL GNZLZ",
+      "lic": "CC BY-SA 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Maverick went on sale in the US for 2022 as a small four-door pickup built on a car-style unibody platform. It brought back a name Ford had used on a 1970s compact car.",
+    "The 2.5-litre hybrid is the standard engine, with 191 hp. The 2.0-litre EcoBoost turbo, with 250 hp and 277 lb-ft, is the option for buyers who want more pace or towing.",
+    "The Lobo, added for 2025, turns the Maverick into a lowered street truck. It is all-wheel drive only and started at $35,930."
+  ],
+  "engineering": [
+    "The Lobo has a twin-clutch rear differential that can send more torque to the outside rear wheel, and a 7-speed automatic. Other EcoBoost versions use an 8-speed automatic.",
+    "The hybrid pairs a 2.5-litre Atkinson-cycle four with an electric motor, for 191 hp at 5,600 rpm and 155 lb-ft.",
+    "In Car and Driver's test, a Lobo ran 0–60 mph in 5.8 seconds and hit a governed 111 mph."
+  ],
+  "variants": [
+    {
+      "name": "Maverick Hybrid",
+      "years": "2022–",
+      "power": "191 hp",
+      "note": "2.5 L hybrid, standard engine"
+    },
+    {
+      "name": "Maverick EcoBoost",
+      "years": "2022–",
+      "power": "250 hp",
+      "note": "2.0 L turbo, 8-speed automatic"
+    },
+    {
+      "name": "Maverick Tremor",
+      "years": "2023–",
+      "power": "250 hp",
+      "note": "Off-road package, EcoBoost, AWD"
+    },
+    {
+      "name": "Maverick Lobo",
+      "years": "2025–",
+      "power": "250 hp",
+      "note": "Lowered street truck, AWD, 7-speed automatic"
+    },
+    {
+      "name": "F-150",
+      "years": "2021–",
+      "power": "325–720 hp",
+      "note": "Its full-size big brother",
+      "link": "/ford/f-150/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Hybrid first",
+      "text": "Unusually for a pickup, the base engine of the Maverick is a hybrid."
+    },
+    {
+      "title": "Unibody",
+      "text": "It is built like a car, without the separate ladder frame of bigger trucks."
+    },
+    {
+      "title": "Lobo",
+      "text": "The Lobo is a factory street truck: lowered, all-wheel drive, with a torque-vectoring rear axle."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Car and Driver: Ford Maverick review",
+      "url": "https://www.caranddriver.com/ford/maverick"
+    },
+    {
+      "label": "Ford: Maverick",
+      "url": "https://www.ford.com/trucks/maverick/"
+    },
+    {
+      "label": "Wikipedia: Ford Maverick (2022)",
+      "url": "https://en.wikipedia.org/wiki/Ford_Maverick_(2022)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

@@ -1,0 +1,132 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "CLS 63 AMG",
+  "slug": "cls-63-amg-c219",
+  "generation": "C219",
+  "years": "2006–2010",
+  "year_start": 2006,
+  "year_end": 2010,
+  "body": "Four-door coupe",
+  "origin": "Germany",
+  "category": "Sports saloon",
+  "tags": [
+    "Naturally aspirated",
+    "V8",
+    "RWD"
+  ],
+  "tagline": "The four-door coupe with AMG's hand-built 6.2-litre V8: 514 PS, no turbos, and 0–100 km/h in 4.5 seconds.",
+  "specs": {
+    "engine": "6.2 L V8 naturally aspirated (M156)",
+    "config": "V8",
+    "displacement_cc": 6208,
+    "power": {
+      "ps": 514,
+      "rpm": "6,800"
+    },
+    "torque": {
+      "nm": 630,
+      "rpm": "5,200"
+    },
+    "transmission": "7-speed AMG SPEEDSHIFT 7G-TRONIC",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 4.5,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Mercedes-Benz figures for the European CLS 63 AMG (C219), 2006–2010.",
+  "value": {
+    "eur": 25000,
+    "as_of": "2026",
+    "note": "Approx. used price in Europe, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Mercedes-Benz C219 CLS 63 AMG Iridiumsilber Facelift.jpg",
+    "by": "Thomas doerfer",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "Mercedes-Benz CLS63 AMG - Flickr - Alexandre Prévot.jpg",
+      "by": "Alexandre Prévot",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "Mercedes-Benz CLS63 AMG (C219) front.JPG",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC0"
+    },
+    {
+      "file": "Mercedes-Benz C219 CLS 63 AMG Iridiumsilber Facelift Heck.jpg",
+      "by": "Thomas doerfer",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Mercedes-Benz CLS 63 AMG",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7712823111820856598"
+    }
+  ],
+  "overview": [
+    "Mercedes-AMG showed the CLS 63 AMG at the Geneva motor show in March 2006. It replaced the supercharged CLS 55 AMG at the top of the first CLS range, the car that created the four-door coupe class.",
+    "Under the bonnet sits AMG's own 6.2-litre M156 V8, with 514 PS and no supercharger or turbos. It reaches 100 km/h in 4.5 seconds and 200 km/h in 15.1 seconds, with the top speed limited to 250 km/h.",
+    "The C219 was built at Sindelfingen from late 2003 to 2010. In Spain the CLS 63 AMG cost €113,500 when new."
+  ],
+  "engineering": [
+    "The M156 was the first V8 that AMG developed entirely on its own. It makes its 514 PS at 6,800 rpm and its 630 Nm at 5,200 rpm, so it likes to rev.",
+    "It has less torque than the CLS 55 AMG it replaced (630 Nm against 700 Nm). That suited the new seven-speed automatic, which could not take the old supercharged engine's torque.",
+    "The AMG SPEEDSHIFT 7G-TRONIC gearbox has three driving modes and shift paddles on the steering wheel. All the power goes to the rear wheels."
+  ],
+  "variants": [
+    {
+      "name": "CLS 55 AMG",
+      "years": "2004–2006",
+      "power": "476 PS",
+      "note": "Supercharged 5.4 L V8, 700 Nm, 5-speed automatic"
+    },
+    {
+      "name": "CLS 63 AMG",
+      "years": "2006–2010",
+      "power": "514 PS",
+      "note": "6.2 L naturally aspirated V8, 7-speed automatic"
+    }
+  ],
+  "facts": [
+    {
+      "title": "A 63 that is a 6.2",
+      "text": "The '63' badge harks back to AMG's classic 6.3-litre cars; the M156 actually displaces 6,208 cc."
+    },
+    {
+      "title": "No forced induction",
+      "text": "Its 514 PS come from a naturally aspirated engine, unlike the supercharged CLS 55 before it and the twin-turbo CLS 63 after it."
+    },
+    {
+      "title": "Less torque on purpose",
+      "text": "It traded 70 Nm of torque against the CLS 55 for a seven-speed gearbox."
+    },
+    {
+      "title": "0–200 km/h in 15.1 s",
+      "text": "Mercedes quoted 15.1 seconds from rest to 200 km/h."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Mercedes-Benz CLS-Class (C219)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLS-Class_(C219)"
+    },
+    {
+      "label": "Wikipedia: Mercedes-Benz M156 engine",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_M156_engine"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

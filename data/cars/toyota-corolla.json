@@ -1,0 +1,126 @@
+{
+  "make": "Toyota",
+  "model": "Corolla",
+  "slug": "corolla",
+  "generation": "E210",
+  "years": "2018–",
+  "year_start": 2018,
+  "body": "Hatchback / Saloon / Estate",
+  "origin": "Japan",
+  "category": "Family car",
+  "tags": [
+    "Hybrid",
+    "Inline-4",
+    "FWD"
+  ],
+  "tagline": "The best-selling nameplate in car history, sold in Europe only as a self-charging hybrid, with up to 196 PS.",
+  "specs": {
+    "engine": "2.0 L inline-four + electric motor (self-charging hybrid)",
+    "config": "Inline-4",
+    "displacement_cc": 1987,
+    "power": {
+      "ps": 196
+    },
+    "transmission": "e-CVT",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 7.5
+  },
+  "spec_note": "Toyota's figures for the European 2.0 Hybrid after the 2023 update. The 1.8 Hybrid has 140 PS, 0–100 km/h in 9.2 s and 180 km/h.",
+  "value": {
+    "eur": 33000,
+    "as_of": "2026",
+    "note": "Approx. German starting price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Toyota Corolla Hybrid (E210) hatchback IMG 9877.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2019 Toyota Corolla Design VVT-i HEV 1.8 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2019 Toyota Corolla Design VVT-i HEV 1.8 Rear.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Toyota Corolla 1.8 VVT-i Hybrid Team Deutschland (XII) – f 03012021.jpg",
+      "by": "M 93",
+      "lic": "CC BY-SA 3.0 de"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Corolla name dates back to 1966, and more Corollas have been sold than any other car. The E210 generation arrived in 2018 as a hatchback, saloon and Touring Sports estate.",
+    "In Europe it is sold only as a self-charging hybrid. The 2023 update brought fifth-generation hybrid systems: a 1.8 with 140 PS and a 2.0 with 196 PS.",
+    "The GR Corolla, Toyota's 300 hp rally-bred version, is not sold in Europe."
+  ],
+  "engineering": [
+    "The 2.0 Hybrid reaches 100 km/h in 7.5 seconds, the 1.8 in 9.2 seconds.",
+    "It is built on Toyota's TNGA-C platform, with multi-link rear suspension.",
+    "The hybrid cannot be plugged in; it charges its battery while driving and braking."
+  ],
+  "variants": [
+    {
+      "name": "Corolla 1.8 Hybrid",
+      "years": "2018–",
+      "power": "140 PS (since 2023)",
+      "note": "0–100 km/h 9.2 s, 180 km/h"
+    },
+    {
+      "name": "Corolla 2.0 Hybrid",
+      "years": "2018–",
+      "power": "196 PS (since 2023)",
+      "note": "0–100 km/h 7.5 s"
+    },
+    {
+      "name": "GR Corolla",
+      "years": "2022–",
+      "power": "300 hp",
+      "note": "1.6 turbo three-cylinder, AWD, not sold in Europe"
+    },
+    {
+      "name": "Corolla Cross",
+      "years": "2020–",
+      "power": "up to 197 PS",
+      "note": "The SUV version",
+      "link": "/toyota/corolla-cross/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Since 1966",
+      "text": "The Corolla is the best-selling car nameplate of all time."
+    },
+    {
+      "title": "Hybrid only",
+      "text": "European buyers can only get the Corolla as a hybrid."
+    },
+    {
+      "title": "Not here",
+      "text": "The 300 hp GR Corolla hot hatch is not sold in Europe."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Toyota Corolla (E210)",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Corolla_(E210)"
+    },
+    {
+      "label": "Toyota Europe newsroom",
+      "url": "https://newsroom.toyota.eu/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

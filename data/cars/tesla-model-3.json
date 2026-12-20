@@ -1,0 +1,131 @@
+{
+  "make": "Tesla",
+  "model": "Model 3",
+  "slug": "model-3",
+  "generation": "Highland",
+  "years": "2017–",
+  "year_start": 2017,
+  "body": "Saloon",
+  "origin": "United States",
+  "category": "Electric sports saloon",
+  "tags": [
+    "Electric",
+    "AWD",
+    "Dual motor"
+  ],
+  "tagline": "Tesla's saloon in its Highland form, and the Performance version: 460 PS and 0–100 km/h in 3.1 seconds.",
+  "specs": {
+    "engine": "Two electric motors",
+    "config": "Electric",
+    "power": {
+      "ps": 460
+    },
+    "torque": {
+      "nm": 741
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "AWD (dual motor)",
+    "layout": "Motors front and rear",
+    "zero_to_100": 3.1,
+    "top_speed": {
+      "kmh": 262
+    }
+  },
+  "spec_note": "Tesla's European figures for the Model 3 Performance (Highland, 2024); WLTP range 528 km.",
+  "value": {
+    "eur": 58490,
+    "as_of": "2026",
+    "note": "German list price of the Performance at launch."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Tesla Model 3 'Highland' (2024) 2.jpg",
+    "by": "Mliu92",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2024 Tesla Model 3 Highland Performance AWD.jpg",
+      "by": "Chanokchon",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Tesla Model 3 'Highland' (2024) 3.jpg",
+      "by": "Mliu92",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 Tesla Model 3.jpg",
+      "by": "Lcaa9",
+      "lic": "CC BY 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Model 3 went on sale in 2017 as Tesla's first car for the mass market. Its 'Highland' update in late 2023 gave it a new nose and tail, a quieter cabin and a cleaner interior.",
+    "The Highland Model 3 Performance followed in 2024 with 460 PS (338 kW), the most powerful Model 3 so far.",
+    "It reaches 100 km/h in 3.1 seconds and 262 km/h flat out, and cost €58,490 in Germany."
+  ],
+  "engineering": [
+    "Two motors, one per axle, give it all-wheel drive.",
+    "The Performance gets adaptive dampers, extra cooling and a bodykit with a rear wing and diffuser.",
+    "It is rated at 528 km on the WLTP cycle."
+  ],
+  "variants": [
+    {
+      "name": "Model 3 (original)",
+      "years": "2017–2023",
+      "power": "—",
+      "note": "First design"
+    },
+    {
+      "name": "Model 3 Highland",
+      "years": "2023–",
+      "power": "—",
+      "note": "Update with new nose, tail and cabin"
+    },
+    {
+      "name": "Model 3 Performance (Highland)",
+      "years": "2024–",
+      "power": "460 PS",
+      "note": "0–100 km/h 3.1 s, 262 km/h"
+    },
+    {
+      "name": "Model Y",
+      "years": "2020–",
+      "power": "up to 460 PS",
+      "note": "The SUV built on it",
+      "link": "/tesla/model-y/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "3.1 seconds",
+      "text": "The Highland Performance reaches 100 km/h in 3.1 seconds."
+    },
+    {
+      "title": "262 km/h",
+      "text": "It is faster flat out than the Model Y Performance, which stops at 250 km/h."
+    },
+    {
+      "title": "Highland",
+      "text": "Highland was the code name of the 2023 update; fans still use it."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Tesla Model 3",
+      "url": "https://en.wikipedia.org/wiki/Tesla_Model_3"
+    },
+    {
+      "label": "Tesla: Model 3",
+      "url": "https://www.tesla.com/model3"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

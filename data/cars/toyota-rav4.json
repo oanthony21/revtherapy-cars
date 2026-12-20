@@ -1,0 +1,132 @@
+{
+  "make": "Toyota",
+  "model": "RAV4",
+  "slug": "rav4",
+  "generation": "6th gen (XA60)",
+  "years": "2025–",
+  "year_start": 2025,
+  "body": "SUV",
+  "origin": "Japan",
+  "category": "Compact SUV",
+  "tags": [
+    "Hybrid",
+    "Plug-in hybrid",
+    "Inline-4",
+    "AWD"
+  ],
+  "tagline": "The sixth RAV4 goes hybrid-only, with up to 320 hp in plug-in form and the first RAV4 GR SPORT.",
+  "specs": {
+    "engine": "2.5 L inline-four + electric motors (hybrid)",
+    "config": "Inline-4",
+    "displacement_cc": 2487,
+    "power": {
+      "hp": 236
+    },
+    "transmission": "e-CVT",
+    "drivetrain": "AWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Toyota's US figures for the 2026 RAV4 hybrid with AWD (226 hp with FWD).",
+  "value": {
+    "eur": 42000,
+    "as_of": "2026",
+    "note": "Approx. European starting price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Toyota Rav4 2.0 LE AWD 2026.jpg",
+    "by": "RL GNZLZ",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Toyota RAV4 2026 20260202.jpg",
+      "by": "Nissangeniss",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Toyota RAV4 2026 For Guangzhou Auto Show 2025.jpg",
+      "by": "Nissangeniss",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "TOYOTA RAV4 (XA60) China (6).jpg",
+      "by": "Dinkun Chen",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Toyota revealed the sixth-generation RAV4 on 20 May 2025. The RAV4, first launched in 1994, helped create the compact SUV class and is one of the best-selling cars in the world.",
+    "Every new RAV4 is a hybrid: the regular hybrid makes 226 hp with front-wheel drive or 236 hp with all-wheel drive.",
+    "The plug-in hybrid makes up to 320 hp and can drive 50 to 52 miles on electricity. There is also the first RAV4 GR SPORT."
+  ],
+  "engineering": [
+    "The hybrids pair a 2.5-litre four with electric motors; AWD versions add a motor on the rear axle.",
+    "The plug-in hybrid's bigger battery gives it 50 to 52 miles of electric range (US figures).",
+    "It is the first RAV4 sold only with electrified engines."
+  ],
+  "variants": [
+    {
+      "name": "RAV4 Hybrid FWD",
+      "years": "2025–",
+      "power": "226 hp",
+      "note": ""
+    },
+    {
+      "name": "RAV4 Hybrid AWD",
+      "years": "2025–",
+      "power": "236 hp",
+      "note": ""
+    },
+    {
+      "name": "RAV4 Plug-in Hybrid",
+      "years": "2025–",
+      "power": "up to 320 hp",
+      "note": "50–52 miles electric range"
+    },
+    {
+      "name": "RAV4 GR SPORT",
+      "years": "2025–",
+      "power": "320 hp",
+      "note": "The first GR SPORT RAV4, plug-in hybrid"
+    },
+    {
+      "name": "Corolla Cross",
+      "years": "2020–",
+      "power": "197 PS",
+      "note": "The smaller SUV",
+      "link": "/toyota/corolla-cross/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Since 1994",
+      "text": "The RAV4 was one of the first compact SUVs."
+    },
+    {
+      "title": "Hybrid only",
+      "text": "The sixth generation drops petrol-only versions."
+    },
+    {
+      "title": "First GR SPORT",
+      "text": "The new generation brings the first RAV4 GR SPORT."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Toyota USA newsroom",
+      "url": "https://pressroom.toyota.com/"
+    },
+    {
+      "label": "Wikipedia: Toyota RAV4",
+      "url": "https://en.wikipedia.org/wiki/Toyota_RAV4"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

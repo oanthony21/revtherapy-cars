@@ -1,0 +1,132 @@
+{
+  "make": "Ram",
+  "model": "1500",
+  "slug": "1500",
+  "generation": "5th gen (DT)",
+  "years": "2019–",
+  "year_start": 2019,
+  "body": "Pickup truck",
+  "origin": "United States",
+  "category": "Pickup truck",
+  "tags": [
+    "Twin-turbo",
+    "Inline-6",
+    "4x4"
+  ],
+  "tagline": "The pickup with coil springs at the back, the 540 hp Hurricane six, and the return of the HEMI V8 for 2026.",
+  "specs": {
+    "engine": "3.0 L inline-six twin-turbo (Hurricane High Output)",
+    "config": "Inline-6",
+    "power": {
+      "hp": 540
+    },
+    "torque": {
+      "lbft": 521
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "4x4",
+    "layout": "Front engine"
+  },
+  "spec_note": "Ram's US figures for the Hurricane High Output engine, used in the RHO among others.",
+  "value": {
+    "eur": 37000,
+    "as_of": "2026",
+    "note": "Approx. US starting price converted to euros; not sold in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2019 Ram 1500 Laramie 5.7L front 4.13.19.jpg",
+    "by": "Kevauto",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2019 Ram 1500 Laramie, front 2.26.20.jpg",
+      "by": "Kevauto",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2019 Ram 1500 Rebel 5.7L, rear 9.9.19.jpg",
+      "by": "Kevauto",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "'19 Ram 1500 Double Cab.jpg",
+      "by": "Bull-Doser",
+      "lic": "Public domain"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The fifth-generation Ram 1500 (DT) arrived for 2019. For 2025 Ram replaced the HEMI V8 with the twin-turbo Hurricane straight six.",
+    "The standard Hurricane makes 420 hp and 469 lb-ft; the High Output version makes 540 hp and 521 lb-ft. The RHO uses it as a desert off-roader.",
+    "Buyers missed the V8: on 5 June 2025 Ram announced the 5.7 HEMI with eTorque would return for 2026, with 395 hp. The supercharged TRX returns for 2027."
+  ],
+  "engineering": [
+    "The Hurricane is a 3.0-litre straight six with two turbos. Its 540 hp version makes more power than the old 5.7 HEMI.",
+    "Unlike its main rivals, the Ram 1500 uses coil springs at the rear instead of leaf springs, with air suspension as an option.",
+    "The 5.7 HEMI eTorque adds a small 48-volt motor-generator for smoother stop-start and a little extra torque."
+  ],
+  "variants": [
+    {
+      "name": "1500 Hurricane (Standard Output)",
+      "years": "2025–",
+      "power": "420 hp",
+      "note": "469 lb-ft"
+    },
+    {
+      "name": "1500 Hurricane (High Output)",
+      "years": "2025–",
+      "power": "540 hp",
+      "note": "521 lb-ft"
+    },
+    {
+      "name": "1500 RHO",
+      "years": "2025–",
+      "power": "540 hp",
+      "note": "Desert off-roader"
+    },
+    {
+      "name": "1500 5.7 HEMI eTorque",
+      "years": "2026–",
+      "power": "395 hp",
+      "note": "V8 back by popular demand, 410 lb-ft"
+    },
+    {
+      "name": "1500 TRX",
+      "years": "2021–2024, 2027–",
+      "power": "—",
+      "note": "Supercharged V8 off-roader, returning for 2027"
+    }
+  ],
+  "facts": [
+    {
+      "title": "V8 comeback",
+      "text": "Ram dropped the HEMI for 2025, then brought it back for 2026."
+    },
+    {
+      "title": "Six beats eight",
+      "text": "The 540 hp Hurricane six is more powerful than the old 5.7 V8."
+    },
+    {
+      "title": "Coil springs",
+      "text": "The Ram 1500 rides on coil springs at the rear, unusual for a pickup."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ram: 1500",
+      "url": "https://www.ramtrucks.com/ram-1500.html"
+    },
+    {
+      "label": "Wikipedia: Ram Pickup",
+      "url": "https://en.wikipedia.org/wiki/Ram_Pickup"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

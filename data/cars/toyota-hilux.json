@@ -1,0 +1,122 @@
+{
+  "make": "Toyota",
+  "model": "Hilux",
+  "slug": "hilux",
+  "generation": "9th gen",
+  "years": "2025–",
+  "year_start": 2025,
+  "body": "Pickup truck",
+  "origin": "Japan",
+  "category": "Pickup truck",
+  "tags": [
+    "Diesel",
+    "Mild hybrid",
+    "Inline-4",
+    "4x4"
+  ],
+  "tagline": "The famously tough pickup in its ninth generation: a 48-volt diesel, the first electric Hilux, and hydrogen to come.",
+  "specs": {
+    "engine": "2.8 L inline-four turbodiesel + 48V mild hybrid",
+    "config": "Inline-4",
+    "displacement_cc": 2755,
+    "power": {
+      "ps": 204
+    },
+    "torque": {
+      "nm": 500
+    },
+    "transmission": "Automatic",
+    "drivetrain": "4x4",
+    "layout": "Front engine"
+  },
+  "spec_note": "Toyota's European figures for the 2.8 diesel mild hybrid. Europe gets the Double Cab only.",
+  "value": {
+    "eur": 45000,
+    "as_of": "2026",
+    "note": "Approx. European starting price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2025 Toyota Hilux Travo Overland Double-Cab 2.8 Plus 4TREX.jpg",
+    "by": "Chanokchon",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2025 Toyota Hilux Travo Overland Double-Cab 2.8 Plus 4TREX (Rear).jpg",
+      "by": "Chanokchon",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Toyota Hilux 4x2 V Conquest 2027 (2).jpg",
+      "by": "Captainmorlypogi1959",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Toyota Hilux 4x2 E 2027 (1).jpg",
+      "by": "Captainmorlypogi1959",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Toyota revealed the ninth Hilux in Bangkok on 10 November 2025. The Hilux has been sold since 1968 and is known around the world for being almost impossible to kill.",
+    "For the first time there is a fully electric Hilux, alongside the 2.8 diesel, now with 48-volt mild-hybrid help. A hydrogen fuel-cell version is planned for 2028.",
+    "In Europe it comes only as a Double Cab, with 204 PS and 500 Nm from the diesel."
+  ],
+  "engineering": [
+    "The 2.8 turbodiesel gains a 48-volt mild-hybrid system and makes 204 PS and 500 Nm.",
+    "It is the first Hilux with electric power steering instead of hydraulic.",
+    "In Thailand the new generation is sold as the Hilux Travo."
+  ],
+  "variants": [
+    {
+      "name": "Hilux 2.8 diesel MHEV",
+      "years": "2025–",
+      "power": "204 PS",
+      "note": "500 Nm, Double Cab in Europe"
+    },
+    {
+      "name": "Hilux BEV",
+      "years": "2025–",
+      "power": "—",
+      "note": "The first battery-electric Hilux"
+    },
+    {
+      "name": "Hilux fuel cell",
+      "years": "2028 (planned)",
+      "power": "—",
+      "note": "Hydrogen version"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Since 1968",
+      "text": "The Hilux name has been in use for nearly 60 years."
+    },
+    {
+      "title": "Electric first",
+      "text": "The ninth generation brings the first battery-electric Hilux."
+    },
+    {
+      "title": "Hydrogen next",
+      "text": "Toyota plans a fuel-cell Hilux for 2028."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Toyota Europe newsroom",
+      "url": "https://newsroom.toyota.eu/"
+    },
+    {
+      "label": "Wikipedia: Toyota Hilux",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Hilux"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

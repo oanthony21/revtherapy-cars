@@ -1,0 +1,130 @@
+{
+  "make": "Hyundai",
+  "model": "Tucson",
+  "slug": "tucson",
+  "generation": "NX4",
+  "years": "2020–",
+  "year_start": 2020,
+  "body": "SUV",
+  "origin": "South Korea",
+  "category": "Compact SUV",
+  "tags": [
+    "Plug-in hybrid",
+    "Turbo",
+    "Inline-4",
+    "AWD"
+  ],
+  "tagline": "Hyundai's bold-faced best-seller, built in Czechia for Europe, with up to 288 PS as a plug-in hybrid.",
+  "specs": {
+    "engine": "1.6 L inline-four turbo + electric motor (T-GDI plug-in hybrid)",
+    "config": "Inline-4",
+    "displacement_cc": 1598,
+    "power": {
+      "ps": 288
+    },
+    "transmission": "6-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 7.5,
+    "top_speed": {
+      "kmh": 206
+    }
+  },
+  "spec_note": "Hyundai's European figures for the Tucson Plug-in Hybrid after the 2024 update.",
+  "value": {
+    "eur": 38000,
+    "as_of": "2026",
+    "note": "Approx. German starting price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Hyundai Tucson (NX4) IMG 3786.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Hyundai Tucson (NX4, SWB) IMG 9131.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2021 Hyundai Tucson Ultimate T-GDi MHEV 1.6.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Hyundai Tucson Ultimate T-GDi MHEV 1.6 2021.jpg",
+      "by": "Anezka Senkyrova",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The fourth Tucson (NX4) arrived in 2020 with a striking front end where the lights hide in the grille. Hyundai has sold more than 7 million Tucsons worldwide.",
+    "European Tucsons are built in Nošovice, Czechia. They come as mild hybrids, full hybrids and plug-in hybrids, all around a 1.6 turbo.",
+    "The 2024 update brought a new interior and a fresher face."
+  ],
+  "engineering": [
+    "The full hybrid makes 239 PS and the plug-in hybrid 288 PS.",
+    "The plug-in reaches 100 km/h in 7.5 seconds.",
+    "The 'parametric' grille hides the daytime running lights until they switch on."
+  ],
+  "variants": [
+    {
+      "name": "Tucson 1.6 T-GDI 48V",
+      "years": "2020–",
+      "power": "—",
+      "note": "Mild hybrid"
+    },
+    {
+      "name": "Tucson Hybrid",
+      "years": "2020–",
+      "power": "239 PS",
+      "note": "After the update"
+    },
+    {
+      "name": "Tucson Plug-in Hybrid",
+      "years": "2021–",
+      "power": "288 PS",
+      "note": "0–100 km/h 7.5 s"
+    },
+    {
+      "name": "Kia Sportage",
+      "years": "2021–",
+      "power": "up to 288 PS",
+      "note": "Its Kia cousin",
+      "link": "/kia/sportage/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Hidden lights",
+      "text": "The daytime lights are invisible in the grille until they turn on."
+    },
+    {
+      "title": "7 million",
+      "text": "Hyundai has sold more than 7 million Tucsons."
+    },
+    {
+      "title": "Made in Europe",
+      "text": "European Tucsons come from Hyundai's plant in Czechia."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hyundai Newsroom",
+      "url": "https://www.hyundainews.com/"
+    },
+    {
+      "label": "Wikipedia: Hyundai Tucson",
+      "url": "https://en.wikipedia.org/wiki/Hyundai_Tucson"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

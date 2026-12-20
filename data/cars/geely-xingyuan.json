@@ -1,0 +1,123 @@
+{
+  "make": "Geely",
+  "model": "Xingyuan (EX2)",
+  "slug": "xingyuan",
+  "generation": "E22H",
+  "years": "2024–",
+  "year_start": 2024,
+  "body": "Hatchback",
+  "origin": "China",
+  "category": "Electric city car",
+  "tags": [
+    "Electric",
+    "RWD"
+  ],
+  "tagline": "China's best-selling car of 2025: a rear-wheel-drive electric hatchback from about €8,500.",
+  "specs": {
+    "engine": "Rear electric motor",
+    "config": "Electric",
+    "power": {
+      "ps": 116
+    },
+    "torque": {
+      "nm": 150
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "RWD",
+    "layout": "Rear motor"
+  },
+  "spec_note": "Figures for the larger-battery version (85 kW motor, 40.16 kWh LFP battery, 410 km CLTC). The base version has 58 kW and a 30.12 kWh battery.",
+  "value": {
+    "eur": 8500,
+    "as_of": "2026",
+    "note": "Approx. Chinese starting price (68,800 yuan) converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2025 Geely Xingyuan, front 7.28.25.jpg",
+    "by": "Kevauto",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2025 Geely Xingyuan, rear 7.28.25.jpg",
+      "by": "Kevauto",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2025 Geely EX2 Max.jpg",
+      "by": "Chanokchon",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Geely Xingyuan 001.jpg",
+      "by": "JustAnotherCarDesigner",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Geely unveiled the Xingyuan in September 2024 and sales began later that month. Outside China it is sold as the Geely EX2 (and as the E2 in some markets).",
+    "In 2025 it was the best-selling car of any kind in China, with 465,775 deliveries. It reached 500,000 deliveries in just 14 months.",
+    "Geely built its millionth EX2 on 20 October 2026, about two years after launch."
+  ],
+  "engineering": [
+    "It sits on Geely's GEA electric architecture, with the motor at the back driving the rear wheels and multi-link rear suspension, unusual at this price.",
+    "Two CATL LFP batteries were offered at launch: 30.12 kWh (310 km CLTC) and 40.16 kWh (410 km CLTC). The 2026 update raised them to 35 and 45 kWh.",
+    "The drive unit is an 11-in-1 integrated module."
+  ],
+  "variants": [
+    {
+      "name": "Xingyuan 310 km",
+      "years": "2024–2026",
+      "power": "58 kW (79 PS)",
+      "note": "30.12 kWh battery"
+    },
+    {
+      "name": "Xingyuan 410 km",
+      "years": "2024–2026",
+      "power": "85 kW (116 PS)",
+      "note": "40.16 kWh battery"
+    },
+    {
+      "name": "Xingyuan (2026 update)",
+      "years": "2026–",
+      "power": "58–85 kW",
+      "note": "35 and 45 kWh batteries, up to 480 km CLTC"
+    }
+  ],
+  "facts": [
+    {
+      "title": "China's number one",
+      "text": "With 465,775 sales, it was China's best-selling car in 2025."
+    },
+    {
+      "title": "One million",
+      "text": "The millionth EX2 was built on 20 October 2026."
+    },
+    {
+      "title": "Rear-wheel drive",
+      "text": "Its main rivals use front-wheel drive; the Xingyuan drives its rear wheels."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Geely EX2",
+      "url": "https://en.wikipedia.org/wiki/Geely_EX2"
+    },
+    {
+      "label": "CarNewsChina: Geely EX2 rolls off its millionth unit",
+      "url": "https://carnewschina.com/2026/10/20/geely-ex"
+    },
+    {
+      "label": "Geely: EX2 named China's best-selling car of 2025",
+      "url": "https://www.geely.com/en/news/2026/geely-ex2-world-number-one-selling-car-segment"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

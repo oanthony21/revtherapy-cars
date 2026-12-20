@@ -1,0 +1,119 @@
+{
+  "make": "Toyota",
+  "model": "Yaris",
+  "slug": "yaris",
+  "generation": "XP210",
+  "years": "2020–",
+  "year_start": 2020,
+  "body": "Hatchback",
+  "origin": "Japan",
+  "category": "City car",
+  "tags": [
+    "Hybrid",
+    "Inline-3",
+    "FWD"
+  ],
+  "tagline": "Europe's hybrid city car, built in France, with 130 PS since the 2024 update.",
+  "specs": {
+    "engine": "1.5 L inline-three + electric motor (Hybrid 130)",
+    "config": "Inline-3",
+    "displacement_cc": 1490,
+    "power": {
+      "ps": 130
+    },
+    "transmission": "e-CVT",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 9.2
+  },
+  "spec_note": "Toyota's figures for the European Yaris Hybrid 130 (2024 update). The Hybrid 115 has 116 PS and 0–100 km/h in 9.7 s.",
+  "value": {
+    "eur": 24000,
+    "as_of": "2026",
+    "note": "Approx. German starting price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Toyota Yaris (IV) – f 13072025.jpg",
+    "by": "M 93",
+    "lic": "CC BY-SA 3.0 de"
+  },
+  "gallery": [
+    {
+      "file": "Toyota Yaris (IV) – h 13072025.jpg",
+      "by": "M 93",
+      "lic": "CC BY-SA 3.0 de"
+    },
+    {
+      "file": "Moscow, Toyota Yaris white, June 2026 01.jpg",
+      "by": "Retired electrician",
+      "lic": "CC0"
+    },
+    {
+      "file": "Moscow, Toyota Yaris AWD black, June 2026 01.jpg",
+      "by": "Retired electrician",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The fourth Yaris arrived in 2020 on Toyota's TNGA-B platform and was named European Car of the Year 2021.",
+    "In Europe it is mainly sold as a hybrid with a 1.5-litre three-cylinder. The 2024 update added the Hybrid 130, with 130 PS.",
+    "European Yaris cars are built in Europe, at Toyota's plant in Valenciennes, France."
+  ],
+  "engineering": [
+    "The Hybrid 130 reaches 100 km/h in 9.2 seconds; the Hybrid 115 takes 9.7 seconds.",
+    "The 1.5-litre three-cylinder runs on the efficient Atkinson cycle, helped by an electric motor.",
+    "Its platform is also the base of the GR Yaris, Toyota's rally-bred hot hatch."
+  ],
+  "variants": [
+    {
+      "name": "Yaris Hybrid 115",
+      "years": "2024–",
+      "power": "116 PS",
+      "note": "0–100 km/h 9.7 s"
+    },
+    {
+      "name": "Yaris Hybrid 130",
+      "years": "2024–",
+      "power": "130 PS",
+      "note": "0–100 km/h 9.2 s"
+    },
+    {
+      "name": "GR Yaris",
+      "years": "2020–",
+      "power": "261–280 PS",
+      "note": "Three-door rally homologation car, 1.6 turbo, AWD"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Car of the Year",
+      "text": "The Yaris was European Car of the Year 2021."
+    },
+    {
+      "title": "Made in France",
+      "text": "European Yaris hatchbacks are built in Valenciennes."
+    },
+    {
+      "title": "Three cylinders",
+      "text": "The hybrid uses a 1.5-litre three-cylinder engine."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Toyota Yaris (XP210)",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Yaris_(XP210)"
+    },
+    {
+      "label": "Toyota Europe newsroom",
+      "url": "https://newsroom.toyota.eu/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

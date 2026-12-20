@@ -1,0 +1,132 @@
+{
+  "make": "Honda",
+  "model": "Civic",
+  "slug": "civic",
+  "generation": "11th gen (FE/FL)",
+  "years": "2021–",
+  "year_start": 2021,
+  "body": "Hatchback / Saloon",
+  "origin": "Japan",
+  "category": "Family car",
+  "tags": [
+    "Hybrid",
+    "Inline-4",
+    "FWD"
+  ],
+  "tagline": "The 11th Civic: a 200 hp hybrid since the 2025 update, and above it the 329 PS Type R.",
+  "specs": {
+    "engine": "2.0 L inline-four + two electric motors (hybrid)",
+    "config": "Inline-4",
+    "displacement_cc": 1993,
+    "power": {
+      "hp": 200
+    },
+    "torque": {
+      "lbft": 232
+    },
+    "transmission": "e-CVT (direct drive at speed)",
+    "drivetrain": "FWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Honda's US figures for the 2025 Civic Hybrid. The European e:HEV uses a less powerful version of the same system.",
+  "value": {
+    "eur": 41000,
+    "as_of": "2026",
+    "note": "Approx. German starting price of the e:HEV, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Honda 6BA-FL1 Civic LX.jpg",
+    "by": "先従隗始",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "Honda 6BA-FL1 Civic LX (22091512131) (2).jpg",
+      "by": "先従隗始",
+      "lic": "CC0"
+    },
+    {
+      "file": "Honda CIVIC EX (6BA-FL1) rear.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2022 Honda Civic Hatchback Sport.jpg",
+      "by": "DestinationFearFan",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The 11th-generation Civic arrived in 2021 as a saloon and a hatchback, and was named 2022 North American Car of the Year.",
+    "Europe gets it only as the e:HEV hybrid. The 2025 update added the hybrid in the US too, with 200 hp and 232 lb-ft; Honda calls it the most powerful Civic short of the Type R.",
+    "The Type R (FL5) uses a 2.0 VTEC turbo with 329 PS and a six-speed manual. Its sale in Europe ends in 2026."
+  ],
+  "engineering": [
+    "The hybrid pairs a 2.0-litre Atkinson-cycle engine with two electric motors. Most of the time the engine charges the battery and the motor drives the wheels.",
+    "At steady motorway speeds a clutch links the engine directly to the wheels, which is more efficient than going through the motor.",
+    "The Type R revs to 7,000 rpm and wears 265/30 R19 Michelin Pilot Sport 4S tyres."
+  ],
+  "variants": [
+    {
+      "name": "Civic e:HEV (Europe)",
+      "years": "2022–",
+      "power": "—",
+      "note": "Hybrid only in Europe"
+    },
+    {
+      "name": "Civic Hybrid (US)",
+      "years": "2025–",
+      "power": "200 hp",
+      "note": "232 lb-ft"
+    },
+    {
+      "name": "Civic Type R (FL5)",
+      "years": "2022–",
+      "power": "329 PS",
+      "note": "2.0 VTEC turbo, 420 Nm, 6-speed manual, FWD"
+    },
+    {
+      "name": "CR-V",
+      "years": "2022–",
+      "power": "190–204 hp",
+      "note": "The SUV on the same platform",
+      "link": "/honda/cr-v/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Car of the Year",
+      "text": "The 11th Civic was 2022 North American Car of the Year."
+    },
+    {
+      "title": "Last of its kind",
+      "text": "Honda presents the FL5 as the last Type R with a purely petrol engine and a manual gearbox."
+    },
+    {
+      "title": "7:57.29",
+      "text": "sport auto timed a Civic Type R FL5 at 7:57.29 on the Nordschleife."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Automotive World: 2025 Honda Civic gains powerful hybrid trims",
+      "url": "https://www.automotiveworld.com/news/new-2025-honda-civic-gains-powerful-hybrid-trims-sportier-styling-and-improved-tech/"
+    },
+    {
+      "label": "Carscoops: 2025 Honda Civic Hybrid",
+      "url": "https://www.carscoops.com/?p=3017524"
+    },
+    {
+      "label": "Wikipedia: Honda Civic (eleventh generation)",
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(eleventh_generation)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

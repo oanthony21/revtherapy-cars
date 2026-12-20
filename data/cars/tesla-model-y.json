@@ -1,0 +1,128 @@
+{
+  "make": "Tesla",
+  "model": "Model Y",
+  "slug": "model-y",
+  "generation": "2nd gen (Juniper)",
+  "years": "2020–",
+  "year_start": 2020,
+  "body": "SUV",
+  "origin": "United States",
+  "category": "Electric SUV",
+  "tags": [
+    "Electric",
+    "AWD",
+    "Dual motor"
+  ],
+  "tagline": "The world's best-selling electric car, redesigned for 2025, and in Performance form 460 PS and 0–100 km/h in 3.5 seconds.",
+  "specs": {
+    "engine": "Two electric motors (Performance 4DU rear drive unit)",
+    "config": "Electric",
+    "power": {
+      "ps": 460
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "AWD (dual motor)",
+    "layout": "Motors front and rear",
+    "zero_to_100": 3.5,
+    "top_speed": {
+      "kmh": 250
+    }
+  },
+  "spec_note": "Tesla's European figures for the Model Y Performance announced on 29 August 2025; WLTP range 580 km.",
+  "value": {
+    "eur": 62000,
+    "as_of": "2026",
+    "note": "Approx. German list price of the Performance, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "(SGP-Singapore) Showcar Tesla Model Y No-plate 2025-02-01.jpg",
+    "by": "S5A-0043",
+    "lic": "CC BY 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Tesla Model Y 2025 AWD Ultra Red - rear.jpg",
+      "by": "Ethan Llamas",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Tesla Model Y (2025) MYLE Festival 2025 DSC 9565.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Tesla Model Y 2025 at Santana Row dllu rear.jpg",
+      "by": "Dllu",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Model Y arrived in 2020 as a crossover built on the Model 3. It went on to become the world's best-selling electric car.",
+    "Tesla redesigned it for 2025, with a full-width light bar front and rear, a quieter cabin and a new interior.",
+    "The new Model Y Performance was announced on 29 August 2025. It has 460 PS, reaches 100 km/h in 3.5 seconds and tops out at 250 km/h."
+  ],
+  "engineering": [
+    "The Performance uses Tesla's new Performance 4DU rear drive unit, paired with a front motor for all-wheel drive.",
+    "It is rated at 580 km on the WLTP cycle, so the extra power doesn't cost much range.",
+    "It gets adaptive dampers, sport seats and bigger wheels than the standard car."
+  ],
+  "variants": [
+    {
+      "name": "Model Y (first generation)",
+      "years": "2020–2025",
+      "power": "—",
+      "note": "Original design"
+    },
+    {
+      "name": "Model Y Long Range",
+      "years": "2025–",
+      "power": "—",
+      "note": "Redesigned car, single or dual motor"
+    },
+    {
+      "name": "Model Y Performance",
+      "years": "2025–",
+      "power": "460 PS",
+      "note": "0–100 km/h 3.5 s, 250 km/h"
+    },
+    {
+      "name": "Model 3",
+      "years": "2017–",
+      "power": "up to 460 PS",
+      "note": "The saloon it is based on",
+      "link": "/tesla/model-3/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Best-seller",
+      "text": "The Model Y has been the world's best-selling electric car."
+    },
+    {
+      "title": "3.5 seconds",
+      "text": "The 2025 Performance reaches 100 km/h in 3.5 seconds."
+    },
+    {
+      "title": "Light bar",
+      "text": "The 2025 redesign added full-width light strips at both ends."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Tesla Model Y",
+      "url": "https://en.wikipedia.org/wiki/Tesla_Model_Y"
+    },
+    {
+      "label": "Tesla: Model Y",
+      "url": "https://www.tesla.com/modely"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

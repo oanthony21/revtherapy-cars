@@ -1,0 +1,134 @@
+{
+  "make": "Honda",
+  "model": "CR-V",
+  "slug": "cr-v",
+  "generation": "6th gen",
+  "years": "2022–",
+  "year_start": 2022,
+  "body": "SUV",
+  "origin": "Japan",
+  "category": "Compact SUV",
+  "tags": [
+    "Hybrid",
+    "Inline-4",
+    "AWD"
+  ],
+  "tagline": "Honda's best-selling SUV, with a 204 hp two-motor hybrid, a plug-in in Europe and even a hydrogen version.",
+  "specs": {
+    "engine": "2.0 L inline-four + two electric motors (hybrid)",
+    "config": "Inline-4",
+    "displacement_cc": 1993,
+    "power": {
+      "hp": 204
+    },
+    "torque": {
+      "lbft": 247
+    },
+    "transmission": "e-CVT (direct drive at speed)",
+    "drivetrain": "AWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Honda's US figures for the CR-V Hybrid.",
+  "value": {
+    "eur": 47000,
+    "as_of": "2026",
+    "note": "Approx. German starting price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Honda CR-V EX-L 4WD in Radiant Red Metallic, front left.jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "2023 Honda CR-V EX-L 4WD in Radiant Red Metallic, rear right.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "0 Honda CR-V (6th generation) 1.jpg",
+      "by": "Benespit",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 Honda CR-V front end.jpg",
+      "by": "Deathpallie325",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The sixth CR-V arrived in 2022, as a 2023 model in the US. It shares its platform with the 11th-generation Civic.",
+    "In the US it is sold with a 190 hp 1.5 turbo or the 204 hp two-motor hybrid. Europe gets hybrids, including the e:PHEV plug-in hybrid.",
+    "In 2024 Honda added the CR-V e:FCEV, a hydrogen fuel-cell version that can also be plugged in."
+  ],
+  "engineering": [
+    "The hybrid works like the Civic's: the engine mostly drives a generator, and a clutch connects it to the wheels at steady speeds.",
+    "The hybrid makes 204 hp and 247 lb-ft.",
+    "The e:FCEV combines a hydrogen fuel cell with a battery that can be charged from the mains."
+  ],
+  "variants": [
+    {
+      "name": "CR-V 1.5 turbo",
+      "years": "2022–",
+      "power": "190 hp",
+      "note": "US"
+    },
+    {
+      "name": "CR-V Hybrid",
+      "years": "2022–",
+      "power": "204 hp",
+      "note": "Two-motor hybrid"
+    },
+    {
+      "name": "CR-V e:PHEV",
+      "years": "2023–",
+      "power": "—",
+      "note": "Plug-in hybrid, Europe"
+    },
+    {
+      "name": "CR-V e:FCEV",
+      "years": "2024–",
+      "power": "—",
+      "note": "Hydrogen fuel cell plug-in"
+    },
+    {
+      "name": "Civic",
+      "years": "2021–",
+      "power": "200 hp hybrid",
+      "note": "Shares its platform",
+      "link": "/honda/civic/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Hydrogen CR-V",
+      "text": "The e:FCEV runs on hydrogen and can also be plugged in."
+    },
+    {
+      "title": "Civic underneath",
+      "text": "The CR-V shares its platform with the Civic."
+    },
+    {
+      "title": "Plug-in for Europe",
+      "text": "Europe gets an e:PHEV plug-in version."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Honda USA newsroom",
+      "url": "https://hondanews.com/"
+    },
+    {
+      "label": "Wikipedia: Honda CR-V",
+      "url": "https://en.wikipedia.org/wiki/Honda_CR-V"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

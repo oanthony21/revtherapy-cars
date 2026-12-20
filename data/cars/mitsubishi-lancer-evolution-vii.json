@@ -1,0 +1,136 @@
+{
+  "make": "Mitsubishi",
+  "model": "Lancer Evolution VII",
+  "slug": "lancer-evolution-vii",
+  "generation": "CT9A",
+  "years": "2001–2003",
+  "year_start": 2001,
+  "year_end": 2003,
+  "body": "Saloon",
+  "origin": "Japan",
+  "category": "Sports saloon",
+  "tags": [
+    "Turbo",
+    "Inline-4",
+    "AWD",
+    "JDM"
+  ],
+  "tagline": "The first Evo on the bigger Lancer Cedia body: the 4G63 turbo, 280 PS and an active centre differential.",
+  "specs": {
+    "engine": "2.0 L inline-four turbo (4G63)",
+    "config": "Inline-4",
+    "displacement_cc": 1997,
+    "power": {
+      "ps": 280,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "nm": 383,
+      "rpm": "3,500"
+    },
+    "transmission": "5-speed manual (5-speed automatic on the GT-A)",
+    "drivetrain": "AWD (permanent)",
+    "layout": "Front engine",
+    "weight_kg": 1400,
+    "weight_note": "GSR, DIN"
+  },
+  "spec_note": "Japanese-market figures (GSR). Published 0–100 km/h times (4.8 to 6.1 s) and top speeds (250 to 253 km/h) vary a lot between sources, so they are not shown.",
+  "value": {
+    "eur": 30000,
+    "as_of": "2026",
+    "note": "Approx. used price of a good import in Europe, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Mitsubishi Lancer Evolution VII 2003.jpg",
+    "by": "Captainmorlypogi1959",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Mitsubishi Lancer Evolution VII - 001.jpg",
+      "by": "FotoSleuth",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Mitsubishi Lancer Evolution VII South Africa 2.jpg",
+      "by": "Sherwin",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mitsubishi Lancer Evolution VII South Africa 3.jpg",
+      "by": "Sherwin",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Mitsubishi Lancer Evolution VII",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7694628036209036566"
+    }
+  ],
+  "overview": [
+    "Mitsubishi launched the Lancer Evolution VII in Japan in March 2001. It was the first Evo built on the larger Lancer Cedia body, so it is a little bigger and heavier than the Evo VI.",
+    "The famous 4G63 2.0-litre turbo stayed, still rated at the 280 PS that Japanese makers agreed not to exceed, with 383 Nm. Power goes to all four wheels.",
+    "The Evo VII ran until 2003, when the Evolution VIII took over. It started the CT9A family that continued to the Evo IX."
+  ],
+  "engineering": [
+    "The turbo is an IHI TD05HR. To save weight, the bonnet and front wings are aluminium.",
+    "The GSR comes with 235/45 ZR17 tyres. The stripped-out RS version, made for club racing and rallying, had 15-inch wheels and a titanium turbine wheel in its turbo.",
+    "The GT-A arrived in 2002 with a five-speed automatic, the first automatic offered on an Evo."
+  ],
+  "variants": [
+    {
+      "name": "Evolution VII GSR",
+      "years": "2001–2003",
+      "power": "280 PS",
+      "note": "Road version, 5-speed manual, 17-inch wheels"
+    },
+    {
+      "name": "Evolution VII RS",
+      "years": "2001–2003",
+      "power": "280 PS",
+      "note": "Lightweight base for motorsport, 15-inch wheels, titanium turbine wheel"
+    },
+    {
+      "name": "Evolution VII GT-A",
+      "years": "2002–2003",
+      "power": "272 PS",
+      "note": "5-speed automatic, the first automatic Evo"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Bigger body",
+      "text": "The VII moved the Evo onto the Lancer Cedia, a larger car than the Evo VI's base."
+    },
+    {
+      "title": "280 PS on paper",
+      "text": "Like other Japanese performance cars of the time, it was officially rated at 280 PS."
+    },
+    {
+      "title": "Aluminium panels",
+      "text": "The bonnet and front wings are aluminium to save weight."
+    },
+    {
+      "title": "First automatic Evo",
+      "text": "The GT-A of 2002 was the first Evolution offered with an automatic gearbox."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Mitsubishi Lancer Evolution",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution"
+    },
+    {
+      "label": "Wikipedia: Mitsubishi 4G6 engine",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_4G6_engine"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

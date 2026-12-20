@@ -1,0 +1,140 @@
+{
+  "make": "Ford",
+  "model": "F-150",
+  "slug": "f-150",
+  "generation": "14th gen",
+  "years": "2021–",
+  "year_start": 2021,
+  "body": "Pickup truck",
+  "origin": "United States",
+  "category": "Pickup truck",
+  "tags": [
+    "Hybrid",
+    "Twin-turbo",
+    "V6",
+    "4x4"
+  ],
+  "tagline": "America's best-selling vehicle in its 14th generation: from the 430 hp PowerBoost hybrid to the 720 hp Raptor R.",
+  "specs": {
+    "engine": "3.5 L V6 twin-turbo + electric motor (PowerBoost hybrid)",
+    "config": "V6",
+    "power": {
+      "hp": 430,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "lbft": 570,
+      "rpm": "3,000"
+    },
+    "transmission": "10-speed automatic",
+    "drivetrain": "4x4",
+    "layout": "Front engine"
+  },
+  "spec_note": "Ford's US figures for the F-150 PowerBoost full hybrid (2024 update). The other engines are in the variants table.",
+  "value": {
+    "eur": 36000,
+    "as_of": "2026",
+    "note": "Approx. US starting price converted to euros; not sold in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2024 Ford F-150 Lariat front view.jpg",
+    "by": "Deathpallie325",
+    "lic": "CC BY 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2021 Ford F-150 (fourteenth generation) front view 02.png",
+      "by": "Gold Pony",
+      "lic": "CC BY 3.0"
+    },
+    {
+      "file": "2024 Ford F-150 Lariat rear view.jpg",
+      "by": "Deathpallie325",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "2021 Ford F150 Supercrew, Front Right, 03-09-2021.jpg",
+      "by": "SsmIntrigue",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The 14th-generation F-150 arrived for 2021 and was updated for 2024. The F-Series has been America's best-selling truck for decades.",
+    "The line-up runs from turbo V6s and a 5.0 V8 to the PowerBoost full hybrid, which makes 430 hp and 570 lb-ft. Properly equipped, an F-150 can tow up to 13,500 lb.",
+    "At the top sit the off-road Raptors: the Raptor with a 450 hp twin-turbo V6, and the Raptor R with a 720 hp supercharged 5.2 V8."
+  ],
+  "engineering": [
+    "The PowerBoost puts an electric motor between the 3.5 EcoBoost V6 and the 10-speed automatic. Its battery can also power tools and appliances through the bed's built-in generator.",
+    "The 5.0 V8, still called Coyote, makes 400 hp and 410 lb-ft.",
+    "The Raptor R's supercharged 5.2 V8 makes 720 hp and 640 lb-ft, which makes it the most powerful F-150 ever."
+  ],
+  "variants": [
+    {
+      "name": "F-150 5.0 V8",
+      "years": "2021–",
+      "power": "400 hp",
+      "note": "410 lb-ft"
+    },
+    {
+      "name": "F-150 PowerBoost",
+      "years": "2021–",
+      "power": "430 hp",
+      "note": "3.5 twin-turbo V6 hybrid, 570 lb-ft"
+    },
+    {
+      "name": "F-150 Raptor",
+      "years": "2021–",
+      "power": "450 hp",
+      "note": "3.5 high-output twin-turbo V6, 510 lb-ft"
+    },
+    {
+      "name": "F-150 Raptor R",
+      "years": "2023–",
+      "power": "720 hp",
+      "note": "5.2 supercharged V8, 640 lb-ft"
+    },
+    {
+      "name": "Maverick",
+      "years": "2022–",
+      "power": "191–250 hp",
+      "note": "Ford's compact pickup",
+      "link": "/ford/maverick/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "13,500 lb",
+      "text": "That is the F-150's maximum towing rating when properly equipped."
+    },
+    {
+      "title": "720 hp",
+      "text": "The Raptor R is the most powerful F-150 Ford has made."
+    },
+    {
+      "title": "Power on site",
+      "text": "The PowerBoost can run tools and appliances from outlets in the bed."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ford: F-150",
+      "url": "https://www.ford.com/trucks/f150/"
+    },
+    {
+      "label": "Wikipedia: Ford F-Series (fourteenth generation)",
+      "url": "https://en.wikipedia.org/wiki/Ford_F-Series_(fourteenth_generation)"
+    },
+    {
+      "label": "Wikipedia: Ford F-Series",
+      "url": "https://en.wikipedia.org/wiki/Ford_F-Series"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}

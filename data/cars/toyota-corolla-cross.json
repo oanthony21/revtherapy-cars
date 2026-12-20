@@ -1,0 +1,130 @@
+{
+  "make": "Toyota",
+  "model": "Corolla Cross",
+  "slug": "corolla-cross",
+  "generation": "XG10",
+  "years": "2020–",
+  "year_start": 2020,
+  "body": "SUV",
+  "origin": "Japan",
+  "category": "Compact SUV",
+  "tags": [
+    "Hybrid",
+    "Inline-4",
+    "AWD"
+  ],
+  "tagline": "The Corolla as a compact SUV, and the first car with Toyota's fifth-generation hybrid: 197 PS.",
+  "specs": {
+    "engine": "2.0 L inline-four + electric motors (self-charging hybrid)",
+    "config": "Inline-4",
+    "displacement_cc": 1987,
+    "power": {
+      "ps": 197
+    },
+    "transmission": "e-CVT",
+    "drivetrain": "FWD or AWD-i",
+    "layout": "Front engine",
+    "zero_to_100": 7.6,
+    "top_speed": {
+      "kmh": 180
+    }
+  },
+  "spec_note": "European 2.0 Hybrid. 0–100 km/h per ADAC (Toyota UK quotes 8.1 s for 0–62 mph).",
+  "value": {
+    "eur": 36000,
+    "as_of": "2026",
+    "note": "Approx. German starting price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2020 Toyota Corolla Cross - Front.jpg",
+    "by": "Areaseven",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2020 Toyota Corolla Cross 1.8 ZSG10R (20201113) 02.jpg",
+      "by": "オーバードライブ83",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2020 Toyota Corolla Cross - Rear.jpg",
+      "by": "Areaseven",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2022 Toyota Corolla Cross 1.8AT High white rear view in Brunei.jpg",
+      "by": "AIMHO'S REBELLION 8490s",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Corolla Cross arrived in 2020 in Thailand, then spread worldwide. It reached Europe in 2022, sitting between the C-HR and the RAV4.",
+    "It was the first car with Toyota's fifth-generation hybrid system. The European 2.0 Hybrid makes 197 PS.",
+    "It is 4,460 mm long and is the SUV version of the world's best-selling car."
+  ],
+  "engineering": [
+    "The 2.0 engine makes 152 PS and the front electric motor 113 PS and 206 Nm; the system total is 197 PS.",
+    "AWD-i versions add a 41 PS, 84 Nm electric motor on the rear axle, with no driveshaft.",
+    "It shares the TNGA-C platform with the Corolla."
+  ],
+  "variants": [
+    {
+      "name": "Corolla Cross 2.0 Hybrid FWD",
+      "years": "2022–",
+      "power": "197 PS",
+      "note": "Europe"
+    },
+    {
+      "name": "Corolla Cross 2.0 Hybrid AWD-i",
+      "years": "2022–",
+      "power": "197 PS",
+      "note": "Extra electric motor on the rear axle"
+    },
+    {
+      "name": "Corolla",
+      "years": "2018–",
+      "power": "140–196 PS",
+      "note": "The hatchback, saloon and estate",
+      "link": "/toyota/corolla/"
+    },
+    {
+      "name": "RAV4",
+      "years": "2025–",
+      "power": "226–320 hp",
+      "note": "The bigger SUV",
+      "link": "/toyota/rav4/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Fifth-gen first",
+      "text": "It was the first car with Toyota's fifth-generation hybrid system."
+    },
+    {
+      "title": "Electric rear axle",
+      "text": "The AWD-i has no driveshaft: a separate electric motor drives the rear wheels."
+    },
+    {
+      "title": "Born in Thailand",
+      "text": "The Corolla Cross was first launched in Thailand in 2020."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Toyota Corolla Cross",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Corolla_Cross"
+    },
+    {
+      "label": "Toyota Europe newsroom",
+      "url": "https://newsroom.toyota.eu/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-20"
+}
