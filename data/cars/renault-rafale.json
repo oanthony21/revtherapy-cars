@@ -1,0 +1,148 @@
+{
+  "make": "Renault",
+  "model": "Rafale",
+  "slug": "rafale",
+  "generation": "First generation (DHN)",
+  "years": "2024–",
+  "year_start": 2024,
+  "body": "5-door coupe SUV",
+  "origin": "France",
+  "category": "Family SUV",
+  "tags": [
+    "Hybrid",
+    "Inline-3",
+    "FWD",
+    "Coupe SUV"
+  ],
+  "tagline": "Renault flagship coupe SUV with a 200 PS full hybrid system, a 300 PS plug-in hybrid option and a sloping five-door body.",
+  "specs": {
+    "engine": "1.2 L inline-three turbo petrol full hybrid (E-Tech 200)",
+    "config": "Inline-3",
+    "displacement_cc": 1199,
+    "power": {
+      "ps": 200
+    },
+    "torque": {
+      "nm": 205,
+      "note": "Petrol engine and main electric motor each"
+    },
+    "transmission": "6-speed multi-mode automatic",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 8.9,
+    "top_speed": {
+      "kmh": 180,
+      "limited": true
+    },
+    "weight_kg": 1735,
+    "weight_note": "EU kerb weight, Esprit Alpine"
+  },
+  "spec_note": "European model. Figures are German market figures for the E-Tech full hybrid 200 Esprit Alpine listed by ADAC for 2024 to 2025. Power is system output. Torque is listed for the petrol engine and the main electric motor separately, so the two figures are not added together.",
+  "value": {
+    "as_of": "2025",
+    "eur": 48300,
+    "note": "German list price for the E-Tech full hybrid 200 Esprit Alpine."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Renault Rafale E-Tech Plug-in Hybrid 300 4x4 Atelier Alpine – f 30032025.jpg",
+    "by": "M 93",
+    "lic": "CC BY-SA 3.0 de"
+  },
+  "gallery": [
+    {
+      "file": "Renault Rafale E-Tech Plug-in Hybrid 300 4x4 Atelier Alpine – h 30032025.jpg",
+      "by": "M 93",
+      "lic": "CC BY-SA 3.0 de"
+    },
+    {
+      "file": "Renault Rafale IMG 8986.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Renault Rafale (3).jpg",
+      "by": "Kilyann Le Hen",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Renault revealed the Rafale on 18 June 2023 at the Paris Air Show at Le Bourget. Production started in 2024, and the full hybrid reached the market in spring 2024.",
+    "It is a five-door coupe SUV with five seats and a sloping rear roofline. It is 4.71 metres long and uses the CMF-CD platform.",
+    "Renault positions it as its flagship, above the Arkana coupe SUV. It is built in Palencia in Spain, on the same lines as the Austral and Espace."
+  ],
+  "engineering": [
+    "The full hybrid combines a 1.2 litre three-cylinder turbo petrol engine with two electric motors. ADAC lists 130 PS for the petrol engine, 70 PS for the main motor and 34 PS for the starter generator.",
+    "The plug-in hybrid adds an electric motor on the rear axle, so it has all-wheel drive. Renault lists a 22 kWh rechargeable battery and up to 105 km of electric range for this version.",
+    "Some versions have four-wheel steering, with the rear wheels turning against the front wheels at low speed. ADAC measured an 11.0 metre turning circle on its test car."
+  ],
+  "variants": [
+    {
+      "name": "E-Tech full hybrid 200",
+      "note": "Front-wheel drive full hybrid. The version used for the figures above.",
+      "power": "200 PS",
+      "years": "2024–"
+    },
+    {
+      "name": "E-Tech 4x4 300 plug-in hybrid",
+      "note": "Plug-in hybrid with an electric rear axle and all-wheel drive. Added in autumn 2024.",
+      "power": "300 PS",
+      "years": "2024–"
+    },
+    {
+      "name": "Atelier Alpine E-Tech 4x4 300",
+      "note": "Plug-in hybrid with chassis tuning by Alpine engineers and camera-guided adaptive suspension.",
+      "power": "300 PS",
+      "years": "2024–"
+    },
+    {
+      "name": "Hypnotic limited edition",
+      "note": "Numbered limited edition of 1,500 cars for Europe, based on the Atelier Alpine plug-in hybrid. €63,550 in France.",
+      "power": "300 PS",
+      "years": "2026–"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The name comes from the Caudron-Renault C.460 Rafale aircraft, renamed Rafale in 1934.",
+      "title": "Named after aircraft"
+    },
+    {
+      "text": "Renault says the Caudron-Renault Rafale flew at 445 km/h in 1934.",
+      "title": "Aircraft speed record"
+    },
+    {
+      "text": "The Solarbay panoramic roof uses liquid crystal film to turn milky, so it needs no blind.",
+      "title": "Glass roof darkens"
+    },
+    {
+      "text": "The Rafale is built in Palencia in Spain, alongside the Austral and the Espace.",
+      "title": "Built in Spain"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ADAC: Renault Rafale Hybrid test and technical data",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/renault-rafale/"
+    },
+    {
+      "label": "Renault: The all-new Renault Rafale launch",
+      "url": "https://media.renault.com/the-all-new-renault-rafale-conquering-new-horizons/?lang=eng"
+    },
+    {
+      "label": "Renault: Rafale Hypnotic limited edition and French pricing",
+      "url": "https://media.renault.com/renault-rafale-hypnotic-limited-edition-exclusive-intense-and-full-of-character/?lang=eng"
+    },
+    {
+      "label": "Wikipedia (German): Renault Rafale",
+      "url": "https://de.m.wikipedia.org/wiki/Renault_Rafale"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}

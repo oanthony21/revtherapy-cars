@@ -1,0 +1,152 @@
+{
+  "make": "Renault",
+  "model": "Arkana",
+  "slug": "arkana",
+  "generation": "CMF-B facelift",
+  "years": "2020–2025",
+  "year_start": 2020,
+  "year_end": 2025,
+  "body": "5-door coupe SUV",
+  "origin": "France",
+  "category": "Compact SUV",
+  "tags": [
+    "Hybrid",
+    "Inline-4",
+    "FWD",
+    "Coupe SUV"
+  ],
+  "tagline": "A coupe-styled compact SUV with a 143 PS full hybrid system and a 480 litre boot in hybrid form.",
+  "specs": {
+    "config": "Inline-4",
+    "displacement_cc": 1598,
+    "drivetrain": "FWD",
+    "engine": "1.6 L inline-four petrol full hybrid (E-Tech 145)",
+    "layout": "Front engine",
+    "power": {
+      "ps": 143
+    },
+    "top_speed": {
+      "kmh": 172
+    },
+    "torque": {
+      "nm": 205,
+      "note": "System torque"
+    },
+    "transmission": "Multi-mode clutchless automatic",
+    "weight_kg": 1510,
+    "weight_note": "EU kerb weight",
+    "zero_to_100": 10.8
+  },
+  "spec_note": "European facelift model. Figures are for the German-market E-Tech full hybrid 145 Techno listed by ADAC for 2025. Renault markets the powertrain as 145 hp; ADAC lists 143 PS system output.",
+  "value": {
+    "as_of": "2025",
+    "eur": 33200,
+    "note": "Last German list price for the E-Tech full hybrid 145 Techno, 2025."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Renault Arkana (CMF-B) Facelift IMG 9961.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Renault Arkana Mild Hybrid 140 EDC Techno (Facelift) – h 21042025.jpg",
+      "by": "M 93",
+      "lic": "CC BY-SA 3.0 de"
+    },
+    {
+      "file": "Renault Arkana (CMF-B) Facelift IMG 9851.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Renault Arkana Mild Hybrid 140 EDC Techno (Facelift) – f 21042025.jpg",
+      "by": "M 93",
+      "lic": "CC BY-SA 3.0 de"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The CMF-B Arkana was introduced in South Korea in February 2020 as the Renault Samsung XM3. It reached European showrooms in spring 2021 and received a facelift in July 2023.",
+    "It is a compact crossover with a sloping rear roofline and five doors. The shape gives it a coupe profile, while the raised body and 200 mm ground clearance keep the SUV format.",
+    "It sat in the C segment of Renault's range, with mild hybrid petrol engines and the E-Tech full hybrid, front-wheel drive only. Renault stopped building it in Busan in December 2025, which ended Renault's imports of Korean-built cars into Europe."
+  ],
+  "engineering": [
+    "The car uses the CMF-B platform and is related to the second generation Captur and the Clio V. European cars are front-wheel drive.",
+    "The E-Tech full hybrid combines a 1.6 litre four-cylinder petrol engine with two electric motors and a 1.2 kWh battery. Renault lists a 36 kW main motor and an 18 kW high-voltage starter generator.",
+    "Its clutchless multi-mode gearbox has four ratios for the petrol engine and two for the main electric motor. Renault says this gives up to 14 operating combinations and electric running for up to 80 percent of city driving time."
+  ],
+  "variants": [
+    {
+      "name": "Arkana E-Tech Hybrid (pre-facelift)",
+      "note": "European full hybrid before the 2023 facelift.",
+      "power": "145 hp",
+      "years": "2020–2023"
+    },
+    {
+      "name": "Arkana Mild Hybrid 140 (facelift)",
+      "note": "1.3 litre turbo petrol with 12 volt mild hybrid assistance.",
+      "power": "140 hp",
+      "years": "2023–"
+    },
+    {
+      "name": "Arkana Mild Hybrid 160 (facelift)",
+      "note": "Higher output version of the 1.3 litre mild hybrid.",
+      "power": "160 hp",
+      "years": "2023–"
+    },
+    {
+      "name": "Arkana E-Tech full hybrid 145 (facelift)",
+      "note": "Full hybrid listed at 143 PS system output in Germany.",
+      "power": "145 hp",
+      "years": "2023–"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Renault says Arkana comes from the Latin word arcanum, meaning secret.",
+      "title": "Name means secret"
+    },
+    {
+      "text": "In former Yugoslavian countries it was sold as the Renault Megane Conquest.",
+      "title": "Different Balkan name"
+    },
+    {
+      "text": "The earlier Russian Arkana used the B0+ platform, while the European car uses CMF-B.",
+      "title": "Two Arkana platforms"
+    },
+    {
+      "text": "The hybrid boot holds 480 litres, compared with 513 litres for the mild hybrid versions.",
+      "title": "Hybrid boot size"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Renault Arkana",
+      "url": "https://en.wikipedia.org/wiki/Renault_Arkana"
+    },
+    {
+      "label": "ADAC: Renault Arkana Full Hybrid E-Tech 145 Techno technical data",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/arkana/1generation-facelift/342901/"
+    },
+    {
+      "label": "Renault: The New Renault Arkana facelift",
+      "url": "https://media.renault.com/the-new-renault-arkana-more-nouvelle-vague-than-ever/?lang=eng"
+    },
+    {
+      "label": "Renault: Arkana pricing and hybrid range",
+      "url": "https://media.renault.com/renault-unveils-arkana-pricing-a-hybrid-suv-in-more-ways-than-one/?lang=eng"
+    },
+    {
+      "label": "Inovev: Renault ceases importing cars from South Korea into Europe",
+      "url": "https://inovev.com/index.php/en/market-analyses/category-blog/21777-2026-02-10"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}

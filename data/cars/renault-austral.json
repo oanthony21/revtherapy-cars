@@ -1,0 +1,142 @@
+{
+  "make": "Renault",
+  "model": "Austral",
+  "slug": "austral",
+  "generation": "First generation facelift",
+  "years": "2022–",
+  "year_start": 2022,
+  "body": "5-door SUV",
+  "origin": "France",
+  "category": "Compact SUV",
+  "tags": [
+    "Hybrid",
+    "Inline-3",
+    "FWD"
+  ],
+  "tagline": "Renault's Kadjar replacement is a 200 PS full hybrid SUV with optional four-wheel steering and no diesel option.",
+  "specs": {
+    "engine": "1.2 L inline-three turbo petrol full hybrid (HR12)",
+    "config": "Inline-3",
+    "displacement_cc": 1199,
+    "power": {
+      "ps": 200
+    },
+    "torque": {
+      "nm": 205,
+      "note": "Petrol engine and main electric motor are each listed at 205 Nm"
+    },
+    "transmission": "Multi-mode clutchless automatic",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 8.4,
+    "top_speed": {
+      "kmh": 180
+    },
+    "weight_kg": 1685,
+    "weight_note": "EU kerb weight, German Esprit Alpine version"
+  },
+  "spec_note": "European figures for the facelift E-Tech full hybrid 200 Esprit Alpine sold in Germany from April 2025, mainly from ADAC. Torque is shown as 205 Nm, the figure Renault lists for the car and the figure given for the petrol engine and for the main electric motor. Some sources add the two together as a 410 Nm combined figure, so that combined number is not used as the main torque value. Power rpm is left out because the 200 PS figure is a system total.",
+  "value": {
+    "eur": 44350,
+    "as_of": "2026",
+    "note": "German list price for the full hybrid Esprit Alpine. ADAC lists 44,350 euros in its text and 44,600 euros in its data table."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2025 Renault Austral IMG 3482.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2025 Renault Austral IMG 3477.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2025 Renault Austral IMG 3333.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2025 Renault Austral IMG 3490.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Austral replaced the Kadjar in 2022. It is a C-segment SUV built in Palencia in Spain. A facelift arrived in 2025 with a new front end in the style of the Rafale, plus new seats, a new bonnet, a new tailgate and new rear lights.",
+    "There is no diesel version. In Germany the facelift range has a 148 PS mild hybrid petrol and the 200 PS E-Tech full hybrid. The full hybrid is the version used for the figures on this page.",
+    "The cabin uses Renault's OpenR screens. Some versions have a rear bench that slides by 16 cm, so owners can trade legroom for boot space. Renault figures put the full hybrid boot at 527 litres, rising to 1,736 litres with the rear seats folded."
+  ],
+  "engineering": [
+    "The E-Tech full hybrid pairs a 1.2 litre three-cylinder turbo petrol engine with two electric motors. The petrol engine makes 131 PS on its own. Together the system is rated at 200 PS, with a 1.7 kWh battery that charges from the engine and from braking. There is no plug.",
+    "Drive goes through a multi-mode clutchless automatic gearbox. It combines four gears for the petrol engine with two gears for the electric side, which Renault says gives 15 combinations. The car always starts in electric mode.",
+    "The Austral sits on the CMF-CD platform, shared with the Nissan Qashqai and with Renault's own Espace and Rafale. Optional 4Control Advanced four-wheel steering turns the rear wheels by up to 5 degrees against the fronts at low speed, and by up to 1 degree in the same direction above 50 km/h. ADAC measured a 10.8 metre turning circle on its test car."
+  ],
+  "variants": [
+    {
+      "name": "Mild Hybrid 140",
+      "years": "2022–2024",
+      "power": "140 PS",
+      "note": "1.3 litre inline-four mild hybrid, manual or CVT"
+    },
+    {
+      "name": "Mild Hybrid 160",
+      "years": "2022–2025",
+      "power": "158 PS",
+      "note": "1.3 litre inline-four mild hybrid, dropped in Germany after the facelift"
+    },
+    {
+      "name": "Mild Hybrid 150",
+      "years": "2025–",
+      "power": "148 PS",
+      "note": "Current entry version in Germany after the facelift"
+    },
+    {
+      "name": "E-Tech Full Hybrid 200",
+      "years": "2022–",
+      "power": "200 PS",
+      "note": "1.2 litre inline-three full hybrid, the version used here"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Latin name",
+      "text": "The name comes from the Latin word australis and was trademarked in 2005."
+    },
+    {
+      "title": "No diesel",
+      "text": "Every Austral is a petrol hybrid, either mild hybrid or full hybrid."
+    },
+    {
+      "title": "Autobest winner",
+      "text": "The Austral was voted AUTOBEST Best Buy Car of Europe 2023."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ADAC: Renault Austral hybrid test",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/renault-austral-test"
+    },
+    {
+      "label": "Renault UK: Austral specifications",
+      "url": "https://www.renault.co.uk/hybrid-cars/austral/specifications.html"
+    },
+    {
+      "label": "Wikipedia: Renault Austral",
+      "url": "https://en.wikipedia.org/wiki/Renault_Austral"
+    },
+    {
+      "label": "Wikipedia (German): Renault Austral",
+      "url": "https://de.wikipedia.org/wiki/Renault_Austral"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}

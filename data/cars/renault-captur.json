@@ -1,0 +1,151 @@
+{
+  "make": "Renault",
+  "model": "Captur",
+  "slug": "captur-ii",
+  "generation": "II facelift",
+  "years": "2019–",
+  "year_start": 2019,
+  "body": "5-door SUV",
+  "origin": "France",
+  "category": "Compact SUV",
+  "tags": [
+    "Hybrid",
+    "Inline-4",
+    "FWD",
+    "B-segment"
+  ],
+  "tagline": "Renault's small SUV, updated in 2024 and now with a 160 PS 1.8 full hybrid that reaches 100 km/h in 8.5 seconds.",
+  "specs": {
+    "config": "Inline-4",
+    "displacement_cc": 1789,
+    "drivetrain": "FWD",
+    "engine": "1.8 L inline-four petrol full hybrid (E-Tech 160)",
+    "layout": "Front engine",
+    "power": {
+      "ps": 160
+    },
+    "top_speed": {
+      "kmh": 180
+    },
+    "torque": {
+      "nm": 265,
+      "note": "System torque"
+    },
+    "transmission": "Multi-mode clutchless automatic",
+    "weight_kg": 1441,
+    "weight_note": "Kerb weight, Esprit Alpine trim",
+    "zero_to_100": 8.5
+  },
+  "spec_note": "Renault's French figures (May 2025 brochure) for the full hybrid E-Tech 160: 160 ch system power, the petrol engine alone makes 109 ch at 5,350 rpm. ADAC lists 158 PS and 8.9 s to 100 km/h for the German car.",
+  "value": {
+    "as_of": "2025",
+    "eur": 28550,
+    "note": "German list price for the full hybrid E-Tech 160 Evolution, from May 2025."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2024 Renault Captur II Automesse Ludwigsburg 2024 IMG 1506.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2024 Renault Captur II Automesse Ludwigsburg 2024 IMG 1382.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 Renault Captur II IMG 9306.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 Renault Captur II Automesse Ludwigsburg 2024 IMG 1375.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second generation Captur was introduced in 2019 and is built in Valladolid, Spain. A facelift revealed on 4 April 2024 brought a restyled front, new rear light graphics and the latest Renault logo.",
+    "It is a subcompact crossover SUV with five doors and front-wheel drive. It shares the CMF-B platform with the Clio V, the Nissan Juke and the European Arkana.",
+    "It sits below the Symbioz and Arkana in Renault's SUV range. The facelift range is sold in Evolution, Techno and Esprit Alpine trims in Germany."
+  ],
+  "engineering": [
+    "The current full hybrid uses a 1.8 litre four-cylinder petrol engine with two electric motors. Renault lists a 36 kW main motor, a 15 kW high-voltage starter generator and a 1.4 kWh battery.",
+    "Power goes to the front wheels through a multi-mode clutchless dog box. Renault says the system starts in electric mode and recovers energy through deceleration and braking.",
+    "The 160 version replaced the earlier 1.6 litre full hybrid in 2025. Renault quotes 4.3 litres per 100 km and a braked towing capacity of 1,000 kg for this powertrain."
+  ],
+  "variants": [
+    {
+      "name": "Captur TCe 115",
+      "note": "Petrol version listed by ADAC in Germany from September 2025.",
+      "power": "115 PS",
+      "years": "2025–"
+    },
+    {
+      "name": "Captur Mild Hybrid 140 EDC",
+      "note": "Mild hybrid petrol with EDC automatic gearbox.",
+      "power": "140 PS",
+      "years": "2024–"
+    },
+    {
+      "name": "Captur Full Hybrid E-Tech 145",
+      "note": "Earlier facelift full hybrid, replaced by the 160 version in Germany.",
+      "power": "143 PS",
+      "years": "2024–2025"
+    },
+    {
+      "name": "Captur Full Hybrid E-Tech 160",
+      "note": "Current 1.8 litre full hybrid.",
+      "power": "160 PS",
+      "years": "2025–"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Captur has been sold in Europe as the Mitsubishi ASX since 2023.",
+      "title": "Also a Mitsubishi"
+    },
+    {
+      "text": "European Captur production is at Renault's Valladolid plant in Spain.",
+      "title": "Built in Spain"
+    },
+    {
+      "text": "The 2024 facelift replaced the RS Line trim with Esprit Alpine at the top of the range.",
+      "title": "Esprit Alpine flagship"
+    },
+    {
+      "text": "Renault quotes a braked towing capacity of 1,000 kg for the E-Tech 160 hybrid.",
+      "title": "Tows one tonne"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Renault Captur",
+      "url": "https://en.wikipedia.org/wiki/Renault_Captur"
+    },
+    {
+      "label": "ADAC: Renault Captur II facelift prices and power",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/captur/ii-facelift/"
+    },
+    {
+      "label": "ADAC: Captur Full Hybrid E-Tech 160 Esprit Alpine data",
+      "url": "https://si.adac.de/fahrzeugwelt/auto/renault/renault-captur-5600/?deliveryOptionId=75322&deposit=1000&financeProduct=VARIO&mileage=10000&term=48&variant=13074"
+    },
+    {
+      "label": "Renault: New full hybrid E-Tech 160 hp powertrain",
+      "url": "https://media.renault.com/new-full-hybrid-e-tech-160-hp-powertrain-twofold-benefits-more-power-less-fuel?lang=eng"
+    },
+    {
+      "label": "Renault France: Captur brochure (May 2025)",
+      "url": "https://www.fiches-auto.fr/catalogues-pdf-officiels/656-Captur-II-25_10_2025-ct_captur_hjb_fr_mai_2025.pdf"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}

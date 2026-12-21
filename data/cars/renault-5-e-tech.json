@@ -1,0 +1,150 @@
+{
+  "make": "Renault",
+  "model": "5 E-Tech electric",
+  "slug": "5-e-tech",
+  "generation": "AmpR Small",
+  "years": "2024–",
+  "year_start": 2024,
+  "body": "5-door hatchback",
+  "origin": "France",
+  "category": "Electric city car",
+  "tags": [
+    "Electric",
+    "FWD",
+    "Hatchback",
+    "52 kWh"
+  ],
+  "tagline": "A five-door electric hatchback with 150 PS, a 52 kWh battery and 417 km of German-market WLTP range.",
+  "specs": {
+    "config": "Electric",
+    "drivetrain": "FWD",
+    "engine": "Front electric motor, 52 kWh battery (150 Comfort Range)",
+    "layout": "Front motor",
+    "power": {
+      "ps": 150
+    },
+    "top_speed": {
+      "kmh": 150,
+      "limited": true
+    },
+    "torque": {
+      "nm": 245
+    },
+    "transmission": "Single-speed automatic reduction gear",
+    "weight_kg": 1524,
+    "weight_note": "EU kerb weight with driver and luggage",
+    "zero_to_100": 8.0
+  },
+  "spec_note": "European figures for the German market 150 Comfort Range version, from the Renault Deutschland price list valid from 3 November 2026. That list gives 417 km combined WLTP range. Renault's August 2026 update quoted up to 430 km WLTP for updated Comfort Range cars, so range varies by market and build date. Weight includes a 68 kg driver and 7 kg of luggage. No displacement is listed because the car is electric.",
+  "value": {
+    "as_of": "2026",
+    "eur": 28490,
+    "note": "German list price for the Evolution 150 Comfort Range, November 2026."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Renault 5 E-Tech Electric DSC 7281.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Renault 5 E-Tech Electric DSC 7168.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2025 Renault 5 E-Tech in Jaune Pop nacré, rear left.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Renault 5 E-Tech Electric DSC 2697 (cropped).jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Renault 5 E-Tech electric went into production in 2024 at Douai in northern France. It is a new electric car that uses the name and some styling cues of the original Renault 5 from 1972.",
+    "It is a five-door hatchback with a front motor and front-wheel drive. The boot holds 326 litres and the wheelbase is 2.54 metres.",
+    "The 150 Comfort Range version has a 52 kWh battery and 150 PS. In the German November 2026 list it covers 417 km on the combined WLTP cycle and reaches 100 km/h in 8 seconds."
+  ],
+  "engineering": [
+    "The car sits on the AmpR Small platform, built for small electric cars. It has a multi-link rear suspension, which is uncommon in this class.",
+    "The motor is a wound-rotor synchronous type with no permanent magnets and no rare earths. It drives the front wheels through a single-speed reduction gear.",
+    "Charging is 11 kW on AC and up to 100 kW on DC for the 52 kWh version. Renault lists a DC charge from 15 to 80 percent in 30 minutes, and the car can supply power back out through V2L and V2G."
+  ],
+  "variants": [
+    {
+      "name": "120 Urban Range",
+      "note": "40 kWh battery. German list gives 225 Nm, 9 seconds to 100 km/h and 317 km combined range.",
+      "power": "122 PS",
+      "years": "2024–"
+    },
+    {
+      "name": "150 Comfort Range",
+      "note": "52 kWh battery. The version used for the main figures in this file.",
+      "power": "150 PS",
+      "years": "2024–"
+    },
+    {
+      "name": "Five",
+      "note": "Updated entry version announced in August 2026 with a 36.5 kWh LFP battery and up to 305 km WLTP range.",
+      "power": "110 hp",
+      "years": "2026–"
+    },
+    {
+      "name": "Alpine A290",
+      "note": "Alpine version on the same platform with a 52 kWh battery. 220 hp is the top version.",
+      "power": "220 hp",
+      "years": "2024–"
+    }
+  ],
+  "facts": [
+    {
+      "text": "It won European Car of the Year 2025 jointly with the Alpine A290.",
+      "title": "Car of the Year"
+    },
+    {
+      "text": "The 100,000th car, a Techno with the 52 kWh battery, was built at Douai in late November 2025, 15 months after production started.",
+      "title": "100,000 built"
+    },
+    {
+      "text": "The number 5 on the bonnet works as a charge indicator.",
+      "title": "Charge gauge 5"
+    },
+    {
+      "text": "The rear door handles are hidden to echo the three-door look of the original car.",
+      "title": "Hidden rear handles"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Renault: updated Renault 5 E-Tech range, August 2026",
+      "url": "https://media.renault.com/the-renault-5-e-tech-electric-range-gains-fresh-appeal-with-greater-efficiency-range-and-versatility-right-from-entry-level-along-with-new-colours-and-features/?lang=eng"
+    },
+    {
+      "label": "Renault: Renault 5 E-Tech electric launch",
+      "url": "https://media.renault.com/renault-5-e-tech-electric-the-electric-renaulutionary-pop-icon/?lang=eng"
+    },
+    {
+      "label": "Wikipedia: Renault 5 E-Tech",
+      "url": "https://en.wikipedia.org/wiki/Renault_5_E-Tech"
+    },
+    {
+      "label": "electrive: Renault 5 gains more range and new entry-level LFP version",
+      "url": "https://electrive.com/2026/08/25/renault-5-gains-more-range-and-new-entry-level-lfp-version"
+    },
+    {
+      "label": "Motoring Research: the 100,000th new Renault 5 has been built",
+      "url": "https://www.motoringresearch.com/car-news/renault-5-e-tech-production-milestone/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}
