@@ -1,0 +1,149 @@
+{
+  "make": "Renault",
+  "model": "Clio",
+  "slug": "clio-vi",
+  "generation": "VI",
+  "years": "2025–",
+  "year_start": 2025,
+  "body": "5-door hatchback",
+  "origin": "France",
+  "category": "City car",
+  "tags": [
+    "Hybrid",
+    "Inline-4",
+    "FWD",
+    "E-Tech"
+  ],
+  "tagline": "The sixth Clio, built for 17 million fans: a new 160 PS full hybrid that reaches 100 km/h in 8.3 seconds.",
+  "specs": {
+    "engine": "1.8 L four-cylinder petrol engine with two electric motors (full hybrid E-Tech)",
+    "config": "Inline-4",
+    "displacement_cc": 1789,
+    "power": {
+      "ps": 160
+    },
+    "torque": {
+      "nm": 270,
+      "rpm": "3,750"
+    },
+    "transmission": "Multi-mode automatic (clutchless dog-clutch)",
+    "drivetrain": "FWD",
+    "layout": "Front engine, transverse",
+    "zero_to_100": 8.3,
+    "top_speed": {
+      "kmh": 180
+    }
+  },
+  "spec_note": "Figures for the French-market Clio VI full hybrid E-Tech 160, 2026. Power and torque are system figures; the petrol engine alone makes 110 PS. Weight is not shown because published figures vary by trim.",
+  "value": {
+    "eur": 24600,
+    "as_of": "2026",
+    "note": "Approx. French starting price of the E-Tech 160, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Renault Clio VI IMG 4563.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Renault Clio VI IMG 4576.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Renault Clio VI IMG 5622.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Renault Clio VI IMG 4569.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Renault revealed the sixth-generation Clio in September 2025, and it went into production at the Oyak-Renault plant in Bursa, Turkey. Orders opened in France in October 2025.",
+    "It is a five-door supermini with a new design and a new cabin, with two 10-inch screens and Google built in. Engines are petrol, petrol-LPG and a full hybrid; there is no diesel.",
+    "The full hybrid E-Tech 160 tops the range. In December 2026 Renault announced that Clio sales had passed 17 million across six generations since 1990."
+  ],
+  "engineering": [
+    "The E-Tech 160 combines a 1.8-litre naturally aspirated four-cylinder petrol engine with two electric motors and a 1.4 kWh battery. The system can switch between electric, petrol and combined operation.",
+    "Renault uses a multi-mode automatic transmission with dog clutches and no conventional clutch. The system manages the petrol engine and electric motors without requiring the driver to select gears manually.",
+    "The hybrid system makes 160 PS and 270 Nm, for 0–100 km/h in 8.3 seconds and 180 km/h. Renault says it can run on electricity for up to 80% of the time in town."
+  ],
+  "variants": [
+    {
+      "name": "Clio VI TCe 115",
+      "years": "2025–",
+      "power": "115 PS",
+      "note": "1.2-litre petrol engine. Available with a manual or EDC automatic transmission."
+    },
+    {
+      "name": "Clio VI Eco-G 120 EDC",
+      "years": "2026–",
+      "power": "120 PS",
+      "note": "Bi-fuel petrol and LPG version with an automatic EDC transmission."
+    },
+    {
+      "name": "Clio VI full hybrid E-Tech 160",
+      "years": "2025–",
+      "power": "160 PS",
+      "note": "1.8-litre petrol hybrid system with two electric motors and a multi-mode automatic transmission."
+    },
+    {
+      "name": "Clio V",
+      "years": "2019–2025",
+      "power": "—",
+      "note": "Previous generation, with a 1.6 E-Tech hybrid"
+    }
+  ],
+  "facts": [
+    {
+      "title": "17 million",
+      "text": "Renault announced on 15 December 2026 that Clio sales had passed 17 million since 1990."
+    },
+    {
+      "title": "No diesel",
+      "text": "The Clio VI is offered with petrol, LPG and hybrid engines, but no diesel."
+    },
+    {
+      "title": "Electric in town",
+      "text": "Renault says the hybrid can drive on electricity up to 80% of the time in urban use."
+    },
+    {
+      "title": "29 driver aids",
+      "text": "Renault lists up to 29 advanced driver-assistance systems."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Renault France: Clio full hybrid E-Tech",
+      "url": "https://www.renault.fr/vehicules-hybrides/clio-e-tech-hybride.html"
+    },
+    {
+      "label": "Renault Group: the 160 hp hybrid engine of New Clio",
+      "url": "https://www.renaultgroup.com/en/magazine/energy-and-powertrains/efficiency-and-driving-pleasure-aboard-new-clio-thanks-to-the-160-hp-hybrid-engine/"
+    },
+    {
+      "label": "Automobile Propre: Renault Clio 6 E-Tech technical data",
+      "url": "https://www.automobile-propre.com/voitures/renault-clio-6-e-tech/fiche-technique/"
+    },
+    {
+      "label": "Oyak: the new Renault Clio sixth generation (Bursa production)",
+      "url": "https://oyak.com.tr/en/oyak-companies/company-news/turkiyes-most-preferred-model-the-new-renault-clio-takes-to-the-stage-again-with-its-sixth-generation"
+    },
+    {
+      "label": "Autofácil: Renault Clio passes 17 million",
+      "url": "https://www.autofacil.es/renault-clio-17-millones-unidades/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}
