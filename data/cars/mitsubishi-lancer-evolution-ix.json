@@ -1,0 +1,154 @@
+{
+  "make": "Mitsubishi",
+  "model": "Lancer Evolution IX",
+  "slug": "lancer-evolution-ix",
+  "generation": "Ninth generation (CT9A)",
+  "years": "2005–2007",
+  "year_start": 2005,
+  "year_end": 2007,
+  "body": "4-door saloon",
+  "origin": "Japan",
+  "category": "Sports saloon",
+  "tags": [
+    "Turbo",
+    "Inline-4",
+    "AWD",
+    "Rally"
+  ],
+  "tagline": "A 280 PS turbocharged saloon with all-wheel drive and a six-speed manual gearbox.",
+  "specs": {
+    "config": "Inline-4",
+    "displacement_cc": 1997,
+    "drivetrain": "AWD",
+    "engine": "2.0 L 4G63 MIVEC turbo inline-four",
+    "layout": "Front engine",
+    "power": {
+      "ps": 280,
+      "rpm": "6,500"
+    },
+    "top_speed": {
+      "kmh": 250
+    },
+    "torque": {
+      "nm": 355,
+      "rpm": "3,500"
+    },
+    "transmission": "6-speed manual",
+    "weight_kg": 1540,
+    "weight_note": "EU kerb weight",
+    "zero_to_100": 5.7
+  },
+  "spec_note": "European figures. The main spec version is the German market Lancer Evolution IX saloon listed by ADAC for November 2005 to July 2008, with a six-speed manual gearbox. Production of the Evolution IX ran from March 2005 to June 2007. Japanese market cars were advertised at 280 PS under a makers agreement, while other sources list 291 PS for the same engine in some markets. The European ADAC figures are used here.",
+  "value": {
+    "as_of": "2026",
+    "eur": 45000,
+    "note": "Estimate only. Typical European used asking price for a sound car in December 2026. Prices vary widely with condition, mileage and originality."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "by": "Tokumeigakarinoaoshima",
+    "file": "The frontview of Mitsubishi LANCER Evolution IX MR GSR (GH-CT9A).jpg",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "by": "Tokumeigakarinoaoshima",
+      "file": "The rearview of Mitsubishi LANCER Evolution IX MR GSR (GH-CT9A) (cropped).jpg",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mitsubishi GH-CT9A Lancer Evolution Ⅸ GSR (22111216031).jpg",
+      "by": "先従隗始",
+      "lic": "CC0"
+    },
+    {
+      "file": "2005 Mitsubishi Lancer Evolution IX FQ-340.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Lancer Evolution IX was introduced in Japan on 3 March 2005. It was shown for Europe at the Geneva Motor Show on the same day. Production ran to June 2007.",
+    "It is the ninth Evolution model based on the Lancer saloon. A wagon version was also built for Japan from August 2005 to November 2006.",
+    "The car kept the 2.0 litre 4G63 turbo engine of earlier models. It was the last Evolution to use that engine family before the Evolution X changed to a new unit."
+  ],
+  "engineering": [
+    "The 1,997 cc 4G63 engine gained MIVEC variable valve timing on the intake camshaft. It also had a revised turbocharger. European cars were listed at 280 PS and 355 Nm.",
+    "Power goes to all four wheels. European and Japanese cars used an active centre differential and Super Active Yaw Control at the rear axle. The driver could select tarmac, gravel or snow modes.",
+    "The body used aluminium for the roof on some versions to lower weight. Recaro seats, Brembo brakes and a large rear wing were part of the standard specification on many models."
+  ],
+  "variants": [
+    {
+      "name": "Evolution IX RS",
+      "note": "Lightweight version with a five-speed manual gearbox and minimal interior trim. Japanese market torque was listed at 407 Nm.",
+      "power": "280 PS",
+      "years": "2005–2007"
+    },
+    {
+      "name": "Evolution IX GSR",
+      "note": "Six-speed manual version with Bilstein dampers and Super Active Yaw Control. Japanese market torque was listed at 400 Nm.",
+      "power": "280 PS",
+      "years": "2005–2007"
+    },
+    {
+      "name": "Evolution IX MR",
+      "note": "Mitsubishi Racing specification with BBS wheels on the GSR and lowered Bilstein suspension.",
+      "power": "280 PS",
+      "years": "2006–2007"
+    },
+    {
+      "name": "Evolution IX FQ-360",
+      "note": "United Kingdom version with 492 Nm of torque. It was sold for super unleaded petrol only.",
+      "power": "371 PS",
+      "years": "2006–2007"
+    },
+    {
+      "name": "Evolution Wagon",
+      "note": "Japanese market estate with a six-speed manual in GT form or a five-speed automatic in GT-A form.",
+      "power": "280 PS",
+      "years": "2005–2006"
+    },
+    {
+      "name": "Lancer Evolution VII",
+      "years": "2001–2003",
+      "power": "280 PS",
+      "note": "An earlier CT9A Evo",
+      "link": "/mitsubishi/lancer-evolution-vii/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Evolution IX was the final model to use the 4G63 engine. The Evolution X moved to the 4B11T.",
+      "title": "Last 4G63 Evolution"
+    },
+    {
+      "text": "Variable intake valve timing was new for the Evolution IX. It changed timing only, not valve lift.",
+      "title": "MIVEC added"
+    },
+    {
+      "text": "Mitsubishi built an Evolution Wagon for Japan. Total wagon production was 2,915 cars.",
+      "title": "Wagon version built"
+    },
+    {
+      "text": "United Kingdom cars were sold as FQ-300, FQ-320, FQ-340 and later FQ-360, named for their approximate power.",
+      "title": "UK FQ models"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Mitsubishi Lancer Evolution",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution"
+    },
+    {
+      "label": "ADAC: Mitsubishi Lancer Evolution IX technical data",
+      "url": "https://si.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mitsubishi/lancer-evo/9generation/205024/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

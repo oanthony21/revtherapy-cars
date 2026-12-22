@@ -1,0 +1,157 @@
+{
+  "make": "Subaru",
+  "model": "Impreza WRX STI",
+  "slug": "impreza-wrx-sti-gd",
+  "generation": "GD (second generation)",
+  "years": "2000–2007",
+  "year_start": 2000,
+  "year_end": 2007,
+  "body": "4-door saloon",
+  "origin": "Japan",
+  "category": "Sports saloon",
+  "tags": [
+    "Turbocharged",
+    "Flat-4",
+    "AWD",
+    "Manual"
+  ],
+  "tagline": "A 280 PS turbocharged flat-four saloon with all-wheel drive and a six-speed manual gearbox.",
+  "specs": {
+    "config": "Flat-4",
+    "displacement_cc": 2457,
+    "drivetrain": "AWD",
+    "engine": "2.5 L turbocharged flat-four petrol (EJ257)",
+    "layout": "Front engine",
+    "power": {
+      "ps": 280,
+      "rpm": "5,600"
+    },
+    "top_speed": {
+      "kmh": 255
+    },
+    "torque": {
+      "nm": 392,
+      "rpm": "4,000"
+    },
+    "transmission": "6-speed manual",
+    "weight_kg": 1495,
+    "weight_note": "Kerb weight",
+    "zero_to_100": 5.4
+  },
+  "spec_note": "European figures. Main spec is the second facelift 2.5 litre car sold from 2005 to 2007. Earlier European cars used a 2.0 litre engine. Output varied by market, from 265 PS to 280 PS.",
+  "value": {
+    "as_of": "2026",
+    "eur": 27000,
+    "note": "Estimate for a sound used GD car in Europe. Prices vary widely with condition, mileage and originality."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "by": "Ethan Llamas",
+    "file": "2007 Subaru Impreza WRX STI in WR Blue Pearl, front left.jpg",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "by": "Ethan Llamas",
+      "file": "2007 Subaru Impreza WRX STI in WR Blue Pearl, rear right.jpg",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2005 Subaru Impreza WRX STI, Front Left, 06-20-2020.jpg",
+      "by": "SsmIntrigue",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "by": "Jeremy",
+      "file": "2006 Subaru Impreza WRX STI sedan (21733354913).jpg",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The GD Impreza was the second generation car, built in Ota, Gunma, Japan from 2000 to 2007. The saloon used the GD code. The wagon used the GG code.",
+    "It had two facelifts. The first came in 2002 and the second in 2005. Owners use headlight nicknames for the three looks: bug-eye, blob-eye and hawk-eye.",
+    "The WRX STI was the top performance version. Early European cars used a 2.0 litre turbocharged flat-four. The later facelift car used a 2.5 litre engine in Europe."
+  ],
+  "engineering": [
+    "The engine sits low at the front because its four cylinders lie flat. A turbocharger and intercooler feed the engine. The bonnet scoop directs air to the intercooler.",
+    "Power goes to all four wheels through a six-speed manual gearbox. The STI gearbox was stronger than the five-speed unit used in the WRX.",
+    "Brembo brakes were standard on the STI, with four-piston front calipers and two-piston rear calipers. Some versions had a driver controlled centre differential."
+  ],
+  "variants": [
+    {
+      "name": "WRX STI 2.0 (Europe)",
+      "note": "Output and torque varied by market to meet local rules.",
+      "power": "265–280 PS",
+      "years": "2000–2005"
+    },
+    {
+      "name": "WRX STI 2.5 (Europe facelift)",
+      "note": "Main spec version in this file, with 392 Nm of torque.",
+      "power": "280 PS",
+      "years": "2005–2007"
+    },
+    {
+      "name": "WRX STI Spec C",
+      "note": "Lighter Japanese version with thinner glass and body panels.",
+      "power": "280 PS",
+      "years": "2001–2007"
+    },
+    {
+      "name": "S202 STI",
+      "note": "Limited Japanese run of 400 cars, based on the Spec C.",
+      "power": "320 PS",
+      "years": "2002"
+    },
+    {
+      "name": "S204",
+      "note": "Limited run of 600 cars with a 2.0 litre engine.",
+      "power": "320 PS",
+      "years": "2005–2006"
+    },
+    {
+      "name": "WRX STI Spec C Type RA-R",
+      "note": "Final special version, based on the Spec C.",
+      "power": "320 PS",
+      "years": "2007"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Owners call the three GD front ends bug-eye, blob-eye and hawk-eye.",
+      "title": "Three headlight looks"
+    },
+    {
+      "text": "The GD saloon was 40 mm wider than the previous model, which moved it into a higher Japanese tax class.",
+      "title": "Wider saloon body"
+    },
+    {
+      "text": "Subaru quoted large gains in torsional and bending stiffness over the previous Impreza.",
+      "title": "Stiffer shell"
+    },
+    {
+      "text": "STI quoted a kerb weight of 1,330 kg for the S202, about 140 kg less than a UK-spec WRX STI.",
+      "title": "S202 weight saving"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Subaru Impreza (second generation)",
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza_(second_generation)"
+    },
+    {
+      "label": "Wikipedia: Subaru Impreza WRX STI",
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza_WRX_STI"
+    },
+    {
+      "label": "Auto-Data: Impreza WRX STI 2.5 facelift technical specs",
+      "url": "https://www.auto-data.net/en/subaru-impreza-ii-facelift-2005-wrx-sti-2.5-280hp-awd-16084"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

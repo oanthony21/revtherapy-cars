@@ -1,0 +1,146 @@
+{
+  "make": "Mazda",
+  "model": "MX-5",
+  "slug": "mx-5-nd",
+  "generation": "ND (fourth generation)",
+  "years": "2015–",
+  "year_start": 2015,
+  "body": "2-door roadster",
+  "origin": "Japan",
+  "category": "Sports car",
+  "tags": [
+    "Roadster",
+    "Inline-4",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "A light two-seat roadster with a 132 PS 1.5 litre engine in current mainland European form.",
+  "specs": {
+    "config": "Inline-4",
+    "displacement_cc": 1496,
+    "drivetrain": "RWD",
+    "engine": "1.5 L Skyactiv-G inline-four petrol (G132)",
+    "layout": "Front mid-engine",
+    "power": {
+      "ps": 132,
+      "rpm": "7,000"
+    },
+    "top_speed": {
+      "kmh": 204
+    },
+    "torque": {
+      "nm": 152,
+      "rpm": "4,500"
+    },
+    "transmission": "6-speed manual",
+    "weight_kg": 1078,
+    "weight_note": "Minimum kerb weight including 75 kg driver, Austrian list. Range is 1,078 to 1,106 kg by trim.",
+    "zero_to_100": 8.3
+  },
+  "spec_note": "European figures. Main spec is the Austrian market soft top Skyactiv G132 Prime-line manual from Mazda's price list for cars first registered from 1 January 2026, model year 2025. The 2.0 litre engine was discontinued in mainland Europe in 2024, so the 1.5 is the current mainland European engine. It continued in the UK for longer. Weight is the minimum of Mazda's trim-dependent range and includes a 75 kg driver.",
+  "value": {
+    "as_of": "2026",
+    "eur": 34850,
+    "note": "Austrian list price for the soft top G132 Prime-line, including NoVA and VAT, for first registration from 1 January 2026."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "by": "Alexander-93",
+    "file": "Mazda MX-5 (ND) 1X7A7471.jpg",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "by": "MercurySable99",
+      "file": "2016 Mazda MX-5 Miata Grand Touring, rear left, 06-13-2026.jpg",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2015 Mazda MX-5 ND 2.0 SKYACTIV-G 160 i-ELOOP Rubinrot-Metallic Seitenansicht.jpg",
+      "by": "Kickaffe",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "by": "Johannes Maximilian",
+      "file": "Mazda MX-5 ND Wien 26 July 2020 JM (4).jpg",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The ND is the fourth generation MX-5. It was unveiled in September 2014 and production began in Hiroshima on 4 March 2015.",
+    "It is a two-seat roadster with a fabric roof that opens and closes by hand. A retractable fastback version, the RF, joined the range in late 2016.",
+    "The car is 105 mm shorter and about 100 kg lighter than the previous NC generation. Its kerb weight is close to 1,000 kg in basic form."
+  ],
+  "engineering": [
+    "The engine sits in a front mid position and drives the rear wheels. Mazda replaced the old hydraulic power steering with electric power steering on this generation.",
+    "European cars use naturally aspirated Skyactiv-G petrol engines with direct injection. The current mainland European 1.5 has a 13.0 to 1 compression ratio and a six-speed manual gearbox.",
+    "The 2024 ND3 update brought new lights, new infotainment, a revised steering rack and a new type of limited-slip differential. A DSC-Track mode was added for manual cars."
+  ],
+  "variants": [
+    {
+      "name": "MX-5 1.5 Skyactiv-G",
+      "note": "Base engine. Current mainland European version is listed at 132 PS.",
+      "power": "131-132 PS",
+      "years": "2015–"
+    },
+    {
+      "name": "MX-5 2.0 Skyactiv-G",
+      "note": "Early European 2.0 litre version.",
+      "power": "160 PS",
+      "years": "2015-2018"
+    },
+    {
+      "name": "MX-5 2.0 Skyactiv-G revised",
+      "note": "Revised engine with 205 Nm and a 7,500 rpm redline. Withdrawn from mainland Europe in 2024.",
+      "power": "184 PS",
+      "years": "2018-2024"
+    },
+    {
+      "name": "MX-5 RF",
+      "note": "Retractable fastback roof version. Current Austrian G132 RF reaches 100 km/h in 8.6 seconds.",
+      "power": "132 PS",
+      "years": "2016–"
+    },
+    {
+      "name": "MX-5 30th Anniversary Edition",
+      "note": "Limited edition in Racing Orange. Production was 3,000 cars worldwide.",
+      "power": "184 PS",
+      "years": "2019"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The ND won World Car of the Year and World Car Design of the Year on 24 March 2016.",
+      "title": "World Car winner"
+    },
+    {
+      "text": "Production is at Mazda's Ujina Plant No. 1 in Hiroshima, Japan.",
+      "title": "Built in Hiroshima"
+    },
+    {
+      "text": "The current soft top boot holds 130 litres. The RF boot holds 127 litres.",
+      "title": "Small boot"
+    },
+    {
+      "text": "At 3,915 mm long, the ND is 105 mm shorter than the NC it replaced.",
+      "title": "Shorter than before"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mazda Austria: MX-5 price list and technical data, 2026",
+      "url": "https://media-assets.mazda.eu/raw/upload//mazdaat/globalassets/01-global/downloads/preisliste/2025/nova26-jan/mazda_mx-5preisliste_nova26.pdf?rnd=4ae77c"
+    },
+    {
+      "label": "Wikipedia: Mazda MX-5 (ND)",
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(ND)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

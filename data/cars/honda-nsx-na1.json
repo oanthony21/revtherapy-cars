@@ -1,0 +1,159 @@
+{
+  "make": "Honda",
+  "model": "NSX",
+  "slug": "nsx-na1-na2",
+  "generation": "First generation (NA1/NA2)",
+  "years": "1990–2005",
+  "year_start": 1990,
+  "year_end": 2005,
+  "body": "2-door coupe",
+  "origin": "Japan",
+  "category": "Supercar",
+  "tags": [
+    "V6",
+    "VTEC",
+    "Mid-engine",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "A mid-engined aluminium coupe with a 280 PS 3.2 litre VTEC V6 and a six-speed manual gearbox.",
+  "specs": {
+    "config": "V6",
+    "displacement_cc": 3179,
+    "drivetrain": "RWD",
+    "engine": "3.2 L V6 petrol (C32B VTEC)",
+    "layout": "Transverse rear mid-engine",
+    "power": {
+      "ps": 280,
+      "rpm": "7,300"
+    },
+    "top_speed": {
+      "kmh": 275,
+      "limited": false
+    },
+    "torque": {
+      "nm": 298,
+      "rpm": "5,300"
+    },
+    "transmission": "6-speed manual",
+    "weight_kg": 1370,
+    "weight_note": "EU kerb weight",
+    "zero_to_100": 5.7
+  },
+  "spec_note": "European figures. Main spec version is the German market NSX 3.2 24V coupe with six-speed manual, listed by ADAC from March 1997 to April 2002. European output is 280 PS. North American and Japanese 3.2 litre cars were quoted higher, at 294 PS. The automatic kept the 3.0 litre engine for the whole production run.",
+  "value": {
+    "as_of": "2026",
+    "eur": 120000,
+    "note": "Estimate for a standard manual car in good condition in December 2026, based on a German classic price guide value of 120,000 euros for condition grade 2. Cars in lesser condition are valued well below this, and NSX-R and other special versions well above it."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "by": "Mr.choppers",
+    "file": "1991 Acura NSX, front left (Huntington).jpg",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "by": "Mr.choppers",
+      "file": "1991 Acura NSX, rear right (Huntington).jpg",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "by": "Mr.choppers",
+      "file": "1991 Acura NSX in Formula Red, left side.jpg",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "by": "Elise240SX",
+      "file": "1994 Acura NSX in Formula Red, Front Right, 07-15-2022.jpg",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The first generation NSX was built in Japan from August 1990 to 30 November 2005. It was sold as the Honda NSX in most markets and as the Acura NSX in North America and Hong Kong.",
+    "It is a two-seat coupe with the engine behind the cabin and drive to the rear wheels. A targa version, the NSX-T, joined the range in 1995, and a facelift with fixed headlamps replaced the pop-up lamps for 2002.",
+    "More than 18,000 were sold worldwide by the end of June 2005. Only 271 were delivered in Germany, so most cars now offered in Europe are imports."
+  ],
+  "engineering": [
+    "The body is an all-aluminium semi-monocoque with extruded aluminium frame parts and aluminium suspension components. Honda said the aluminium body saved nearly 200 kg compared with steel.",
+    "The transverse V6 uses VTEC variable valve timing and titanium connecting rods. The original 3.0 litre C30A gave 274 PS in Europe. From 1997 the manual car used the 3.2 litre C32B with 280 PS in Europe and a six-speed gearbox.",
+    "Suspension is double wishbone at both ends, with forged aluminium arms. The car also had a four-channel anti-lock braking system and electric power steering, both early uses of the technology in a production car."
+  ],
+  "variants": [
+    {
+      "name": "NSX 3.0 manual (NA1)",
+      "note": "Original C30A VTEC V6 with five-speed manual gearbox in Europe.",
+      "power": "274 PS",
+      "years": "1990–1997"
+    },
+    {
+      "name": "NSX 3.0 automatic (NA1)",
+      "note": "Four-speed automatic. It kept the 3.0 litre engine until production ended.",
+      "power": "256 PS",
+      "years": "1990–2005"
+    },
+    {
+      "name": "NSX-R (NA1)",
+      "note": "Japan only lightweight version. Honda built 483 and cut weight to 1,230 kg.",
+      "power": "3.0 litre V6",
+      "years": "1992–1995"
+    },
+    {
+      "name": "NSX-T",
+      "note": "Removable targa roof version, with extra body reinforcement.",
+      "power": "274–280 PS",
+      "years": "1995–2005"
+    },
+    {
+      "name": "NSX 3.2 manual (NA2)",
+      "note": "C32B engine and six-speed manual. European output shown here.",
+      "power": "280 PS",
+      "years": "1997–2005"
+    },
+    {
+      "name": "NSX facelift",
+      "note": "Fixed xenon headlamps replaced the pop-up lamps, with revised suspension.",
+      "power": "280 PS",
+      "years": "2002–2005"
+    }
+  ],
+  "facts": [
+    {
+      "text": "NSX began as NS-X, for New Sportscar eXperimental, before Honda shortened the name for production.",
+      "title": "Name meaning"
+    },
+    {
+      "text": "It was the first production car with an all-aluminium semi-monocoque body structure.",
+      "title": "Aluminium body first"
+    },
+    {
+      "text": "Ayrton Senna tested a prototype at Suzuka and asked Honda to make the chassis stiffer.",
+      "title": "Senna drove prototype"
+    },
+    {
+      "text": "The V6 used titanium connecting rods, a first for a production car engine at the time.",
+      "title": "Titanium connecting rods"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Honda NSX (first generation)",
+      "url": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)"
+    },
+    {
+      "label": "ADAC: Honda NSX 3.2 24V technical data",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/nsx/1generation/324014/"
+    },
+    {
+      "label": "Chromradar: Honda NSX market value 2026",
+      "url": "https://www.chromradar.de/marktwert/honda/nsx"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

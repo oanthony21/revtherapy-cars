@@ -1,0 +1,147 @@
+{
+  "make": "Mazda",
+  "model": "RX-7",
+  "slug": "rx-7-fd",
+  "generation": "Third generation (FD)",
+  "years": "1991–2002",
+  "year_start": 1991,
+  "year_end": 2002,
+  "body": "2-door coupe",
+  "origin": "Japan",
+  "category": "Sports coupe",
+  "tags": [
+    "Rotary",
+    "Twin-turbo",
+    "RWD",
+    "Coupe"
+  ],
+  "tagline": "A twin-turbo rotary coupe with 239 PS in European form and rear-wheel drive.",
+  "specs": {
+    "config": "Rotary",
+    "displacement_cc": 1308,
+    "drivetrain": "RWD",
+    "engine": "1.3 L 13B-REW twin-rotor sequential twin-turbo rotary",
+    "layout": "Front mid-engine",
+    "power": {
+      "ps": 239,
+      "rpm": "6,500"
+    },
+    "top_speed": {
+      "kmh": 250
+    },
+    "torque": {
+      "nm": 294,
+      "rpm": "5,000"
+    },
+    "transmission": "5-speed manual",
+    "weight_kg": 1325,
+    "weight_note": "European specification weight listed by Wikipedia. Auto-Data lists 1,280 kg for the 239 PS car.",
+    "zero_to_100": 5.3
+  },
+  "spec_note": "European figures for the Series 6 EU-spec car sold in Europe in the early 1990s. Japanese cars were rated higher, at 255 PS at launch and up to 280 PS later. Production ran from October 1991 to August 2002 in Japan, while European sales ended much earlier.",
+  "value": {
+    "as_of": "2026",
+    "eur": 55000,
+    "note": "Estimate for a good European-market FD in 2026. Asking prices vary widely by condition, originality and whether the car is a European, Japanese or US version."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "by": "Mr.choppers",
+    "file": "1994 Mazda RX-7 R2 in Vintage Red, front left (Lime Rock).jpg",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "Mazda RX-7 FD3S, rear right, 05-05-2024.jpg",
+      "by": "Ethan Llamas",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mazda-RX-7-FD.jpg",
+      "by": "IFCAR",
+      "lic": "Public domain"
+    },
+    {
+      "file": "FD Mazda RX-7.jpg",
+      "by": "Aaron Lai",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The FD was the third and final RX-7 generation. Production began in October 1991, sales started in Japan that December, and the last cars were built in August 2002. A total of 68,589 FD cars were produced.",
+    "It is a two-door coupe with a front mid-engine layout and rear-wheel drive. Most export cars had two seats, while a 2+2 layout was offered in Japan.",
+    "Europe received one version only, and just 1,152 cars were sold through the official Mazda network. Sales in most of Europe ended after 1995, while Japanese production continued to 2002."
+  ],
+  "engineering": [
+    "The 13B-REW is a 1,308 cc twin-rotor rotary engine. It uses sequential twin turbochargers, with the first turbo working from low revs and the second joining higher in the rev range.",
+    "European cars were rated at 239 PS and 294 Nm. Japanese launch cars had 255 PS, and later Japanese sporting versions reached 280 PS.",
+    "The gearbox choices were a five-speed manual and, on some versions, a four-speed automatic. The engine sits behind the front axle line, which helps weight distribution."
+  ],
+  "variants": [
+    {
+      "name": "EU-spec",
+      "note": "The single version sold through the official European network.",
+      "power": "239 PS",
+      "years": "1992–1995"
+    },
+    {
+      "name": "Type R",
+      "note": "Japanese sporting version with a five-speed manual gearbox.",
+      "power": "255 PS",
+      "years": "1992–1995"
+    },
+    {
+      "name": "RX-7 SP",
+      "note": "Australian special version built for production car racing.",
+      "power": "277 PS",
+      "years": "1995"
+    },
+    {
+      "name": "Type RS",
+      "note": "Late Japanese version with larger brakes and Bilstein suspension.",
+      "power": "280 PS",
+      "years": "1998–2002"
+    },
+    {
+      "name": "Spirit R",
+      "note": "Final limited series. The automatic Type C had 255 PS.",
+      "power": "280 PS",
+      "years": "2002"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The FD was the third and last RX-7. Production ended in August 2002.",
+      "title": "Final RX-7 generation"
+    },
+    {
+      "text": "The 13B-REW used two turbochargers working in sequence rather than together at all times.",
+      "title": "Sequential twin turbos"
+    },
+    {
+      "text": "Only 1,152 FD cars were sold through the official Mazda network in Europe.",
+      "title": "Rare in Europe"
+    },
+    {
+      "text": "Mazda built 1,504 Spirit R cars as the final limited series in 2002.",
+      "title": "Spirit R run"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Mazda RX-7",
+      "url": "https://en.wikipedia.org/wiki/Mazda_RX-7"
+    },
+    {
+      "label": "Auto-Data: Mazda RX-7 FD Wankel Twin Turbo 239 PS",
+      "url": "https://www.auto-data.net/en/mazda-rx-7-iii-fd-wankel-twin-turbo-239hp-11127"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

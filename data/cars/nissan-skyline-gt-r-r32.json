@@ -1,0 +1,157 @@
+{
+  "make": "Nissan",
+  "model": "Skyline GT-R R32",
+  "slug": "skyline-gt-r-r32",
+  "generation": "R32 (BNR32)",
+  "years": "1989–1994",
+  "year_start": 1989,
+  "year_end": 1994,
+  "body": "2-door coupe",
+  "origin": "Japan",
+  "category": "Sports coupe",
+  "tags": [
+    "Twin-turbo",
+    "Inline-6",
+    "AWD",
+    "Group A"
+  ],
+  "tagline": "A 280 PS twin-turbo coupe with all-wheel drive, built for Group A racing.",
+  "specs": {
+    "config": "Inline-6",
+    "displacement_cc": 2568,
+    "drivetrain": "AWD",
+    "engine": "2.6 L twin-turbocharged inline-six petrol (RB26DETT)",
+    "layout": "Front engine",
+    "power": {
+      "ps": 280,
+      "rpm": "6,800"
+    },
+    "top_speed": {
+      "kmh": 180,
+      "limited": true
+    },
+    "torque": {
+      "nm": 353,
+      "rpm": "4,400"
+    },
+    "transmission": "5-speed manual",
+    "weight_kg": 1430,
+    "weight_note": "Curb weight for the standard car",
+    "zero_to_100": 5.6
+  },
+  "spec_note": "Japanese-market standard car. Power is the official Japanese rating of 280 PS. The 0 to 100 km/h time of 5.6 seconds is a claimed figure. Top speed is the Japanese-market limited figure of 180 km/h. Higher unrestricted figures were quoted in other markets and are not used here.",
+  "value": {
+    "as_of": "2026",
+    "eur": 39000,
+    "note": "Estimate. Median sold price was 38,865 euros across 30 sales from January 2025 to October 2026, rounded here."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "by": "Ethan Llamas",
+    "file": "Nissan Skyline GT-R R32 Gun Grey Metallic front left.jpg",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "by": "Tokumeigakarinoaoshima",
+      "file": "Nissan SKYLINE GT-R (BNR32) rear.JPG",
+      "lic": "CC0"
+    },
+    {
+      "by": "Tokumeigakarinoaoshima",
+      "file": "Nissan SKYLINE GT-R (BNR32) front.JPG",
+      "lic": "CC0"
+    },
+    {
+      "file": "Skyline R32 GT-R.JPG",
+      "by": "BedaNo1",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The R32 brought the GT-R name back in August 1989, after a gap of 16 years. Production ran to November 1994, with 43,937 cars built.",
+    "It was a two-door coupe based on the R32 Skyline. Nissan designed it to race in Group A, and it won the Japanese Touring Car Championship four years in a row.",
+    "Most cars stayed in Japan. Small numbers were sold new in Australia, Hong Kong, Singapore and New Zealand, and many more later moved abroad as used imports."
+  ],
+  "engineering": [
+    "The RB26DETT is a 2,568 cc straight six with two turbochargers and an intercooler. Official Japanese output was 280 PS at 6,800 rpm and 353 Nm at 4,400 rpm.",
+    "Drive goes through a five-speed manual gearbox and the ATTESA E-TS all-wheel drive system. In normal driving the car is rear driven, and up to half the torque can be sent to the front wheels.",
+    "Super HICAS steering turns the rear wheels by a small amount. Suspension is independent at both ends, with ventilated disc brakes front and rear."
+  ],
+  "variants": [
+    {
+      "name": "GT-R Nismo",
+      "note": "Group A evolution model. 560 built, with larger steel-wheel turbochargers and no ABS.",
+      "power": "280 PS",
+      "years": "1990"
+    },
+    {
+      "name": "GT-R N1",
+      "note": "Lightened version for Japanese N1 racing. 245 built in total, all in Crystal White.",
+      "power": "280 PS",
+      "years": "1991–1994"
+    },
+    {
+      "name": "GT-R V-spec",
+      "note": "Brembo brakes, 17-inch BBS wheels and a retuned all-wheel drive system. 1,396 built.",
+      "power": "280 PS",
+      "years": "1993–1994"
+    },
+    {
+      "name": "GT-R V-spec II",
+      "note": "As the V-spec, with wider 245/45R17 tyres. 1,306 built.",
+      "power": "280 PS",
+      "years": "1994"
+    },
+    {
+      "name": "Skyline GT-R R33",
+      "years": "1995–1998",
+      "power": "280 PS",
+      "note": "The next generation",
+      "link": "/nissan/skyline-gt-r-r33/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Australian magazine Wheels nicknamed the car Godzilla in its July 1989 edition.",
+      "title": "Godzilla nickname origin"
+    },
+    {
+      "text": "The rear view is marked by four round tail lights, a Skyline feature kept on later GT-R models.",
+      "title": "Four round tail lights"
+    },
+    {
+      "text": "Gun Grey Metallic accounts for 45 percent of production. The rarest colour, Greyish Blue Pearl, covers only 141 cars.",
+      "title": "Gun Grey most common"
+    },
+    {
+      "text": "In 1989 a production R32 lapped the Nurburgring Nordschleife in 8 minutes 22.38 seconds in damp conditions.",
+      "title": "Nurburgring lap 1989"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Nissan Skyline GT-R",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_GT-R"
+    },
+    {
+      "label": "evo: Nissan Skyline GT-R R32 review and specs",
+      "url": "https://www.evo.co.uk/nissan/skyline/gt-r-r32"
+    },
+    {
+      "label": "Supercar Nostalgia: Nissan R32 Skyline GT-R guide",
+      "url": "https://supercarnostalgia.com/blog/nissan-r32-skyline-gtr"
+    },
+    {
+      "label": "PetrolManiac: Nissan Skyline GT-R R32 values",
+      "url": "https://petrolmaniac.com/models/nissan/skyline-r32-gtr"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

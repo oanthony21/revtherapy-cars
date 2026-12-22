@@ -1,0 +1,151 @@
+{
+  "make": "Toyota",
+  "model": "AE86 (Corolla Levin / Sprinter Trueno)",
+  "slug": "ae86",
+  "generation": "E80 series (AE86)",
+  "years": "1983–1987",
+  "year_start": 1983,
+  "year_end": 1987,
+  "body": "2-door coupe and 3-door liftback",
+  "origin": "Japan",
+  "category": "Sports coupe",
+  "tags": [
+    "Inline-4",
+    "RWD",
+    "Coupe",
+    "Liftback",
+    "1980s"
+  ],
+  "tagline": "A light rear-wheel drive coupe and liftback with a 130 PS twin-cam 1.6 litre engine in Japanese form.",
+  "specs": {
+    "config": "Inline-4",
+    "displacement_cc": 1587,
+    "drivetrain": "RWD",
+    "engine": "1.6 L 4A-GEU DOHC 16-valve inline-four",
+    "layout": "Front engine",
+    "power": {
+      "ps": 130
+    },
+    "torque": {
+      "nm": 149
+    },
+    "transmission": "5-speed manual (T50)"
+  },
+  "spec_note": "Japanese-market figures. Power is the gross output quoted for the Japanese 4A-GEU engine. No reliable single 0 to 100 km/h time or top speed was confirmed in the sources opened, so both are left null. Weight also varied by trim and body, from about 900 to 1,065 kg, so no single weight is used. Kerb weight ranged from about 900 to 1,065 kg by version.",
+  "value": {
+    "as_of": "2026",
+    "eur": 29800,
+    "note": "Estimate. Median asking price across 25 European listings tracked on 22 December 2026, with listings from 12,000 to 53,724 euros."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Toyota Sprinter Trueno Black Limited.jpg",
+    "by": "TTTNIS",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "Toyota Sprinter Trueno Black Limited rear.jpg",
+      "by": "TTTNIS",
+      "lic": "CC0"
+    },
+    {
+      "file": "Toyota Corolla Trueno AE86 Initial D at Montlhéry front.jpg",
+      "by": "crash71100",
+      "lic": "CC0"
+    },
+    {
+      "file": "Toyota Corolla Trueno AE86 Initial D at Montlhéry rear.jpg",
+      "by": "crash71100",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The AE86 was built from May 1983 to July 1987. In Japan it was sold as the Corolla Levin, with fixed headlamps, and the Sprinter Trueno, with retractable headlamps.",
+    "It was part of the fifth generation Corolla range, but it kept rear-wheel drive while most of that range moved to front-wheel drive. Both a two-door coupe and a three-door liftback were offered.",
+    "Early cars are known as zenki and later cars as kouki, after a minor facelift in May 1985. The car later gained a wide following through drifting, club racing and the Initial D manga and anime."
+  ],
+  "engineering": [
+    "Japanese cars used the 1,587 cc 4A-GEU engine. It is a twin-cam, 16-valve inline-four with electronic fuel injection and T-VIS variable intake geometry.",
+    "The front suspension uses MacPherson struts. At the rear there is a four-link live axle with coil springs, and a limited-slip differential was optional on twin-cam manual cars.",
+    "Weight balance was close to 50/50 front to rear. A five-speed manual gearbox was standard, and a four-speed automatic was offered on some later Japanese versions."
+  ],
+  "variants": [
+    {
+      "name": "Corolla Levin / Sprinter Trueno GT",
+      "note": "Base Japanese twin-cam model, two-door coupe only. It was the lightest version, at about 900 kg.",
+      "power": "130 PS",
+      "years": "1983–1987"
+    },
+    {
+      "name": "Corolla Levin / Sprinter Trueno GTV",
+      "note": "Lighter sports grade in Japan, three-door liftback only.",
+      "power": "130 PS",
+      "years": "1983–1987"
+    },
+    {
+      "name": "Corolla Levin / Sprinter Trueno GT APEX",
+      "note": "Top Japanese grade, offered as a coupe and a liftback with more equipment.",
+      "power": "130 PS",
+      "years": "1983–1987"
+    },
+    {
+      "name": "Sprinter Trueno Black Limited",
+      "note": "Limited edition based on the later GT APEX liftback. Production was limited to 400 units.",
+      "power": "130 PS",
+      "years": "1986"
+    },
+    {
+      "name": "Corolla GT (Europe)",
+      "note": "European twin-cam version with a higher compression ratio and a DIN power rating.",
+      "power": "124 PS",
+      "years": "1983–1987"
+    },
+    {
+      "name": "Corolla (E210)",
+      "years": "2018–",
+      "power": "140–196 PS",
+      "note": "Today's Corolla",
+      "link": "/toyota/corolla/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "In Japan the car is known as hachi-roku, which means eight-six.",
+      "title": "Hachi-roku name"
+    },
+    {
+      "text": "Trueno comes from the Spanish word for thunder. Levin comes from a Middle English word for lightning.",
+      "title": "Thunder and lightning"
+    },
+    {
+      "text": "It was the last production Corolla with rear-wheel drive.",
+      "title": "Last rear-drive Corolla"
+    },
+    {
+      "text": "In 2021 Toyota restarted production of a limited number of AE86 parts, including rear brake calipers and steering knuckle arms.",
+      "title": "Heritage parts return"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Toyota AE86",
+      "url": "https://en.wikipedia.org/wiki/Toyota_AE86"
+    },
+    {
+      "label": "Toyota: GR Heritage Parts for the AE86",
+      "url": "https://global.toyota/en/newsroom/toyota/36254910.html"
+    },
+    {
+      "label": "PistonAlpha: Toyota AE86 Sprinter Trueno prices",
+      "url": "https://pistonalpha.com/cars/toyota/ae86"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

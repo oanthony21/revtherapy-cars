@@ -1,0 +1,165 @@
+{
+  "make": "Toyota",
+  "model": "GR Yaris",
+  "slug": "gr-yaris",
+  "generation": "XP210 facelift",
+  "years": "2020–",
+  "year_start": 2020,
+  "body": "3-door hatchback",
+  "origin": "Japan",
+  "category": "Hot hatch",
+  "tags": [
+    "Turbo",
+    "Inline-3",
+    "AWD",
+    "Manual"
+  ],
+  "tagline": "A three-door hatchback with a 280 PS turbocharged three-cylinder engine and four-wheel drive.",
+  "specs": {
+    "config": "Inline-3",
+    "displacement_cc": 1618,
+    "drivetrain": "AWD",
+    "engine": "1.6 L turbocharged inline-three petrol (G16E-GTS)",
+    "layout": "Front engine",
+    "power": {
+      "ps": 280
+    },
+    "top_speed": {
+      "kmh": 230,
+      "limited": true
+    },
+    "torque": {
+      "nm": 345,
+      "rpm": "3,250–4,600"
+    },
+    "transmission": "6-speed manual (iMT)",
+    "weight_kg": 1280,
+    "weight_note": "Kerb weight, German market manual car",
+    "zero_to_100": 5.5
+  },
+  "spec_note": "European facelift model. Figures are for the current German market car with the 6-speed manual gearbox. Toyota quoted 390 Nm for the European facelift at its 2024 launch, while current German and other European listings quote 345 Nm, so the current figure is used here. The power rpm is left out because the opened European specification pages did not state it. Japanese market cars have higher output and are listed in variants.",
+  "value": {
+    "as_of": "2026",
+    "eur": 47590,
+    "note": "German list price from Toyota Deutschland for the 2026 model year car. The Aero Performance version starts at 51,090 euros in Germany."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "by": "TTTNIS",
+    "file": "2024 Toyota GR Yaris RZ GR-DAT.jpg",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "2024 Toyota GR Yaris RZ GR-DAT rear.jpg",
+      "by": "TTTNIS",
+      "lic": "CC0"
+    },
+    {
+      "file": "Toyota GR Yaris.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Toyota GR Yaris (XP21) – f 03052021.jpg",
+      "by": "M 93",
+      "lic": "CC BY-SA 3.0 de"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The GR Yaris has been built in Japan since September 2020. It is a three-door hatchback made with Toyota's Gazoo Racing division to meet World Rally Championship homologation rules.",
+    "It differs from the five-door Yaris in body, rear structure and drivetrain. The rear of the car is based on the larger Corolla, and the 1.6 litre versions have four-wheel drive.",
+    "A facelift was shown on 12 January 2024. It brought a revised dashboard, engine changes and an 8-speed automatic option in some markets, while the 6-speed manual stayed in the range."
+  ],
+  "engineering": [
+    "The front of the car uses the Yaris GA-B platform and the rear uses the Corolla GA-C platform. This layout allowed a wider rear track and double wishbone rear suspension.",
+    "Aluminium is used for the bonnet, boot lid and door panels. The roof panel is carbon fibre reinforced plastic, which helps keep the manual car at a quoted 1,280 kg in Germany.",
+    "The G16E-GTS engine is a turbocharged 1,618 cc three-cylinder with direct and port injection. The GR-Four system drives all four wheels and lets the driver select different front to rear torque distributions."
+  ],
+  "variants": [
+    {
+      "name": "GR Yaris (original European car)",
+      "note": "European output before the facelift, with 360 Nm quoted in period material.",
+      "power": "261 PS",
+      "years": "2020–2024"
+    },
+    {
+      "name": "GR Yaris facelift (Europe, manual)",
+      "note": "Current German car quoted at 345 Nm and 5.5 seconds to 100 km/h.",
+      "power": "280 PS",
+      "years": "2024–"
+    },
+    {
+      "name": "GR Yaris facelift (Japan)",
+      "note": "Japanese market output with 400 Nm, offered with manual or 8-speed automatic gearboxes.",
+      "power": "305 PS",
+      "years": "2024–"
+    },
+    {
+      "name": "GR Yaris Aero Performance",
+      "note": "European version with added aero parts. German list price from 51,090 euros.",
+      "power": "280 PS",
+      "years": "2025–"
+    },
+    {
+      "name": "GR Yaris RS (Japan)",
+      "note": "Front-wheel drive Japanese version with a 1.5 litre non-turbo engine and CVT gearbox.",
+      "power": "120 PS",
+      "years": "2020–2024"
+    },
+    {
+      "name": "Yaris (XP210)",
+      "years": "2020–",
+      "power": "116–130 PS",
+      "note": "The regular Yaris hybrid",
+      "link": "/toyota/yaris/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The three-door body was made because the rally team wanted that shape for the World Rally Championship car.",
+      "title": "Built for rally rules"
+    },
+    {
+      "text": "The front structure comes from the Yaris and the rear structure comes from the Corolla.",
+      "title": "Two platforms combined"
+    },
+    {
+      "text": "The roof uses carbon fibre reinforced plastic to save weight high up in the body.",
+      "title": "Carbon roof panel"
+    },
+    {
+      "text": "German technical data lists 207 litres of boot space with the rear seats up.",
+      "title": "Small boot space"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Toyota GR Yaris",
+      "url": "https://en.wikipedia.org/wiki/Toyota_GR_Yaris"
+    },
+    {
+      "label": "Toyota Deutschland: GR Yaris 2026 model year update and prices",
+      "url": "https://www.toyota-media.de/blog/toyota-modelle/artikel/toyota-gr-yaris-weiterentwicklung-mit-fokus-auf-das-fahrerlebnis/text"
+    },
+    {
+      "label": "Toyota Cyprus: GR Yaris specifications",
+      "url": "https://www.toyota.com.cy/new-cars/gr-yaris/specifications"
+    },
+    {
+      "label": "Carwow Germany: GR Yaris technical data and list price",
+      "url": "https://www.carwow.de/toyota/yaris-gr/technische-daten"
+    },
+    {
+      "label": "Toyota UK: GR Yaris press pack, January 2026",
+      "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/260130-GR-Yaris-Press-Pack.pdf"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

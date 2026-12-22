@@ -1,0 +1,172 @@
+{
+  "make": "Nissan",
+  "model": "Skyline GT-R R33",
+  "slug": "skyline-gt-r-r33",
+  "generation": "R33 (BCNR33)",
+  "years": "1995–1998",
+  "year_start": 1995,
+  "year_end": 1998,
+  "body": "2-door coupe",
+  "origin": "Japan",
+  "category": "Sports coupe",
+  "tags": [
+    "Twin-turbo",
+    "Inline-6",
+    "AWD",
+    "Manual"
+  ],
+  "tagline": "The larger R33 GT-R kept the RB26DETT twin-turbo six and all-wheel drive, rated at 280 PS in Japan.",
+  "specs": {
+    "config": "Inline-6",
+    "displacement_cc": 2568,
+    "drivetrain": "AWD",
+    "engine": "2.6 L twin-turbocharged inline-six petrol (RB26DETT)",
+    "layout": "Front engine",
+    "power": {
+      "ps": 280,
+      "rpm": "6,800"
+    },
+    "top_speed": {
+      "kmh": 251,
+      "limited": false
+    },
+    "torque": {
+      "nm": 368,
+      "rpm": "4,400"
+    },
+    "transmission": "5-speed manual",
+    "weight_kg": 1540,
+    "weight_note": "Kerb weight",
+    "zero_to_100": 5.4
+  },
+  "spec_note": "Japanese-market standard GT-R coupe. Power and torque are the Japanese rated figures, with power held to the 280 PS figure used by Japanese makers at the time. The 0 to 100 km/h time is the 5.4 second 0 to 62 mph figure tested by evo. Top speed is evo's claimed 156 mph, converted to 251 km/h. Weight is the standard car kerb weight listed by evo.",
+  "value": {
+    "as_of": "2026",
+    "eur": 71600,
+    "note": "Estimate. Median asking price for R33 GT-R cars listed on Driveyart on 22 December 2026. Condition, mileage and version move prices a lot."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1995 Nissan Skyline GT-R R33 (49730077567).jpg",
+    "by": "Jones028",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "1996 Nissan Skyline GT-R (R33) 2.6 Rear.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "1996 Nissan Skyline GT-R (R33) 2.6 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "1996 Nissan Skyline GT-R R33 V-Spec.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The R33 GT-R was built from January 1995 to November 1998. Nissan built 16,668 cars. It replaced the R32 GT-R and was replaced by the R34 GT-R.",
+    "It is a two-door coupe based on the R33 Skyline. A four-door Autech version was also built near the end of production.",
+    "The car is larger and heavier than the R32. Nissan kept the same basic engine and all-wheel drive layout, with changes to the chassis and systems."
+  ],
+  "engineering": [
+    "The RB26DETT is a 2,568 cc twin-turbocharged inline-six. Japanese rated output was 280 PS at 6,800 rpm and 368 Nm at 4,400 rpm.",
+    "Power goes through a five-speed manual gearbox to the ATTESA E-TS all-wheel drive system. The V-spec added ATTESA E-TS Pro with an active rear limited-slip differential and firmer suspension.",
+    "The body shell was stiffer than the R32 shell. Nissan also revised the four-wheel steering and the all-wheel drive control."
+  ],
+  "variants": [
+    {
+      "name": "Skyline GT-R R32",
+      "years": "1989–1994",
+      "power": "280 PS",
+      "note": "The previous generation",
+      "link": "/nissan/skyline-gt-r-r32/"
+    },
+    {
+      "name": "GT-R",
+      "note": "Standard Japanese-market coupe with ATTESA E-TS all-wheel drive.",
+      "power": "280 PS",
+      "years": "1995–1998"
+    },
+    {
+      "name": "GT-R V-spec",
+      "note": "Firmer suspension and ATTESA E-TS Pro with an active rear differential.",
+      "power": "280 PS",
+      "years": "1995–1998"
+    },
+    {
+      "name": "GT-R V-spec N1",
+      "note": "Lightweight homologation version with equipment removed.",
+      "power": "280 PS",
+      "years": "1995–1998"
+    },
+    {
+      "name": "GT-R LM Limited",
+      "note": "Limited version linked to the Le Mans programme. Nissan built 188 cars.",
+      "power": "280 PS",
+      "years": "1996"
+    },
+    {
+      "name": "Nismo 400R",
+      "note": "Nismo complete car with a 2.8 litre RB-X GT2 engine. Only 44 were built.",
+      "power": "400 PS",
+      "years": "1996–1998"
+    },
+    {
+      "name": "GT-R Autech Version 40th Anniversary",
+      "note": "Four-door version built by Autech for the Skyline 40th anniversary.",
+      "power": "280 PS",
+      "years": "1998"
+    },
+    {
+      "name": "Skyline GT-R R34",
+      "years": "1999–2002",
+      "power": "280 PS",
+      "note": "The next generation",
+      "link": "/nissan/skyline-gt-r-r34/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Nissan built 16,668 R33 GT-R cars between January 1995 and November 1998.",
+      "title": "Production total"
+    },
+    {
+      "text": "The Autech Version 40th Anniversary gave the R33 GT-R four doors.",
+      "title": "Four-door GT-R"
+    },
+    {
+      "text": "Nismo built 44 examples of the 400 PS 400R.",
+      "title": "400R production"
+    },
+    {
+      "text": "Nissan built 188 LM Limited cars in 1996.",
+      "title": "LM Limited run"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Nissan Skyline GT-R",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_GT-R"
+    },
+    {
+      "label": "evo: Nissan Skyline GT-R R33 review, history, prices and specs",
+      "url": "https://www.evo.co.uk/nissan/skyline/gt-r-r33"
+    },
+    {
+      "label": "Driveyart: Nissan Skyline GT-R R33 prices",
+      "url": "https://www.driveyart.com/nissan/skyline-gt-r-r33"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

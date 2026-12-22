@@ -1,0 +1,152 @@
+{
+  "make": "Honda",
+  "model": "S2000",
+  "slug": "s2000",
+  "generation": "AP1 and AP2",
+  "years": "1999–2009",
+  "year_start": 1999,
+  "year_end": 2009,
+  "body": "2-door roadster",
+  "origin": "Japan",
+  "category": "Sports car",
+  "tags": [
+    "Roadster",
+    "Inline-4",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "A two-seat roadster with a 241 PS 2.0 litre engine, rear-wheel drive and a six-speed manual gearbox.",
+  "specs": {
+    "config": "Inline-4",
+    "displacement_cc": 1997,
+    "drivetrain": "RWD",
+    "engine": "2.0 L inline-four petrol (F20C)",
+    "layout": "Front mid-engine",
+    "power": {
+      "ps": 241,
+      "rpm": "8,300"
+    },
+    "top_speed": {
+      "kmh": 241,
+      "limited": false
+    },
+    "torque": {
+      "nm": 208,
+      "rpm": "7,500"
+    },
+    "transmission": "6-speed manual",
+    "weight_kg": 1270,
+    "weight_note": "Kerb weight",
+    "zero_to_100": 6.2
+  },
+  "spec_note": "European figures for the 2.0 litre F20C car sold in Europe throughout production. Power is listed as 177 kW, equal to 241 PS. Some data lists round this to 240 PS and quote a 240 km/h top speed. The 2.2 litre AP2 was sold in North America and Japan, not Europe.",
+  "value": {
+    "as_of": "2026",
+    "eur": 35000,
+    "note": "Estimate only. Typical German used asking price in December 2026. Listings ranged from about 20,000 euros for high mileage cars to over 60,000 euros for low mileage cars."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "by": "IFCAR",
+    "file": "Honda-S2000.jpg",
+    "lic": "Public domain"
+  },
+  "gallery": [
+    {
+      "by": "Rich Niewiroski Jr.",
+      "file": "HondaS2000-002.jpg",
+      "lic": "CC BY 2.5"
+    },
+    {
+      "by": "Charles01",
+      "file": "Honda S2000 AP1 1990cc mfd 2003 West Road.JPG",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "by": "Damian B Oh",
+      "file": "Honda S2000 AP2 Suzuka Blue Metallic (1).jpg",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The S2000 was launched on 15 April 1999 to mark 50 years of Honda as a car maker. It followed the SSM concept shown at the Tokyo Motor Show in 1995.",
+    "It is a two-seat open top sports car with a folding fabric roof. A removable hardtop was available. Production ended in 2009 after 110,673 cars.",
+    "The first version used the AP1 code. The revised car is known as the AP2 in North America and Japan. European cars kept the 2.0 litre engine to the end."
+  ],
+  "engineering": [
+    "The engine sits behind the front axle and drives the rear wheels. Honda used a stiff frame it called the high X-bone frame. Weight distribution was 50:50.",
+    "The F20C is a naturally aspirated 1,997 cc four-cylinder with DOHC VTEC. In Europe it produced 241 PS at 8,300 rpm and 208 Nm at 7,500 rpm. Fuel cut was at 9,000 rpm.",
+    "Every S2000 had a six-speed manual gearbox and a Torsen limited-slip differential. Suspension was double wishbone at both ends, with electric power steering."
+  ],
+  "variants": [
+    {
+      "name": "S2000 AP1 Europe",
+      "note": "2.0 litre F20C. Europe kept this engine after the 2004 update.",
+      "power": "241 PS",
+      "years": "1999–2009"
+    },
+    {
+      "name": "S2000 AP1 Japan",
+      "note": "Japanese F20C with a higher compression ratio.",
+      "power": "250 PS",
+      "years": "1999–2005"
+    },
+    {
+      "name": "S2000 AP2 2.2",
+      "note": "2,157 cc F22C1 for North America. Japan received a 242 PS version from 2006.",
+      "power": "240 hp",
+      "years": "2004–2009"
+    },
+    {
+      "name": "S2000 Club Racer",
+      "note": "US track version with a hardtop, stiffer suspension and less weight. Production was 699 cars.",
+      "power": "241 PS",
+      "years": "2008–2009"
+    },
+    {
+      "name": "S2000 Type S",
+      "note": "Japanese version with revised suspension and body parts. Production was 1,755 cars.",
+      "power": "242 PS",
+      "years": "2008–2009"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The car was launched in 1999 for Honda's 50th anniversary.",
+      "title": "Fifty years of Honda"
+    },
+    {
+      "text": "S2000 refers to the two litre engine, following the S500, S600 and S800.",
+      "title": "Name from displacement"
+    },
+    {
+      "text": "Honda built 110,673 S2000s between 1999 and 2009.",
+      "title": "Production total"
+    },
+    {
+      "title": "Nine thousand rpm",
+      "text": "The F20C revs to about 9,000 rpm, very high for a road car engine."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Honda S2000",
+      "url": "https://en.wikipedia.org/wiki/Honda_S2000"
+    },
+    {
+      "label": "Auto-Data: Honda S2000 AP1 2.0 technical data",
+      "url": "https://www.auto-data.net/en/compare?carId1=12368&carId2=&carId3="
+    },
+    {
+      "label": "mobile.de: Honda S2000 used listings",
+      "url": "https://suchen.mobile.de/auto/honda-s2000.html"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}
