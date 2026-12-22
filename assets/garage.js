@@ -2,8 +2,9 @@
 
    A garage is {cars:[{id,own}], budget}. It is saved on the device AND written in the address:
      /garage/?d=<dream ids>&o=<owned ids>&b=<budget>      ids joined with "."
-   The link people share is /garage/<budget key>/<most expensive car>/?... : the same page, but build.py gives it that
-   car's photo and a title for the Facebook preview.
+   The link people share is /garage/<budget key>/<most expensive car>/?... : the same page, but build.py gives it
+   its own title and picture for the Facebook preview. "&v=" only makes Facebook read the page again: raise it when the
+   preview changes, because Facebook remembers the old one for each address.
    so a link carries a whole garage with no account and no server. When the address holds a garage that is
    not the visitor's own, the page shows it read-only ("shared") with a button to build their own. */
 (function () {
@@ -53,7 +54,7 @@
     var cars = list(g), dream = dreams(cars), use = dream.length ? dream : cars;
     if (!use.length) return PAGE;
     var star = use.reduce(function (a, c) { return c.price_usd > a.price_usd ? c : a; });
-    return PAGE + (dream.length ? SHARE_KEYS[g.budget] || "any" : "own") + "/" + star.id + "/" + query(g);
+    return PAGE + (dream.length ? SHARE_KEYS[g.budget] || "any" : "own") + "/" + star.id + "/" + query(g) + "&v=2";
   }
   function fromAddress() {
     var p = new URLSearchParams(location.search), seen = {}, cars = [];

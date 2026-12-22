@@ -512,10 +512,13 @@ def compare_tool(cars, comps):
          body, image=photo(cars[0]["hero"], 1280), active="compare")
 
 # Shared garages: the link goes to /garage/<budget>/<car id>/?d=..., where the car is the most expensive one in the
-# garage. Facebook can't run scripts, so each of these pages is the same Garage with its own preview photo and title.
+# garage. Facebook can't run scripts, so each of these pages is the same Garage with its own preview title and text.
+# The preview picture is the row of cars with "You have $1M. Build your garage.", one per budget (Anthony's choice, 23 Dec 2026).
 # The budget keys are also in assets/garage.js (SHARE_KEYS): keep the two in step.
 GARAGE_TITLES = {"250k": "I had $250K. Here's my garage.", "1m": "I had $1M. Here's my garage.", "5m": "I had $5M. Here's my garage.",
                  "any": "No budget. Here's my dream garage.", "own": "Not a dream. This is my garage."}
+
+GARAGE_IMAGES = {"250k": "garage-share-250k.jpg", "1m": "garage-share.jpg", "5m": "garage-share-5m.jpg", "any": "garage-share-any.jpg", "own": "garage-share-any.jpg"}
 
 def garage_page(cars):
     """/garage/ : the visitor's own collection. assets/garage.js draws it from /cars.json.
@@ -554,7 +557,7 @@ def garage_page(cars):
             continue
         for key, t in GARAGE_TITLES.items():
             page(f"/garage/{key}/{c['id']}/", "A shared garage | The Car Vault", "A dream garage built in the Rev.Therapy Car Vault.", body,
-                 image=photo(c["hero"], 1280), active="garage", script="garage.js", noindex=True, own_url=False, og_title=t,
+                 image=f"{BASE}/assets/{GARAGE_IMAGES[key]}", active="garage", script="garage.js", noindex=True, own_url=False, og_title=t,
                  og_desc=f"Star of the garage: the {c['name']}. Think you can do better? Build yours from {n} real cars.")
 
 def index_page(cars, comps):
