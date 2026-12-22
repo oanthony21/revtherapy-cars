@@ -18,7 +18,8 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "_site"
 SITE = json.loads((ROOT / "data/site.json").read_text(encoding="utf-8"))
 BASE = SITE["base_url"].rstrip("/")
-ASSET_V = date.today().strftime("%Y%m%d")
+# changes whenever a css/js file changes, so browsers never mix a new page with an old script
+ASSET_V = hashlib.md5(b"".join(p.read_bytes() for p in sorted((ROOT / "assets").glob("*.*s*")))).hexdigest()[:8]
 
 # ---------------------------------------------------------------- helpers
 def fmt_s(z):
