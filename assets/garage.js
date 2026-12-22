@@ -78,7 +78,7 @@
 
     /* numbers */
     var makes = {}; cars.forEach(function (c) { makes[c.make] = 1; });
-    $("g-stats").innerHTML = [[cars.length, cars.length === 1 ? "car" : "cars"], [int(sum(cars, "ps")) + " PS", "combined power"],
+    $("g-stats").innerHTML = [[cars.length, cars.length === 1 ? "car" : "cars"], [int(sum(cars, "hp")) + " hp", "combined power"],
       [Object.keys(makes).length, Object.keys(makes).length === 1 ? "brand" : "brands"], [short(sum(cars, "price_usd")), "estimated value"]]
       .map(function (x) { return "<div><b>" + x[0] + "</b><span>" + x[1] + "</span></div>"; }).join("");
     $("g-stats").hidden = !cars.length;
@@ -106,7 +106,7 @@
       var id = esc(c.id), n = esc(c.make + " " + c.model), other = cars.filter(function (x) { return x.id !== c.id; })[0];
       return '<article class="g-car"><a href="' + esc(c.url) + '" class="g-img2"><img src="' + esc(c.img) + '" alt="' + n + '" loading="lazy"><em class="' + (c.own ? "own" : "") + '">' + (c.own ? "Owned" : "Dream car") + "</em></a>" +
         '<div class="g-cb"><small>' + esc(label(c)) + '</small><h3><a href="' + esc(c.url) + '">' + esc(c.model) + "</a></h3><p>" + esc(c.engine) + "</p>" +
-        "<div><b>" + int(c.ps) + " PS</b><b>" + usd(c.price_usd) + "</b></div></div>" +
+        "<div><b>" + int(c.hp) + " hp</b><b>" + usd(c.price_usd) + "</b></div></div>" +
         (shared ? "" : '<div class="g-ca">' + btn("own", c.own ? "Dream car" : "I own it", "g-t", ' data-id="' + id + '" aria-label="' + (c.own ? "Move " + n + " to dream cars" : "I own the " + n) + '"') +
           '<a class="g-t" href="/compare/?a=' + id + (other ? "&amp;b=" + esc(other.id) : "") + '">Compare</a>' + btn("remove", "Remove", "g-t", ' data-id="' + id + '" aria-label="Remove ' + n + '"') + "</div>") + "</article>";
     }).join("") : '<div class="g-empty"><h2>Your garage is empty</h2><p>Which car goes in first?</p>' + (ui.pick ? "" : btn("pick", "Add a car")) + "</div>";
@@ -140,7 +140,7 @@
       }).join("");
     $("g-results").innerHTML = hits.slice(0, ui.show).map(function (c) {
       var id = ' data-id="' + esc(c.id) + '"', n = esc(c.make + " " + c.model);
-      return '<div class="g-r"><img src="' + esc(c.img) + '" alt="" loading="lazy"><div><b>' + n + "</b><span>" + esc([c.years, int(c.ps) + " PS", usd(c.price_usd)].join(" · ")) + "</span></div>" +
+      return '<div class="g-r"><img src="' + esc(c.img) + '" alt="" loading="lazy"><div><b>' + n + "</b><span>" + esc([c.years, int(c.hp) + " hp", usd(c.price_usd)].join(" · ")) + "</span></div>" +
         '<div class="g-rb">' + btn("add", "Add", "btn", id + ' aria-label="Add ' + n + ' as a dream car"') + btn("addown", "I own it", "btn ghost", id + ' aria-label="Add ' + n + ', I own it"') + "</div></div>";
     }).join("") + (hits.length > ui.show ? btn("more", "Show more cars", "g-t") : "") +
       (hits.length ? "" : '<p class="note">' + (ui.fits ? "Nothing left in the Vault for " + (left > 0 ? usd(left) : "that budget") + " with this search." : "No car matches that search.") + "</p>");
@@ -193,7 +193,7 @@
       x.fillStyle = "#E03E2D"; x.fillRect(P, 1156, W - 2 * P, 4);
       x.fillStyle = "#fff"; x.textAlign = "right"; x.font = barlow(28, 700); x.fillText("Build yours", W - P, 1200);
       x.fillStyle = "#cfcfcf"; x.font = barlow(28); x.fillText("cars.revtherapy.co/garage", W - P, 1236); x.textAlign = "left";
-      var foot = int(sum(use, "ps")) + " PS" + (extra ? ", +" + extra + " more car" + (extra > 1 ? "s" : "") : g.budget && !onlyOwned ? ", " + short(Math.abs(left)) + (over ? " over" : " left") : "");
+      var foot = int(sum(use, "hp")) + " hp" + (extra ? ", +" + extra + " more car" + (extra > 1 ? "s" : "") : g.budget && !onlyOwned ? ", " + short(Math.abs(left)) + (over ? " over" : " left") : "");
       x.fillStyle = "#fff"; x.fillText(fit(foot, 54, 560, 30), P, 1230);
 
       /* photo credits: the licences ask for them */
@@ -283,7 +283,7 @@
 
   /* ---------- start ---------- */
   (window.RT_CARS ? Promise.resolve(window.RT_CARS) : fetch("/cars.json").then(function (r) { if (!r.ok) throw 0; return r.json(); })).then(function (D) {
-    all = D.cars.filter(function (c) { return c.price_usd && c.ps; });
+    all = D.cars.filter(function (c) { return c.price_usd && c.hp; });
     all.forEach(function (c) { by[c.id] = c; c.hay = plain([c.make, c.model, c.gen, c.years, c.category, c["class"], c.config, c.engine, c.origin, c.body, (c.tags || []).join(" ")].join(" ")); });
     var link = fromAddress(), own = history.state && history.state.mine;
     if (link && !own && !same(link, mine)) { shared = link; track("garage-open-shared", { cars: link.cars.length, budget: link.budget }); }

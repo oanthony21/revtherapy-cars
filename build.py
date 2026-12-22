@@ -650,7 +650,7 @@ def data_json(cars, comps):
         rows.append({"id": c["id"], "name": c["full"], "make": c["make"], "model": c["model"], "url": c["url"], "years": c.get("years"),
                      "img": photo(c["hero"], 960), "engine": s.get("engine"), "transmission": s.get("transmission"),
                      "drivetrain": s.get("drivetrain"), "layout": s.get("layout"),
-                     "ps": n["ps"], "power": n["p_main"], "nm": n["nm"], "torque": n["t_main"],
+                     "ps": n["ps"], "hp": int(round((s.get("power") or {}).get("hp") or n["ps"] * 0.98632)), "power": n["p_main"], "nm": n["nm"], "torque": n["t_main"],
                      "z": n["z"], "zero100": n["z_main"], "kmh": n["kmh"], "top": n["v_main"],
                      # feature-facing fields (Dream Garage / Guess The Car):
                      "category": c.get("category"), "class": car_class(c), "config": engine_config(c),
