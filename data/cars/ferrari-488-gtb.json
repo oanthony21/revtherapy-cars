@@ -1,0 +1,157 @@
+{
+  "make": "Ferrari",
+  "model": "488 GTB",
+  "slug": "488-gtb",
+  "generation": "F142M",
+  "years": "2015–2019",
+  "year_start": 2015,
+  "year_end": 2019,
+  "body": "2-door coupe",
+  "origin": "Italy",
+  "category": "Twin-turbo supercar",
+  "tags": [
+    "Twin-turbo",
+    "V8",
+    "RWD",
+    "Mid-engine"
+  ],
+  "tagline": "Ferrari returned to turbocharging for its mid-engined V8 with 670 PS and a 3.0 second 0 to 100 km/h time.",
+  "specs": {
+    "engine": "3.9 L twin-turbo V8 (F154 CB)",
+    "config": "V8",
+    "displacement_cc": 3902,
+    "power": {
+      "ps": 670,
+      "rpm": "8,000"
+    },
+    "torque": {
+      "nm": 760,
+      "rpm": "3,000"
+    },
+    "transmission": "7-speed dual-clutch automatic",
+    "drivetrain": "RWD",
+    "layout": "Rear mid-engine",
+    "zero_to_100": 3.0,
+    "top_speed": {
+      "kmh": 330
+    },
+    "weight_kg": 1475,
+    "weight_note": "EU kerb weight, German market car"
+  },
+  "spec_note": "European figures for the German market 488 GTB listed by ADAC from September 2015. Ferrari quoted a top speed of more than 330 km/h at launch, while ADAC lists 330 km/h, so 330 km/h is used here. The wider 488 family, including the Pista, was produced into 2020, but the GTB itself ended in 2019.",
+  "value": {
+    "as_of": "2015",
+    "eur": 212653,
+    "note": "German base list price listed by ADAC for the model sold from September 2015. This is the price when new, not a 2026 used price."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Ferrari 488 GTB 1X7A7211.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Ferrari 488 GTB 1X7A7210.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Ferrari 488 GTB IMG 4119.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Ferrari 488 GTB IMG 4120.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The 488 GTB arrived in 2015 as the replacement for the 458. It was the first mid-engined Ferrari with a turbocharged V8 since the F40.",
+    "It is a two-seat coupe with the engine behind the cabin and drive to the rear wheels. The open version was the 488 Spider, and the range later gained the Pista models.",
+    "Production of the GTB ended in 2019 and the F8 took over as Ferrari's mid-engined V8 model. The wider 488 family continued into 2020 with the Pista versions."
+  ],
+  "engineering": [
+    "The 3.9 litre V8 uses two parallel twin-scroll turbochargers and two air-to-air intercoolers. Its turbine wheels are made from a low-density titanium aluminium alloy to reduce inertia.",
+    "Power goes through a seven-speed dual-clutch gearbox to the rear wheels. Carbon-ceramic brakes are standard, with 398 mm discs at the front and 360 mm discs at the rear.",
+    "Ferrari shaped the body to increase downforce by 50 percent over the 458 while reducing drag. The large side intakes feed the engine and intercoolers and refer back to the 308 GTB."
+  ],
+  "variants": [
+    {
+      "name": "488 GTB",
+      "years": "2015–2019",
+      "power": "670 PS",
+      "note": "Fixed-roof coupe and the version used for the figures above."
+    },
+    {
+      "name": "488 Spider",
+      "years": "2015–2019",
+      "power": "670 PS",
+      "note": "Open version with a folding hardtop and the same engine."
+    },
+    {
+      "name": "488 Pista",
+      "years": "2018–2020",
+      "power": "720 PS",
+      "note": "Lighter, track-focused coupe with revised aerodynamics."
+    },
+    {
+      "name": "488 Pista Spider",
+      "years": "2018–2020",
+      "power": "720 PS",
+      "note": "Open version of the Pista."
+    },
+    {
+      "name": "J50",
+      "years": "2016",
+      "power": "690 PS",
+      "note": "Limited targa based on the 488 Spider, with 10 examples built."
+    }
+  ],
+  "facts": [
+    {
+      "title": "488 per cylinder",
+      "text": "The 488 name comes from the engine capacity of about 488 cc for each cylinder."
+    },
+    {
+      "title": "GTB meaning",
+      "text": "GTB stands for Gran Turismo Berlinetta."
+    },
+    {
+      "title": "Turbo return",
+      "text": "It was the first mid-engined Ferrari with a turbocharged V8 since the F40."
+    },
+    {
+      "title": "Top Gear award",
+      "text": "Top Gear named the 488 GTB its Supercar of the Year for 2015."
+    }
+  ],
+  "wallpaper": {
+    "name": "Ferrari 488",
+    "page": "https://walls.revtherapy.co/ferrari-rain-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/ferrari-rain-wallpaper.jpg",
+    "text": "A dark Ferrari 488 on wet city streets at dusk, tail lights glowing in the rain, as a free phone wallpaper."
+  },
+  "sources": [
+    {
+      "label": "Ferrari: 488 GTB",
+      "url": "https://www.ferrari.com/en-EN/auto/ferrari-488-gtb/share/news"
+    },
+    {
+      "label": "ADAC: Ferrari 488 GTB technical data and price",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ferrari/488/1generation/250599/"
+    },
+    {
+      "label": "Wikipedia: Ferrari 488",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_488"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}

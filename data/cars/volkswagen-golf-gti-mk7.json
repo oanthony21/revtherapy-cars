@@ -1,0 +1,179 @@
+{
+  "make": "Volkswagen",
+  "model": "Golf GTI",
+  "slug": "golf-gti-mk7",
+  "generation": "Mk7",
+  "years": "2013–2020",
+  "year_start": 2013,
+  "year_end": 2020,
+  "body": "3/5-door hatchback",
+  "origin": "Germany",
+  "category": "Hot hatch",
+  "tags": [
+    "Turbo",
+    "Inline-4",
+    "FWD",
+    "DSG"
+  ],
+  "tagline": "The facelift Mk7 GTI Performance pairs 245 PS with a front differential lock and a 6.2 second 0 to 100 km/h time.",
+  "specs": {
+    "config": "Inline-4",
+    "displacement_cc": 1984,
+    "drivetrain": "FWD",
+    "engine": "2.0 L inline-four turbo (EA888)",
+    "layout": "Front engine",
+    "power": {
+      "ps": 245,
+      "rpm": "5,000"
+    },
+    "top_speed": {
+      "kmh": 248,
+      "limited": false
+    },
+    "torque": {
+      "nm": 370,
+      "rpm": "1,600"
+    },
+    "transmission": "7-speed DSG",
+    "weight_kg": 1415,
+    "weight_note": "Manufacturer kerb weight in ADAC test data",
+    "zero_to_100": 6.2
+  },
+  "spec_note": "European figures for the German facelift Golf GTI Performance with 7-speed DSG, as tested by ADAC in 2017. The DSG car is quoted at 248 km/h, so that figure is used here rather than the 250 km/h quoted for some other versions.",
+  "value": {
+    "as_of": "2026",
+    "eur": 19000,
+    "note": "Approx. typical German used asking price for a facelift GTI Performance in 2026, based on listings such as a 2018 car at 18,850 euros."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "by": "ES",
+    "file": "2018 Volkswagen Golf GTI MK7.5 in Haifa.jpg",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "by": "Damian B Oh",
+      "file": "Volkswagen Golf GTI Mk7 Deep Black Pearl (5).jpg",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "by": "Alexander Migl",
+      "file": "VW Golf GTI TCR IMG 3224.jpg",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "by": "MrWalkr",
+      "file": "2016 Volkswagen Golf GTi Clubsport S BS O24.jpg",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The seventh Golf GTI was launched in 2013 in two versions, with 220 PS as standard and 230 PS in the GTI Performance. A facelift was presented in November 2016, and from 2017 the standard car had 230 PS and the Performance had 245 PS.",
+    "It is a three or five door hatchback based on the Golf Mk7 and its MQB platform. The engine sits across the front of the car and drives the front wheels only.",
+    "In the Golf range it sits above the standard petrol models and below the all wheel drive Golf R. Special versions such as the Clubsport, Clubsport S and TCR were sold alongside the regular GTI during the production run."
+  ],
+  "engineering": [
+    "The engine is the 2.0 litre EA888 turbocharged four cylinder petrol unit, with a displacement of 1,984 cc. In facelift Performance form it produces 245 PS and 370 Nm of torque.",
+    "The Performance version adds the VAQ front differential lock, which uses a multi plate coupler to control locking torque between the front wheels. It also has larger vented brake discs at the front and rear than the standard GTI.",
+    "The figures here are for the seven speed DSG dual clutch gearbox. Volkswagen also sold the Mk7 GTI with a manual gearbox in Europe, and the boot holds 380 litres with the rear seats up and 1,270 litres with them folded."
+  ],
+  "variants": [
+    {
+      "name": "Golf GTI Mk7",
+      "note": "Standard pre facelift version.",
+      "power": "220 PS",
+      "years": "2013–2017"
+    },
+    {
+      "name": "Golf GTI Performance Mk7",
+      "note": "Pre facelift Performance with front differential lock.",
+      "power": "230 PS",
+      "years": "2013–2017"
+    },
+    {
+      "name": "Golf GTI Performance Mk7 facelift",
+      "note": "Version used for the main figures in this file.",
+      "power": "245 PS",
+      "years": "2017–2019"
+    },
+    {
+      "name": "Golf GTI Clubsport",
+      "note": "Special model for 40 years of the GTI, with a boost function.",
+      "power": "265 PS",
+      "years": "2016–2017"
+    },
+    {
+      "name": "Golf GTI Clubsport S",
+      "note": "Limited edition with no rear seats. Only 400 were produced.",
+      "power": "310 PS",
+      "years": "2016"
+    },
+    {
+      "name": "Golf GTI TCR",
+      "note": "Later high output version named after the TCR racing series.",
+      "power": "290 PS",
+      "years": "2019"
+    },
+    {
+      "name": "Golf GTI (Mk8)",
+      "years": "2020–",
+      "power": "245–325 PS",
+      "note": "The next generation",
+      "link": "/volkswagen/golf-gti-mk8/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Only 400 examples of the Golf GTI Clubsport S were produced for the 2016 model year.",
+      "title": "Only 400 Clubsport S"
+    },
+    {
+      "text": "The Clubsport S lapped the Nürburgring Nordschleife in 7 minutes and 49.21 seconds.",
+      "title": "Nürburgring lap time"
+    },
+    {
+      "text": "The Clubsport was a special model for the 40th anniversary of the Golf GTI in 2016.",
+      "title": "Forty years of GTI"
+    },
+    {
+      "text": "The Mk7 GTI was sold from the start in standard and higher output Performance versions.",
+      "title": "Two power levels"
+    }
+  ],
+  "wallpaper": {
+    "name": "Volkswagen Golf GTI (Mk7)",
+    "page": "https://walls.revtherapy.co/vw-golf-gti-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/vw-golf-gti-wallpaper.jpg",
+    "text": "A black Volkswagen Golf GTI speeding through a rainy city at night between red neon and skyscrapers, as a free phone wallpaper."
+  },
+  "sources": [
+    {
+      "label": "ADAC Autotest: VW Golf GTI Performance DSG",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT5639_VW_Golf_GTI_Performance_DSG_7-Gang_/VW_Golf_GTI_Performance_DSG_7-Gang_.pdf"
+    },
+    {
+      "label": "Volkswagen Newsroom: The history of the Golf GTI in detail",
+      "url": "https://www.volkswagen-newsroom.com/en/the-new-golf-gti-edition-50-international-media-drive-20143/the-history-of-the-golf-gti-in-detail-20156"
+    },
+    {
+      "label": "Volkswagen Newsroom: Vehicle data Golf VII GTI profile",
+      "url": "https://www.volkswagen-newsroom.com/en/vehicle-data-golf-7-gti-profile-20033"
+    },
+    {
+      "label": "Wikipedia: Volkswagen Golf Mk7",
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk7"
+    },
+    {
+      "label": "mobile.de: 2018 Golf GTI Performance listing in Hamburg",
+      "url": "https://suchen.mobile.de/fahrzeuge/details.html?lang=en&id=50670981128128&vc=Car&dam=false&s=Car&sb=rel&od=up&searchId=856fa0c3-a824-e1ff-0285-8d80f6c831aa&ref=srp&refId=856fa0c3-a824-e1ff-0285-8d80f6c831aa"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}

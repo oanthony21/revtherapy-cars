@@ -1,0 +1,156 @@
+{
+  "make": "Mazda",
+  "model": "CX-5",
+  "slug": "cx-5-kf",
+  "generation": "Second generation (KF)",
+  "years": "2016–2025",
+  "year_start": 2016,
+  "year_end": 2025,
+  "body": "5-door SUV",
+  "origin": "Japan",
+  "category": "Family SUV",
+  "tags": [
+    "Inline-4",
+    "AWD",
+    "Skyactiv",
+    "Mild hybrid"
+  ],
+  "tagline": "Mazda's long-running family SUV with a 194 PS 2.5 litre petrol engine and a 522 litre boot.",
+  "specs": {
+    "config": "Inline-4",
+    "displacement_cc": 2488,
+    "drivetrain": "AWD",
+    "engine": "2.5 L inline-four petrol mild hybrid (e-Skyactiv G 194)",
+    "layout": "Front engine",
+    "power": {
+      "ps": 194,
+      "rpm": "6,000"
+    },
+    "top_speed": {
+      "kmh": 195
+    },
+    "torque": {
+      "nm": 263,
+      "rpm": "4,000"
+    },
+    "transmission": "6-speed automatic (Skyactiv-Drive)",
+    "zero_to_100": 9.5
+  },
+  "spec_note": "European facelift model. Figures are for the Austrian market e-Skyactiv G 194 AWD automatic from Mazda's January 2025 price and technical list. Weight is left out because Mazda lists a range that varies by trim.",
+  "value": {
+    "as_of": "2025",
+    "eur": 50390,
+    "note": "Austrian list price for the e-Skyactiv G 194 AWD Exclusive-line, including NoVA tax and VAT, January 2025."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2017 Mazda CX-5 (KF) Maxx 2WD wagon (2018-11-02) 01.jpg",
+    "by": "EurovisionNim",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2017 Mazda CX-5 (KF) Maxx 2WD wagon (2018-11-02) 02.jpg",
+      "by": "EurovisionNim",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mazda CX-5 SKYACTIV-G 165 Newground (II, Facelift) – h 14042024.jpg",
+      "by": "M 93",
+      "lic": "CC BY-SA 3.0 de"
+    },
+    {
+      "file": "2024 Mazda CX-5 2.5 S Select in Platinum Quartz Metallic, front right.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second generation CX-5 was unveiled on 15 November 2016 at the Los Angeles Auto Show. Production ran from November 2016 to 2025, and the European debut followed in May 2017.",
+    "It is a five-door family SUV with front-wheel drive or all-wheel drive, depending on version. A facelift revealed in September 2021 brought restyled bumpers and tailgate, new lights, updated seats and wireless charging.",
+    "The CX-5 has been Mazda's best-selling model globally since 2014. It sits above the smaller CX-30 in the range."
+  ],
+  "engineering": [
+    "European cars used 2.0 and 2.5 litre Skyactiv-G petrol engines and a 2.2 litre Skyactiv-D diesel. The petrol engines in the January 2025 list have a compression ratio of 13.0 to 1.",
+    "In November 2022, mild hybrid e-Skyactiv versions of the 2.0 petrol and 2.2 diesel were made available, mainly for Europe. The 2.5 litre e-Skyactiv G 194 uses a six-speed automatic gearbox.",
+    "The facelift brought revised suspension, with an improved dampening control structure and increased frame rigidity. Mazda said this helped reduce vibrations and road noise."
+  ],
+  "variants": [
+    {
+      "name": "e-Skyactiv G 165",
+      "note": "2.0 litre petrol mild hybrid, manual or automatic.",
+      "power": "165 PS",
+      "years": "2022–2025"
+    },
+    {
+      "name": "e-Skyactiv G 194",
+      "note": "2.5 litre petrol mild hybrid, automatic only. The version used here.",
+      "power": "194 PS",
+      "years": "2022–2025"
+    },
+    {
+      "name": "Skyactiv-D 150",
+      "note": "2.2 litre diesel with 380 Nm of torque.",
+      "power": "150 PS",
+      "years": "2017–2025"
+    },
+    {
+      "name": "Skyactiv-D 184",
+      "note": "2.2 litre diesel with 445 Nm of torque, all-wheel drive automatic.",
+      "power": "184 PS",
+      "years": "2018–2025"
+    },
+    {
+      "name": "CX-5 (3rd gen)",
+      "years": "2025–",
+      "power": "141 PS (Europe)",
+      "note": "The next generation",
+      "link": "/mazda/cx-5/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The CX-5 achieved record sales of 444,262 units worldwide in 2019.",
+      "title": "Record sales year"
+    },
+    {
+      "text": "Cumulative CX-5 sales reached around 3.5 million units by March 2022.",
+      "title": "Millions sold"
+    },
+    {
+      "text": "The second generation introduced the Soul Red Crystal paint colour.",
+      "title": "Soul Red Crystal"
+    },
+    {
+      "text": "Petrol versions list 522 litres of boot space with five seats in place.",
+      "title": "Big boot"
+    }
+  ],
+  "wallpaper": {
+    "name": "Mazda CX-5",
+    "page": "https://walls.revtherapy.co/mazda-cx-5-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/mazda-cx-5-wallpaper.jpg",
+    "text": "A red and black Mazda CX-5 race build attacking a kerb on a floodlit track at dusk, as a free phone wallpaper."
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: Mazda CX-5",
+      "url": "https://en.wikipedia.org/wiki/Mazda_CX-5"
+    },
+    {
+      "label": "Mazda Austria: CX-5 price and technical list, January 2025",
+      "url": "https://media-assets.mazda.eu/raw/upload//mazdaat/globalassets/01-global/downloads/preisliste/2025/01_25_nova/mazda_preisliste_01_2025_cx-5.pdf?rnd=48d00b"
+    },
+    {
+      "label": "ADAC: Mazda CX-5 2.5 e-Skyactiv-G 194 Takumi technical data",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf-facelift/326757/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}

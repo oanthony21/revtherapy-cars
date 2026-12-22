@@ -1,0 +1,169 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "CLS 63 AMG",
+  "slug": "cls-63-amg-w218",
+  "generation": "Second generation (W218/C218)",
+  "years": "2011–2017",
+  "year_start": 2011,
+  "year_end": 2017,
+  "body": "4-door saloon / Shooting Brake",
+  "origin": "Germany",
+  "category": "Sports saloon",
+  "tags": [
+    "Twin-turbo",
+    "V8",
+    "AWD",
+    "Shooting Brake"
+  ],
+  "tagline": "The CLS 63 S 4MATIC pairs a 585 PS twin-turbo V8 with all-wheel drive in a four-door coupe body.",
+  "specs": {
+    "engine": "5.5 L V8 twin-turbo (M157)",
+    "config": "V8",
+    "displacement_cc": 5461,
+    "power": {
+      "ps": 585,
+      "rpm": "5,500"
+    },
+    "torque": {
+      "nm": 800,
+      "rpm": "1,750–5,000"
+    },
+    "transmission": "7-speed AMG SPEEDSHIFT MCT automatic",
+    "drivetrain": "AWD (4MATIC)",
+    "layout": "Front engine",
+    "zero_to_100": 3.6,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    },
+    "weight_kg": 1945,
+    "weight_note": "EU kerb weight"
+  },
+  "spec_note": "European figures for the CLS 63 AMG S 4MATIC saloon. The S version went on sale in June 2013 and continued after the 2014 facelift with the same output. Weight is from the German ADAC data set for the facelift car. The saloon code is C218 and the Shooting Brake code is X218. W218 is also used for this generation.",
+  "value": {
+    "as_of": "2026",
+    "eur": 40000,
+    "note": "Approx. typical German used asking price for a CLS 63 S in December 2026. Prices vary widely with mileage and condition."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2014 Mercedes-Benz CLS63 AMG S-Model, Front Left, 08-29-2018.jpg",
+    "by": "SsmIntrigue",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Mercedes-Benz CLS63 AMG (C218) rear.JPG",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Mercedes Benz CLS 63 AMG 2014 (14420879427).jpg",
+      "by": "order_242",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "Mercedes-Benz CLS 63 AMG Shooting Brake (52781987893).jpg",
+      "by": "Alexandre Prevot",
+      "lic": "CC BY-SA 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second generation CLS was built in Sindelfingen, Germany, from January 2011 to December 2017. The CLS 63 AMG went on sale in March 2011.",
+    "It is a four-door saloon with a low coupe roofline. An estate version called the Shooting Brake joined the range in 2012.",
+    "The CLS 63 sat at the top of the CLS range. The S 4MATIC version in the specs above was the most powerful version of this generation."
+  ],
+  "engineering": [
+    "The engine is the M157 5.5 litre V8 with two turbochargers. In S form it makes 585 PS and 800 Nm of torque.",
+    "Power goes through a 7-speed AMG SPEEDSHIFT MCT automatic gearbox. The S version has 4MATIC all-wheel drive as standard, with a 33 to 67 front to rear torque split and a rear locking differential.",
+    "The suspension uses steel springs at the front and air suspension at the rear, with electronically controlled damping. A facelift in 2014 brought new headlights and a larger central display."
+  ],
+  "variants": [
+    {
+      "name": "CLS 63 AMG (C219)",
+      "years": "2006–2010",
+      "power": "514 PS",
+      "note": "The first generation, naturally aspirated 6.2 V8",
+      "link": "/mercedes-benz/cls-63-amg-c219/"
+    },
+    {
+      "name": "CLS 63 AMG",
+      "note": "Rear-wheel drive. 700 Nm of torque and 0 to 100 km/h in 4.4 seconds.",
+      "power": "525 PS",
+      "years": "2011–2013"
+    },
+    {
+      "name": "CLS 63 AMG Performance Package",
+      "note": "Optional package with 800 Nm of torque. Replaced by the S version in 2013.",
+      "power": "557 PS",
+      "years": "2011–2013"
+    },
+    {
+      "name": "CLS 63 AMG",
+      "note": "Updated version with 720 Nm. Rear-wheel drive, with 4MATIC as an option.",
+      "power": "557 PS",
+      "years": "2013–2017"
+    },
+    {
+      "name": "CLS 63 AMG S 4MATIC",
+      "note": "Standard all-wheel drive and rear locking differential. The version used in the specs above.",
+      "power": "585 PS",
+      "years": "2013–2017"
+    },
+    {
+      "name": "CLS 63 AMG S Shooting Brake",
+      "note": "Estate version. Mercedes quoted 0 to 100 km/h in 3.7 seconds.",
+      "power": "585 PS",
+      "years": "2013–2017"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The S version sends 67 percent of its torque to the rear axle in normal driving.",
+      "title": "Rear biased drive"
+    },
+    {
+      "text": "Buyers could order ceramic front brake discs measuring 402 mm across.",
+      "title": "Ceramic brake option"
+    },
+    {
+      "text": "Both the saloon and the Shooting Brake were built in Sindelfingen, Germany.",
+      "title": "Built in Sindelfingen"
+    }
+  ],
+  "wallpaper": {
+    "name": "Mercedes-AMG CLS 63",
+    "page": "https://walls.revtherapy.co/mercedes-amg-cls-63-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/mercedes-amg-cls-63-wallpaper.jpg",
+    "text": "A black Mercedes-AMG CLS 63 on wet asphalt under a concrete overpass at night, as a free phone wallpaper."
+  },
+  "sources": [
+    {
+      "label": "Wikipedia, Mercedes-Benz CLS-Class (C218)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLS-Class_(C218)"
+    },
+    {
+      "label": "Mercedes-Benz figures reproduced by Automobiles Review",
+      "url": "http://www.automobilesreview.com/auto-news/2013-mercedes-benz-cls-63-amg/58600/"
+    },
+    {
+      "label": "Mercedes-Benz press text reproduced by DailyRevs",
+      "url": "https://www.dailyrevs.com/cars/2014-mercedes-benz-cls63-amg-s-model"
+    },
+    {
+      "label": "ADAC vehicle data via BavariaDirekt",
+      "url": "https://www.bavariadirekt.de/fahrzeugdaten/kfz-suche/mercedes-benz/cls/c_218/cls-coup%C3%A9-63-amg-s/"
+    },
+    {
+      "label": "mobile.de used listings, Germany",
+      "url": "https://suchen.mobile.de/auto/mercedes-benz-cls-63-amg.html"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}

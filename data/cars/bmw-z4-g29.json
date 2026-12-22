@@ -1,0 +1,161 @@
+{
+  "make": "BMW",
+  "model": "Z4",
+  "slug": "z4-g29",
+  "generation": "G29",
+  "years": "2018–2026",
+  "year_start": 2018,
+  "year_end": 2026,
+  "body": "2-door roadster",
+  "origin": "Germany",
+  "category": "Sports car",
+  "tags": [
+    "Turbo",
+    "Inline-6",
+    "RWD",
+    "Roadster"
+  ],
+  "tagline": "A two-seat soft-top roadster whose M40i version has 340 PS, 500 Nm and rear-wheel drive.",
+  "specs": {
+    "config": "Inline-6",
+    "displacement_cc": 2998,
+    "drivetrain": "RWD",
+    "engine": "3.0 L inline-six turbo petrol (B58)",
+    "layout": "Front engine",
+    "power": {
+      "ps": 340,
+      "rpm": "5,000–6,500"
+    },
+    "top_speed": {
+      "kmh": 250
+    },
+    "torque": {
+      "nm": 500,
+      "rpm": "1,600–4,500"
+    },
+    "transmission": "8-speed Steptronic Sport automatic",
+    "weight_kg": 1640,
+    "weight_note": "EU kerb weight",
+    "zero_to_100": 4.5
+  },
+  "spec_note": "German market figures for the Z4 M40i Steptronic Sport automatic listed by ADAC for 2024 to 2025. The later six-speed manual M40i is quoted at 4.6 seconds to 100 km/h by BMW, so it is listed in variants rather than used for the main figures.",
+  "value": {
+    "as_of": "2025",
+    "eur": 70200,
+    "note": "German list price for the Z4 M40i Steptronic Sport, as listed by ADAC."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2020 BMW Z4 SDrive30i in Black Sapphire Metallic, Front Right, 05-21-2022.jpg",
+    "by": "Elise240SX",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2020 BMW Z4 SDrive30i in Black Sapphire Metallic, Rear Right, 05-21-2022.jpg",
+      "by": "Elise240SX",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "BMW Z4 M40i (G29, 2024) (54733528698).jpg",
+      "by": "Charles from Port Chester, New York",
+      "lic": "CC0"
+    },
+    {
+      "file": "BMW Z4 M40i (G29, 2024) (54734025693).jpg",
+      "by": "Charles from Port Chester, New York",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The G29 Z4 was introduced at Pebble Beach on 23 August 2018 and went on sale in March 2019. It replaced the E89 Z4 and brought back a fabric soft top.",
+    "It is a two-seat roadster with a long bonnet, a short rear deck and rear-wheel drive. The range in Europe covered the sDrive20i, sDrive30i and the six-cylinder M40i.",
+    "Production took place at Magna Steyr in Graz, Austria, alongside the Toyota Supra. BMW said production would end in March 2026, with a Final Edition offered for the last cars."
+  ],
+  "engineering": [
+    "The car uses the Toyota-BMW joint sports car architecture that also underpins the fifth-generation Toyota Supra. BMW quoted a 50:50 weight distribution for the G29.",
+    "The M40i uses the 3.0 litre B58 turbocharged inline-six. In German specification it makes 340 PS and 500 Nm and drives the rear wheels.",
+    "Most cars use an eight-speed automatic gearbox. A six-speed manual was added for the M40i Pure Impulse edition from 2024, and the soft top can be raised or lowered in 10 seconds at speeds up to 50 km/h."
+  ],
+  "variants": [
+    {
+      "name": "Z4 sDrive20i",
+      "note": "2.0 litre four-cylinder entry model in selected markets.",
+      "power": "197 PS",
+      "years": "2019–2026"
+    },
+    {
+      "name": "Z4 sDrive30i",
+      "note": "2.0 litre four-cylinder with an eight-speed automatic.",
+      "power": "258 PS",
+      "years": "2019–2026"
+    },
+    {
+      "name": "Z4 M40i Steptronic",
+      "note": "3.0 litre inline-six version used for the main figures.",
+      "power": "340 PS",
+      "years": "2019–2026"
+    },
+    {
+      "name": "Z4 M40i Pure Impulse manual",
+      "note": "Six-speed manual edition added late in the production run.",
+      "power": "340 PS",
+      "years": "2024–2026"
+    },
+    {
+      "name": "Z4 Final Edition",
+      "note": "Final Edition trim for the M40i at the end of production.",
+      "power": "340 PS",
+      "years": "2026"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The G29 was developed alongside the fifth-generation Toyota Supra and built in the same Graz plant.",
+      "title": "Built with Supra"
+    },
+    {
+      "text": "The fabric roof replaced the folding hardtop of the previous E89 generation.",
+      "title": "Soft top returns"
+    },
+    {
+      "text": "The roof can be raised or lowered in 10 seconds at speeds up to 50 km/h.",
+      "title": "Roof in 10 seconds"
+    },
+    {
+      "text": "Boot capacity is 281 litres with the roof up or down.",
+      "title": "281 litre boot"
+    }
+  ],
+  "wallpaper": {
+    "name": "BMW Z4 (G29)",
+    "page": "https://walls.revtherapy.co/red-bmw-z4-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/red-bmw-z4-wallpaper.jpg",
+    "text": "A red BMW Z4 roadster parked against a Norwegian waterfall and misty mountains, as a free phone wallpaper."
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: BMW Z4 (G29)",
+      "url": "https://en.wikipedia.org/wiki/BMW_Z4_(G29)"
+    },
+    {
+      "label": "ADAC: BMW Z4 (G29) test, data and prices",
+      "url": "https://WWW.ADAC.DE/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/bmw-z4/"
+    },
+    {
+      "label": "BMW Deutschland: Z4 M40i technical data",
+      "url": "https://www.bmw.de/de/neufahrzeuge/m/z4-m40i/bmw-z4-m40i-technische-daten.html"
+    },
+    {
+      "label": "BMW Group: The BMW Z4 Final Edition",
+      "url": "https://newsroom.bmwgroup.com/global/the-bmw-z4-final-edition-an-exclusive-take-on-the-iconic-roadster/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}

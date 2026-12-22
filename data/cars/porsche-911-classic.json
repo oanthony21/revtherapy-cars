@@ -1,0 +1,155 @@
+{
+  "make": "Porsche",
+  "model": "911 classic",
+  "slug": "911-classic",
+  "generation": "Classic (original air-cooled)",
+  "years": "1964–1989",
+  "year_start": 1964,
+  "year_end": 1989,
+  "body": "Coupe / Targa / Cabriolet",
+  "origin": "Germany",
+  "category": "Sports coupe",
+  "tags": [
+    "Air-cooled",
+    "Flat-6",
+    "RWD",
+    "Rear engine"
+  ],
+  "tagline": "The original air-cooled 911, shown here as a 231 PS Carrera 3.2 coupe with a 245 km/h top speed.",
+  "specs": {
+    "config": "Flat-6",
+    "displacement_cc": 3164,
+    "drivetrain": "RWD",
+    "engine": "3.2 L air-cooled flat-six petrol (Carrera 3.2)",
+    "layout": "Rear engine",
+    "power": {
+      "ps": 231
+    },
+    "top_speed": {
+      "kmh": 245
+    },
+    "torque": {
+      "nm": 284
+    },
+    "transmission": "5-speed manual",
+    "weight_kg": 1210,
+    "weight_note": "Kerb weight",
+    "zero_to_100": 6.1
+  },
+  "spec_note": "European figures. Main specs are for the non-catalyst Porsche 911 Carrera 3.2 coupe built from 1984 to 1989, used as the representative version for the classic range. Cars with a catalytic converter, including North American cars, had 207 PS. Weight is the kerb weight listed for this version.",
+  "value": {
+    "as_of": "2026",
+    "eur": 79800,
+    "note": "Collector value, not a list price. Median documented sale price for a Carrera 3.2 coupe in June 2026, based on 154 sales. Documented sales were mostly prepared dealer cars, so this is not a value for every classic 911."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "by": "Lothar Spurzem",
+    "file": "Porsche 911 Carrera RS, Bj. 1972-73, Front (2016-07-02 02 Sp).JPG",
+    "lic": "CC BY-SA 2.0 de"
+  },
+  "gallery": [
+    {
+      "by": "Lothar Spurzem",
+      "file": "Porsche 911 Carrera RS, Bj. 1972-73 (2016-07-02 01 Sp).JPG",
+      "lic": "CC BY-SA 2.0 de"
+    },
+    {
+      "by": "Ermell",
+      "file": "Porsche 911 Carrera 3.2 Coupé ADAC Deutschland Klassik 2018 6301741.jpg",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "by": "Mr.choppers",
+      "file": "Porsche 930 Turbo flachbau in Guards Red, rear left.jpg",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The original 911 was shown as a prototype in autumn 1963 and production began in September 1964. It was built in Stuttgart and stayed in production until 1989, when the 964 took over under the same 911 name.",
+    "Every classic 911 has its engine behind the rear axle and drives the rear wheels. The range covered coupes, the Targa with its removable roof panel, and from 1982 a full Cabriolet.",
+    "Over 25 years the engine grew from 2.0 litres to 3.2 litres, with turbocharged versions on top. The basic shape and layout stayed recognisable from the first cars to the last."
+  ],
+  "engineering": [
+    "The engine is an air-cooled flat-six with dry-sump lubrication. It sits behind the rear axle, which puts most of the weight at the back of the car.",
+    "The Carrera 3.2 uses a 3,164 cc version with electronic fuel injection and ignition control. In European non-catalyst form it makes 231 PS at 5,900 rpm and 284 Nm at 4,800 rpm.",
+    "Early Carrera 3.2 cars used the 915 five-speed manual gearbox. From the 1987 model year a Getrag G50 five-speed with a hydraulic clutch replaced it."
+  ],
+  "variants": [
+    {
+      "name": "911 2.0",
+      "note": "First version, with a 1,991 cc air-cooled flat-six.",
+      "power": "130 PS",
+      "years": "1964–1969"
+    },
+    {
+      "name": "Carrera RS 2.7",
+      "note": "Lightweight homologation model. A total of 1,580 were made.",
+      "power": "210 PS",
+      "years": "1972–1973"
+    },
+    {
+      "name": "911 Turbo 3.3 (930)",
+      "note": "Turbocharged version. The earlier 3.0 litre Turbo of 1974 had 260 PS.",
+      "power": "300 PS",
+      "years": "1978–1989"
+    },
+    {
+      "name": "911 SC 3.0",
+      "note": "Later European output. Earlier European cars had 180 PS, then 188 PS.",
+      "power": "204 PS",
+      "years": "1978–1983"
+    },
+    {
+      "name": "Carrera 3.2",
+      "note": "European non-catalyst version used for the main specs on this page.",
+      "power": "231 PS",
+      "years": "1984–1989"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The car was shown as the Porsche 901 in 1963 and renamed 911 after Peugeot objected to the name.",
+      "title": "First shown as 901"
+    },
+    {
+      "text": "The Targa name came from the Targa Florio road race in Sicily.",
+      "title": "Targa name origin"
+    },
+    {
+      "text": "The Carrera 3.2 of 1984 brought the Carrera name back to the 911 for the first time since 1977.",
+      "title": "Carrera name returned"
+    },
+    {
+      "text": "A Commemorative Edition in 1988 marked 250,000 911s produced.",
+      "title": "250,000th 911 marked"
+    }
+  ],
+  "wallpaper": {
+    "name": "Classic Porsche 911",
+    "page": "https://walls.revtherapy.co/porsche-911-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/porsche-911-wallpaper.jpg",
+    "text": "A classic black Porsche 911 on a forest road in golden evening light, as a free phone wallpaper."
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: Porsche 911 (classic)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(classic)"
+    },
+    {
+      "label": "Auto-Data: Porsche 911 Coupe (G) 3.2 Carrera 231 Hp technical specs",
+      "url": "https://www.auto-data.net/en/porsche-911-coupe-g-3.2-carrera-231hp-6652"
+    },
+    {
+      "label": "911Finder: Porsche 911 G-Series price trends 1983-1989",
+      "url": "https://www.911finder.de/en/preisentwicklung-porsche-911-g-modell-1983-1989"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}

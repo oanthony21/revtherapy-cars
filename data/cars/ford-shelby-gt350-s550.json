@@ -1,0 +1,149 @@
+{
+  "make": "Ford",
+  "model": "Shelby GT350",
+  "slug": "shelby-gt350-s550",
+  "generation": "S550",
+  "years": "2015–2020",
+  "year_start": 2015,
+  "year_end": 2020,
+  "body": "2-door fastback coupe",
+  "origin": "United States",
+  "category": "Track car",
+  "tags": [
+    "V8",
+    "Manual",
+    "RWD",
+    "Flat-plane crank"
+  ],
+  "tagline": "A track-focused Mustang with a 526 hp flat-plane crank V8, a six-speed manual gearbox and an 8,250 rpm redline.",
+  "specs": {
+    "engine": "5.2 L Voodoo flat-plane crank V8",
+    "config": "V8",
+    "displacement_cc": 5163,
+    "power": {
+      "hp": 526,
+      "rpm": "7,500"
+    },
+    "torque": {
+      "lbft": 429,
+      "rpm": "4,750"
+    },
+    "transmission": "Tremec TR-3160 6-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_60": 4.1,
+    "top_speed": {
+      "mph": 172
+    },
+    "weight_kg": 1715,
+    "weight_note": "Converted from 3,781 lb curb weight of MotorTrend 2016 test car"
+  },
+  "spec_note": "US market figures. Power and torque are Ford ratings for the 2015 to 2020 car. The 0 to 60 mph time is MotorTrend's 2016 test result, not a Ford claim. Top speed is the 172 mph figure listed by Wikipedia. Weight is converted from the 3,781 lb curb weight of MotorTrend's 2016 test car.",
+  "value": {
+    "eur": 51000,
+    "as_of": "2026",
+    "note": "Approximate euro equivalent of the 55,000 US dollar Hagerty average value for 2015 to 2017 cars reported in November 2026. Typical used price, not a European list price."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2016 Ford Shelby GT350 (20033823472).jpg",
+    "by": "Mustang Joe",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "Ford Mustang Shelby GT350 (2017) (54206641571).jpg",
+      "by": "Charles from Port Chester, New York",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Ford Mustang Shelby GT350 (2018) (54092580864).jpg",
+      "by": "Charles from Port Chester, New York",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Ford Mustang Shelby GT350 (2020) (53994428825).jpg",
+      "by": "Charles from Port Chester, New York",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Ford showed the Shelby GT350 at the Los Angeles Auto Show in November 2014. It was built for the 2015 to 2020 model years on the S550 Mustang platform, and production ended in October 2020.",
+    "It is a two-door fastback coupe with four seats and rear-wheel drive. Ford developed it as the track-focused Mustang, with its own engine, front bodywork, suspension and brakes.",
+    "It sat above the Mustang GT in the range. The supercharged Shelby GT500 took over as the top Shelby Mustang after the GT350 ended."
+  ],
+  "engineering": [
+    "The 5.2 litre Voodoo V8 uses a flat-plane crankshaft, a first for a Ford production V8. It makes 526 hp at 7,500 rpm and revs to an 8,250 rpm redline, with no turbocharger or supercharger.",
+    "Drive goes to the rear wheels through a Tremec TR-3160 six-speed manual gearbox. No automatic gearbox was offered, and the gearbox was adapted for sustained track use.",
+    "The chassis uses aluminium suspension knuckles, 19-inch aluminium wheels and six-piston Brembo front brakes. MagneRide adaptive dampers and coolers for the engine oil, gearbox and differential help the car cope with track work."
+  ],
+  "variants": [
+    {
+      "name": "Shelby GT350 (original)",
+      "years": "1965–1966",
+      "power": "306 hp",
+      "note": "First Shelby Mustang, with a 289 cu in V8 rated at 306 hp gross."
+    },
+    {
+      "name": "Shelby GT350R (S550)",
+      "years": "2015–2020",
+      "power": "526 hp",
+      "note": "Lighter track version with carbon fibre wheels, a larger rear wing and no rear seats."
+    },
+    {
+      "name": "Shelby GT350 (2019 update)",
+      "years": "2019–2020",
+      "power": "526 hp",
+      "note": "Revised aerodynamics, suspension tuning and Michelin Pilot Sport Cup 2 tyres."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Manual gearbox only",
+      "text": "Every S550 GT350 used the Tremec TR-3160 six-speed manual gearbox."
+    },
+    {
+      "title": "8,250 rpm redline",
+      "text": "The Voodoo V8 revs to 8,250 rpm, well past the Mustang GT engine."
+    },
+    {
+      "title": "Small 2015 run",
+      "text": "The 2015 model year run was limited to 137 cars before full production for 2016."
+    },
+    {
+      "title": "Carbon fibre wheels",
+      "text": "The GT350R version used carbon fibre wheels weighing 18 lb each."
+    }
+  ],
+  "wallpaper": {
+    "name": "Shelby GT350",
+    "page": "https://walls.revtherapy.co/shelby-gt350-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/shelby-gt350-wallpaper.jpg",
+    "text": "A grey Shelby GT350 Mustang at sunset, as a free phone wallpaper."
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: Ford Mustang (sixth generation)",
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(sixth_generation)"
+    },
+    {
+      "label": "MotorTrend: 2016 Ford Shelby GT350 Mustang first test",
+      "url": "https://www.motortrend.com/reviews/2016-ford-shelby-gt350-mustang-first-test-review"
+    },
+    {
+      "label": "Car and Driver: 2020 Ford Mustang Shelby GT350",
+      "url": "https://caranddriver-latest.cdn.hearstapps.net/ford/mustang-shelby-gt350-gt350r"
+    },
+    {
+      "label": "CarBuzz: Shelby GT350 used values, November 2026",
+      "url": "https://carbuzz.com/2015-2020-ford-shelby-gt350-mustang-now-costs-less-new-gt"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}

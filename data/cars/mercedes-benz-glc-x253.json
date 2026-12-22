@@ -1,0 +1,164 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "GLC",
+  "slug": "glc-x253",
+  "generation": "X253 facelift",
+  "years": "2015–2022",
+  "year_start": 2015,
+  "year_end": 2022,
+  "body": "5-door SUV",
+  "origin": "Germany",
+  "category": "Family SUV",
+  "tags": [
+    "Diesel",
+    "AWD",
+    "Family SUV",
+    "9G-TRONIC"
+  ],
+  "tagline": "The X253 GLC 220 d is a 194 PS diesel family SUV that reaches 100 km/h in 7.9 seconds.",
+  "specs": {
+    "config": "Inline-4",
+    "displacement_cc": 1950,
+    "drivetrain": "AWD",
+    "engine": "2.0 L inline-four turbo diesel (GLC 220 d 4MATIC)",
+    "layout": "Front engine",
+    "power": {
+      "ps": 194
+    },
+    "top_speed": {
+      "kmh": 215
+    },
+    "torque": {
+      "nm": 400
+    },
+    "transmission": "9-speed 9G-TRONIC automatic",
+    "zero_to_100": 7.9
+  },
+  "spec_note": "European figures for the German market facelift GLC 220 d 4MATIC 9G-TRONIC listed by ADAC from August 2020 to July 2022. Weight is left out because a version-specific kerb weight was not confirmed in the reliable sources opened for this file.",
+  "value": {
+    "as_of": "2026",
+    "eur": 29000,
+    "note": "Approximate used value. Carvago put the cheapest sound facelift X253 cars at about 27,000 to 31,000 euros in 2026, so 29,000 euros is the middle of that range."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "by": "Mr.choppers",
+    "file": "2020 Mercedes-AMG GLC 63 in Obsidian Black, front left.jpg",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "by": "Mr.choppers",
+      "file": "2020 Mercedes-AMG GLC 63 in Obsidian Black, rear left.jpg",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "by": "Vauxford",
+      "file": "2018 Mercedes-Benz GLC 250d 4MATIC AMG Line Premium Automatic 2.1 Front.jpg",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "by": "M 93",
+      "file": "Mercedes-Benz GLC 220 d 4MATIC AMG Line (X 253) – Heckansicht, 13. Februar 2016, Velbert.jpg",
+      "lic": "CC BY-SA 3.0 de"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The first generation GLC was introduced in 2015 for the 2016 model year and replaced the GLK-Class. Production of the X253 ran from 2015 to 2022.",
+    "This file uses the facelift GLC 220 d 4MATIC as the representative version. It is a five-door family SUV with a diesel engine, all-wheel drive and a nine-speed automatic gearbox.",
+    "Mercedes also sold a GLC Coupé with a sloping rear roof. The standard SUV kept the more upright rear body and five seats."
+  ],
+  "engineering": [
+    "The X253 uses the MRA platform and is related to the W205 C-Class. Mercedes-Benz described the GLC as the SUV equivalent of the C-Class.",
+    "The facelift GLC 220 d uses a 1,950 cc four-cylinder diesel with 194 PS and 400 Nm. Power goes to all four wheels through a 9-speed 9G-TRONIC automatic gearbox.",
+    "The facelift was shown at the 2019 Geneva Motor Show as a 2020 model. It added the MBUX system, a new steering wheel and a 12.3-inch digital cockpit."
+  ],
+  "variants": [
+    {
+      "name": "GLC 200 d 4MATIC",
+      "note": "Facelift diesel with 360 Nm and a 205 km/h top speed.",
+      "power": "163 PS",
+      "years": "2020–2022"
+    },
+    {
+      "name": "GLC 220 d 4MATIC",
+      "note": "Representative version used for the figures in this file.",
+      "power": "194 PS",
+      "years": "2020–2022"
+    },
+    {
+      "name": "GLC 300 d 4MATIC",
+      "note": "Facelift diesel with 500 Nm and a 230 km/h top speed.",
+      "power": "245 PS",
+      "years": "2020–2022"
+    },
+    {
+      "name": "GLC 400 d 4MATIC",
+      "note": "Facelift inline-six diesel with 700 Nm.",
+      "power": "330 PS",
+      "years": "2020–2022"
+    },
+    {
+      "name": "AMG GLC 63 S 4MATIC+",
+      "note": "Facelift V8 version with 700 Nm and a 250 km/h top speed.",
+      "power": "510 PS",
+      "years": "2020–2022"
+    },
+    {
+      "name": "GLC (X254)",
+      "years": "2022–",
+      "power": "204–680 PS",
+      "note": "The next generation",
+      "link": "/mercedes-benz/glc-x254/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Mercedes-Benz says the C in GLC links the car to the C-Class in its range.",
+      "title": "C-Class link"
+    },
+    {
+      "text": "GLC production also started at Valmet in Uusikaupunki, Finland, in the first quarter of 2017.",
+      "title": "Built in Finland"
+    },
+    {
+      "text": "China received a long-wheelbase GLC L with a wheelbase extended by 100 mm to 2,973 mm.",
+      "title": "Longer for China"
+    },
+    {
+      "text": "The GLC F-CELL combined a hydrogen fuel cell with a 13.5 kWh battery that could be charged externally.",
+      "title": "Hydrogen version"
+    }
+  ],
+  "wallpaper": {
+    "name": "Mercedes-AMG GLC 63",
+    "page": "https://walls.revtherapy.co/mercedes-amg-glc-63-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/mercedes-amg-glc-63-wallpaper.jpg",
+    "text": "A dark grey Mercedes-AMG GLC 63 on a city street at night, washed in red light, as a free phone wallpaper."
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: Mercedes-Benz GLC",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+    },
+    {
+      "label": "ADAC: Mercedes-Benz GLC 253 facelift prices and power",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/glc/253-facelift/"
+    },
+    {
+      "label": "WhichCar: Mercedes-Benz GLC updated for 2019",
+      "url": "https://www.whichcar.com.au/news/mercedes-benz-glc-updated-for-2019"
+    },
+    {
+      "label": "Carvago: BMW X3 vs Mercedes-Benz GLC comparison 2026",
+      "url": "https://carvago.com/articles/car-battle/bmw-x3-vs-mercedes-benz-glc-220"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}

@@ -1,0 +1,158 @@
+{
+  "make": "Audi",
+  "model": "R8",
+  "slug": "r8-4s",
+  "generation": "Second generation (Type 4S)",
+  "years": "2015–2024",
+  "year_start": 2015,
+  "year_end": 2024,
+  "body": "2-door coupe and Spyder convertible",
+  "origin": "Germany",
+  "category": "V10 supercar",
+  "tags": [
+    "V10",
+    "Mid-engine",
+    "quattro",
+    "Coupe"
+  ],
+  "tagline": "A mid-engine coupe with a 5.2 litre V10, 620 PS in performance quattro form and a 331 km/h top speed.",
+  "specs": {
+    "config": "V10",
+    "displacement_cc": 5204,
+    "drivetrain": "AWD (quattro)",
+    "engine": "5.2 L V10 FSI petrol",
+    "layout": "Longitudinal mid-engine",
+    "power": {
+      "ps": 620
+    },
+    "top_speed": {
+      "kmh": 331
+    },
+    "torque": {
+      "nm": 580
+    },
+    "transmission": "7-speed S tronic dual clutch",
+    "weight_kg": 1670,
+    "weight_note": "EU kerb weight",
+    "zero_to_100": 3.1
+  },
+  "spec_note": "European figures for the German market facelift R8 Coupe 5.2 FSI V10 performance quattro S tronic, ADAC listing for 09/20 to 10/23. ADAC lists a 331 km/h top speed for this version, while Wikipedia lists 330 km/h for the facelift performance model in general. Production of the Type 4S began in December 2014 and the car was introduced at the 2015 Geneva Motor Show.",
+  "value": {
+    "as_of": "2023",
+    "eur": 215000,
+    "note": "German list price for the V10 performance quattro coupe, ADAC listing for 09/20 to 10/23. This is a list price, not a 2026 used value."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "by": "Vauxford",
+    "file": "2020 Audi R8 V10 5.2 Front.jpg",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "by": "Vauxford",
+      "file": "2020 Audi R8 V10 5.2 Rear.jpg",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "by": "Vauxford",
+      "file": "2016 Audi R8 Plus Quattro V10 S-A 5.2 Front.jpg",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "by": "Vauxford",
+      "file": "2016 Audi R8 Plus Quattro V10 S-A 5.2 Rear.jpg",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Type 4S is the second generation of the Audi R8. It was introduced at the 2015 Geneva Motor Show, production ran from December 2014 to 2024, and cars were built in Heilbronn, Germany.",
+    "It was sold as a two-door coupe and as the Spyder convertible. Every petrol version used the same 5.2 litre V10 and a seven-speed dual clutch gearbox, with no manual option.",
+    "A facelift arrived in October 2018 and went on sale in Europe in early 2019. The base car became the V10 quattro with 570 PS, and the V10 plus became the V10 performance quattro with 620 PS."
+  ],
+  "engineering": [
+    "The Type 4S shares its platform and V10 engine with the Lamborghini Huracan. The engine sits lengthways behind the seats and drives through a seven-speed S tronic dual clutch gearbox.",
+    "Most versions use quattro all-wheel drive with a rear bias. Audi also sold rear-wheel drive versions, starting with the limited R8 RWS and later the V10 RWD and V10 performance RWD.",
+    "The facelift added a petrol particulate filter, a new steering rack and the option of larger carbon-ceramic brakes. Three small intakes above the front grille refer to the original Audi Quattro."
+  ],
+  "variants": [
+    {
+      "name": "R8 V10 quattro",
+      "note": "Base version at launch, coupe and Spyder.",
+      "power": "540 PS",
+      "years": "2015–2018"
+    },
+    {
+      "name": "R8 V10 plus",
+      "note": "Higher output version at launch. The Spyder version joined in mid-2017.",
+      "power": "610 PS",
+      "years": "2015–2018"
+    },
+    {
+      "name": "R8 V10 performance quattro",
+      "note": "Facelift replacement for the V10 plus. Figures in this file are for this version.",
+      "power": "620 PS",
+      "years": "2019–2024"
+    },
+    {
+      "name": "R8 V10 performance RWD",
+      "note": "Rear-wheel drive version introduced on 7 October 2021, with 550 Nm of torque.",
+      "power": "570 PS",
+      "years": "2021–2024"
+    },
+    {
+      "name": "R8 Coupe GT RWD",
+      "note": "Limited edition of 333 cars, announced in October 2022.",
+      "power": "620 PS",
+      "years": "2022–2024"
+    },
+    {
+      "name": "Lamborghini Huracán",
+      "years": "2014–2024",
+      "power": "610 PS",
+      "note": "Shares the platform and V10",
+      "link": "/lamborghini/huracan/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The Type 4S shares its platform and V10 engine with the Lamborghini Huracan.",
+      "title": "Shared with Lamborghini"
+    },
+    {
+      "text": "The second generation dropped the earlier V8 engine and was never offered with a manual gearbox.",
+      "title": "No V8, no manual"
+    },
+    {
+      "text": "The R8 RWS was a rear-wheel drive limited edition of 999 cars with 540 PS.",
+      "title": "999 rear-drive cars"
+    },
+    {
+      "text": "The R8 e-tron was sold only in Europe with 462 PS, and fewer than 100 cars were sold.",
+      "title": "Electric version"
+    }
+  ],
+  "wallpaper": {
+    "name": "Audi R8",
+    "page": "https://walls.revtherapy.co/audi-r8-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/audi-r8-wallpaper.jpg",
+    "text": "A black Audi R8 under parking-garage lights, as a free phone wallpaper."
+  },
+  "sources": [
+    {
+      "label": "ADAC: Audi R8 Coupe 5.2 FSI V10 performance quattro S tronic technical data",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/r8/4s-facelift/316444/"
+    },
+    {
+      "label": "Wikipedia: Audi R8 (Type 4S)",
+      "url": "https://en.wikipedia.org/wiki/Audi_R8_(Type_4S)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}

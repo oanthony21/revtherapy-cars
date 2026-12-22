@@ -1,0 +1,166 @@
+{
+  "make": "Dodge",
+  "model": "Challenger SRT Hellcat",
+  "slug": "challenger-srt-hellcat",
+  "generation": "Third generation Challenger, Hellcat version",
+  "years": "2015–2023",
+  "year_start": 2015,
+  "year_end": 2023,
+  "body": "Coupe",
+  "origin": "United States",
+  "category": "Muscle car",
+  "tags": [
+    "Supercharged",
+    "V8",
+    "RWD",
+    "Muscle car"
+  ],
+  "tagline": "A supercharged 6.2 litre V8 coupe with 707 hp, rear-wheel drive and a 199 mph top speed.",
+  "specs": {
+    "config": "V8",
+    "displacement_cc": 6166,
+    "drivetrain": "RWD",
+    "engine": "6.2 litre supercharged HEMI V8",
+    "layout": "Front engine",
+    "power": {
+      "hp": 707,
+      "rpm": "6,000"
+    },
+    "top_speed": {
+      "limited": false,
+      "mph": 199
+    },
+    "torque": {
+      "lbft": 650,
+      "rpm": "4,800"
+    },
+    "transmission": "6-speed manual or 8-speed TorqueFlite automatic",
+    "weight_kg": 2018,
+    "weight_note": "Quoted kerb weight for the 2018 automatic car.",
+    "zero_to_60": 3.6
+  },
+  "spec_note": "US figures for the original standard Hellcat sold from 2015 to 2018. From 2019 the standard car rose to 717 hp. The 0 to 60 mph time and top speed are period claimed figures, so real times vary with tyres and surface.",
+  "value": {
+    "as_of": "2026",
+    "eur": 60000,
+    "note": "Typical German used asking price for a standard car in December 2026. Listings ranged from about 49,000 to 70,000 euros depending on year and mileage."
+  },
+  "quiz": {
+    "closeup": "",
+    "silhouette": "",
+    "sound": ""
+  },
+  "hero": {
+    "by": "hugh llewelyn",
+    "file": "2016 Dodge Challenger Hellcat.jpg",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "by": "Death Writer",
+      "file": "2016 DodgeChallenger (Texas Dealer special edition) Hellcat side 01.jpg",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "by": "Giftzwerg 88",
+      "file": "Dodge Challenger SRT Hellcat, Böblingen 86.jpg",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "by": "HJUdall",
+      "file": "22 Dodge Challenger SRT Hellcat Redeye.jpg",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Challenger SRT Hellcat arrived for the 2015 model year as the top version of the third generation Challenger. Dodge built the car in Brampton, Ontario, and sold it mainly in North America. Production of the Challenger ended in December 2023.",
+    "Its engine is a supercharged 6.2 litre HEMI V8 with 707 hp and 650 lb-ft of torque. Buyers could choose a 6-speed manual gearbox or an 8-speed automatic. Power goes to the rear wheels only.",
+    "The car is large and heavy, at just over two tonnes in automatic form. It was sold with two keys. The red key gives full power, while the black key limits output to 500 hp."
+  ],
+  "engineering": [
+    "The Hellcat engine uses a twin-screw supercharger on a cast iron block with forged internal parts. It was the first factory supercharged HEMI engine sold by the company. Cooling and fuel supply were upgraded to cope with sustained full power use.",
+    "Dodge quoted a quarter mile time of 11.2 seconds on the standard tyres. On drag radial tyres the quoted time fell to 10.8 seconds. Launch control and drive modes help the driver manage wheelspin.",
+    "From 2019 the standard Hellcat gained a dual-snorkel hood and rose to 717 hp. A Widebody version added wider arches and tyres. The basic layout stayed the same until production ended."
+  ],
+  "variants": [
+    {
+      "name": "SRT Hellcat",
+      "note": "Later standard car with a dual-snorkel hood and 656 lb-ft of torque.",
+      "power": "717 hp",
+      "years": "2019–2023"
+    },
+    {
+      "name": "SRT Hellcat Redeye",
+      "note": "Larger supercharger, automatic gearbox only, 203 mph top speed.",
+      "power": "797 hp",
+      "years": "2019–2023"
+    },
+    {
+      "name": "SRT Demon",
+      "note": "Drag focused car. The 840 hp figure needs fuel with an octane rating of 100 or more.",
+      "power": "840 hp",
+      "years": "2018"
+    },
+    {
+      "name": "SRT Super Stock",
+      "note": "Drag radial tyres as standard, with top speed limited by the tyre rating.",
+      "power": "807 hp",
+      "years": "2020–2023"
+    },
+    {
+      "name": "SRT Demon 170",
+      "note": "Final special edition. The 1025 hp figure needs E85 fuel.",
+      "power": "1025 hp",
+      "years": "2023"
+    }
+  ],
+  "facts": [
+    {
+      "text": "The black key limits the engine to 500 hp, while the red key allows the full 707 hp.",
+      "title": "Two keys supplied"
+    },
+    {
+      "text": "Dodge quoted 11.2 seconds for the quarter mile on the standard tyres.",
+      "title": "Quarter mile claim"
+    },
+    {
+      "text": "The Challenger was assembled in Brampton, Ontario, not in the United States.",
+      "title": "Built in Canada"
+    },
+    {
+      "text": "The final Challenger was a Demon 170 built on 22 December 2023.",
+      "title": "Last car built"
+    }
+  ],
+  "wallpaper": {
+    "name": "Dodge Challenger",
+    "page": "https://walls.revtherapy.co/dodge-challenger-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/dodge-challenger-wallpaper.jpg",
+    "text": "A blacked-out Dodge Challenger with glowing red halo headlights at night, as a free phone wallpaper."
+  },
+  "sources": [
+    {
+      "label": "Stellantis media: 2015 Challenger SRT Hellcat",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=16204&mid=200"
+    },
+    {
+      "label": "Hemmings: a weekend with the 2016 Challenger SRT Hellcat",
+      "url": "https://www.hemmings.com/stories/here-kitty-kitty-a-weekend-with-the-2016-dodge-challenger-srt-hellcat/"
+    },
+    {
+      "label": "Stellantis media: 2019 Challenger SRT Hellcat and Redeye",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=19971&fIId=19986&mid="
+    },
+    {
+      "label": "Carfolio: Challenger SRT Hellcat automatic",
+      "url": "https://www.carfolio.com/dodge-challenger-srt-hellcat-automatic-545765?l=en"
+    },
+    {
+      "label": "Jalopnik: every production car with a Hellcat engine",
+      "url": "https://www.jalopnik.com/2046954/every-production-car-with-a-hellcat-engine/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-21"
+}
