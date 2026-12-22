@@ -171,9 +171,9 @@ def load_comparisons(by_id):
 
 # ---------------------------------------------------------------- layout
 def nav(active=""):
-    m = SITE["main_site"].rstrip("/")
     links = [("Car Vault", "/", "vault"), ("Compare", "/compare/", "compare"),
-             ("Videos", m + "/#rt-videos", ""), ("Wallpapers", SITE.get("walls_url") or m + "/#rt-walls", ""),
+             ("Garage Lab", SITE["lab_url"], ""), ("Games", SITE["games_url"], ""),
+             ("Wallpapers", SITE["walls_url"], ""), ("Videos", SITE["socials"]["instagram"], ""),
              ("Blog", SITE["blog_url"], ""), ("Gear", SITE["gear_url"], "")]
     items = "".join(f'<a href="{e(h)}"{" class=on" if k and k == active else ""}>{e(t)}</a>' for t, h, k in links)
     return (f'<div class="prog"></div><nav class="nav"><div class="wrap">'
@@ -281,6 +281,19 @@ def wallpaper_block(c):
             + (f'<a class="btn ghost" href="{e(allw)}" target="_blank" rel="noopener">All wallpapers</a>' if allw else "") +
             '</div></div></div></section>')
 
+def lab_block(c):
+    """Forced-induction cars link to the matching Garage Lab explainer (picked from the engine text)."""
+    eng = (c["specs"].get("engine") or "").lower()
+    lab = SITE["lab_url"].rstrip("/")
+    if "supercharged" in eng:
+        url, text = "/turbo-vs-supercharger/", "Turbo vs supercharger: what's the difference?"
+    elif "turbo" in eng:
+        url, text = "/how-does-a-turbocharger-work/", "How does a turbocharger actually work?"
+    else:
+        return ""
+    return (f'<a class="labx" href="{e(lab + url)}" data-umami-event="lab-open"><small>Garage Lab · animated explainer</small>'
+            f'<b>{e(text)}</b><i>&rarr;</i></a>')
+
 def gear_block():
     return ('<section class="sec gear-sec" hidden><div class="wrap"><div class="sechead"><div><div class="kicker">Garage gear</div>'
             '<h2 class="h">Keep yours sharp</h2></div><a class="link" href="' + e(SITE["gear_url"]) + '">All gear</a></div>'
@@ -386,7 +399,7 @@ def car_page(c, cars, comps):
     <p class="note">{e(c.get("spec_note", ""))} <span>Imperial figures marked ≈ are converted. — means no official figure we could verify.</span></p></div>
   <div class="side"><div class="kicker">Overview</div><h2 class="h">The story</h2>{paras(c.get("overview"))}</div>
 </div></section>
-<section class="sec"><div class="wrap narrow"><div class="kicker">Under the skin</div><h2 class="h">Performance &amp; engineering</h2>{paras(c.get("engineering"))}</div></section>
+<section class="sec"><div class="wrap narrow"><div class="kicker">Under the skin</div><h2 class="h">Performance &amp; engineering</h2>{paras(c.get("engineering"))}{lab_block(c)}</div></section>
 {variants}{video_block(c.get("videos"))}{gallery}{wallpaper_block(c)}{facts}{comps_sec}{arts}{gear_block()}{more_sec}
 <section class="sec src"><div class="wrap narrow"><div class="kicker">Sources</div><h2 class="h">Where the numbers come from</h2>
 <ul>{sources}</ul><p class="note">Last checked {e(c.get("updated", ""))}. Figures can differ between markets and model years.</p></div></section>"""

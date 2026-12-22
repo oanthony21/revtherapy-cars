@@ -273,3 +273,12 @@ figcaption,.credits{font-size:12px;color:rgba(255,255,255,.45);margin-top:8px}
   .g-img{aspect-ratio:16/9}
   .pick .vs{padding:0;width:100%;text-align:center}
 }
+
+/* Garage Lab link under "Performance & engineering" */
+.labx{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:center;margin-top:26px;padding:18px 20px;background:#121212;border:1px solid var(--l);border-left:4px solid var(--r);transition:border-color .2s}
+.labx:hover{border-color:var(--r)}
+.labx small{grid-column:1;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--r)}
+.labx b{grid-column:1;font-size:20px;line-height:1.25;color:var(--w)}
+.labx i{grid-column:2;grid-row:1/3;font-style:normal;font-size:28px;color:var(--r)}
+.menu a{white-space:nowrap}
+@media(min-width:981px) and (max-width:1180px){.menu{gap:16px;font-size:12px;letter-spacing:.08em}}
