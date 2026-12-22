@@ -380,3 +380,18 @@ figcaption,.credits{font-size:12px;color:rgba(255,255,255,.45);margin-top:8px}
   .g-shot{max-width:300px;width:100%;margin:0 auto}
   .search input{min-width:0;font-size:19px}
 }
+
+/* ---------- index: brand filter ---------- */
+.chip.more{display:inline-flex;align-items:center;gap:9px;border-color:rgba(255,255,255,.45)}
+.chip.more:after{content:"";width:6px;height:6px;margin-top:-3px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}
+.chip.more[aria-expanded="true"]:after{transform:rotate(225deg);margin-top:3px}
+.brands{columns:6;column-gap:28px;margin-top:18px;padding:18px 22px;background:#121212;border:1px solid var(--l)}
+.brands a{display:flex;justify-content:space-between;align-items:baseline;gap:10px;break-inside:avoid;padding:8px 0;color:var(--w);font-size:15px;font-weight:600;transition:color .2s}
+.brands a small{font-size:13px;font-weight:400;color:var(--m)}
+.brands a:hover,.brands a.on{color:var(--r)}
+@media(max-width:1100px){.brands{columns:4}}
+@media(max-width:700px){
+  .brands{columns:2;column-gap:24px;padding:12px 16px}.brands a{padding:11px 0}
+  #makes{flex-wrap:nowrap;overflow-x:auto;margin:0 -18px;padding:0 18px 4px;scrollbar-width:none}#makes::-webkit-scrollbar{display:none}
+  #makes .chip{flex:none;min-height:44px}#makes .more{order:-1}
+}

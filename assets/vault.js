@@ -90,12 +90,26 @@
       count.textContent = n + (n === 1 ? " car" : " cars"); empty.hidden = n > 0;
     };
     q.addEventListener("input", filter);
-    $$(".chip").forEach(function (ch) {
-      ch.addEventListener("click", function () {
-        $$(".chip").forEach(function (x) { x.classList.remove("on"); }); ch.classList.add("on");
-        make = ch.getAttribute("data-make"); filter(); track("filter", { make: make || "all" });
+    // brand chips + the "All brands" panel. A brand without its own chip shows its name on the panel button.
+    var row = $("#makes"), panel = $("#brands"), more = $("#more"), label = $("span", more);
+    var open = function (on) { panel.hidden = !on; more.setAttribute("aria-expanded", on); };
+    var pick = function (m, name) {
+      var chip = null;
+      make = m;
+      $$("[data-make]", row).forEach(function (x) { var on = x.getAttribute("data-make") === m; x.classList.toggle("on", on); if (on) chip = x; });
+      $$("a", panel).forEach(function (x) { x.classList.toggle("on", x.getAttribute("data-make") === m); });
+      more.classList.toggle("on", !chip); label.textContent = chip ? label.getAttribute("data-all") : name;
+      open(false); filter(); track("filter", { make: m || "all" });
+    };
+    more.addEventListener("click", function () { open(panel.hidden); });
+    $$("[data-make]", row).forEach(function (x) { x.addEventListener("click", function () { pick(x.getAttribute("data-make")); }); });
+    $$("a", panel).forEach(function (x) {
+      x.addEventListener("click", function (ev) {
+        if (ev.metaKey || ev.ctrlKey || ev.shiftKey) return;   // open in a new tab as usual
+        ev.preventDefault(); pick(x.getAttribute("data-make"), x.firstChild.textContent); more.focus();
       });
     });
+    panel.addEventListener("keydown", function (ev) { if (ev.key === "Escape") { open(false); more.focus(); } });
   }
 
   /* ---------- My Garage: the saved cars, the menu counter, the button on car pages ----------

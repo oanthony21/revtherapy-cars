@@ -555,16 +555,23 @@ def garage_page(cars):
                  og_desc=f"Star of the garage: the {c['name']}. Think you can do better? Build yours from {n} real cars.")
 
 def index_page(cars, comps):
-    makes = sorted({(c["make"], c["make_slug"]) for c in cars})
-    chips = '<button type="button" class="chip on" data-make="">All</button>' + "".join(
-        f'<button type="button" class="chip" data-make="{e(s)}">{e(m)}</button>' for m, s in makes)
+    # Brand filter: the 8 brands with the most cars as chips, every brand in an A-Z panel (real links, so it works without JS too)
+    n_by = {}
+    for c in cars:
+        n_by[(c["make"], c["make_slug"])] = n_by.get((c["make"], c["make_slug"]), 0) + 1
+    makes = sorted(n_by, key=lambda m: m[0].lower())
+    top = sorted(makes, key=lambda m: -n_by[m])[:8]
+    chips = ('<button type="button" class="chip on" data-make="">All</button>' + "".join(
+        f'<button type="button" class="chip" data-make="{e(s)}">{e(m)}</button>' for m, s in top)
+        + f'<button type="button" class="chip more" id="more" aria-expanded="false" aria-controls="brands"><span data-all="All {len(makes)} brands">All {len(makes)} brands</span></button>')
+    brands = "".join(f'<a href="/{e(s)}/" data-make="{e(s)}">{e(m)}<small>{n_by[(m, s)]}</small></a>' for m, s in makes)
     feat = cars[0]
     body = f"""
 <header class="page-hero vault-hero"><div class="wrap"><div class="kicker">Rev.Therapy presents</div>
 <h1 class="h">The Car <span>Vault</span></h1>
 <p class="tag">Every car gets a permanent page: checked specs, the story behind it, variants, photos, our videos and head-to-head comparisons.</p>
 <div class="search"><input type="search" id="q" placeholder="Search a car, a brand, an engine…" aria-label="Search the Vault"><span id="count">{len(cars)} cars</span></div>
-<div class="chips">{chips}</div></div></header>
+<div class="chips" id="makes">{chips}</div><div class="brands" id="brands" hidden>{brands}</div></div></header>
 <section class="sec"><div class="wrap"><div class="cards" id="grid">{"".join(card(c) for c in cars)}</div>
 <p class="note empty" hidden>No car matches that search yet. Tell us which one to add: <a href="mailto:{e(SITE["contact_email"])}">{e(SITE["contact_email"])}</a></p></div></section>
 <section class="sec"><div class="wrap"><div class="sechead"><div><div class="kicker">Head to head</div><h2 class="h">Comparisons</h2></div>
