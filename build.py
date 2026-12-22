@@ -201,7 +201,9 @@ def footer():
             f'<span>Specs come from manufacturers and are checked before publishing. Spotted a wrong number? '
             f'<a href="mailto:{e(SITE["contact_email"])}">{e(SITE["contact_email"])}</a></span></div></footer>')
 
-def page(path, title, desc, body, *, image=None, jsonld=None, active="", og_type="website", noindex=False, script=None):
+def page(path, title, desc, body, *, image=None, jsonld=None, active="", og_type="website", noindex=False, script=None, own_url=True, og_title=None, og_desc=None):
+    # own_url=False: no canonical / og:url. Facebook treats every link with the same og:url as one page and
+    # drops the ?query, which would lose the cars in a shared garage.
     canon = BASE + path
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in (jsonld or []))
     # a page with its own script (the Garage) keeps its state in the ?query: leave that out of the stats
@@ -213,11 +215,11 @@ def page(path, title, desc, body, *, image=None, jsonld=None, active="", og_type
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{e(canon)}">
+{f'<link rel="canonical" href="{e(canon)}">' if own_url else ''}
 {'<meta name="robots" content="noindex">' if noindex else ''}
 <meta property="og:type" content="{og_type}"><meta property="og:site_name" content="Rev.Therapy">
-<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
-<meta property="og:url" content="{e(canon)}">{f'<meta property="og:image" content="{e(img)}">' if img else ''}
+<meta property="og:title" content="{e(og_title or title)}"><meta property="og:description" content="{e(og_desc or desc)}">
+{f'<meta property="og:url" content="{e(canon)}">' if own_url else ''}{f'<meta property="og:image" content="{e(img)}">' if img else ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0d0d0d">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d0d0d'/%3E%3Ctext x='32' y='47' font-family='Impact,sans-serif' font-size='44' fill='%23E03E2D' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
@@ -509,6 +511,12 @@ def compare_tool(cars, comps):
          "Pick any two cars from the Rev.Therapy Car Vault and compare power, torque, 0–100 km/h, top speed and more side by side. Share the result and vote.",
          body, image=photo(cars[0]["hero"], 1280), active="compare")
 
+# Shared garages: the link goes to /garage/<budget>/<car id>/?d=..., where the car is the most expensive one in the
+# garage. Facebook can't run scripts, so each of these pages is the same Garage with its own preview photo and title.
+# The budget keys are also in assets/garage.js (SHARE_KEYS): keep the two in step.
+GARAGE_TITLES = {"250k": "I had $250K. Here's my garage.", "1m": "I had $1M. Here's my garage.", "5m": "I had $5M. Here's my garage.",
+                 "any": "No budget. Here's my dream garage.", "own": "Not a dream. This is my garage."}
+
 def garage_page(cars):
     """/garage/ : the visitor's own collection. assets/garage.js draws it from /cars.json.
     Saved on the visitor's device, and also written in the page address so a link can carry a garage."""
@@ -537,7 +545,14 @@ def garage_page(cars):
           "publisher": {"@type": "Organization", "name": "Rev.Therapy", "url": SITE["main_site"]}}
     page("/garage/", "Dream Garage Builder: What Would You Buy? | The Car Vault",
          f"Build your dream garage from {n} real cars. Pick a budget of $250K, $1M or $5M, see the total power and value, then share it with your friends.",
-         body, image=BASE + "/assets/garage-share.jpg", jsonld=[ld], active="garage", script="garage.js")
+         body, image=BASE + "/assets/garage-share.jpg", jsonld=[ld], active="garage", script="garage.js", own_url=False)
+    for c in cars:
+        if not price_usd(c):
+            continue
+        for key, t in GARAGE_TITLES.items():
+            page(f"/garage/{key}/{c['id']}/", "A shared garage | The Car Vault", "A dream garage built in the Rev.Therapy Car Vault.", body,
+                 image=photo(c["hero"], 1280), active="garage", script="garage.js", noindex=True, own_url=False, og_title=t,
+                 og_desc=f"Star of the garage: the {c['name']}. Think you can do better? Build yours from {n} real cars.")
 
 def index_page(cars, comps):
     makes = sorted({(c["make"], c["make_slug"]) for c in cars})
@@ -667,6 +682,8 @@ def not_found(cars):
     body = (f'<header class="page-hero"><div class="wrap"><div class="kicker">404</div><h1 class="h">Wrong <span>turn</span></h1>'
             f'<p class="tag">That page isn\'t in the Vault. Try one of these instead.</p></div></header>'
             f'<section class="sec"><div class="wrap"><div class="cards">{"".join(card(c) for c in cars[:6])}</div></div></section>')
+    # a shared garage whose star car left the Vault still opens, without that car
+    body += '<script>if(location.pathname.indexOf("/garage/")===0)location.replace("/garage/"+location.search)</script>'
     page("/404.html", "Page not found | The Car Vault", "This page isn't in the Car Vault.", body, noindex=True)
 
 def sitemap(urls):

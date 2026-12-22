@@ -2,6 +2,8 @@
 
    A garage is {cars:[{id,own}], budget}. It is saved on the device AND written in the address:
      /garage/?d=<dream ids>&o=<owned ids>&b=<budget>      ids joined with "."
+   The link people share is /garage/<budget key>/<most expensive car>/?... : the same page, but build.py gives it that
+   car's photo and a title for the Facebook preview.
    so a link carries a whole garage with no account and no server. When the address holds a garage that is
    not the visitor's own, the page shows it read-only ("shared") with a button to build their own. */
 (function () {
@@ -11,6 +13,7 @@
   var esc = G.esc, track = G.track;
   var $ = function (id) { return document.getElementById(id); };
   var PAGE = "https://cars.revtherapy.co/garage/";
+  var SHARE_KEYS = { 250000: "250k", 1000000: "1m", 5000000: "5m" }; // same keys as GARAGE_TITLES in build.py
   var BUDGETS = [[250000, "$250K"], [1000000, "$1M"], [5000000, "$5M"], [0, "No limit"]];
   var CLASSES = [["hypercar", "Hypercars"], ["supercar", "Supercars"], ["sports-car", "Sports cars"], ["muscle", "Muscle"], ["gt", "GT"],
     ["saloon", "Saloons"], ["hot-hatch", "Hot hatches"], ["suv", "SUVs"], ["pickup", "Pickups"], ["estate", "Estates"], ["family", "Family"], ["city", "City"]];
@@ -42,6 +45,12 @@
     if (!d.length && !o.length) return "";
     return "?" + (d.length ? "d=" + d.join(".") + "&" : "") + (o.length ? "o=" + o.join(".") + "&" : "") + "b=" + g.budget;
   }
+  function shareLink(g) {
+    var cars = list(g), dream = dreams(cars), use = dream.length ? dream : cars;
+    if (!use.length) return PAGE;
+    var star = use.reduce(function (a, c) { return c.price_usd > a.price_usd ? c : a; });
+    return PAGE + (dream.length ? SHARE_KEYS[g.budget] || "any" : "own") + "/" + star.id + "/" + query(g);
+  }
   function fromAddress() {
     var p = new URLSearchParams(location.search), seen = {}, cars = [];
     [["d", false], ["o", true]].forEach(function (x) {
@@ -53,7 +62,7 @@
   // history.state marks an address as the visitor's own, so Back or Reload never shows them their own garage as a stranger's
   function address() {
     if (shared) return;
-    try { history.replaceState({ mine: true }, "", location.pathname + query(mine)); } catch (e) {}
+    try { history.replaceState({ mine: true }, "", "/garage/" + query(mine)); } catch (e) {}
   }
   function save() { G.write(mine); address(); }
 
@@ -214,7 +223,7 @@
 
   var shot = null, shotUrl = "";
   function openShare() {
-    var link = PAGE + query(mine), panel = $("g-panel"), key = query(mine);
+    var link = shareLink(mine), panel = $("g-panel"), key = query(mine);
     panel.innerHTML = '<div class="g-share"><div class="g-shot"><p class="note">Making your image…</p></div><div class="g-sh"><h2>Show it off</h2>' +
       '<p class="note">Post the image, or send the link. Whoever opens it sees your garage and can build their own.</p>' +
       '<label for="g-link">Your link</label><input id="g-link" readonly value="' + esc(link) + '"><div class="row">' + btn("copy", "Copy link") +
@@ -264,7 +273,7 @@
       });
     },
     "native": function () {
-      var d = { title: "My Garage", text: mine.budget ? "I had " + budgetName(mine.budget) + ". Here's my garage. What's yours?" : "Here's my dream garage. What's yours?", url: PAGE + query(mine) };
+      var d = { title: "My Garage", text: mine.budget ? "I had " + budgetName(mine.budget) + ". Here's my garage. What's yours?" : "Here's my dream garage. What's yours?", url: shareLink(mine) };
       try { var f = shot && new File([shot], "my-garage-revtherapy.jpg", { type: "image/jpeg" }); if (f && navigator.canShare && navigator.canShare({ files: [f], text: d.text, url: d.url })) d.files = [f]; } catch (e) {}
       track("garage-share", { kind: "native" }); navigator.share(d).catch(function () {});
     },
