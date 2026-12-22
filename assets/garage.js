@@ -11,7 +11,7 @@
   var esc = G.esc, track = G.track;
   var $ = function (id) { return document.getElementById(id); };
   var PAGE = "https://cars.revtherapy.co/garage/";
-  var BUDGETS = [[250000, "€250K"], [1000000, "€1M"], [5000000, "€5M"], [0, "No limit"]];
+  var BUDGETS = [[250000, "$250K"], [1000000, "$1M"], [5000000, "$5M"], [0, "No limit"]];
   var CLASSES = [["hypercar", "Hypercars"], ["supercar", "Supercars"], ["sports-car", "Sports cars"], ["muscle", "Muscle"], ["gt", "GT"],
     ["saloon", "Saloons"], ["hot-hatch", "Hot hatches"], ["suv", "SUVs"], ["pickup", "Pickups"], ["estate", "Estates"], ["family", "Family"], ["city", "City"]];
   var MAX_IN_IMAGE = 9, STEP = 8;
@@ -21,10 +21,10 @@
 
   /* ---------- helpers ---------- */
   function int(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
-  function eur(n) { return "€" + int(n); }
+  function usd(n) { return "$" + int(n); }
   function short(n) {
-    if (n >= 999500) return "€" + (n / 1e6).toFixed(n < 9995000 ? 2 : 1).replace(/\.?0+$/, "") + "M";
-    return n >= 1000 ? "€" + Math.round(n / 1000) + "K" : "€" + Math.round(n);
+    if (n >= 999500) return "$" + (n / 1e6).toFixed(n < 9995000 ? 2 : 1).replace(/\.?0+$/, "") + "M";
+    return n >= 1000 ? "$" + Math.round(n / 1000) + "K" : "$" + Math.round(n);
   }
   function plain(s) { return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
   function budgetName(b) { for (var i = 0; i < BUDGETS.length; i++) if (BUDGETS[i][0] === b) return BUDGETS[i][1]; return short(b); }
@@ -79,18 +79,18 @@
     /* numbers */
     var makes = {}; cars.forEach(function (c) { makes[c.make] = 1; });
     $("g-stats").innerHTML = [[cars.length, cars.length === 1 ? "car" : "cars"], [int(sum(cars, "ps")) + " PS", "combined power"],
-      [Object.keys(makes).length, Object.keys(makes).length === 1 ? "brand" : "brands"], [short(sum(cars, "price_eur")), "estimated value"]]
+      [Object.keys(makes).length, Object.keys(makes).length === 1 ? "brand" : "brands"], [short(sum(cars, "price_usd")), "estimated value"]]
       .map(function (x) { return "<div><b>" + x[0] + "</b><span>" + x[1] + "</span></div>"; }).join("");
     $("g-stats").hidden = !cars.length;
 
     /* budget */
-    var spent = sum(dream, "price_eur"), left = g.budget - spent;
+    var spent = sum(dream, "price_usd"), left = g.budget - spent;
     $("g-budget").innerHTML = '<div class="g-bh"><div><h2>Budget challenge</h2><p>Only dream cars count. The cars you own are free.</p></div>' +
       (shared ? "" : '<div class="chips">' + BUDGETS.map(function (b) {
         return '<button type="button" class="chip' + (b[0] === g.budget ? " on" : "") + '" data-act="budget" data-id="' + b[0] + '" aria-pressed="' + (b[0] === g.budget) + '">' + b[1] + "</button>";
       }).join("") + "</div>") + "</div>" +
       (g.budget ? '<div class="g-meter' + (left < 0 ? " over" : "") + '"><i style="width:' + Math.min(100, spent / g.budget * 100) + '%"></i></div>' +
-        '<div class="g-left"><span>' + eur(spent) + " spent of " + eur(g.budget) + "</span><b>" + (left < 0 ? eur(-left) + " over budget. Something has to go." : eur(left) + " left to spend") + "</b></div>" : "");
+        '<div class="g-left"><span>' + usd(spent) + " spent of " + usd(g.budget) + "</span><b>" + (left < 0 ? usd(-left) + " over budget. Something has to go." : usd(left) + " left to spend") + "</b></div>" : "");
 
     /* tabs */
     var owned = cars.length - dream.length;
@@ -106,7 +106,7 @@
       var id = esc(c.id), n = esc(c.make + " " + c.model), other = cars.filter(function (x) { return x.id !== c.id; })[0];
       return '<article class="g-car"><a href="' + esc(c.url) + '" class="g-img2"><img src="' + esc(c.img) + '" alt="' + n + '" loading="lazy"><em class="' + (c.own ? "own" : "") + '">' + (c.own ? "Owned" : "Dream car") + "</em></a>" +
         '<div class="g-cb"><small>' + esc(label(c)) + '</small><h3><a href="' + esc(c.url) + '">' + esc(c.model) + "</a></h3><p>" + esc(c.engine) + "</p>" +
-        "<div><b>" + int(c.ps) + " PS</b><b>" + eur(c.price_eur) + "</b></div></div>" +
+        "<div><b>" + int(c.ps) + " PS</b><b>" + usd(c.price_usd) + "</b></div></div>" +
         (shared ? "" : '<div class="g-ca">' + btn("own", c.own ? "Dream car" : "I own it", "g-t", ' data-id="' + id + '" aria-label="' + (c.own ? "Move " + n + " to dream cars" : "I own the " + n) + '"') +
           '<a class="g-t" href="/compare/?a=' + id + (other ? "&amp;b=" + esc(other.id) : "") + '">Compare</a>' + btn("remove", "Remove", "g-t", ' data-id="' + id + '" aria-label="Remove ' + n + '"') + "</div>") + "</article>";
     }).join("") : '<div class="g-empty"><h2>Your garage is empty</h2><p>Which car goes in first?</p>' + (ui.pick ? "" : btn("pick", "Add a car")) + "</div>";
@@ -127,10 +127,10 @@
   function results() {
     var words = plain($("g-q").value).trim().split(/\s+/).filter(Boolean), has = {};
     mine.cars.forEach(function (c) { has[c.id] = 1; });
-    var left = mine.budget - sum(dreams(list(mine)), "price_eur");
+    var left = mine.budget - sum(dreams(list(mine)), "price_usd");
     if (!mine.budget) ui.fits = false;
     var hits = all.filter(function (c) {
-      return !has[c.id] && (!ui.cls || c["class"] === ui.cls) && (!ui.fits || c.price_eur <= left) && words.every(function (w) { return c.hay.indexOf(w) >= 0; });
+      return !has[c.id] && (!ui.cls || c["class"] === ui.cls) && (!ui.fits || c.price_usd <= left) && words.every(function (w) { return c.hay.indexOf(w) >= 0; });
     });
     $("g-count").textContent = hits.length + (hits.length === 1 ? " car" : " cars");
     $("g-chips").innerHTML = (mine.budget ? '<button type="button" class="chip' + (ui.fits ? " on" : "") + '" data-act="fits" aria-pressed="' + ui.fits + '">Fits my budget</button>' : "") +
@@ -140,10 +140,10 @@
       }).join("");
     $("g-results").innerHTML = hits.slice(0, ui.show).map(function (c) {
       var id = ' data-id="' + esc(c.id) + '"', n = esc(c.make + " " + c.model);
-      return '<div class="g-r"><img src="' + esc(c.img) + '" alt="" loading="lazy"><div><b>' + n + "</b><span>" + esc([c.years, int(c.ps) + " PS", eur(c.price_eur)].join(" · ")) + "</span></div>" +
+      return '<div class="g-r"><img src="' + esc(c.img) + '" alt="" loading="lazy"><div><b>' + n + "</b><span>" + esc([c.years, int(c.ps) + " PS", usd(c.price_usd)].join(" · ")) + "</span></div>" +
         '<div class="g-rb">' + btn("add", "Add", "btn", id + ' aria-label="Add ' + n + ' as a dream car"') + btn("addown", "I own it", "btn ghost", id + ' aria-label="Add ' + n + ', I own it"') + "</div></div>";
     }).join("") + (hits.length > ui.show ? btn("more", "Show more cars", "g-t") : "") +
-      (hits.length ? "" : '<p class="note">' + (ui.fits ? "Nothing left in the Vault for " + (left > 0 ? eur(left) : "that budget") + " with this search." : "No car matches that search.") + "</p>");
+      (hits.length ? "" : '<p class="note">' + (ui.fits ? "Nothing left in the Vault for " + (left > 0 ? usd(left) : "that budget") + " with this search." : "No car matches that search.") + "</p>");
   }
 
   /* ---------- the share image, drawn in the visitor's browser ---------- */
@@ -162,7 +162,7 @@
     function fit(t, size, max, min) { do { x.font = bebas(size); } while (x.measureText(t).width > max && --size > min); while (x.measureText(t).width > max && t.length > 2) t = t.slice(0, -2) + "…"; return t; }
     var fonts = document.fonts && document.fonts.load ? Promise.all([document.fonts.load(bebas(40)), document.fonts.load(barlow(28)), document.fonts.load(barlow(28, 700))]).catch(function () {}) : Promise.resolve();
     return fonts.then(function () { return Promise.all(pics.map(function (c) { return photo(c.img); })); }).then(function (imgs) {
-      var spent = sum(dreams(cars), "price_eur"), left = g.budget - spent, over = g.budget && left < 0;
+      var spent = sum(dreams(cars), "price_usd"), left = g.budget - spent, over = g.budget && left < 0;
       var l1, l2;
       if (onlyOwned) { l1 = "Not a dream."; l2 = "This is my garage."; }
       else if (!g.budget) { l1 = "No budget."; l2 = "Here's my garage."; }
@@ -182,7 +182,7 @@
           var s = Math.max(w / im.naturalWidth, ih / im.naturalHeight), sw = w / s, sh = ih / s;
           x.drawImage(im, (im.naturalWidth - sw) / 2, (im.naturalHeight - sh) * .55, sw, sh, X, Y, w, ih);
         }
-        var fs = cols > 2 ? 30 : 38, price = short(c.price_eur);
+        var fs = cols > 2 ? 30 : 38, price = short(c.price_usd);
         x.font = bebas(fs); var pw = x.measureText(price).width;
         x.fillStyle = "#b5b5b5"; x.fillText(price, X + w - pw, Y + ih + cap - 14);
         var name = c.model.length > 20 ? c.model.replace(/\s*\(.*\)/, "") : c.model;
@@ -283,7 +283,7 @@
 
   /* ---------- start ---------- */
   (window.RT_CARS ? Promise.resolve(window.RT_CARS) : fetch("/cars.json").then(function (r) { if (!r.ok) throw 0; return r.json(); })).then(function (D) {
-    all = D.cars.filter(function (c) { return c.price_eur && c.ps; });
+    all = D.cars.filter(function (c) { return c.price_usd && c.ps; });
     all.forEach(function (c) { by[c.id] = c; c.hay = plain([c.make, c.model, c.gen, c.years, c.category, c["class"], c.config, c.engine, c.origin, c.body, (c.tags || []).join(" ")].join(" ")); });
     var link = fromAddress(), own = history.state && history.state.mine;
     if (link && !own && !same(link, mine)) { shared = link; track("garage-open-shared", { cars: link.cars.length, budget: link.budget }); }

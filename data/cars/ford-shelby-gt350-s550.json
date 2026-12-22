@@ -40,7 +40,7 @@
   },
   "spec_note": "US market figures. Power and torque are Ford ratings for the 2015 to 2020 car. The 0 to 60 mph time is MotorTrend's 2016 test result, not a Ford claim. Top speed is the 172 mph figure listed by Wikipedia. Weight is converted from the 3,781 lb curb weight of MotorTrend's 2016 test car.",
   "value": {
-    "eur": 51000,
+    "eur": 51000, "usd": 55000,
     "as_of": "2026",
     "note": "Approximate euro equivalent of the 55,000 US dollar Hagerty average value for 2015 to 2017 cars reported in November 2026. Typical used price, not a European list price."
   },

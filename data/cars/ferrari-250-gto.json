@@ -31,7 +31,7 @@
   },
   "spec_note": "Approximate figures: the GTO was built as a racing car, and output varied from car to car.",
   "value": {
-    "eur": 48000000,
+    "eur": 48000000, "usd": 51700000,
     "as_of": "2026",
     "note": "Based on the record auction sale: chassis 3765, a 1962 330 LM / 250 GTO, sold for $51.7 million (about €48 million) at RM Sotheby's in New York on 13 November 2023. Private sales are reported to have been higher."
   },

@@ -532,10 +532,10 @@ def garage_page(cars):
 </div></section>"""
     ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": "My Garage", "url": BASE + "/garage/",
           "applicationCategory": "EntertainmentApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript",
-          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
           "publisher": {"@type": "Organization", "name": "Rev.Therapy", "url": SITE["main_site"]}}
     page("/garage/", "Dream Garage Builder: What Would You Buy? | The Car Vault",
-         f"Build your dream garage from {n} real cars. Pick a budget of €250K, €1M or €5M, see the total power and value, then share it with your friends.",
+         f"Build your dream garage from {n} real cars. Pick a budget of $250K, $1M or $5M, see the total power and value, then share it with your friends.",
          body, image=BASE + "/assets/garage-share.jpg", jsonld=[ld], active="garage", script="garage.js")
 
 def index_page(cars, comps):
@@ -631,6 +631,18 @@ def price_eur(c):
     v = c.get("value") or {}
     return v.get("eur")
 
+def price_usd(c):
+    """Dollars, for the Garage. A real dollar figure in the file (value.usd) wins; otherwise the euro
+    estimate is converted with eur_usd from data/site.json and rounded to 3 digits."""
+    v = c.get("value") or {}
+    if v.get("usd"):
+        return v["usd"]
+    if not v.get("eur"):
+        return None
+    n = v["eur"] * SITE["eur_usd"]
+    step = 10 ** max(0, len(str(int(n))) - 3)
+    return int(round(n / step) * step)
+
 def data_json(cars, comps):
     rows = []
     for c in cars:
@@ -643,7 +655,7 @@ def data_json(cars, comps):
                      # feature-facing fields (Dream Garage / Guess The Car):
                      "category": c.get("category"), "class": car_class(c), "config": engine_config(c),
                      "origin": c.get("origin"), "body": c.get("body"), "tags": c.get("tags", []),
-                     "year_start": c.get("year_start"), "price_eur": price_eur(c),
+                     "year_start": c.get("year_start"), "price_eur": price_eur(c), "price_usd": price_usd(c),
                      "gen": c.get("generation"), "photo_by": ", ".join(x for x in (c["hero"].get("by"), c["hero"].get("lic")) if x)})
     pairs = {f'{k["a"]}|{k["b"]}': {"url": k["url"], "vote": k.get("vote_id") or k["id"]} for k in comps}
     (OUT / "cars.json").write_text(json.dumps({"cars": rows, "comparisons": pairs}, ensure_ascii=False), encoding="utf-8")
