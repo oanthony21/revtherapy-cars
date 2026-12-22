@@ -1,0 +1,139 @@
+{
+  "make": "Chevrolet",
+  "model": "Camaro ZL1",
+  "slug": "camaro-zl1",
+  "generation": "Camaro (6th gen)",
+  "years": "2017–2024",
+  "year_start": 2017,
+  "year_end": 2024,
+  "body": "Coupe / Convertible",
+  "origin": "USA",
+  "category": "Muscle car",
+  "tags": [
+    "V8",
+    "Supercharged",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "The last and strongest Camaro: a supercharged 650 hp LT4 V8, with a manual or ten-speed automatic.",
+  "specs": {
+    "engine": "6.2 L supercharged V8 (LT4)",
+    "config": "V8",
+    "displacement_cc": 6162,
+    "power": {
+      "hp": 650
+    },
+    "torque": {
+      "lbft": 650
+    },
+    "transmission": "6-speed manual or 10-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_60": 3.5
+  },
+  "spec_note": "US figures. The 0–60 mph time is for the ten-speed automatic.",
+  "value": {
+    "eur": 55000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a used ZL1 in the US, converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2017 Camaro ZL1.jpg",
+    "by": "Yahya S.",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "Camaro ZL1 rear view.jpg",
+      "by": "Ominae",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2018 ZL1 Camaro (1).jpg",
+      "by": "Kodjo 71",
+      "lic": "CC0"
+    },
+    {
+      "file": "Camaro ZL1 front side view.jpg",
+      "by": "Ominae",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The sixth-generation Camaro ZL1 arrived for 2017 with the supercharged LT4 V8 from the C7 Corvette Z06.",
+    "With 650 hp and 650 lb-ft, it was the most powerful production Camaro.",
+    "GM ended Camaro production in December 2023. The very last Camaro was a ZL1 1LE with a manual gearbox."
+  ],
+  "engineering": [
+    "Unlike the Corvette's dry-sump version, the Camaro's LT4 uses a conventional wet sump.",
+    "The ten-speed automatic was co-developed with Ford.",
+    "The ZL1 1LE track package added adjustable dampers and big aero."
+  ],
+  "variants": [
+    {
+      "name": "Camaro ZL1",
+      "years": "2017–2024",
+      "power": "650 hp",
+      "note": "Coupe and convertible"
+    },
+    {
+      "name": "Camaro ZL1 1LE",
+      "years": "2018–2024",
+      "power": "650 hp",
+      "note": "Track package, manual only"
+    },
+    {
+      "name": "Camaro SS",
+      "years": "2016–2024",
+      "power": "455 hp",
+      "note": "Non-supercharged V8"
+    },
+    {
+      "name": "Challenger SRT Hellcat",
+      "years": "2015–2023",
+      "power": "707–807 hp",
+      "note": "Its great rival",
+      "link": "/dodge/challenger-srt-hellcat/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "The last Camaro",
+      "text": "The final Camaro built, on 14 December 2023, was a manual ZL1 1LE."
+    },
+    {
+      "title": "Corvette heart",
+      "text": "Its LT4 came from the C7 Corvette Z06."
+    },
+    {
+      "title": "Ford gearbox",
+      "text": "The ten-speed automatic was developed together with Ford."
+    }
+  ],
+  "sources": [
+    {
+      "label": "GM: Camaro to retire after model year 2024",
+      "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/mar/0322-camaro.html"
+    },
+    {
+      "label": "Motor1: last Camaro LT4 engine built",
+      "url": "https://www.motor1.com/news/697289/last-camaro-lt4-engine-built/"
+    },
+    {
+      "label": "SlashGear: Camaro ZL1 engine",
+      "url": "https://www.slashgear.com/1624789/camero-zl1-engine-lt4-v8-under-hood-how-much-horsepower-have"
+    },
+    {
+      "label": "Wikipedia: Chevrolet Camaro (sixth generation)",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sixth_generation)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

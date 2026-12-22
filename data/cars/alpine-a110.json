@@ -1,0 +1,148 @@
+{
+  "make": "Alpine",
+  "model": "A110",
+  "slug": "a110",
+  "generation": "A110 (2017)",
+  "years": "2017–2026",
+  "year_start": 2017,
+  "year_end": 2026,
+  "body": "Coupe",
+  "origin": "France",
+  "category": "Sports car",
+  "tags": [
+    "Inline-4",
+    "Turbo",
+    "Mid engine",
+    "RWD",
+    "Lightweight"
+  ],
+  "tagline": "The French featherweight: an aluminium mid-engined coupe of about 1,100 kg, built in Dieppe until 2026.",
+  "specs": {
+    "engine": "1.8 L turbo four-cylinder",
+    "config": "I4",
+    "displacement_cc": 1798,
+    "power": {
+      "ps": 300
+    },
+    "torque": {
+      "nm": 340
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "top_speed": {
+      "kmh": 260
+    }
+  },
+  "spec_note": "Figures for the A110 GTS / S (300 PS). The base A110 had 252 PS, and the final R Ultime 325–345 PS.",
+  "value": {
+    "eur": 60000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. Production has ended."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2019 Renault Alpine A110 Pure Auto 1.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2022 Alpine A110S Orange sanguine.jpg",
+      "by": "Cjp24",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2021 Renault Alpine A110 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2021 Alpine A110S LC.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Alpine revived both its brand and the A110 name in 2017 with a light, mid-engined coupe built at its factory in Dieppe, France.",
+    "Instead of big power it relied on low weight, an aluminium structure and a 1.8-litre turbo four with 252 or 300 PS.",
+    "Production ended in mid-2026 after 28,701 cars. The last one was an A110 R 70 in Alpine Blue; an electric A110 is next."
+  ],
+  "engineering": [
+    "The body and chassis are mostly aluminium, keeping the lightest versions around 1,100 kg.",
+    "Double wishbones front and rear give it a supple ride that won praise from road testers.",
+    "The engine sits behind the seats and drives the rear wheels through a seven-speed dual-clutch gearbox."
+  ],
+  "variants": [
+    {
+      "name": "A110 (Pure / Légende)",
+      "years": "2017–2026",
+      "power": "252 PS",
+      "note": "Base car"
+    },
+    {
+      "name": "A110 S / GTS",
+      "years": "2019–2026",
+      "power": "300 PS",
+      "note": "Firmer chassis, more power"
+    },
+    {
+      "name": "A110 R",
+      "years": "2022–2026",
+      "power": "300 PS",
+      "note": "Carbon wheels and body parts"
+    },
+    {
+      "name": "A110 R Ultime",
+      "years": "2024–2026",
+      "power": "325–345 PS",
+      "note": "Final, most powerful version"
+    },
+    {
+      "name": "Lotus Emira",
+      "years": "2021–",
+      "power": "365–406 PS",
+      "note": "A mid-engined rival",
+      "link": "/lotus/emira/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "28,701 built",
+      "text": "That is how many second-generation A110s Dieppe made from 2017 to 2026."
+    },
+    {
+      "title": "Mostly blue",
+      "text": "Over 58% of all A110s built in Dieppe were delivered in a shade of blue."
+    },
+    {
+      "title": "Last of its kind",
+      "text": "It was Alpine's last petrol road car; the next A110 is electric."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Autocar: final Alpine A110 produced",
+      "url": "https://www.autocar.co.uk/node/375412"
+    },
+    {
+      "label": "Automotive World: Dieppe prepares for the electric A110",
+      "url": "https://www.automotiveworld.com/?p=470352"
+    },
+    {
+      "label": "TCS: Alpine A110",
+      "url": "https://www.tcs.ch/fr/tests-conseils/brochures-publications/magazine-touring/articles/alpine.php"
+    },
+    {
+      "label": "Wikipedia: Alpine A110 (2017)",
+      "url": "https://en.wikipedia.org/wiki/Alpine_A110_(2017)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

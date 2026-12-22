@@ -1,0 +1,141 @@
+{
+  "make": "Bentley",
+  "model": "Continental GT",
+  "slug": "continental-gt-4",
+  "generation": "Continental GT (4th gen)",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "Coupe / Convertible",
+  "origin": "United Kingdom",
+  "category": "Grand tourer",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "Plug-in hybrid",
+    "AWD"
+  ],
+  "tagline": "The W12 is gone: the fourth Continental GT Speed is a V8 plug-in hybrid with 782 PS, the most powerful Bentley yet.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8 + electric motor",
+    "config": "V8",
+    "displacement_cc": 3996,
+    "power": {
+      "ps": 782
+    },
+    "torque": {
+      "nm": 1000
+    },
+    "transmission": "8-speed dual-clutch",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.2,
+    "top_speed": {
+      "kmh": 335
+    }
+  },
+  "spec_note": "Bentley's figures for the Continental GT Speed coupe. The V8 alone makes 600 PS; the electric motor adds 190 PS.",
+  "value": {
+    "eur": 266800,
+    "as_of": "2026",
+    "note": "German price of a Continental GT Speed (Auto Bild test, 2025)."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Bentley Continental GT IV Hybrid Sequin Blue 02.jpg",
+    "by": "Ethan Llamas",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2024 Bentley Continental GT Speed.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Bentley Continental GT Speed (2026) (55079064094).jpg",
+      "by": "Charles",
+      "lic": "CC0"
+    },
+    {
+      "file": "New Bentley Continental GT.jpg",
+      "by": "Mathious Ier",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Bentley revealed the fourth-generation Continental GT in June 2024, launching it directly in Speed form.",
+    "It replaces the famous W12 with a 4.0-litre twin-turbo V8 plug-in hybrid, making 782 PS and 1,000 Nm together.",
+    "Bentley calls it the most powerful road-going Bentley ever, and quotes up to 81 km of electric range."
+  ],
+  "engineering": [
+    "The 190 PS electric motor sits in the gearbox, and the battery is mounted under the boot floor.",
+    "System power is 19% higher than the outgoing W12 Speed's 659 PS, and torque rises from 900 to 1,000 Nm.",
+    "Despite gaining about 190 kg, it is quicker than the W12 car, with 0–100 km/h in 3.2 seconds."
+  ],
+  "variants": [
+    {
+      "name": "Continental GT Speed",
+      "years": "2024–",
+      "power": "782 PS",
+      "note": "335 km/h"
+    },
+    {
+      "name": "Continental GTC Speed",
+      "years": "2024–",
+      "power": "782 PS",
+      "note": "Convertible, 3.4 s"
+    },
+    {
+      "name": "Continental GT (V8 hybrid)",
+      "years": "2025–",
+      "power": "680 PS",
+      "note": "Lower-power version of the same system"
+    },
+    {
+      "name": "Continental GT Speed (3rd gen)",
+      "years": "2021–2024",
+      "power": "659 PS",
+      "note": "The last W12"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Under the sea",
+      "text": "A GT Speed hit 335 km/h in Norway's Ryfylke tunnel, the world's deepest road tunnel."
+    },
+    {
+      "title": "W12 retired",
+      "text": "This generation ended Bentley's use of the W12."
+    },
+    {
+      "title": "Most powerful Bentley",
+      "text": "782 PS makes it the most powerful road Bentley to date."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bentley Media: new Continental GT",
+      "url": "https://www.bentleymedia.com/en/models/new-continental-gt"
+    },
+    {
+      "label": "Audi Media: the new Continental GT Speed",
+      "url": "https://www.audi.com/en/press-releases/the-new-continental-gt-speed-redefining-the-definitive-grand-tourer-16067"
+    },
+    {
+      "label": "Auto Bild: Continental GT Speed test",
+      "url": "https://www.autobild.de/artikel/test-highlight-2025-bentley-continental-gt-speed-28506021.html"
+    },
+    {
+      "label": "Wikipedia: Bentley Continental GT",
+      "url": "https://en.wikipedia.org/wiki/Bentley_Continental_GT"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

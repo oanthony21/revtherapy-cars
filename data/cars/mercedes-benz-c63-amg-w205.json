@@ -1,0 +1,150 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "AMG C 63 S (W205)",
+  "slug": "c63-amg-w205",
+  "generation": "W205",
+  "years": "2015–2021",
+  "year_start": 2015,
+  "year_end": 2021,
+  "body": "Saloon / Estate / Coupe / Cabriolet",
+  "origin": "Germany",
+  "category": "Sports saloon",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "RWD"
+  ],
+  "tagline": "The last V8 C-Class AMG: a 510 PS twin-turbo V8 from the AMG GT, sent to the rear wheels.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8 (M177)",
+    "config": "V8",
+    "displacement_cc": 3982,
+    "power": {
+      "ps": 510,
+      "rpm": "5,500–6,250"
+    },
+    "torque": {
+      "nm": 700,
+      "rpm": "1,750–4,500"
+    },
+    "transmission": "7-speed automatic (9-speed MCT from 2018)",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 4.0,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Figures for the C 63 S saloon. With the AMG Driver's Package the limit is 290 km/h. The standard C 63 had 476 PS.",
+  "value": {
+    "eur": 45000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a used C 63 S saloon."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Mercedes-AMG C63 S (W205) front.JPG",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "Mercedes AMG C 63S Photo 2020 Free image (49647520096).jpg",
+      "by": "Autobilder Gratis",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Mercedes-Benz C 63 AMG (1).jpg",
+      "by": "Cjp24",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mercedes-Benz C63S AMG (34025176741).jpg",
+      "by": "FotoSleuth",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The W205 C 63 arrived in 2015 with a new 4.0-litre twin-turbo V8 derived from the AMG GT, replacing the old 6.2-litre V8.",
+    "The C 63 S makes 510 PS and 700 Nm and was offered as a saloon, estate, coupe and cabriolet.",
+    "It was the last C 63 with a V8: its W206 successor switched to a four-cylinder plug-in hybrid."
+  ],
+  "engineering": [
+    "The two turbochargers sit inside the 'V' of the engine.",
+    "The C 63 S got an electronically controlled limited-slip differential; the C 63 a mechanical one.",
+    "A 2018 facelift brought the nine-speed MCT gearbox and a digital cockpit."
+  ],
+  "variants": [
+    {
+      "name": "C 63",
+      "years": "2015–2021",
+      "power": "476 PS",
+      "note": "650 Nm"
+    },
+    {
+      "name": "C 63 S",
+      "years": "2015–2021",
+      "power": "510 PS",
+      "note": "700 Nm"
+    },
+    {
+      "name": "C 63 S Coupé",
+      "years": "2016–2021",
+      "power": "510 PS",
+      "note": "Wider body, 3.9 s"
+    },
+    {
+      "name": "C 63 S E Performance (W206)",
+      "years": "2023–",
+      "power": "680 PS",
+      "note": "Four-cylinder plug-in successor"
+    },
+    {
+      "name": "CLS 63 AMG (W218)",
+      "years": "2011–2018",
+      "power": "525–585 PS",
+      "note": "A bigger V8 AMG of the same era",
+      "link": "/mercedes-benz/cls-63-amg-w218/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Last V8 C-Class",
+      "text": "Its successor dropped the V8 for a four-cylinder hybrid."
+    },
+    {
+      "title": "AMG GT engine",
+      "text": "Its V8 is derived from the AMG GT sports car's engine."
+    },
+    {
+      "title": "Four bodies",
+      "text": "It was sold as a saloon, estate, coupe and cabriolet."
+    }
+  ],
+  "sources": [
+    {
+      "label": "auto motor und sport: C 63 S test data",
+      "url": "https://www.auto-motor-und-sport.de/fahrbericht/mercedes-amg-c63-s-im-fahrbericht-der-druck-von-510-ps/technische-daten/"
+    },
+    {
+      "label": "eMercedesBenz: C 63 S and C 63 data",
+      "url": "https://emercedesbenz.com/autos/mercedes-benz/c-class/mercedes-amg-c-63-s-and-c-63"
+    },
+    {
+      "label": "mobile.de: Mercedes-AMG C 63 (W205)",
+      "url": "https://www.mobile.de/magazin/artikel/mercedes-amg-c63-2015-test"
+    },
+    {
+      "label": "Wikipedia: Mercedes-Benz C-Class (W205)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W205)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

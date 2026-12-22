@@ -1,0 +1,131 @@
+{
+  "make": "Tesla",
+  "model": "Model S Plaid",
+  "slug": "model-s-plaid",
+  "generation": "Model S (2021 refresh)",
+  "years": "2021–2026",
+  "year_start": 2021,
+  "year_end": 2026,
+  "body": "Saloon",
+  "origin": "USA",
+  "category": "Electric sports saloon",
+  "tags": [
+    "Electric",
+    "Tri-motor",
+    "AWD"
+  ],
+  "tagline": "A family saloon with 1,020 hp and 0–60 mph in 1.99 seconds. Production ended in May 2026.",
+  "specs": {
+    "engine": "Three electric motors",
+    "config": "Electric",
+    "power": {
+      "hp": 1020
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "AWD",
+    "layout": "Tri motor",
+    "zero_to_60": 1.99,
+    "top_speed": {
+      "mph": 200
+    }
+  },
+  "spec_note": "Tesla's figures. 0–60 mph is measured with a one-foot rollout subtracted. 200 mph needs the right wheels and tyres.",
+  "value": {
+    "eur": 85000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a late Plaid. New prices were higher."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Tesla Model S Plaid Autofrühling Ulm IMG 9278.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "21 Tesla Model S Plaid.jpg",
+      "by": "HJUdall",
+      "lic": "CC0"
+    },
+    {
+      "file": "22 Tesla Model S Plaid.jpg",
+      "by": "HJUdall",
+      "lic": "CC0"
+    },
+    {
+      "file": "Tesla Model S Plaid Autofrühling Ulm IMG 9321 (cropped).jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Tesla launched the Model S Plaid in June 2021 with three motors and 1,020 hp, claiming the quickest-accelerating production car.",
+    "It ran the quarter mile in 9.23 seconds at 155 mph in Tesla's figures.",
+    "Tesla ended Model S production in May 2026 after 14 years, converting the Fremont line to build robots."
+  ],
+  "engineering": [
+    "Two motors drive the rear wheels with torque vectoring, and one drives the front.",
+    "Tesla says it holds 1,000 of its 1,020 hp all the way to top speed.",
+    "Its carbon-sleeved rotors allow very high motor speeds."
+  ],
+  "variants": [
+    {
+      "name": "Model S (Long Range / Dual Motor)",
+      "years": "2021–2026",
+      "power": "670 hp",
+      "note": "0–60 mph in 3.1 s"
+    },
+    {
+      "name": "Model S Plaid",
+      "years": "2021–2026",
+      "power": "1,020 hp",
+      "note": "0–60 mph in 1.99 s"
+    },
+    {
+      "name": "Model 3",
+      "years": "2017–",
+      "power": "",
+      "note": "Tesla's smaller saloon",
+      "link": "/tesla/model-3/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "1.99 seconds",
+      "text": "Tesla's claimed 0–60 mph time, with a one-foot rollout."
+    },
+    {
+      "title": "14 years",
+      "text": "The Model S was built from 2012 to May 2026."
+    },
+    {
+      "title": "Robots next",
+      "text": "Its Fremont production space is being converted to build Optimus robots."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Tesla: Model S specs",
+      "url": "https://www.tesla.com/models/features"
+    },
+    {
+      "label": "TechCrunch: Tesla is killing off the Model S and Model X",
+      "url": "https://techcrunch.com/2026/01/28/tesla-is-killing-off-the-model-s-and-model-x/"
+    },
+    {
+      "label": "Jalopnik: last Model S and X roll off the line",
+      "url": "https://jalopnik.com/2173749/last-tesla-model-s-and-model-x-off-production-line/"
+    },
+    {
+      "label": "Wikipedia: Tesla Model S",
+      "url": "https://en.wikipedia.org/wiki/Tesla_Model_S"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,146 @@
+{
+  "make": "Ford",
+  "model": "Focus RS (Mk3)",
+  "slug": "focus-rs-mk3",
+  "generation": "Focus Mk3",
+  "years": "2016–2018",
+  "year_start": 2016,
+  "year_end": 2018,
+  "body": "Hatchback",
+  "origin": "Germany",
+  "category": "Hot hatch",
+  "tags": [
+    "Inline-4",
+    "Turbo",
+    "AWD",
+    "Manual",
+    "Drift Mode"
+  ],
+  "tagline": "The hot hatch with a Drift Mode: 350 PS, all-wheel drive that can push torque to the outside rear wheel.",
+  "specs": {
+    "engine": "2.3 L EcoBoost turbo four-cylinder",
+    "config": "I4",
+    "displacement_cc": 2261,
+    "power": {
+      "ps": 350,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 440,
+      "rpm": "2,000–4,500"
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 4.7,
+    "top_speed": {
+      "kmh": 266
+    }
+  },
+  "spec_note": "Overboost raises torque to 470 Nm for up to 15 seconds.",
+  "value": {
+    "eur": 30000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a good used car."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2017 Ford Focus RS 2.3.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "'17 Ford Focus RS (MIAS '16).jpg",
+      "by": "Bull-Doser",
+      "lic": "Public domain"
+    },
+    {
+      "file": "2017 Ford Focus RS 2.3 (1).jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2017 Ford Focus RS 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The third Focus RS went on sale in 2016 and was the first RS with all-wheel drive.",
+    "Its 2.3-litre EcoBoost engine makes 350 PS, and it was sold only with a six-speed manual and launch control.",
+    "Production ended in 2018, and there was no Focus RS after it."
+  ],
+  "engineering": [
+    "Its all-wheel-drive system can send most of the rear torque to the outer rear wheel, which helps it turn in.",
+    "Drift Mode was a first for a production car: it set up the drivetrain to slide.",
+    "Two-stage adjustable dampers and four drive modes (Normal, Sport, Track, Drift) were standard."
+  ],
+  "variants": [
+    {
+      "name": "Focus RS",
+      "years": "2016–2018",
+      "power": "350 PS",
+      "note": "Standard car"
+    },
+    {
+      "name": "Focus RS Heritage Edition",
+      "years": "2018",
+      "power": "375 PS",
+      "note": "Limited run-out model"
+    },
+    {
+      "name": "Golf R (Mk8)",
+      "years": "2020–",
+      "power": "320–333 PS",
+      "note": "A rival",
+      "link": "/volkswagen/golf-r-mk8/"
+    },
+    {
+      "name": "Mégane R.S. (4th gen)",
+      "years": "2017–2023",
+      "power": "280–300 PS",
+      "note": "A front-wheel-drive rival",
+      "link": "/renault/megane-4-rs/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Drift Mode",
+      "text": "It was one of the first production cars with a dedicated drift setting."
+    },
+    {
+      "title": "Manual only",
+      "text": "No automatic was offered."
+    },
+    {
+      "title": "The last RS",
+      "text": "No Focus RS followed this generation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ADAC: Ford Focus RS (2016–2018)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iii-facelift/250554"
+    },
+    {
+      "label": "PistonHeads: Focus RS Mk3 heroes",
+      "url": "https://www.pistonheads.com/news/ph-features/ford-focus-rs-mk3-ph-heroes/44064"
+    },
+    {
+      "label": "Parkers: Focus RS engines and performance",
+      "url": "https://www.parkers.co.uk/ford/focus/rs/review/engines"
+    },
+    {
+      "label": "Wikipedia: Ford Focus",
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

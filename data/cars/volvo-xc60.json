@@ -1,0 +1,141 @@
+{
+  "make": "Volvo",
+  "model": "XC60",
+  "slug": "xc60-2",
+  "generation": "XC60 (2nd gen)",
+  "years": "2017–",
+  "year_start": 2017,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "Sweden",
+  "category": "Family SUV",
+  "tags": [
+    "Inline-4",
+    "Plug-in hybrid",
+    "AWD"
+  ],
+  "tagline": "Volvo's best-seller: a calm, safe family SUV, and with the T8 plug-in hybrid, a quick one.",
+  "specs": {
+    "engine": "2.0 L turbo four-cylinder + electric motor",
+    "config": "I4",
+    "displacement_cc": 1969,
+    "power": {
+      "ps": 455
+    },
+    "torque": {
+      "nm": 709
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 4.9,
+    "top_speed": {
+      "kmh": 180,
+      "limited": true
+    }
+  },
+  "spec_note": "Figures for the 2025 XC60 T8 plug-in hybrid (Europe). Volvo limits all its cars to 180 km/h.",
+  "value": {
+    "eur": 70000,
+    "as_of": "2026",
+    "note": "Rough new price of a T8 in Europe, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2026 Volvo XC60 (SPA) DSC 2676.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Volvo XC60 II 2025 facelift 001.jpg",
+      "by": "JustAnotherCarDesigner",
+      "lic": "CC0"
+    },
+    {
+      "file": "Volvo XC60 (Mk II) Washington DC Metro Area, USA (6).jpg",
+      "by": "OWS Photography",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "Volvo XC60 (SPA) FL 1X7A6405.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second-generation XC60 launched in 2017 on Volvo's SPA platform and has been one of the brand's best-selling cars.",
+    "Mild-hybrid and plug-in hybrid versions are offered. The top T8 combines a 2.0 turbo petrol engine with an electric motor on the rear axle.",
+    "A 2025 update brought a new grille, a bigger screen and more electric range for the plug-in."
+  ],
+  "engineering": [
+    "The T8's electric motor drives the rear wheels, giving it all-wheel drive.",
+    "Its battery of about 19 kWh gives up to about 80 km of electric driving (WLTP).",
+    "Every Volvo has been limited to 180 km/h since 2020, as a safety measure."
+  ],
+  "variants": [
+    {
+      "name": "XC60 B4 / B5",
+      "years": "2020–",
+      "power": "197–250 PS",
+      "note": "Mild hybrids"
+    },
+    {
+      "name": "XC60 T6 plug-in hybrid",
+      "years": "2017–",
+      "power": "350 PS",
+      "note": "Lower-power plug-in"
+    },
+    {
+      "name": "XC60 T8 plug-in hybrid",
+      "years": "2017–",
+      "power": "455 PS",
+      "note": "Top version"
+    },
+    {
+      "name": "XC60 T8 Polestar Engineered",
+      "years": "2019–",
+      "power": "455 PS",
+      "note": "Sport-tuned suspension and brakes"
+    }
+  ],
+  "facts": [
+    {
+      "title": "180 km/h",
+      "text": "Volvo caps the top speed of all its new cars at 180 km/h."
+    },
+    {
+      "title": "Best-seller",
+      "text": "The XC60 is one of Volvo's best-selling models."
+    },
+    {
+      "title": "Electric rear",
+      "text": "The T8 drives its rear wheels with an electric motor."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Volvo: XC60 plug-in hybrid specifications",
+      "url": "https://www.volvocars.com/en-ae/cars/xc60-hybrid/specifications/"
+    },
+    {
+      "label": "ADAC: XC60 T8 (2025)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/2generation/341489/"
+    },
+    {
+      "label": "Motor1: XC60 T8 test",
+      "url": "https://de.motor1.com/reviews/771317/volvo-xc60-phev-plugin-test/"
+    },
+    {
+      "label": "Wikipedia: Volvo XC60",
+      "url": "https://en.wikipedia.org/wiki/Volvo_XC60"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

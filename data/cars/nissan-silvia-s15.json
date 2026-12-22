@@ -1,0 +1,138 @@
+{
+  "make": "Nissan",
+  "model": "Silvia (S15)",
+  "slug": "silvia-s15",
+  "generation": "S15",
+  "years": "1999–2002",
+  "year_start": 1999,
+  "year_end": 2002,
+  "body": "Coupe",
+  "origin": "Japan",
+  "category": "Sports coupe",
+  "tags": [
+    "Inline-4",
+    "Turbo",
+    "RWD",
+    "Manual",
+    "Drift"
+  ],
+  "tagline": "The last Silvia: a 250 PS SR20DET, rear-wheel drive and a six-speed manual, and a drift icon ever since.",
+  "specs": {
+    "engine": "2.0 L turbo four-cylinder (SR20DET)",
+    "config": "I4",
+    "displacement_cc": 1998,
+    "power": {
+      "ps": 250,
+      "rpm": "6,400"
+    },
+    "torque": {
+      "nm": 275,
+      "rpm": "4,800"
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "weight_kg": 1260
+  },
+  "spec_note": "Japanese figures for the Spec-R with the six-speed manual. With the automatic it had 225 PS.",
+  "value": {
+    "eur": 40000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a clean Spec-R. Prices have risen sharply."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1999 Nissan Silvia S15 Spec R.jpg",
+    "by": "Guillaume Vachey",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "2002 Nissan Silvia (14179202377).jpg",
+      "by": "Kieran White",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Nissan Silvia Spec R b package (GF-S15).jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "1999 Nissan Silvia S15.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The S15 was the seventh and last Nissan Silvia, on sale in Japan from 19 January 1999.",
+    "The Spec-R used a turbocharged SR20DET with 250 PS and a six-speed manual; the Spec-S had a non-turbo 165 PS engine.",
+    "Production ended in August 2002, when the SR20 engines were retired."
+  ],
+  "engineering": [
+    "A ball-bearing turbocharger and improved engine management raised power over the S14.",
+    "Rear-wheel drive, a short wheelbase and a strong engine made it a favourite for drifting.",
+    "Autech built a folding-roof Varietta convertible from 2000."
+  ],
+  "variants": [
+    {
+      "name": "Silvia Spec-S",
+      "years": "1999–2002",
+      "power": "165 PS",
+      "note": "Naturally aspirated SR20DE"
+    },
+    {
+      "name": "Silvia Spec-R",
+      "years": "1999–2002",
+      "power": "250 PS",
+      "note": "Turbo SR20DET, six-speed manual"
+    },
+    {
+      "name": "Silvia Varietta",
+      "years": "2000–2002",
+      "power": "165 PS",
+      "note": "Folding hard-top convertible"
+    },
+    {
+      "name": "Skyline GT-R (R34)",
+      "years": "1999–2002",
+      "power": "280 PS",
+      "note": "Its big brother of the same era",
+      "link": "/nissan/skyline-gt-r-r34/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "The last Silvia",
+      "text": "Nissan never made another Silvia after the S15."
+    },
+    {
+      "title": "Japan first",
+      "text": "It was sold mainly in Japan, with small numbers for Australia and New Zealand."
+    },
+    {
+      "title": "Drift legend",
+      "text": "It remains one of the most popular drift cars in the world."
+    }
+  ],
+  "sources": [
+    {
+      "label": "JDM Buy & Sell: Nissan Silvia S15 guide",
+      "url": "https://www.jdmbuysell.com/learn/nissan/silvia/s15/"
+    },
+    {
+      "label": "auto-data.net: Silvia S15 2.0 Turbo",
+      "url": "https://www.auto-data.net/en/nissan-silvia-s15-2.0-i-16v-t-250hp-315"
+    },
+    {
+      "label": "Wikipedia: Nissan Silvia",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Silvia"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

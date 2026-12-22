@@ -1,0 +1,144 @@
+{
+  "make": "Toyota",
+  "model": "GR86",
+  "slug": "gr86",
+  "generation": "GR86 (ZN8)",
+  "years": "2021–",
+  "year_start": 2021,
+  "year_end": null,
+  "body": "Coupe",
+  "origin": "Japan",
+  "category": "Sports coupe",
+  "tags": [
+    "Flat-4",
+    "Naturally aspirated",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "The affordable rear-drive coupe, now with a 2.4-litre boxer: 234 PS and a six-speed manual.",
+  "specs": {
+    "engine": "2.4 L flat-four (FA24)",
+    "config": "Flat-4",
+    "displacement_cc": 2387,
+    "power": {
+      "ps": 234,
+      "rpm": "7,000"
+    },
+    "torque": {
+      "nm": 250,
+      "rpm": "3,700"
+    },
+    "transmission": "6-speed manual or 6-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 6.3,
+    "top_speed": {
+      "kmh": 226
+    }
+  },
+  "spec_note": "European figures with the manual gearbox. The automatic takes 6.9 s and tops out at 216 km/h.",
+  "value": {
+    "eur": 37600,
+    "as_of": "2026",
+    "note": "Last German list price (2022–2024)."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Toyota GR86.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2022 Toyota GR86 Premium in Track bRed, rear right (NYIAS 2022).jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "2022 Toyota GR86 Premium in Halo, Front Right, 04-10-2022.jpg",
+      "by": "Elise240SX",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 Toyota GR86 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The GR86 replaced the GT86 in 2021. It was developed with Subaru, which sells it as the BRZ.",
+    "A bigger 2.4-litre boxer engine raised power by 34 PS and torque to 250 Nm, much lower in the rev range.",
+    "In Europe it was sold only from 2022 to 2024; it remains on sale in other markets."
+  ],
+  "engineering": [
+    "The flat-four sits low in the nose to keep the centre of gravity down.",
+    "Aluminium bonnet, roof and front wings save weight up high.",
+    "It is built by Subaru in Japan alongside the BRZ."
+  ],
+  "variants": [
+    {
+      "name": "GT86",
+      "years": "2012–2020",
+      "power": "200 PS",
+      "note": "The 2.0-litre predecessor"
+    },
+    {
+      "name": "GR86",
+      "years": "2021–",
+      "power": "234 PS",
+      "note": "Manual or automatic"
+    },
+    {
+      "name": "Subaru BRZ",
+      "years": "2021–",
+      "power": "234 PS",
+      "note": "Its Subaru twin"
+    },
+    {
+      "name": "GR Supra (A90)",
+      "years": "2019–",
+      "power": "258–387 PS",
+      "note": "Toyota's bigger GR coupe",
+      "link": "/toyota/gr-supra-a90/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Built by Subaru",
+      "text": "The GR86 and BRZ are built together by Subaru."
+    },
+    {
+      "title": "Short European run",
+      "text": "Europe got it only from 2022 to 2024."
+    },
+    {
+      "title": "More torque, lower down",
+      "text": "Peak torque now arrives at 3,700 rpm instead of 6,600 rpm in the GT86."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ADAC: Toyota GR86 2.4",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/gt86-gr86/t2/324006/"
+    },
+    {
+      "label": "Auto Bild: Toyota GR86",
+      "url": "https://www.autobild.de/marken-modelle/toyota/gr86/"
+    },
+    {
+      "label": "Autoblog.nl: Toyota GR86",
+      "url": "https://www.autoblog.nl/auto/toyota/toyota-gr86"
+    },
+    {
+      "label": "Wikipedia: Toyota 86",
+      "url": "https://en.wikipedia.org/wiki/Toyota_86"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

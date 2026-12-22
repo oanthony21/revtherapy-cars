@@ -1,0 +1,145 @@
+{
+  "make": "Audi",
+  "model": "TT RS (8S)",
+  "slug": "tt-rs-8s",
+  "generation": "TT (8S)",
+  "years": "2016–2023",
+  "year_start": 2016,
+  "year_end": 2023,
+  "body": "Coupe / Roadster",
+  "origin": "Germany",
+  "category": "Sports coupe",
+  "tags": [
+    "Inline-5",
+    "Turbo",
+    "AWD",
+    "Dual-clutch"
+  ],
+  "tagline": "The last and fastest TT: a 400 PS five-cylinder, quattro drive and 3.7 seconds to 100 km/h.",
+  "specs": {
+    "engine": "2.5 L turbo five-cylinder",
+    "config": "I5",
+    "displacement_cc": 2480,
+    "power": {
+      "ps": 400,
+      "rpm": "5,850–7,000"
+    },
+    "torque": {
+      "nm": 480,
+      "rpm": "1,700–5,850"
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.7,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Audi's figures for the coupe. The top speed could be raised to 280 km/h as an option; the roadster needs 3.9 s to 100 km/h.",
+  "value": {
+    "eur": 55000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a good used coupe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2018 Audi TT RS Coupe.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2019 Audi TT RS with Technical Specification front NYIAS 2019.jpg",
+      "by": "Kevauto",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Audi TTRS Audi Sport Performance Parts, IAA 2017, Frankfurt (1Y7A2877).jpg",
+      "by": "Matti Blume",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2020 Audi TTRS Audi Sport Edition.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The third-generation TT RS arrived in 2016 with a new all-aluminium 2.5-litre five-cylinder: 400 PS and 26 kg lighter than before.",
+    "Power goes to all four wheels through a seven-speed S tronic gearbox.",
+    "Production ended in 2023, closing 25 years of the TT. Europe got a farewell Iconic Edition limited to 100 cars."
+  ],
+  "engineering": [
+    "The five-cylinder fires in the order 1-2-4-5-3, giving its distinctive warble.",
+    "It uses both direct and port fuel injection.",
+    "The same engine family powers the Audi RS 3."
+  ],
+  "variants": [
+    {
+      "name": "TT RS Coupé",
+      "years": "2016–2023",
+      "power": "400 PS",
+      "note": "3.7 s"
+    },
+    {
+      "name": "TT RS Roadster",
+      "years": "2016–2023",
+      "power": "400 PS",
+      "note": "3.9 s"
+    },
+    {
+      "name": "TT RS Coupé Iconic Edition",
+      "years": "2023",
+      "power": "400 PS",
+      "note": "100 cars for Europe, 280 km/h"
+    },
+    {
+      "name": "RS 3 (8Y)",
+      "years": "2021–",
+      "power": "400 PS",
+      "note": "Uses a related five-cylinder",
+      "link": "/audi/rs3-8y/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Five cylinders",
+      "text": "Its 1-2-4-5-3 firing order gives the five-cylinder its famous sound."
+    },
+    {
+      "title": "End of the TT",
+      "text": "The TT ended in 2023 after 25 years."
+    },
+    {
+      "title": "100 farewell cars",
+      "text": "The Iconic Edition was limited to 100 cars for Europe."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Audi: TT RS Coupé (until 2023)",
+      "url": "https://www.audi.com/en/audi-tt-rs-coupe-11276"
+    },
+    {
+      "label": "Audi MediaCenter: TT RS Coupé Iconic Edition",
+      "url": "https://audi-mediacenter.com/en/press-releases/timeless-icon-exclusive-audi-tt-rs-coupe-iconic-edition-celebrates-innovative-design-and-dynamics-14945"
+    },
+    {
+      "label": "Audi MediaCenter: TT RS at a glance",
+      "url": "https://www.audi-mediacenter.com/en/audi-tt-rs-coupe-and-tt-rs-roadster-until-2023-the-sporty-vanguard-of-the-model-series-6673/at-a-glance-6676"
+    },
+    {
+      "label": "Wikipedia: Audi TT",
+      "url": "https://en.wikipedia.org/wiki/Audi_TT"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

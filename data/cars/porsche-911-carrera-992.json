@@ -1,0 +1,152 @@
+{
+  "make": "Porsche",
+  "model": "911 Carrera (992)",
+  "slug": "911-carrera-992",
+  "generation": "992",
+  "years": "2019–",
+  "year_start": 2019,
+  "year_end": null,
+  "body": "Coupe / Cabriolet / Targa",
+  "origin": "Germany",
+  "category": "Sports car",
+  "tags": [
+    "Flat-six",
+    "Twin-turbo",
+    "RWD",
+    "PDK"
+  ],
+  "tagline": "The everyday 911: a 394 PS twin-turbo flat-six, 0–100 km/h in 4.1 seconds and 294 km/h.",
+  "specs": {
+    "engine": "3.0 L twin-turbo flat-six",
+    "config": "Flat-6",
+    "displacement_cc": 2981,
+    "power": {
+      "ps": 394
+    },
+    "torque": {
+      "nm": 450,
+      "rpm": "2,000–5,000"
+    },
+    "transmission": "8-speed PDK",
+    "drivetrain": "RWD",
+    "layout": "Rear engine",
+    "zero_to_100": 4.1,
+    "top_speed": {
+      "kmh": 294
+    }
+  },
+  "spec_note": "Porsche's figures for the 992.2 Carrera coupe (2024). With the Sport Chrono package: 3.9 s.",
+  "value": {
+    "eur": 130000,
+    "as_of": "2026",
+    "note": "Approximate German new price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2024 Porsche 911 992 Carrera.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Porsche 911 Carrera (992.2, 2025) (54872469641).jpg",
+      "by": "Charles",
+      "lic": "CC0"
+    },
+    {
+      "file": "Porsche 911 Carrera (992) Washington DC Metro Area, USA.jpg",
+      "by": "OWS Photography",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "2025 Porsche 911 Carrera S.jpg",
+      "by": "TTTNIS",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The eighth-generation 911, called 992, arrived in 2019. The Carrera is the entry point to the range.",
+    "The 2024 update (992.2) took the turbochargers from the previous Carrera GTS, raising power by 9 PS to 394 PS.",
+    "The same update introduced the first hybrid 911, the Carrera GTS T-Hybrid."
+  ],
+  "engineering": [
+    "The 3.0-litre flat-six sits behind the rear axle, as in every 911.",
+    "The eight-speed PDK is standard on the Carrera; a manual is offered on the Carrera T.",
+    "The 992 has a wider body for all versions, and staggered 20/21-inch wheels."
+  ],
+  "variants": [
+    {
+      "name": "911 Carrera (992.1)",
+      "years": "2019–2024",
+      "power": "385 PS",
+      "note": "4.2 s"
+    },
+    {
+      "name": "911 Carrera (992.2)",
+      "years": "2024–",
+      "power": "394 PS",
+      "note": "4.1 s, 294 km/h"
+    },
+    {
+      "name": "911 Carrera S",
+      "years": "2019–",
+      "power": "450–480 PS",
+      "note": "More boost"
+    },
+    {
+      "name": "911 Carrera GTS T-Hybrid",
+      "years": "2024–",
+      "power": "541 PS",
+      "note": "First hybrid 911"
+    },
+    {
+      "name": "911 GT3 (992)",
+      "years": "2021–",
+      "power": "510 PS",
+      "note": "The naturally aspirated track car",
+      "link": "/porsche/911-gt3/"
+    },
+    {
+      "name": "911 Turbo S (992)",
+      "years": "2020–",
+      "power": "650–711 PS",
+      "note": "The fastest regular 911",
+      "link": "/porsche/911-turbo-s/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "GTS turbos",
+      "text": "The 992.2 Carrera uses turbochargers from the previous GTS."
+    },
+    {
+      "title": "First hybrid 911",
+      "text": "The 992.2 GTS was the first road 911 with hybrid power."
+    },
+    {
+      "title": "Eighth generation",
+      "text": "The 992 is the eighth generation of the 911 since 1964."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Porsche Newsroom: new 911 with T-Hybrid",
+      "url": "https://newsroom.porsche.com/en/2024/products/porsche-new-911-world-premiere-hybrid-36322.html"
+    },
+    {
+      "label": "Porsche Newsroom: drive technology, 911 Carrera",
+      "url": "https://newsroom.porsche.com/en/press-kits/911/Drive-technology--Porsche-911-Carrera.html"
+    },
+    {
+      "label": "Wikipedia: Porsche 911 (992)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(992)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

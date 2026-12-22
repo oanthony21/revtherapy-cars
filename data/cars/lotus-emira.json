@@ -1,0 +1,144 @@
+{
+  "make": "Lotus",
+  "model": "Emira",
+  "slug": "emira",
+  "generation": "Emira",
+  "years": "2021–",
+  "year_start": 2021,
+  "year_end": null,
+  "body": "Coupe",
+  "origin": "United Kingdom",
+  "category": "Sports car",
+  "tags": [
+    "V6",
+    "Supercharged",
+    "Mid engine",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "Lotus's last petrol sports car: a supercharged V6 with a manual gearbox, or an AMG four-cylinder.",
+  "specs": {
+    "engine": "3.5 L supercharged V6",
+    "config": "V6",
+    "displacement_cc": 3456,
+    "power": {
+      "ps": 406,
+      "rpm": "6,800"
+    },
+    "torque": {
+      "nm": 420
+    },
+    "transmission": "6-speed manual or 6-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 4.3,
+    "top_speed": {
+      "kmh": 290
+    }
+  },
+  "spec_note": "Figures for the V6 with the manual gearbox (400 hp). With the automatic, torque is 430 Nm and 0–100 km/h takes 4.2 s.",
+  "value": {
+    "eur": 100000,
+    "as_of": "2026",
+    "note": "Approximate new price in Europe, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Lotus Emira 003.jpg",
+    "by": "JustAnotherCarDesigner",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2021 Lotus Emira.jpg",
+      "by": "User3204",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 Lotus Emira.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Lotus Emira 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Lotus revealed the Emira in 2021 as its last combustion-engined sports car, replacing the Elise, Exige and Evora.",
+    "The V6 version uses a Toyota-derived 3.5-litre engine with a supercharger, and is one of the few new sports cars still offered with a manual gearbox.",
+    "A four-cylinder version uses Mercedes-AMG's 2.0-litre turbo with an eight-speed dual-clutch gearbox."
+  ],
+  "engineering": [
+    "Like earlier Lotuses, it uses a bonded aluminium chassis.",
+    "The V6 is the 2GR engine also used by Toyota, with a supercharger added.",
+    "The Turbo SE version raised the AMG engine to 400 hp and 480 Nm, for 0–100 km/h in 4.0 seconds."
+  ],
+  "variants": [
+    {
+      "name": "Emira V6 (First Edition / SE)",
+      "years": "2022–",
+      "power": "400 hp",
+      "note": "Manual or automatic"
+    },
+    {
+      "name": "Emira 2.0 Turbo",
+      "years": "2023–",
+      "power": "365 PS",
+      "note": "AMG four-cylinder, DCT"
+    },
+    {
+      "name": "Emira Turbo SE",
+      "years": "2026–",
+      "power": "400 hp",
+      "note": "480 Nm, 0–100 km/h in 4.0 s"
+    },
+    {
+      "name": "Alpine A110",
+      "years": "2017–2026",
+      "power": "252–345 PS",
+      "note": "A lighter rival",
+      "link": "/alpine/a110/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Last petrol Lotus",
+      "text": "Lotus called the Emira its final car with only a combustion engine."
+    },
+    {
+      "title": "Manual survives",
+      "text": "The V6 is still offered with a six-speed manual."
+    },
+    {
+      "title": "Two partners",
+      "text": "Its engines come from Toyota (V6) and Mercedes-AMG (four-cylinder)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Supercars.net: 2026 Emira V6 SE and Emira Turbo",
+      "url": "https://www.supercars.net/blog/lotus-introduces-2026-emira-v6-se-and-emira-turbo/"
+    },
+    {
+      "label": "Motor1: Emira V6 First Edition specs",
+      "url": "https://www.motor1.com/news/534235/lotus-emira-v6-first-edition/"
+    },
+    {
+      "label": "Top Gear: Emira 3.5 V6 spec",
+      "url": "https://www.topgear.com/car-reviews/lotus/35-v6-400-first-edition-2dr/spec"
+    },
+    {
+      "label": "Wikipedia: Lotus Emira",
+      "url": "https://en.wikipedia.org/wiki/Lotus_Emira"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

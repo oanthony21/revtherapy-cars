@@ -1,0 +1,148 @@
+{
+  "make": "BMW",
+  "model": "M3 (E46)",
+  "slug": "m3-e46",
+  "generation": "E46",
+  "years": "2000–2006",
+  "year_start": 2000,
+  "year_end": 2006,
+  "body": "Coupe / Convertible",
+  "origin": "Germany",
+  "category": "Sports coupe",
+  "tags": [
+    "Inline-6",
+    "Naturally aspirated",
+    "RWD",
+    "Manual",
+    "8,000 rpm"
+  ],
+  "tagline": "Many fans' favourite M3: a 343 PS straight-six that revs to 8,000 rpm, the last M3 with a non-turbo six.",
+  "specs": {
+    "engine": "3.2 L straight-six (S54)",
+    "config": "I6",
+    "displacement_cc": 3246,
+    "power": {
+      "ps": 343,
+      "rpm": "7,900"
+    },
+    "torque": {
+      "nm": 365,
+      "rpm": "4,900"
+    },
+    "redline": "8,000",
+    "transmission": "6-speed manual or SMG II",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 5.2,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    },
+    "weight_kg": 1570
+  },
+  "spec_note": "BMW's figures for the M3 coupe. The CSL had 360 PS and reached 100 km/h in 4.9 seconds.",
+  "value": {
+    "eur": 35000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. A CSL is worth several times more."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2004 BMW M3 1.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2003 BMW M3 2.jpg",
+      "by": "Calreyn88",
+      "lic": "CC0"
+    },
+    {
+      "file": "2001 BMW M3 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "2003 BMW M3 3.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The E46 M3 went into production in 2000 at Regensburg. BMW built 54,750 coupes until 2006, one of M GmbH's most successful cars.",
+    "Its S54 straight-six makes 343 PS at 7,900 rpm and revs to 8,000 rpm. It was the last M3 with a naturally aspirated six-cylinder.",
+    "The lightweight M3 CSL of 2003 had 360 PS; only 1,383 were built."
+  ],
+  "engineering": [
+    "The S54 has a cast-iron block, an aluminium head and individual throttle bodies for each cylinder.",
+    "The engine won eight 'Engine of the Year' awards.",
+    "An M variable differential lock and an optional SMG II sequential gearbox were offered."
+  ],
+  "variants": [
+    {
+      "name": "M3 Coupé",
+      "years": "2000–2006",
+      "power": "343 PS",
+      "note": "54,750 built"
+    },
+    {
+      "name": "M3 Convertible",
+      "years": "2001–2006",
+      "power": "343 PS",
+      "note": "Soft-top"
+    },
+    {
+      "name": "M3 CSL",
+      "years": "2003",
+      "power": "360 PS",
+      "note": "1,383 built, SMG only, 7:50 at the Nürburgring"
+    },
+    {
+      "name": "M3 (G80)",
+      "years": "2020–",
+      "power": "480–530 PS",
+      "note": "The current M3",
+      "link": "/bmw/m3-g80/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Eight awards",
+      "text": "The S54 engine won eight International Engine of the Year awards."
+    },
+    {
+      "title": "Last of a line",
+      "text": "It was the last M3 with a naturally aspirated straight-six."
+    },
+    {
+      "title": "CSL rarity",
+      "text": "Only 1,383 M3 CSLs were made."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BMW Group Classic: M3 Coupé (E46)",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-843-1.bmw-m3-coupe-e46.html"
+    },
+    {
+      "label": "BMW Group Classic: M3 CSL (E46)",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1005-1.bmw-m3-csl-e46.html"
+    },
+    {
+      "label": "BMW M: the E46 M3",
+      "url": "https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m3-e46-portraet.html"
+    },
+    {
+      "label": "Wikipedia: BMW M3",
+      "url": "https://en.wikipedia.org/wiki/BMW_M3"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

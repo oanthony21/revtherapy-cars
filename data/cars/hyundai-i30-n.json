@@ -1,0 +1,137 @@
+{
+  "make": "Hyundai",
+  "model": "i30 N",
+  "slug": "i30-n",
+  "generation": "i30 (PD)",
+  "years": "2017–",
+  "year_start": 2017,
+  "year_end": null,
+  "body": "Hatchback / Fastback",
+  "origin": "South Korea",
+  "category": "Hot hatch",
+  "tags": [
+    "Inline-4",
+    "Turbo",
+    "FWD",
+    "Manual"
+  ],
+  "tagline": "Hyundai's first N car: a 280 PS hot hatch developed at the Nürburgring that surprised the establishment.",
+  "specs": {
+    "engine": "2.0 L turbo four-cylinder",
+    "config": "I4",
+    "displacement_cc": 1998,
+    "power": {
+      "ps": 280
+    },
+    "torque": {
+      "nm": 392
+    },
+    "transmission": "6-speed manual or 8-speed dual-clutch",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Figures for the i30 N with the Performance Package after the 2021 facelift.",
+  "value": {
+    "eur": 33500,
+    "as_of": "2026",
+    "note": "Last Spanish list price before European sales ended."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2018 Hyundai i30 N Performance T-GDi 2.0.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2017 Hyundai i30 N Performance T-GDi 2.0 Rear.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Hyundai i30 N FL Auto Zuerich 2021 IMG 0058.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2019 Hyundai i30 N (49402011707).jpg",
+      "by": "Jones028",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The i30 N, revealed in July 2017, was the first car from Hyundai's N performance division, led by ex-BMW M engineer Albert Biermann.",
+    "It launched with 250 or 275 PS and a six-speed manual; a 2021 facelift raised the top version to 280 PS and added a dual-clutch option.",
+    "Hyundai ended European production in February 2024 to focus on electric N cars. It continues in a few other markets."
+  ],
+  "engineering": [
+    "It was built in the Czech Republic and developed partly at the Nürburgring.",
+    "An electronic limited-slip differential and adaptive dampers come with the Performance Package.",
+    "Rev-matching and launch control were standard on the Performance version."
+  ],
+  "variants": [
+    {
+      "name": "i30 N",
+      "years": "2017–2020",
+      "power": "250 PS",
+      "note": "Base car"
+    },
+    {
+      "name": "i30 N Performance",
+      "years": "2017–2020",
+      "power": "275 PS",
+      "note": "E-LSD, bigger brakes"
+    },
+    {
+      "name": "i30 N (facelift)",
+      "years": "2021–",
+      "power": "280 PS",
+      "note": "Optional 8-speed dual-clutch"
+    },
+    {
+      "name": "i30 Fastback N",
+      "years": "2018–",
+      "power": "275–280 PS",
+      "note": "Five-door coupe body"
+    }
+  ],
+  "facts": [
+    {
+      "title": "N for Namyang",
+      "text": "N stands for Hyundai's Namyang R&D centre, and the Nürburgring."
+    },
+    {
+      "title": "25,000+ in Europe",
+      "text": "Over 25,000 were sold in Europe before it was dropped."
+    },
+    {
+      "title": "Electric future",
+      "text": "In Europe, Hyundai replaced it with electric N cars such as the Ioniq 5 N."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Carscoops: Hyundai drops i30 N and i20 N in Europe",
+      "url": "https://www.carscoops.com/2024/02/hyundai-axes-i30-n-and-i20-n-hot-hatches-in-europe-turns-its-focus-on-hot-evs/"
+    },
+    {
+      "label": "CAR magazine: Hyundai's petrol hot hatches are no more in Europe",
+      "url": "https://carmagazine.co.uk/car-news/industry-news/hyundai/n-performance-goes-ev-only"
+    },
+    {
+      "label": "Wikipedia: Hyundai i30",
+      "url": "https://en.wikipedia.org/wiki/Hyundai_i30"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

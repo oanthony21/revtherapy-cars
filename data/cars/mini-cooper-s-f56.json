@@ -1,0 +1,136 @@
+{
+  "make": "Mini",
+  "model": "Cooper S (F56)",
+  "slug": "cooper-s-f56",
+  "generation": "F56",
+  "years": "2014–2024",
+  "year_start": 2014,
+  "year_end": 2024,
+  "body": "Hatchback",
+  "origin": "United Kingdom",
+  "category": "Hot hatch",
+  "tags": [
+    "Inline-4",
+    "Turbo",
+    "FWD"
+  ],
+  "tagline": "The third BMW-era Mini in Cooper S form: a 2.0 turbo with 192 PS in a small, go-kart-like hatch.",
+  "specs": {
+    "engine": "2.0 L turbo four-cylinder",
+    "config": "I4",
+    "displacement_cc": 1998,
+    "power": {
+      "ps": 192
+    },
+    "torque": {
+      "nm": 280
+    },
+    "transmission": "6-speed manual or 7-speed dual-clutch",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 6.8,
+    "top_speed": {
+      "kmh": 235
+    }
+  },
+  "spec_note": "Figures for the three-door Cooper S with the manual gearbox. Early cars had a 300 Nm overboost.",
+  "value": {
+    "eur": 17000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a good used Cooper S."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2017 Mini Cooper S 2.0 Front.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2014 Canadian International AutoShow 0208 (12645993715).jpg",
+      "by": "Lord of the Wings",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "2017 Mini Cooper S 2.0 Rear.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2019 Mini 60 Years Edition (1).jpg",
+      "by": "Bindydad123",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The F56 three-door Mini arrived in 2014. The Cooper S switched to a 2.0-litre turbo four with 192 PS.",
+    "It was built mainly in Oxford, England, and updated in 2018 and 2021.",
+    "It was replaced in 2024 by a new generation, with petrol and electric versions."
+  ],
+  "engineering": [
+    "The engine is from BMW's modular family, shared with many BMW models.",
+    "A 2018 update added a seven-speed dual-clutch gearbox in place of the six-speed automatic.",
+    "The John Cooper Works version raised power to 231 PS, and the limited JCW GP to 306 PS."
+  ],
+  "variants": [
+    {
+      "name": "Cooper S",
+      "years": "2014–2024",
+      "power": "192 PS",
+      "note": "Three- and five-door"
+    },
+    {
+      "name": "John Cooper Works",
+      "years": "2015–2024",
+      "power": "231 PS",
+      "note": "Sharper suspension and brakes"
+    },
+    {
+      "name": "John Cooper Works GP",
+      "years": "2020–2021",
+      "power": "306 PS",
+      "note": "Limited, wide-arched special"
+    },
+    {
+      "name": "Cooper SE (electric)",
+      "years": "2020–2024",
+      "power": "184 PS",
+      "note": "Battery-electric version"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Made in Oxford",
+      "text": "Most F56 Minis were built at the Oxford plant, home of the BMW-era Mini."
+    },
+    {
+      "title": "60 years",
+      "text": "A 60 Years Edition in British Racing Green marked the Mini's 60th birthday in 2019."
+    },
+    {
+      "title": "Go-kart feel",
+      "text": "Mini sells its handling as a 'go-kart feeling'."
+    }
+  ],
+  "sources": [
+    {
+      "label": "auto motor und sport: Mini Cooper S test data",
+      "url": "https://www.auto-motor-und-sport.de/test/mini-cooper-s/technische-daten/"
+    },
+    {
+      "label": "Cars-Data: Mini Cooper S (2018)",
+      "url": "https://cars-data.com/en/mini/mini/2018-hatchback-5949/cooper-s-93811--93811"
+    },
+    {
+      "label": "Wikipedia: Mini Hatch",
+      "url": "https://en.wikipedia.org/wiki/Mini_Hatch"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

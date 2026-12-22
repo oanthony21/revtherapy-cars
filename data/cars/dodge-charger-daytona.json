@@ -31,7 +31,8 @@
   },
   "spec_note": "US figures for the Scat Pack. 670 hp is the peak with the PowerShot boost; without it the Scat Pack makes 630 hp.",
   "value": {
-    "eur": 51000, "usd": 59995,
+    "eur": 51000,
+    "usd": 59995,
     "as_of": "2026",
     "note": "2026 US price of the Scat Pack ($59,995), converted to euros."
   },
@@ -104,6 +105,13 @@
       "power": "707–807 hp",
       "note": "The V8 muscle car it replaced",
       "link": "/dodge/challenger-srt-hellcat/"
+    },
+    {
+      "name": "Charger SRT Hellcat",
+      "years": "2015–2023",
+      "power": "707–807 hp",
+      "note": "The V8 Charger it replaced",
+      "link": "/dodge/charger-srt-hellcat/"
     }
   ],
   "facts": [

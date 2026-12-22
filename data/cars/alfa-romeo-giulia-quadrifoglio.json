@@ -1,0 +1,141 @@
+{
+  "make": "Alfa Romeo",
+  "model": "Giulia Quadrifoglio",
+  "slug": "giulia-quadrifoglio",
+  "generation": "Giulia (952)",
+  "years": "2016–",
+  "year_start": 2016,
+  "year_end": null,
+  "body": "Saloon",
+  "origin": "Italy",
+  "category": "Sports saloon",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "RWD",
+    "Automatic"
+  ],
+  "tagline": "Alfa's four-door answer to the M3: a Ferrari-derived twin-turbo V6, rear-wheel drive and 520 CV.",
+  "specs": {
+    "engine": "2.9 L twin-turbo V6",
+    "config": "V6",
+    "displacement_cc": 2891,
+    "power": {
+      "ps": 520,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "nm": 600,
+      "rpm": "2,500"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.9,
+    "top_speed": {
+      "kmh": 308
+    },
+    "weight_kg": 1660
+  },
+  "spec_note": "Figures for the 2023 facelift (520 CV). The 2016–2023 car had 510 CV.",
+  "value": {
+    "eur": 100000,
+    "as_of": "2026",
+    "note": "Approximate new price in Europe, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Alfa Romeo Giulia Quadrifoglio (2023) Auto Zuerich 2023 1X7A1038.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Alfa Romeo Giulia Quadrifoglio (2023) IMG 8494.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Alfa Romeo 2017 Giulia. johannesburg.jpg",
+      "by": "Paul Horn",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "2017 Alfa Romeo Giulia V6 Biturbo Automatic 3.0 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Giulia Quadrifoglio launched the Giulia saloon in 2016 as Alfa Romeo's return to rear-wheel-drive performance cars.",
+    "Its 2.9-litre twin-turbo V6 is derived from a Ferrari V8, and drives the rear wheels through an eight-speed automatic.",
+    "The 2023 facelift brought new LED headlights and 10 CV more, for 520 CV and a top speed of 308 km/h."
+  ],
+  "engineering": [
+    "It sits on Alfa's 'Giorgio' platform, with carbon-fibre parts such as the bonnet and roof to cut weight.",
+    "Weight distribution is close to even, at about 53% front and 47% rear.",
+    "Limited GTA and GTAm versions (2020) pushed the same engine to 540 CV."
+  ],
+  "variants": [
+    {
+      "name": "Giulia Quadrifoglio",
+      "years": "2016–2023",
+      "power": "510 CV",
+      "note": "Original version"
+    },
+    {
+      "name": "Giulia GTA / GTAm",
+      "years": "2020–2021",
+      "power": "540 CV",
+      "note": "Lighter, track-focused limited editions"
+    },
+    {
+      "name": "Giulia Quadrifoglio (facelift)",
+      "years": "2023–",
+      "power": "520 CV",
+      "note": "New LED matrix headlights, 10 CV more"
+    },
+    {
+      "name": "M3 (G80)",
+      "years": "2020–",
+      "power": "480–530 PS",
+      "note": "Its main rival",
+      "link": "/bmw/m3-g80/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Four-leaf clover",
+      "text": "Quadrifoglio means 'four-leaf clover', Alfa's racing badge since the 1920s."
+    },
+    {
+      "title": "Ferrari roots",
+      "text": "Its V6 is derived from a Ferrari V8 design."
+    },
+    {
+      "title": "Carbon roof",
+      "text": "Its bonnet and roof are made of carbon fibre to save weight."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Motor1: Giulia Quadrifoglio 2023 test",
+      "url": "https://es.motor1.com/reviews/687119/prueba-alfa-romeo-giulia-quadrifoglio-berlina-deportiva/"
+    },
+    {
+      "label": "km77: Giulia Quadrifoglio 2.9 V6 520 CV",
+      "url": "https://www.km77.com/coches/alfa-romeo/giulia/2023/estandar/quadrifoglio/giulia-quadrifoglio-29-v6-382-kw-520-cv/datos"
+    },
+    {
+      "label": "Wikipedia: Alfa Romeo Giulia (2015)",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2015)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

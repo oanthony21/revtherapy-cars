@@ -1,0 +1,150 @@
+{
+  "make": "Land Rover",
+  "model": "Defender 110",
+  "slug": "defender-110",
+  "generation": "Defender (L663)",
+  "years": "2020–",
+  "year_start": 2020,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "United Kingdom",
+  "category": "Off-roader",
+  "tags": [
+    "Inline-6",
+    "Turbo",
+    "Mild hybrid",
+    "AWD",
+    "Off-road"
+  ],
+  "tagline": "The reborn Defender: a monocoque off-roader with air suspension, here in five-door 110 form.",
+  "specs": {
+    "engine": "3.0 L turbo six-cylinder, mild hybrid",
+    "config": "I6",
+    "displacement_cc": 2996,
+    "power": {
+      "ps": 400,
+      "rpm": "5,500–6,500"
+    },
+    "torque": {
+      "nm": 550,
+      "rpm": "2,000–5,000"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 6.1,
+    "top_speed": {
+      "kmh": 191
+    }
+  },
+  "spec_note": "Figures for the Defender 110 P400. Land Rover's own table quotes 6.0 s to 100 km/h; most other sources give 6.1 s.",
+  "value": {
+    "eur": 90000,
+    "as_of": "2026",
+    "note": "Rough German new price for a P400, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2021 Land Rover Defender 110 P300 in Fuji White, front right.jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "2020 Land Rover Defender D240 SE Automatic 2.0 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2020 Land Rover Defender SE Diesel Automatic 2.0 Rear.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2020 Land Rover Defender S D240 Automatic (with Veemann alloys) 2.0 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Land Rover brought back the Defender in 2020 after the original ended in 2016. The 110 is the five-door, long-wheelbase version.",
+    "Unlike the old ladder-frame car, the L663 uses an aluminium monocoque, with independent suspension and optional air suspension.",
+    "Engines range from four-cylinder petrol and plug-in hybrid versions to six-cylinders and V8s."
+  ],
+  "engineering": [
+    "The P400 uses a 3.0-litre six-cylinder petrol engine with a 48-volt mild-hybrid system.",
+    "Terrain Response lets the driver choose settings for sand, mud, rocks and wading.",
+    "Air suspension can raise the body for extra clearance off-road."
+  ],
+  "variants": [
+    {
+      "name": "Defender 110 P300e",
+      "years": "2021–",
+      "power": "300 PS",
+      "note": "Plug-in hybrid, about 48 km electric range"
+    },
+    {
+      "name": "Defender 110 D250 / D300",
+      "years": "2020–",
+      "power": "249–300 PS",
+      "note": "Six-cylinder diesels"
+    },
+    {
+      "name": "Defender 110 P400",
+      "years": "2020–",
+      "power": "400 PS",
+      "note": "Six-cylinder petrol"
+    },
+    {
+      "name": "Defender 110 V8 (P525 / P425)",
+      "years": "2021–",
+      "power": "425–525 PS",
+      "note": "Supercharged 5.0 V8"
+    },
+    {
+      "name": "Defender 90 / 130",
+      "years": "2020–",
+      "power": "",
+      "note": "Shorter three-door and longer eight-seat versions"
+    }
+  ],
+  "facts": [
+    {
+      "title": "110 = wheelbase",
+      "text": "The name comes from the old Defender's wheelbase in inches."
+    },
+    {
+      "title": "No ladder frame",
+      "text": "The new Defender uses an aluminium monocoque instead of a separate chassis."
+    },
+    {
+      "title": "Three lengths",
+      "text": "It comes as the short 90, the five-door 110 and the long 130."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Land Rover: Defender WLTP data",
+      "url": "https://landrover.com/defender-wltp"
+    },
+    {
+      "label": "Autotijd: Defender 110 P400 specifications",
+      "url": "https://autotijd.be/en/specs/land-rover/defender-110/p400-400-hp-awd-3559"
+    },
+    {
+      "label": "ADAC: Defender 110 P300e",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/land-rover/defender/ii-facelift/340376/"
+    },
+    {
+      "label": "Wikipedia: Land Rover Defender (L663)",
+      "url": "https://en.wikipedia.org/wiki/Land_Rover_Defender_(L663)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,151 @@
+{
+  "make": "Peugeot",
+  "model": "205 GTI",
+  "slug": "205-gti",
+  "generation": "205",
+  "years": "1984–1994",
+  "year_start": 1984,
+  "year_end": 1994,
+  "body": "Hatchback",
+  "origin": "France",
+  "category": "Hot hatch",
+  "tags": [
+    "Inline-4",
+    "Naturally aspirated",
+    "FWD",
+    "Manual"
+  ],
+  "tagline": "The hot hatch benchmark: under 900 kg, a 130 ch 1.9 and a chassis many still rate as the best of its kind.",
+  "specs": {
+    "engine": "1.9 L four-cylinder (XU9JA)",
+    "config": "I4",
+    "displacement_cc": 1905,
+    "power": {
+      "ps": 130,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 164,
+      "rpm": "4,750"
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 7.8,
+    "top_speed": {
+      "kmh": 206
+    },
+    "weight_kg": 880
+  },
+  "spec_note": "Figures for the 1.9 GTI without a catalytic converter. Later catalysed cars had 122 ch. The 1.6 GTI had 105, then 115 ch.",
+  "value": {
+    "eur": 15000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. Early non-catalyst 1.9 cars are the most sought after."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1987 Peugeot 205 GTI 130 (15709035998).jpg",
+    "by": "Niels de Wit",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "1990 Peugeot 205 GTI 1.9 (13952960581).jpg",
+      "by": "Niels de Wit",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "1991 Peugeot 205 GTI 3-door hatchback (23333155934).jpg",
+      "by": "Jeremy",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "1986-1993 Peugeot 205 1.9 GTi (39749269142).jpg",
+      "by": "Kieran White",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Peugeot unveiled the 205 GTI at the Geneva motor show in March 1984 with a 105 ch 1.6-litre engine.",
+    "The 1.9 GTI arrived in 1986 with 130 ch, disc brakes all round and 15-inch wheels.",
+    "Around 333,000 were built in ten years, and it is still used as a benchmark for new hot hatches."
+  ],
+  "engineering": [
+    "The 1.9 GTI's XU9JA engine has a single overhead camshaft and two valves per cylinder.",
+    "At about 880 kg, it was very light even by the standards of its time.",
+    "Its lift-off oversteer, playful but tricky, is a big part of its reputation."
+  ],
+  "variants": [
+    {
+      "name": "205 GTI 1.6",
+      "years": "1984–1986",
+      "power": "105 ch",
+      "note": "The original"
+    },
+    {
+      "name": "205 GTI 1.6",
+      "years": "1987–1992",
+      "power": "115 ch",
+      "note": "Larger valves"
+    },
+    {
+      "name": "205 GTI 1.9",
+      "years": "1986–1994",
+      "power": "130 ch",
+      "note": "122 ch with catalytic converter"
+    },
+    {
+      "name": "205 CTI",
+      "years": "1986–1994",
+      "power": "105–115 ch",
+      "note": "Cabriolet by Pininfarina"
+    },
+    {
+      "name": "Golf GTI (Mk7)",
+      "years": "2013–2020",
+      "power": "220–310 PS",
+      "note": "A modern GTI",
+      "link": "/volkswagen/golf-gti-mk7/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "333,000 GTIs",
+      "text": "That's roughly how many 205 GTIs were built over ten years."
+    },
+    {
+      "title": "Rally halo",
+      "text": "The 205 Turbo 16 won the World Rally Championship in 1985 and 1986, boosting the GTI's image."
+    },
+    {
+      "title": "Still the benchmark",
+      "text": "Magazines still compare new hot hatches with the 205 GTI."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Goodwood: Peugeot 205 GTI buyer's guide",
+      "url": "https://insurance.goodwood.com/buyers-guide/peugeot-205/"
+    },
+    {
+      "label": "L'Automobile Sportive: 205 GTI 1.9",
+      "url": "https://www.automobile-sportive.com/guide/peugeot/205gti1l9.php"
+    },
+    {
+      "label": "Autozine: Peugeot 205 GTI",
+      "url": "https://autozine.org/Archive/Peugeot/classic/205GTI.html"
+    },
+    {
+      "label": "Wikipedia: Peugeot 205",
+      "url": "https://en.wikipedia.org/wiki/Peugeot_205"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

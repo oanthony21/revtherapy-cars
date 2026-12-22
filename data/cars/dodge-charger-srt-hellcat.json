@@ -1,0 +1,145 @@
+{
+  "make": "Dodge",
+  "model": "Charger SRT Hellcat",
+  "slug": "charger-srt-hellcat",
+  "generation": "Charger (LD)",
+  "years": "2015–2023",
+  "year_start": 2015,
+  "year_end": 2023,
+  "body": "Saloon",
+  "origin": "Canada",
+  "category": "Muscle car",
+  "tags": [
+    "V8",
+    "Supercharged",
+    "RWD",
+    "Automatic"
+  ],
+  "tagline": "A four-door family saloon with a supercharged Hemi: 707 hp at launch, up to 807 hp at the end.",
+  "specs": {
+    "engine": "6.2 L supercharged V8 (Hellcat)",
+    "config": "V8",
+    "displacement_cc": 6166,
+    "power": {
+      "hp": 707
+    },
+    "torque": {
+      "lbft": 650
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "US figures for the original 2015 Charger SRT Hellcat. Later versions had 717 hp, and the Redeye 797 hp (807 hp as a Jailbreak).",
+  "value": {
+    "eur": 65000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a used Hellcat in the US, converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Dodge Charger SRT Hellcat Widebody Jailbreak in Granite Crystal Metallic, Front Right, 08-15-2023.jpg",
+    "by": "Elise240SX",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2015 Dodge Charger SRT Hellcat (16443746199).jpg",
+      "by": "artistmac",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "Cleveland Auto Show (25049628300).jpg",
+      "by": "Erik Drost",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Dodge Charger SRT Hellcat arriere (24403832691).jpg",
+      "by": "Zytonits",
+      "lic": "CC BY-SA 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Charger SRT Hellcat arrived for 2015 with the same 707 hp supercharged Hemi as the Challenger Hellcat.",
+    "It was the most powerful four-door saloon you could buy at launch. Widebody and Redeye versions followed.",
+    "2023 was its final model year; the V8 Charger was replaced by the new Charger Daytona."
+  ],
+  "engineering": [
+    "The supercharger adds a distinctive whine to the V8's exhaust note.",
+    "Power goes to the rear wheels through an eight-speed automatic.",
+    "The Redeye uses a larger 2.7-litre supercharger and stronger internals."
+  ],
+  "variants": [
+    {
+      "name": "Charger SRT Hellcat",
+      "years": "2015–2023",
+      "power": "707–717 hp",
+      "note": "Widebody from 2020"
+    },
+    {
+      "name": "Charger SRT Hellcat Redeye",
+      "years": "2021–2023",
+      "power": "797 hp",
+      "note": "Bigger supercharger"
+    },
+    {
+      "name": "Redeye Jailbreak",
+      "years": "2023",
+      "power": "807 hp",
+      "note": "Final, most powerful version"
+    },
+    {
+      "name": "Challenger SRT Hellcat",
+      "years": "2015–2023",
+      "power": "707–807 hp",
+      "note": "The two-door sister",
+      "link": "/dodge/challenger-srt-hellcat/"
+    },
+    {
+      "name": "Charger Daytona (electric)",
+      "years": "2024–",
+      "power": "496–670 hp",
+      "note": "Its replacement",
+      "link": "/dodge/charger-daytona/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Four doors, 807 hp",
+      "text": "The 2023 Redeye Jailbreak was the most powerful Charger ever."
+    },
+    {
+      "title": "203 mph",
+      "text": "Dodge billed the Redeye as the world's fastest four-door muscle car."
+    },
+    {
+      "title": "Last call",
+      "text": "2023 was the last year of the supercharged V8 Charger."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Kelley Blue Book: Hellcat muscle cars",
+      "url": "https://www.kbb.com/car-advice/hellcat-dodge-muscle-cars"
+    },
+    {
+      "label": "Dodge: 2023 Charger performance",
+      "url": "https://dodge.com/charger/performance.html"
+    },
+    {
+      "label": "CarBuzz: 2023 Charger SRT Hellcat",
+      "url": "https://carbuzz.com/cars/dodge/charger-srt-hellcat-generations"
+    },
+    {
+      "label": "Wikipedia: Dodge Charger (2006)",
+      "url": "https://en.wikipedia.org/wiki/Dodge_Charger_(2006)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

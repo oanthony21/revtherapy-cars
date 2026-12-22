@@ -1,0 +1,138 @@
+{
+  "make": "Honda",
+  "model": "Civic Type R (FL5)",
+  "slug": "civic-type-r-fl5",
+  "generation": "Civic (11th gen)",
+  "years": "2022–",
+  "year_start": 2022,
+  "year_end": null,
+  "body": "Hatchback",
+  "origin": "Japan",
+  "category": "Hot hatch",
+  "tags": [
+    "Inline-4",
+    "Turbo",
+    "FWD",
+    "Manual"
+  ],
+  "tagline": "The front-wheel-drive Nürburgring record holder: 329 PS, a six-speed manual and 7:44.881 around the Ring.",
+  "specs": {
+    "engine": "2.0 L turbo four-cylinder (K20C1)",
+    "config": "I4",
+    "displacement_cc": 1996,
+    "power": {
+      "ps": 329,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "nm": 420,
+      "rpm": "2,600–4,000"
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 5.4,
+    "top_speed": {
+      "kmh": 275
+    }
+  },
+  "spec_note": "European figures. US cars are rated at 315 hp.",
+  "value": {
+    "eur": 58900,
+    "as_of": "2026",
+    "note": "German list price, 2025."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Honda Civic Type R 3.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2023 Honda Civic Type R 5.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "2023 Honda Civic Type R.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 Honda Civic Type R 9.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The FL5 Civic Type R arrived in 2022 with a calmer look than its predecessor, but more power and torque.",
+    "Its 2.0 turbo makes 329 PS, sent to the front wheels through a six-speed manual only.",
+    "It set the front-wheel-drive lap record at the Nürburgring in 2023. Sales in Europe end in 2026 because of tighter emissions rules."
+  ],
+  "engineering": [
+    "A limited-slip differential and dual-axis front struts help it put power down through the front wheels.",
+    "The rev-matching manual gearbox is the only transmission offered.",
+    "Europe's send-off is an Ultimate Edition limited to 40 cars."
+  ],
+  "variants": [
+    {
+      "name": "Civic Type R",
+      "years": "2022–",
+      "power": "329 PS",
+      "note": "Six-speed manual"
+    },
+    {
+      "name": "Civic Type R Ultimate Edition",
+      "years": "2026",
+      "power": "329 PS",
+      "note": "40 cars for Europe"
+    },
+    {
+      "name": "Civic (11th gen)",
+      "years": "2021–",
+      "power": "",
+      "note": "The car it is based on",
+      "link": "/honda/civic/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "7:44.881",
+      "text": "Its Nürburgring time made it the fastest front-wheel-drive production car around the Ring."
+    },
+    {
+      "title": "Manual only",
+      "text": "Honda offers no automatic Type R."
+    },
+    {
+      "title": "Leaving Europe",
+      "text": "Sales end in Europe in 2026, with a 40-car Ultimate Edition."
+    }
+  ],
+  "sources": [
+    {
+      "label": "evo: Civic Type R sets FWD Nürburgring record",
+      "url": "https://www.evo.co.uk/honda/civic-type-r/205844/honda-civic-type-r-sets-fwd-nurburgring-record-again"
+    },
+    {
+      "label": "ADAC: Civic Type R (2025)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/11generation/340169"
+    },
+    {
+      "label": "Motor1: Honda ends the Civic Type R in Europe",
+      "url": "https://www.motor1.com/news/761779/honda-civic-type-r-dead-europe/"
+    },
+    {
+      "label": "Wikipedia: Honda Civic Type R",
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_Type_R"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}
