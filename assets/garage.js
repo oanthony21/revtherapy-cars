@@ -20,7 +20,8 @@
   var MAX_IN_IMAGE = 9, STEP = 8;
 
   var by = {}, all = [], mine = G.read(), shared = null;
-  var ui = { pick: false, panel: "", tab: "all", cls: "", fits: false, show: STEP };
+  var ui = { pick: false, first: false, panel: "", tab: "all", cls: "", fits: false, show: STEP }; // first: setting up an empty garage, budget shown above the search
+  var undo = null, toastTimer = 0, budgetSeen = true, HOVER = window.matchMedia && matchMedia("(hover:hover)").matches;
 
   /* ---------- helpers ---------- */
   function int(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
@@ -36,6 +37,9 @@
   function current() { return shared || mine; }
   function list(g) { return g.cars.filter(function (x) { return by[x.id]; }).map(function (x) { var c = Object.create(by[x.id]); c.own = x.own; return c; }); }
   function dreams(l) { return l.filter(function (c) { return !c.own; }); }
+  function name(c) { return c.make + " " + c.title; }
+  // "Second generation (W218/C218)" -> "W218", "X253 facelift" -> "X253": added to the name when two cars share it
+  function code(gen) { var m = /\(([^)\/\s]+)[)\/]/.exec(gen || ""); return m ? m[1] : String(gen || "").replace(/\s*facelift$/i, ""); }
   function same(a, b) { return query(a) === query(b); }
 
   /* ---------- the garage in the address ---------- */
@@ -57,7 +61,12 @@
       (p.get(x[0]) || "").split(".").forEach(function (id) { if (by[id] && !seen[id]) { seen[id] = 1; cars.push({ id: id, own: x[1] }); } });
     });
     var b = p.get("b"), n = b === null || b === "" ? NaN : +b;
-    return cars.length ? { cars: cars, budget: n >= 0 && isFinite(n) ? n : 1000000 } : null;
+    if (cars.length) return { cars: cars, budget: n >= 0 && isFinite(n) ? n : 1000000 };
+    // some apps cut everything after the "?": the address still names the budget and the star car
+    var m = /^\/garage\/([a-z0-9]+)\/([^\/]+)\/?$/.exec(location.pathname);
+    if (!m || !by[m[2]]) return null;
+    b = 0; for (var k in SHARE_KEYS) if (SHARE_KEYS[k] === m[1]) b = +k;
+    return { cars: [{ id: m[2], own: m[1] === "own" }], budget: b, partial: true };
   }
   // history.state marks an address as the visitor's own, so Back or Reload never shows them their own garage as a stranger's
   function address() {
@@ -74,15 +83,16 @@
     if (focus && focus.getAttribute && focus.getAttribute("data-act")) key = focus.getAttribute("data-act") + "|" + (focus.getAttribute("data-id") || "");
 
     document.querySelector(".g-body").classList.toggle("shared", !!shared);
+    document.querySelector(".g-body").classList.toggle("first", !shared && ui.first);
     /* title and main buttons */
     if (shared) {
-      $("g-title").innerHTML = g.budget ? "Built with <span>" + budgetName(g.budget) + "</span>" : "A shared <span>garage</span>";
-      $("g-tag").textContent = g.budget ? "Someone sent you their dream garage. Think you can do better with the same money?" : "Someone sent you their dream garage. What would yours look like?";
-      $("g-main").innerHTML = btn("build", mine.cars.length ? "Open my garage" : "Build mine") + btn("keep", "Keep this one", "btn ghost");
+      $("g-title").innerHTML = g.partial ? "A shared <span>garage</span>" : g.budget ? "Built with <span>" + budgetName(g.budget) + "</span>" : "A shared <span>garage</span>";
+      $("g-tag").textContent = g.partial ? "Someone sent you a garage with this car in it. The link lost the other cars on the way, so ask for it again, or build your own." : g.budget ? "Someone sent you their dream garage. Think you can do better with the same money?" : "Someone sent you their dream garage. What would yours look like?";
+      $("g-main").innerHTML = btn("build", mine.cars.length ? "Open my garage" : "Build your own") + btn("keep", "Keep this one", "btn ghost");
     } else {
       $("g-title").innerHTML = "My <span>Garage</span>";
-      $("g-tag").textContent = "Pick your dream cars from the Vault, stay on budget, then show it to your friends.";
-      $("g-main").innerHTML = btn("pick", ui.pick ? "Done" : "+ Add a car", "btn", ' aria-expanded="' + ui.pick + '"') + (cars.length ? btn("share", "Share", "btn ghost") : "");
+      $("g-tag").textContent = ui.first ? "Choose a budget, add your cars, then show your garage to your friends." : "Pick your dream cars from the Vault, stay on budget, then show it to your friends.";
+      $("g-main").innerHTML = (!ui.pick ? btn("pick", "+ Add a car") : cars.length ? btn("done", "Done") : "") + (cars.length ? btn("share", "Share", "btn ghost") : "");
     }
 
     /* numbers */
@@ -94,6 +104,7 @@
 
     /* budget */
     var spent = sum(dream, "price_usd"), left = g.budget - spent;
+    $("g-budget").hidden = !!g.partial;
     $("g-budget").innerHTML = '<div class="g-bh"><div><h2>Budget challenge</h2><p>Only dream cars count. The cars you own are free.</p></div>' +
       (shared ? "" : '<div class="chips">' + BUDGETS.map(function (b) {
         return '<button type="button" class="chip' + (b[0] === g.budget ? " on" : "") + '" data-act="budget" data-id="' + b[0] + '" aria-pressed="' + (b[0] === g.budget) + '">' + b[1] + "</button>";
@@ -112,24 +123,45 @@
     /* cars */
     var shown = cars.filter(function (c) { return ui.tab === "all" || (ui.tab === "own") === c.own; });
     root.innerHTML = shown.length ? shown.map(function (c) {
-      var id = esc(c.id), n = esc(c.make + " " + c.model), other = cars.filter(function (x) { return x.id !== c.id; })[0];
+      var id = esc(c.id), n = esc(name(c));
       return '<article class="g-car"><a href="' + esc(c.url) + '" class="g-img2"><img src="' + esc(c.img) + '" alt="' + n + '" loading="lazy"><em class="' + (c.own ? "own" : "") + '">' + (c.own ? "Owned" : "Dream car") + "</em></a>" +
-        '<div class="g-cb"><small>' + esc(label(c)) + '</small><h3><a href="' + esc(c.url) + '">' + esc(c.model) + "</a></h3><p>" + esc(c.engine) + "</p>" +
+        '<div class="g-cb"><small>' + esc(label(c)) + '</small><h3><a href="' + esc(c.url) + '">' + esc(c.title) + "</a></h3><p>" + esc(c.engine) + "</p>" +
         "<div><b>" + int(c.hp) + " hp</b><b>" + usd(c.price_usd) + "</b></div></div>" +
         (shared ? "" : '<div class="g-ca">' + btn("own", c.own ? "Dream car" : "I own it", "g-t", ' data-id="' + id + '" aria-label="' + (c.own ? "Move " + n + " to dream cars" : "I own the " + n) + '"') +
-          '<a class="g-t" href="/compare/?a=' + id + (other ? "&amp;b=" + esc(other.id) : "") + '">Compare</a>' + btn("remove", "Remove", "g-t", ' data-id="' + id + '" aria-label="Remove ' + n + '"') + "</div>") + "</article>";
-    }).join("") : '<div class="g-empty"><h2>Your garage is empty</h2><p>Which car goes in first?</p>' + (ui.pick ? "" : btn("pick", "Add a car")) + "</div>";
+          btn("compare", "Compare with…", "g-t", ' data-id="' + id + '" aria-label="Compare the ' + n + ' with another car"') + btn("remove", "Remove", "g-t", ' data-id="' + id + '" aria-label="Remove ' + n + '"') + "</div>") + "</article>";
+    }).join("") : ui.pick ? "" : '<div class="g-empty"><h2>Your garage is empty</h2><p>Which car goes in first?</p>' + btn("pick", "Add a car") + "</div>";
 
-    $("g-credits").textContent = cars.length ? cars.map(function (c) { return c.make + " " + c.model + ": " + (c.photo_by || "see the car's page"); }).join(". ") + ". Photos from Wikimedia Commons, cropped." : "";
+    $("g-credits").textContent = cars.length ? cars.map(function (c) { return name(c) + ": " + (c.photo_by || "see the car's page"); }).join(". ") + ". Photos from Wikimedia Commons, cropped." : "";
     document.querySelector(".g-credits").hidden = !cars.length;
 
     $("g-pick").hidden = shared || !ui.pick;
     if (ui.pick && !shared) results();
-    if (key) {
+    dock();
+    if (/^add/.test(key)) { if (HOVER) $("g-q").focus({ preventScroll: true }); } // on a phone this would open the keyboard
+    else if (key) {
       var k = key.split("|"), els = document.querySelectorAll('[data-act="' + k[0] + '"]'), hit = null;
       for (var i = 0; i < els.length; i++) if ((els[i].getAttribute("data-id") || "") === k[1]) hit = els[i];
       hit = hit || document.querySelector('#g-main [data-act]'); if (hit) hit.focus({ preventScroll: true });
     }
+  }
+
+  /* ---------- the bar at the bottom: money left while you scroll, or "build your own" on a shared garage ---------- */
+  function dock() {
+    var g = current(), cars = list(g), spent = sum(dreams(cars), "price_usd"), left = g.budget - spent, d = $("g-dock");
+    d.className = "g-dock" + (g.budget && left < 0 && !shared ? " over" : "");
+    if (shared) d.innerHTML = "<div><b>Shared garage</b><span>" + (mine.cars.length ? "Yours has " + mine.cars.length + (mine.cars.length === 1 ? " car" : " cars") : "Yours is still empty") + "</span></div>" + btn("build", mine.cars.length ? "Open my garage" : "Build your own");
+    else d.innerHTML = (g.budget ? '<i style="width:' + Math.min(100, spent / g.budget * 100) + '%"></i>' : "") +
+      "<div><b>" + (!g.budget ? short(spent) + " spent" : left < 0 ? usd(-left) + " over" : usd(left) + " left") + "</b><span>" + cars.length + (cars.length === 1 ? " car" : " cars") + (g.budget ? ", " + budgetName(g.budget) + " budget" : ", no limit") + "</span></div>" +
+      (!ui.pick ? btn("pick", "+ Add a car") : cars.length ? btn("done", "See my garage") : "");
+    d.hidden = !shared && (budgetSeen || !!ui.panel || (!cars.length && !ui.pick));
+  }
+
+  /* ---------- "Added" / "Removed" message with Undo ---------- */
+  function snap() { return { cars: mine.cars.map(function (c) { return { id: c.id, own: c.own }; }), budget: mine.budget, pick: ui.pick, first: ui.first }; }
+  function toast(text, before) {
+    clearTimeout(toastTimer); undo = before || null;
+    $("g-toast").innerHTML = text ? "<span>" + esc(text) + "</span>" + (undo ? btn("undo", "Undo", "") : "") : "";
+    if (text) toastTimer = setTimeout(function () { toast(""); }, 9000);
   }
 
   /* ---------- search ---------- */
@@ -139,7 +171,7 @@
     var left = mine.budget - sum(dreams(list(mine)), "price_usd");
     if (!mine.budget) ui.fits = false;
     var hits = all.filter(function (c) {
-      return !has[c.id] && (!ui.cls || c["class"] === ui.cls) && (!ui.fits || c.price_usd <= left) && words.every(function (w) { return c.hay.indexOf(w) >= 0; });
+      return (words.length || !has[c.id]) && (!ui.cls || c["class"] === ui.cls) && (!ui.fits || has[c.id] || c.price_usd <= left) && words.every(function (w) { return c.hay.indexOf(w) >= 0; });
     });
     $("g-count").textContent = hits.length + (hits.length === 1 ? " car" : " cars");
     $("g-chips").innerHTML = (mine.budget ? '<button type="button" class="chip' + (ui.fits ? " on" : "") + '" data-act="fits" aria-pressed="' + ui.fits + '">Fits my budget</button>' : "") +
@@ -148,11 +180,40 @@
         return '<button type="button" class="chip' + (ui.cls === k[0] ? " on" : "") + '" data-act="cls" data-id="' + k[0] + '" aria-pressed="' + (ui.cls === k[0]) + '">' + k[1] + "</button>";
       }).join("");
     $("g-results").innerHTML = hits.slice(0, ui.show).map(function (c) {
-      var id = ' data-id="' + esc(c.id) + '"', n = esc(c.make + " " + c.model);
+      var id = ' data-id="' + esc(c.id) + '"', n = esc(name(c));
       return '<div class="g-r"><img src="' + esc(c.img) + '" alt="" loading="lazy"><div><b>' + n + "</b><span>" + esc([c.years, int(c.hp) + " hp", usd(c.price_usd)].join(" · ")) + "</span></div>" +
-        '<div class="g-rb">' + btn("add", "Add", "btn", id + ' aria-label="Add ' + n + ' as a dream car"') + btn("addown", "I own it", "btn ghost", id + ' aria-label="Add ' + n + ', I own it"') + "</div></div>";
+        (has[c.id] ? '<em class="g-in">In your garage ✓</em></div>' : '<div class="g-rb">' + btn("add", "Add", "btn", id + ' aria-label="Add ' + n + ' as a dream car"') + btn("addown", "I own it", "btn ghost", id + ' aria-label="Add ' + n + ', I own it"') + "</div></div>");
     }).join("") + (hits.length > ui.show ? btn("more", "Show more cars", "g-t") : "") +
       (hits.length ? "" : '<p class="note">' + (ui.fits ? "Nothing left in the Vault for " + (left > 0 ? usd(left) : "that budget") + " with this search." : "No car matches that search.") + "</p>");
+  }
+
+  /* ---------- "Compare with…" ---------- */
+  function compareRows(a) {
+    var words = plain($("g-cq").value).trim().split(/\s+/).filter(Boolean), others = all.filter(function (c) { return c.id !== a.id; });
+    function rows(l) {
+      return l.map(function (c) {
+        return '<a class="g-r" href="/compare/?a=' + esc(a.id) + "&amp;b=" + esc(c.id) + '" data-cmp="' + esc(c.id) + '"><img src="' + esc(c.img) + '" alt="" loading="lazy"><div><b>' + esc(name(c)) + "</b><span>" + esc([c.years, int(c.hp) + " hp"].join(" · ")) + "</span></div></a>";
+      }).join("");
+    }
+    if (words.length) {
+      var hits = others.filter(function (c) { return words.every(function (w) { return c.hay.indexOf(w) >= 0; }); });
+      $("g-cr").innerHTML = rows(hits.slice(0, 20)) || '<p class="note">No car matches that search.</p>'; return;
+    }
+    var own = list(mine).filter(function (c) { return c.id !== a.id; }), inn = {}; own.forEach(function (c) { inn[c.id] = 1; });
+    var near = others.filter(function (c) { return !inn[c.id] && c["class"] === a["class"]; }).sort(function (x, y) { return Math.abs(x.hp - a.hp) - Math.abs(y.hp - a.hp); }).slice(0, 4);
+    $("g-cr").innerHTML = (own.length ? "<h3>In your garage</h3>" + rows(own) : "") + (near.length ? "<h3>Similar cars</h3>" + rows(near) : "");
+  }
+  function openCompare(id) {
+    var a = by[id], d = $("g-cmp");
+    if (!d.showModal) { location.href = "/compare/?a=" + id; return; }
+    d.innerHTML = '<div class="g-ch"><h2 id="g-cmp-t">Compare the ' + esc(name(a)) + " with…</h2>" + btn("cmp-close", "&times;", "g-x", ' aria-label="Close"') + "</div>" +
+      '<div class="search"><input type="search" id="g-cq" placeholder="Search the whole Vault" aria-label="Search the whole Vault" autocomplete="off"></div><div id="g-cr"></div>';
+    compareRows(a); $("g-cq").addEventListener("input", function () { compareRows(a); });
+    d.onclick = function (ev) {
+      var l = ev.target.closest && ev.target.closest("[data-cmp]");
+      if (l) track("garage-compare", { a: id, b: l.getAttribute("data-cmp") }); else if (ev.target === d) d.close();
+    };
+    d.showModal(); d.querySelector(".g-x").focus();
   }
 
   /* ---------- the share image, drawn in the visitor's browser ---------- */
@@ -194,8 +255,8 @@
         var fs = cols > 2 ? 30 : 38, price = short(c.price_usd);
         x.font = bebas(fs); var pw = x.measureText(price).width;
         x.fillStyle = "#b5b5b5"; x.fillText(price, X + w - pw, Y + ih + cap - 14);
-        var name = c.model.length > 20 ? c.model.replace(/\s*\(.*\)/, "") : c.model;
-        x.fillStyle = "#fff"; x.fillText(fit(name, fs, w - pw - 18, 22), X, Y + ih + cap - 14);
+        var car = c.title.length > 20 ? c.title.replace(/\s*\(.*\)/, "") : c.title;
+        x.fillStyle = "#fff"; x.fillText(fit(car, fs, w - pw - 18, 22), X, Y + ih + cap - 14);
       });
 
       /* footer */
@@ -240,30 +301,44 @@
       var s = document.querySelector(".g-shot"); if (s) s.innerHTML = '<p class="note">The image didn\'t work this time. The link still does.</p>';
     });
   }
-  function panel(name) {
-    ui.panel = name;
-    if (name === "share") openShare();
-    else if (name === "empty") $("g-panel").innerHTML = '<div class="g-ask"><p>Remove all ' + mine.cars.length + " cars?</p>" + btn("empty-yes", "Yes, empty it") + btn("close", "Cancel", "btn ghost") + "</div>";
-    else if (name === "keep") $("g-panel").innerHTML = '<div class="g-ask"><p>This replaces the ' + mine.cars.length + (mine.cars.length === 1 ? " car" : " cars") + " in your own garage.</p>" + btn("keep-yes", "Replace mine") + btn("close", "Cancel", "btn ghost") + "</div>";
+  function panel(which) {
+    ui.panel = which;
+    if (which === "share") openShare();
+    else if (which === "empty") $("g-panel").innerHTML = '<div class="g-ask"><p>Remove all ' + mine.cars.length + " cars?</p>" + btn("empty-yes", "Yes, empty it") + btn("close", "Cancel", "btn ghost") + "</div>";
+    else if (which === "keep") $("g-panel").innerHTML = '<div class="g-ask"><p>This replaces the ' + mine.cars.length + (mine.cars.length === 1 ? " car" : " cars") + " in your own garage.</p>" + btn("keep-yes", "Replace mine") + btn("close", "Cancel", "btn ghost") + "</div>";
     else $("g-panel").innerHTML = "";
+    dock();
   }
 
   /* ---------- clicks ---------- */
-  function change() { save(); if (ui.panel) panel(""); render(); }
-  function addCar(id, own) { mine.cars.push({ id: id, own: own }); track("garage-add", { car: id, from: "garage", own: own }); change(); }
+  function change(text, before) { save(); if (ui.panel) panel(""); render(); toast(text || "", before); }
+  function startOver() { ui.pick = ui.first = true; ui.cls = ""; ui.fits = false; ui.show = STEP; $("g-q").value = ""; }
+  function addCar(id, own) {
+    var before = snap();
+    mine.cars.push({ id: id, own: own }); track("garage-add", { car: id, from: "garage", own: own });
+    if ($("g-q").value) { $("g-q").value = ""; ui.show = STEP; }
+    change("Added ✓ " + name(by[id]) + (own ? ", owned" : ""), before);
+  }
+  function show(el) { var t = el.getBoundingClientRect().top; if (t < 70 || t > innerHeight * .6) el.scrollIntoView({ block: "start" }); }
   var acts = {
-    pick: function () { ui.pick = !ui.pick; panel(""); ui.show = STEP; render(); if (ui.pick && matchMedia("(hover:hover)").matches) $("g-q").focus(); },
+    pick: function () { ui.pick = true; panel(""); ui.show = STEP; render(); show($("g-pick")); if (HOVER) $("g-q").focus({ preventScroll: true }); },
+    done: function () { ui.pick = ui.first = false; render(); show($("g-bar")); },
+    undo: function () { if (!undo) return; mine = { cars: undo.cars, budget: undo.budget }; ui.pick = undo.pick; ui.first = undo.first; track("garage-undo"); change(); },
+    compare: openCompare, "cmp-close": function () { $("g-cmp").close(); },
     add: function (id) { addCar(id, false); }, addown: function (id) { addCar(id, true); },
     more: function () { ui.show += 16; results(); },
     cls: function (id) { ui.cls = id; ui.show = STEP; results(); },
     fits: function () { ui.fits = !ui.fits; ui.show = STEP; results(); },
-    remove: function (id) { mine.cars = mine.cars.filter(function (c) { return c.id !== id; }); if (!mine.cars.length) ui.pick = true; track("garage-remove", { car: id }); change(); },
+    remove: function (id) {
+      var before = snap(); mine.cars = mine.cars.filter(function (c) { return c.id !== id; }); if (!mine.cars.length) startOver();
+      track("garage-remove", { car: id }); change("Removed " + name(by[id]), before);
+    },
     own: function (id) { mine.cars.forEach(function (c) { if (c.id === id) c.own = !c.own; }); change(); },
     budget: function (b) { mine.budget = +b; track("garage-budget", { budget: +b }); change(); },
     tab: function (t) { ui.tab = t; render(); },
     empty: function () { panel("empty"); $("g-panel").scrollIntoView({ block: "center" }); },
-    "empty-yes": function () { mine.cars = []; ui.pick = true; change(); },
-    share: function () { if (ui.panel === "share") { panel(""); return; } ui.pick = false; panel("share"); render(); track("garage-share", { kind: "open", cars: mine.cars.length, budget: mine.budget }); },
+    "empty-yes": function () { var before = snap(), n = mine.cars.length; mine.cars = []; startOver(); change("Garage emptied, " + n + (n === 1 ? " car" : " cars") + " removed", before); scrollTo(0, 0); },
+    share: function () { if (ui.panel === "share") { panel(""); return; } ui.pick = ui.first = false; panel("share"); render(); show($("g-panel")); track("garage-share", { kind: "open", cars: mine.cars.length, budget: mine.budget }); },
     close: function () { panel(""); },
     copy: function (id, b) {
       var inp = $("g-link"), done = function () { b.textContent = "Link copied"; };
@@ -277,9 +352,9 @@
       try { var f = shot && new File([shot], "my-garage-revtherapy.jpg", { type: "image/jpeg" }); if (f && navigator.canShare && navigator.canShare({ files: [f], text: d.text, url: d.url })) d.files = [f]; } catch (e) {}
       track("garage-share", { kind: "native" }); navigator.share(d).catch(function () {});
     },
-    build: function () { if (!mine.cars.length) { mine.budget = shared.budget; ui.pick = true; } track("garage-build-mine", { had: mine.cars.length }); shared = null; panel(""); ui.tab = "all"; save(); render(); scrollTo(0, 0); },
+    build: function () { if (!mine.cars.length) { mine.budget = shared.budget; startOver(); } track("garage-build-mine", { had: mine.cars.length }); shared = null; panel(""); ui.tab = "all"; save(); render(); scrollTo(0, 0); },
     keep: function () { if (mine.cars.length) panel("keep"); else acts["keep-yes"](); },
-    "keep-yes": function () { mine = shared; shared = null; ui.pick = false; track("garage-keep"); change(); }
+    "keep-yes": function () { var before = mine.cars.length ? snap() : null; mine = { cars: shared.cars, budget: shared.budget }; shared = null; ui.pick = ui.first = false; track("garage-keep"); change(before ? "Your garage was replaced" : "Saved as your garage", before); }
   };
   document.addEventListener("click", function (ev) {
     var b = ev.target.closest && ev.target.closest("[data-act]"); if (!b) return;
@@ -294,9 +369,12 @@
   (window.RT_CARS ? Promise.resolve(window.RT_CARS) : fetch("/cars.json").then(function (r) { if (!r.ok) throw 0; return r.json(); })).then(function (D) {
     all = D.cars.filter(function (c) { return c.price_usd && c.hp; });
     all.forEach(function (c) { by[c.id] = c; c.hay = plain([c.make, c.model, c.gen, c.years, c.category, c["class"], c.config, c.engine, c.origin, c.body, (c.tags || []).join(" ")].join(" ")); });
+    var twins = {}; all.forEach(function (c) { var k = c.make + " " + c.model; twins[k] = (twins[k] || 0) + 1; });
+    all.forEach(function (c) { c.title = c.model + (twins[c.make + " " + c.model] > 1 && c.gen ? " " + code(c.gen) : ""); });
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { budgetSeen = es[es.length - 1].isIntersecting; dock(); }, { rootMargin: "-64px 0px 0px 0px" }).observe($("g-budget"));
     var link = fromAddress(), own = history.state && history.state.mine;
     if (link && !own && !same(link, mine)) { shared = link; track("garage-open-shared", { cars: link.cars.length, budget: link.budget }); }
-    else { ui.pick = !list(mine).length; address(); }
+    else { ui.pick = ui.first = !list(mine).length; address(); }
     render();
   }).catch(function () { root.innerHTML = '<p class="note">The cars didn\'t load. Refresh the page to try again.</p>'; });
 })();

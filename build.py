@@ -538,7 +538,10 @@ def garage_page(cars):
 <p class="note">Values are rough market estimates, not offers or valuations. Your garage is saved on this device only. To open it on another one, use your share link.</p>
 <details class="g-credits"><summary>Photo credits</summary><p id="g-credits"></p></details>
 <noscript><p class="note">The Garage needs JavaScript. You can still <a href="/">browse all {n} cars</a>.</p></noscript>
-</div></section>"""
+</div></section>
+<dialog class="g-cmp" id="g-cmp" aria-labelledby="g-cmp-t"></dialog>
+<div class="g-dock" id="g-dock" hidden></div>
+<div class="g-toast" id="g-toast" role="status"></div>"""
     ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": "My Garage", "url": BASE + "/garage/",
           "applicationCategory": "EntertainmentApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript",
           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
