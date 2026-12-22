@@ -552,7 +552,7 @@ CATEGORY_CLASS = {
     "hybrid hypercar": "hypercar", "v12 hypercar": "hypercar", "v10 hypercar": "hypercar",
     "w16 hypercar": "hypercar", "electric hypercar": "hypercar", "twin-turbo hypercar": "hypercar",
     "supercar": "supercar", "v10 supercar": "supercar", "v12 supercar": "supercar",
-    "twin-turbo supercar": "supercar", "track-focused supercar": "supercar",
+    "twin-turbo supercar": "supercar", "track-focused supercar": "supercar", "flat-12 supercar": "supercar",
     "sports car": "sports-car", "sports coupe": "sports-car", "track car": "sports-car",
     "muscle car": "muscle", "sports saloon": "saloon", "grand tourer": "gt", "super suv": "suv",
     "performance suv": "suv", "hot hatch": "hot-hatch", "performance estate": "estate", "electric grand tourer": "gt",

@@ -1,0 +1,130 @@
+{
+  "make": "Ferrari",
+  "model": "250 GTO",
+  "slug": "250-gto",
+  "generation": "250 GTO",
+  "years": "1962–1964",
+  "year_start": 1962,
+  "year_end": 1964,
+  "body": "Coupe",
+  "origin": "Italy",
+  "category": "Grand tourer",
+  "tags": [
+    "V12",
+    "Naturally aspirated",
+    "RWD",
+    "Manual",
+    "Race car"
+  ],
+  "tagline": "The world's most valuable car family: a road-legal GT racer with a 3.0-litre V12, and only 36 built.",
+  "specs": {
+    "engine": "3.0 L V12 (Colombo)",
+    "config": "V12",
+    "displacement_cc": 2953,
+    "power": {
+      "ps": 300,
+      "rpm": "7,500"
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Approximate figures: the GTO was built as a racing car, and output varied from car to car.",
+  "value": {
+    "eur": 48000000,
+    "as_of": "2026",
+    "note": "Based on the record auction sale: chassis 3765, a 1962 330 LM / 250 GTO, sold for $51.7 million (about €48 million) at RM Sotheby's in New York on 13 November 2023. Private sales are reported to have been higher."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "250 GTO.jpg",
+    "by": "Mike Roberts",
+    "lic": "CC BY-SA 2.0"
+  },
+  "gallery": [
+    {
+      "file": "Collection car Musée Ferrari 033.JPG",
+      "by": "Arnaud 25",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Collection car Musée Ferrari 069.JPG",
+      "by": "Arnaud 25",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Ferrari 250 GTO rear (520935929).jpg",
+      "by": "Mike Roberts",
+      "lic": "CC BY-SA 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The 250 GTO was Ferrari's answer to the GT racing rules of the early 1960s. GTO stands for 'Gran Turismo Omologato': homologated grand tourer.",
+    "Only 36 were built between 1962 and 1964, most with the original 1962 body and a few with a revised 1964 body. Each one was sold to drivers and teams approved by Enzo Ferrari.",
+    "Today it is the most valuable Ferrari model. In November 2023 a 1962 car sold for $51.7 million at RM Sotheby's, the highest price ever paid for a Ferrari at auction."
+  ],
+  "engineering": [
+    "It uses the 3.0-litre Colombo V12 from the 250 Testa Rossa racer, with six Weber carburettors and dry-sump lubrication.",
+    "The body, built by Scaglietti, was shaped in the wind tunnel and on the track. Its nose has three removable covers over extra air intakes.",
+    "The car sits on a tubular steel chassis derived from the 250 GT SWB, with a five-speed gearbox."
+  ],
+  "variants": [
+    {
+      "name": "250 GTO (1962 body)",
+      "years": "1962–1963",
+      "power": "about 300 CV",
+      "note": "The classic shape"
+    },
+    {
+      "name": "250 GTO (1964 body)",
+      "years": "1964",
+      "power": "about 300 CV",
+      "note": "Lower body inspired by the 250 LM"
+    },
+    {
+      "name": "330 LM / 250 GTO",
+      "years": "1962",
+      "power": "about 390 CV",
+      "note": "4.0-litre factory car, later converted to 250 GTO spec"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Homologated",
+      "text": "GTO stands for 'Gran Turismo Omologato', a car approved for GT racing."
+    },
+    {
+      "title": "Auction record",
+      "text": "Chassis 3765 sold for $51.7 million in 2023, a record for a Ferrari at auction."
+    },
+    {
+      "title": "Rarely sold",
+      "text": "Owners almost never sell; only three GTOs came to auction in the ten years up to 2023."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hagerty: $51.7M Ferrari 250 GTO",
+      "url": "https://hagerty.com/media/?p=353113"
+    },
+    {
+      "label": "Fortune: Ferrari GTO sells for record $51.7 million",
+      "url": "https://fortune.com/2023/11/13/ferrari-gto-race-car-1962-auction-record-51-7-million-sothebys/"
+    },
+    {
+      "label": "Ferrari: 250 GTO",
+      "url": "https://www.ferrari.com/en-EN/auto/250-gto"
+    },
+    {
+      "label": "Wikipedia: Ferrari 250 GTO",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_250_GTO"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

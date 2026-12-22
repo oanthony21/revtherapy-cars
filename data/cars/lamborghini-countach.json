@@ -1,0 +1,167 @@
+{
+  "make": "Lamborghini",
+  "model": "Countach",
+  "slug": "countach",
+  "generation": "Countach",
+  "years": "1974–1990",
+  "year_start": 1974,
+  "year_end": 1990,
+  "body": "Coupe",
+  "origin": "Italy",
+  "category": "V12 supercar",
+  "tags": [
+    "V12",
+    "Naturally aspirated",
+    "RWD",
+    "Manual",
+    "Scissor doors"
+  ],
+  "tagline": "The wedge that defined the poster car: Gandini's design, scissor doors and a V12 mounted back to front.",
+  "specs": {
+    "engine": "3.9 L V12 (LP400)",
+    "config": "V12",
+    "displacement_cc": 3929,
+    "power": {
+      "ps": 375,
+      "rpm": "8,000"
+    },
+    "torque": {
+      "nm": 361,
+      "rpm": "5,000"
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "top_speed": {
+      "kmh": 300
+    }
+  },
+  "spec_note": "Figures for the first production car, the LP400 (Lamborghini's data). The top speed is the factory claim of the time. Later versions grew to 5.2 litres and 455 CV.",
+  "value": {
+    "eur": 600000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. Prices vary a lot with condition, history and originality. Late 5000 QV and Anniversary cars sell for less; an early LP400 can pass €1 million."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Lamborghini Countach - Flickr - Alexandre Prévot (1).jpg",
+    "by": "Alexandre Prévot",
+    "lic": "CC BY-SA 2.0"
+  },
+  "gallery": [
+    {
+      "file": "Lamborghini Countach - Flickr - Alexandre Prévot (3).jpg",
+      "by": "Alexandre Prévot",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "1974 Lamborghini Countach LP400 at Grand basel 2018 (Ank Kumar) 01.jpg",
+      "by": "Ank Kumar",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Lamborghini Countach LP400 IMG 2839.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Countach was Lamborghini's successor to the Miura. The LP500 prototype was shown in 1971, and the production LP400 followed in 1974.",
+    "Marcello Gandini at Bertone drew its flat, angular wedge shape and upward-opening scissor doors, which became Lamborghini trademarks.",
+    "It stayed in production for 16 years, through five main versions, with 1,999 cars built. The last one left the line on 4 July 1990 and went to the factory museum, while the first Diablo was already being built."
+  ],
+  "engineering": [
+    "LP stands for 'longitudinale posteriore': the V12 sits lengthways behind the cabin. Unusually, the gearbox is in front of the engine, pointing into the cabin, to keep the weight central.",
+    "The LP400 used the 3.9-litre V12 from the Miura, chosen over a 5-litre unit for reliability. The engine was enlarged to 4.8 litres for the LP500 S and to 5.2 litres with four valves per cylinder for the 5000 Quattrovalvole.",
+    "Under the body is a tubular steel space frame. Later cars added wide wheel arches and the optional rear wing that made the 1980s Countach so recognisable."
+  ],
+  "variants": [
+    {
+      "name": "Countach LP400",
+      "years": "1974–1978",
+      "power": "375 CV",
+      "note": "The original 'Periscopio', with clean bodywork"
+    },
+    {
+      "name": "Countach LP400 S",
+      "years": "1978–1982",
+      "power": "353 CV",
+      "note": "Wide arches, front spoiler, wider tyres"
+    },
+    {
+      "name": "Countach LP500 S",
+      "years": "1982–1985",
+      "power": "375 CV",
+      "note": "4.8-litre V12"
+    },
+    {
+      "name": "Countach 5000 Quattrovalvole",
+      "years": "1985–1988",
+      "power": "455 CV",
+      "note": "5.2-litre, four valves per cylinder"
+    },
+    {
+      "name": "Countach 25th Anniversary",
+      "years": "1988–1990",
+      "power": "455 CV",
+      "note": "The best-selling version, 658 built"
+    },
+    {
+      "name": "Miura",
+      "years": "1966–1973",
+      "power": "350–385 CV",
+      "note": "The car it replaced",
+      "link": "/lamborghini/miura/"
+    },
+    {
+      "name": "Diablo",
+      "years": "1990–2001",
+      "power": "492 CV",
+      "note": "Its successor",
+      "link": "/lamborghini/diablo/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "An exclamation",
+      "text": "'Countach' is a Piedmontese expression of amazement, roughly 'wow'."
+    },
+    {
+      "title": "1,999 built",
+      "text": "Lamborghini built 1,999 Countaches over 16 years."
+    },
+    {
+      "title": "Most popular last",
+      "text": "The final 25th Anniversary version was the best seller, with 658 cars."
+    },
+    {
+      "title": "Back to front",
+      "text": "The gearbox sits ahead of the engine, between the seats."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Lamborghini: Countach history",
+      "url": "https://www.lamborghini.com/en-en/history/countach"
+    },
+    {
+      "label": "Lamborghini Media: 50 years since the first Countach",
+      "url": "https://media.lamborghini.com/english/latest-news/1974---2024--50-years-since-production-of-the-first-lamborghini-countach/s/a229b49b-9c6c-4c3e-b4b7-501bf421ec0c"
+    },
+    {
+      "label": "Lamborghini Media: Countach model data",
+      "url": "https://media.lamborghini.com/english/models/contemporary-and-historical-models/countach"
+    },
+    {
+      "label": "Wikipedia: Lamborghini Countach",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Countach"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

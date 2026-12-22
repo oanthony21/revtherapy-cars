@@ -1,0 +1,145 @@
+{
+  "make": "BMW",
+  "model": "M1",
+  "slug": "m1",
+  "generation": "E26",
+  "years": "1978–1981",
+  "year_start": 1978,
+  "year_end": 1981,
+  "body": "Coupe",
+  "origin": "Germany",
+  "category": "Sports car",
+  "tags": [
+    "Inline-six",
+    "Naturally aspirated",
+    "RWD",
+    "Manual",
+    "Mid engine"
+  ],
+  "tagline": "BMW's only mid-engined supercar of its era: Giugiaro styling, a 277 PS straight-six, and 453 built.",
+  "specs": {
+    "engine": "3.5 L inline-six (M88/1)",
+    "config": "I6",
+    "displacement_cc": 3453,
+    "power": {
+      "ps": 277,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "nm": 330,
+      "rpm": "5,000"
+    },
+    "transmission": "5-speed manual (ZF)",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 5.6,
+    "top_speed": {
+      "kmh": 262
+    }
+  },
+  "spec_note": "Figures for the road car (BMW Group). The racing Procar version had about 470 hp.",
+  "value": {
+    "eur": 650000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. Prices vary a lot with condition, history and originality."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "BMW M1 (1979) p2.JPG",
+    "by": "AlfvanBeem",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "BMW M1 (4632578522).jpg",
+      "by": "nakhon100",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "BMW E26 Retro Classics 2020 IMG 0299.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "BMW M1, front right (Brooklyn).jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The M1 was the first car developed from scratch by BMW Motorsport GmbH. It was built to homologate a racing car and shown at the Paris motor show in 1978.",
+    "Giorgetto Giugiaro of Italdesign styled the fibreglass body, inspired by BMW's 1972 Turbo concept. Lamborghini was due to build it but dropped out, so production was split between Italian suppliers and Baur in Stuttgart.",
+    "Only 453 were made by 1981, about 400 of them road cars. It remained BMW's only mass-produced mid-engined car until the i8."
+  ],
+  "engineering": [
+    "The M88 straight-six has twin overhead camshafts, four valves per cylinder, dry-sump lubrication and Kugelfischer-Bosch mechanical fuel injection.",
+    "It sits lengthways behind the cabin, driving the rear wheels through a five-speed ZF gearbox.",
+    "A revised version of the engine went on to power the M635CSi and the first M5."
+  ],
+  "variants": [
+    {
+      "name": "M1 (road car)",
+      "years": "1978–1981",
+      "power": "277 PS",
+      "note": "About 400 built"
+    },
+    {
+      "name": "M1 Procar",
+      "years": "1979–1980",
+      "power": "about 470 hp",
+      "note": "One-make series run before Formula 1 races"
+    },
+    {
+      "name": "M1 Group 5",
+      "years": "1981",
+      "power": "up to about 850 hp",
+      "note": "Turbocharged racing version"
+    },
+    {
+      "name": "M5 (F90)",
+      "years": "2017–2024",
+      "power": "600–635 PS",
+      "note": "A modern M car",
+      "link": "/bmw/m5-f90/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Procar champions",
+      "text": "Niki Lauda won the Procar series in 1979 and Nelson Piquet in 1980."
+    },
+    {
+      "title": "Born in Italy",
+      "text": "Lamborghini was meant to build the M1 before BMW took the project back."
+    },
+    {
+      "title": "Only one for decades",
+      "text": "It was BMW's only mass-produced mid-engined car until the i8."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BMW Group Classic: BMW M1 (E26)",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-234-1.bmw-m1-e26.html"
+    },
+    {
+      "label": "BMW Group PressClub: BMW M1",
+      "url": "https://www.press.bmwgroup.com/usa/article/detail/T0017968EN_US"
+    },
+    {
+      "label": "Hagerty: 1978–1981 BMW M1",
+      "url": "https://www.hagerty.com/media/?p=627"
+    },
+    {
+      "label": "Wikipedia: BMW M1",
+      "url": "https://en.wikipedia.org/wiki/BMW_M1"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "300 SL Gullwing",
+  "slug": "300-sl-gullwing",
+  "generation": "W198",
+  "years": "1954–1957",
+  "year_start": 1954,
+  "year_end": 1957,
+  "body": "Coupe",
+  "origin": "Germany",
+  "category": "Sports car",
+  "tags": [
+    "Inline-six",
+    "Fuel injection",
+    "RWD",
+    "Manual",
+    "Gullwing doors"
+  ],
+  "tagline": "The first production car with direct fuel injection, and the gullwing doors that made it a legend.",
+  "specs": {
+    "engine": "3.0 L inline-six (M198)",
+    "config": "I6",
+    "displacement_cc": 2996,
+    "power": {
+      "ps": 215,
+      "rpm": "5,800"
+    },
+    "transmission": "4-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "215 PS is the DIN figure. Top speed depended on the rear axle ratio chosen, from about 235 to 260 km/h.",
+  "value": {
+    "eur": 1400000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. Prices vary a lot with condition, history and originality."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1956 Mercedes Benz W198 300 SL Gullwing (32781811530).jpg",
+    "by": "Sicnag",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "1955 Mercedes 300SL.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "1956 Mercedes-Benz 300SL.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "1955 Mercedes-Benz 300SL.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The 300 SL coupe grew out of the W194 racing car that won Le Mans and the Carrera Panamericana in 1952. The road car was shown in New York in February 1954.",
+    "Mercedes-Benz built 1,400 coupes until 1957; most of them went to the USA. A roadster with conventional doors followed from 1957 to 1963.",
+    "It was the fastest series-production car of its time and is still one of the most valuable classic cars."
+  ],
+  "engineering": [
+    "Mercedes says it was the world's first four-stroke production car with direct fuel injection. The Bosch mechanical system raised power well above the carburettor-fed race car.",
+    "The light tubular space frame runs high along the sides, so normal doors were impossible. The solution was roof-hinged 'gullwing' doors.",
+    "To fit under the low bonnet, the straight-six is tilted 50 degrees to the side."
+  ],
+  "variants": [
+    {
+      "name": "300 SL Coupé (Gullwing)",
+      "years": "1954–1957",
+      "power": "215 PS",
+      "note": "1,400 built"
+    },
+    {
+      "name": "300 SL Roadster",
+      "years": "1957–1963",
+      "power": "215 PS",
+      "note": "Conventional doors, 1,858 built"
+    },
+    {
+      "name": "300 SLR Uhlenhaut Coupé",
+      "years": "1955",
+      "power": "",
+      "note": "Two racing-based coupes; one sold for €135 million in 2022"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Direct injection first",
+      "text": "It was the first four-stroke production car with direct fuel injection."
+    },
+    {
+      "title": "Made for America",
+      "text": "About 1,100 of the 1,400 coupes went to the USA."
+    },
+    {
+      "title": "Doors by necessity",
+      "text": "The high sides of the space frame left no room for normal doors."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mercedes-Benz: 300 SL Gullwing (W 198)",
+      "url": "https://mercedes-benz.com/en/innovation/milestones/mercedes-benz-300-sl-gullwing-w-198"
+    },
+    {
+      "label": "Petersen Museum: 1957 300 SL Gullwing",
+      "url": "https://www.petersen.org/vehicle-spotlights/1957-mercedes-benz-300-sl-gullwing-coupe"
+    },
+    {
+      "label": "Wikipedia: Mercedes-Benz 300 SL",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

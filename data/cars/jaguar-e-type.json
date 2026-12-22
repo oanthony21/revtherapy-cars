@@ -1,0 +1,140 @@
+{
+  "make": "Jaguar",
+  "model": "E-Type",
+  "slug": "e-type",
+  "generation": "E-Type",
+  "years": "1961–1974",
+  "year_start": 1961,
+  "year_end": 1974,
+  "body": "Coupe / Roadster",
+  "origin": "United Kingdom",
+  "category": "Sports car",
+  "tags": [
+    "Inline-six",
+    "V12",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "Launched at Geneva in 1961 with 150 mph claimed for the price of far slower cars, and one of the most admired shapes ever.",
+  "specs": {
+    "engine": "3.8 L inline-six (XK)",
+    "config": "I6",
+    "displacement_cc": 3781,
+    "power": {
+      "hp": 265,
+      "rpm": "5,500"
+    },
+    "transmission": "4-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "top_speed": {
+      "kmh": 241
+    }
+  },
+  "spec_note": "Figures for the Series 1 3.8 (1961–1964). 265 bhp is Jaguar's gross figure, and 241 km/h (150 mph) was its claimed top speed.",
+  "value": {
+    "eur": 150000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. Prices vary a lot with condition, history and originality. Early 'flat-floor' 3.8 roadsters cost considerably more."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Jaguar E-Type 3.8 FHC (1962) (37528145804).jpg",
+    "by": "Andrew Bone",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "Jaguar E-Type 1962.jpg",
+      "by": "Kigsz",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Beautiful Jaguar E Type leaving - Flickr - Supermac1961.jpg",
+      "by": "Supermac1961",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Jaguar E-Type 3,8 Coupé (Series I, 1962) (52865278472).jpg",
+      "by": "Charles",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Jaguar launched the E-Type at the Geneva motor show in March 1961. It was shaped by Malcolm Sayer, using ideas from the Le Mans-winning D-Type.",
+    "With 265 bhp from a 3.8-litre straight-six, it was claimed to reach 150 mph, at a fraction of the price of rival exotics. Orders far exceeded what Jaguar expected.",
+    "Over 72,500 were built in three series. The 3.8 became a 4.2 in 1964, the Series 2 arrived in 1968 and the Series 3 brought a 5.3-litre V12 in 1971."
+  ],
+  "engineering": [
+    "A monocoque centre section carries the cabin, with a tubular subframe in front holding the engine and front suspension.",
+    "It had independent rear suspension and disc brakes all round, with the rear brakes mounted inboard next to the differential.",
+    "The XK straight-six had twin overhead camshafts and three SU carburettors in the 3.8."
+  ],
+  "variants": [
+    {
+      "name": "Series 1 3.8",
+      "years": "1961–1964",
+      "power": "265 bhp",
+      "note": "Roadster and fixed-head coupe"
+    },
+    {
+      "name": "Series 1 4.2",
+      "years": "1964–1968",
+      "power": "265 bhp",
+      "note": "More torque, better gearbox"
+    },
+    {
+      "name": "Series 1 2+2",
+      "years": "1966–1968",
+      "power": "265 bhp",
+      "note": "Longer wheelbase, small rear seats"
+    },
+    {
+      "name": "Series 2",
+      "years": "1968–1971",
+      "power": "4.2 litres",
+      "note": "Open headlights, bigger grille"
+    },
+    {
+      "name": "Series 3 V12",
+      "years": "1971–1974",
+      "power": "5.3 litres",
+      "note": "V12 engine, wider track"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Overnight dash",
+      "text": "One of the launch cars was driven through the night from Coventry to Geneva to arrive in time."
+    },
+    {
+      "title": "Most beautiful car",
+      "text": "Enzo Ferrari is often quoted calling it the most beautiful car ever made."
+    },
+    {
+      "title": "In MoMA",
+      "text": "An E-Type roadster is in the design collection of the Museum of Modern Art in New York."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Jaguar: celebrating 50 years of the E-Type",
+      "url": "https://media.jaguarlandrover.com/news/2011/01/jaguar-celebrates-50-years-iconic-e-type"
+    },
+    {
+      "label": "Autocar: a history of the Jaguar E-Type",
+      "url": "https://www.autocar.co.uk/car-news/features/history-iconic-jaguar-e-type"
+    },
+    {
+      "label": "Wikipedia: Jaguar E-Type",
+      "url": "https://en.wikipedia.org/wiki/Jaguar_E-Type"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

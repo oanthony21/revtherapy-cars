@@ -1,0 +1,141 @@
+{
+  "make": "Lamborghini",
+  "model": "Miura",
+  "slug": "miura",
+  "generation": "Miura",
+  "years": "1966–1973",
+  "year_start": 1966,
+  "year_end": 1973,
+  "body": "Coupe",
+  "origin": "Italy",
+  "category": "V12 supercar",
+  "tags": [
+    "V12",
+    "Naturally aspirated",
+    "RWD",
+    "Manual",
+    "Transverse engine"
+  ],
+  "tagline": "Often called the first supercar: a transverse V12 behind the seats and Gandini's bodywork, shown at Geneva in 1966.",
+  "specs": {
+    "engine": "3.9 L V12 (P400)",
+    "config": "V12",
+    "displacement_cc": 3929,
+    "power": {
+      "ps": 350,
+      "rpm": "7,000"
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Mid engine (transverse)",
+    "zero_to_100": 6.7,
+    "top_speed": {
+      "kmh": 280
+    }
+  },
+  "spec_note": "Figures for the original Miura P400, as quoted by Lamborghini at its 60th anniversary. The P400 S had 370 CV and the SV 385 CV, good for more than 290 km/h.",
+  "value": {
+    "eur": 2000000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. Prices vary a lot with condition, history and originality. The final SV is the most valuable version."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1970 Lamborghini Miura P400.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Lamborghini Miura 1968.jpg",
+      "by": "Gzzz",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Lamborghini Miura P400 (1967) (52965465630).jpg",
+      "by": "Charles",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "1967 Lamborghini Miura P400 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Lamborghini showed a bare Miura chassis, with the V12 mounted crosswise behind the driver, at the Turin show in November 1965. The finished car was the star of Bertone's stand at Geneva in March 1966.",
+    "The body was drawn by Marcello Gandini at Bertone. Orders came in before Ferruccio Lamborghini and Nuccio Bertone expected them, and the Miura became the template for mid-engined, two-seat supercars.",
+    "Production ran until 1973 in three main versions, P400, P400 S and P400 SV, for roughly 760 cars in total."
+  ],
+  "engineering": [
+    "P stands for 'posteriore' and 400 for the 4-litre engine. The V12 is mounted transversely, with the gearbox and differential cast into the same block behind it.",
+    "On early cars, the engine and gearbox shared their oil. The SV of 1971 gave them separate lubrication, which made the car more reliable.",
+    "Four triple-barrel Weber carburettors fed the V12. Power rose from 350 CV in the P400 to 370 CV in the S and 385 CV at 7,850 rpm in the SV."
+  ],
+  "variants": [
+    {
+      "name": "Miura P400",
+      "years": "1966–1969",
+      "power": "350 CV",
+      "note": "The original, 6.7 s to 100 km/h"
+    },
+    {
+      "name": "Miura P400 S",
+      "years": "1968–1971",
+      "power": "370 CV",
+      "note": "More power, ventilated discs, electric windows"
+    },
+    {
+      "name": "Miura P400 SV",
+      "years": "1971–1973",
+      "power": "385 CV",
+      "note": "Wider rear track, separate engine and gearbox oil"
+    },
+    {
+      "name": "Countach",
+      "years": "1974–1990",
+      "power": "375–455 CV",
+      "note": "Its successor",
+      "link": "/lamborghini/countach/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Named after bulls",
+      "text": "Miura was the name of a famous breeder of Spanish fighting bulls."
+    },
+    {
+      "title": "Chassis first",
+      "text": "The Miura was first shown as a bare rolling chassis, without any bodywork, in 1965."
+    },
+    {
+      "title": "Fastest of its day",
+      "text": "Lamborghini says the Miura was the fastest production car in the world when it was launched."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Lamborghini: Miura history",
+      "url": "https://www.lamborghini.com/en-en/history/miura"
+    },
+    {
+      "label": "Lamborghini: the Miura, the first supercar in history",
+      "url": "https://www.lamborghini.com/en-en/news/lamborghini-miura-first-supercar-history"
+    },
+    {
+      "label": "Motor1: Lamborghini Miura history",
+      "url": "https://www.motor1.com/features/789442/lamborghini-miura-history/"
+    },
+    {
+      "label": "Wikipedia: Lamborghini Miura",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Miura"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

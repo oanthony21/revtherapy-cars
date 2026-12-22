@@ -1,0 +1,131 @@
+{
+  "make": "Ferrari",
+  "model": "Testarossa",
+  "slug": "testarossa",
+  "generation": "Testarossa (F110)",
+  "years": "1984–1991",
+  "year_start": 1984,
+  "year_end": 1991,
+  "body": "Coupe",
+  "origin": "Italy",
+  "category": "Flat-12 supercar",
+  "tags": [
+    "Flat-12",
+    "Naturally aspirated",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "Ferrari's 1980s icon: Pininfarina's side strakes over a 390 PS flat-12, and 7,177 built.",
+  "specs": {
+    "engine": "4.9 L flat-12",
+    "config": "Flat-12",
+    "displacement_cc": 4943,
+    "power": {
+      "ps": 390,
+      "rpm": "6,300"
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "top_speed": {
+      "kmh": 290
+    }
+  },
+  "spec_note": "Figures for the European Testarossa. US cars were slightly less powerful because of emissions equipment.",
+  "value": {
+    "eur": 150000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. Prices vary a lot with condition, history and originality. Early single-mirror 'Monospecchio' cars cost more."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "061 - Ferrari Testarossa - Flickr - Price-Photography.jpg",
+    "by": "Michael Price",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "1987 Ferrari Testarossa Monodado.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "1986 Ferrari Testasrossa Monodado 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "1985 Ferrari Testarossa Targa.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Ferrari unveiled the Testarossa in 1984, at the Lido on the Champs-Élysées on the eve of the Paris motor show, to replace the Berlinetta Boxer.",
+    "Pininfarina's design is famous for the long strakes along its sides, which feed air to radiators mounted just ahead of the rear wheels.",
+    "Ferrari built 7,177 Testarossas until 1991, making it one of its best-selling models of the time. It was followed by the 512 TR and F512 M."
+  ],
+  "engineering": [
+    "The 4.9-litre twelve-cylinder is a 180-degree 'flat' engine with four valves per cylinder and dry-sump lubrication.",
+    "Moving the radiators from the nose to the sides freed up space in the front boot and kept hot air out of the cabin.",
+    "The engine sits above the gearbox, which raised the centre of gravity compared with later front-engined Ferrari V12s."
+  ],
+  "variants": [
+    {
+      "name": "Testarossa",
+      "years": "1984–1991",
+      "power": "390 PS",
+      "note": "Original, 7,177 built"
+    },
+    {
+      "name": "512 TR",
+      "years": "1991–1994",
+      "power": "428 PS",
+      "note": "Revised engine and chassis"
+    },
+    {
+      "name": "F512 M",
+      "years": "1994–1996",
+      "power": "440 PS",
+      "note": "Ferrari's last flat-12 car"
+    },
+    {
+      "name": "F40",
+      "years": "1987–1992",
+      "power": "478 PS",
+      "note": "Ferrari's other 1980s icon",
+      "link": "/ferrari/f40/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Red head",
+      "text": "Testarossa means 'red head', after the red cam covers on the engine."
+    },
+    {
+      "title": "One mirror",
+      "text": "Early cars had a single high-mounted mirror on the driver's side, now called 'Monospecchio'."
+    },
+    {
+      "title": "End of the flat-12",
+      "text": "The F512 M of 1994–1996 was Ferrari's last car with a flat-12."
+    }
+  ],
+  "sources": [
+    {
+      "label": "auto motor und sport: Ferrari Testarossa",
+      "url": "https://www.auto-motor-und-sport.de/marken-modelle/ferrari/testarossa/"
+    },
+    {
+      "label": "Wikipedia: Ferrari Testarossa",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_Testarossa"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

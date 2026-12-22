@@ -1,0 +1,150 @@
+{
+  "make": "Porsche",
+  "model": "911 Turbo (930)",
+  "slug": "911-turbo-930",
+  "generation": "930",
+  "years": "1975–1989",
+  "year_start": 1975,
+  "year_end": 1989,
+  "body": "Coupe / Targa / Cabriolet",
+  "origin": "Germany",
+  "category": "Sports car",
+  "tags": [
+    "Flat-six",
+    "Turbo",
+    "RWD",
+    "Manual",
+    "Air-cooled"
+  ],
+  "tagline": "The original 911 Turbo: wide hips, a whale-tail wing, and a turbocharged air-cooled flat-six.",
+  "specs": {
+    "engine": "3.3 L flat-six turbo",
+    "config": "Flat-6",
+    "displacement_cc": 3299,
+    "power": {
+      "ps": 300,
+      "rpm": "5,500"
+    },
+    "torque": {
+      "nm": 412
+    },
+    "transmission": "4-speed manual (5-speed from 1989)",
+    "drivetrain": "RWD",
+    "layout": "Rear engine"
+  },
+  "spec_note": "Figures for the 911 Turbo 3.3 (1978–1989). The first 911 Turbo 3.0 (1975–1977) had 260 PS and a top speed of 250 km/h.",
+  "value": {
+    "eur": 160000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. Prices vary a lot with condition, history and originality. The 1989 five-speed cars and early 3.0 cars cost more."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1981 Porsche 911 Turbo 3.3.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "1979 Porsche 911 Turbo.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "1977 Porsche 911 (930) Turbo 3.0.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "1986 Porsche 911 Turbo Coupe (33924352853).jpg",
+      "by": "Greg Gjerdingen",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Porsche presented the 911 Turbo at the Paris motor show in 1974 and started production in 1975. Internally it was called the 930, and it was the top 911 for its whole life.",
+    "The first 3.0-litre car had 260 PS. In just three model years, Porsche built 2,850 of them, far more than expected.",
+    "For 1978 the engine grew to 3.3 litres and gained an intercooler, raising power to 300 PS. Targa and Cabriolet versions joined in 1987."
+  ],
+  "engineering": [
+    "The turbo technology came from Porsche's 917/30 Can-Am racer and was applied to the 3.0-litre flat-six of the Carrera RS 3.0.",
+    "The 3.3 put an intercooler under a bigger rear wing, which became known as the 'tea tray'.",
+    "Its rear wings were flared to make the car 12 cm wider than a standard 911. The early four-speed gearbox was replaced by a five-speed for the final 1989 model year."
+  ],
+  "variants": [
+    {
+      "name": "911 Turbo 3.0",
+      "years": "1975–1977",
+      "power": "260 PS",
+      "note": "The original, 250 km/h"
+    },
+    {
+      "name": "911 Turbo 3.3",
+      "years": "1978–1989",
+      "power": "300 PS",
+      "note": "Bigger engine, intercooler, larger wing"
+    },
+    {
+      "name": "911 Turbo 3.3 Targa / Cabriolet",
+      "years": "1987–1989",
+      "power": "300 PS",
+      "note": "Open versions"
+    },
+    {
+      "name": "911 Classic",
+      "years": "1964–1989",
+      "power": "",
+      "note": "The air-cooled 911 family",
+      "link": "/porsche/911-classic/"
+    },
+    {
+      "name": "959",
+      "years": "1987–1988",
+      "power": "450 PS",
+      "note": "Porsche's twin-turbo flagship of the time",
+      "link": "/porsche/959/"
+    },
+    {
+      "name": "911 Turbo S (992)",
+      "years": "2020–",
+      "power": "650 PS",
+      "note": "The modern 911 Turbo",
+      "link": "/porsche/911-turbo-s/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Widowmaker",
+      "text": "The 930 earned that nickname for its sudden turbo boost and tail-happy handling."
+    },
+    {
+      "title": "Fastest in Germany",
+      "text": "At launch, it was the fastest production car you could buy in Germany."
+    },
+    {
+      "title": "Racing brakes",
+      "text": "The 3.3 used brakes derived from the Porsche 917 race car."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Porsche Classic: 911 Turbo (G model)",
+      "url": "https://www.porsche.com/usa/accessoriesandservice/classic/models/911-g/911-turbo/"
+    },
+    {
+      "label": "Porsche: 911 Turbo history",
+      "url": "https://media.porsche.com/mediakit/911-turbo-s-models/en/911-turbo-s/history"
+    },
+    {
+      "label": "Wikipedia: Porsche 930",
+      "url": "https://en.wikipedia.org/wiki/Porsche_930"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

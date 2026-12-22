@@ -1,0 +1,168 @@
+{
+  "make": "Lamborghini",
+  "model": "Diablo",
+  "slug": "diablo",
+  "generation": "Diablo",
+  "years": "1990–2001",
+  "year_start": 1990,
+  "year_end": 2001,
+  "body": "Coupe / Roadster",
+  "origin": "Italy",
+  "category": "V12 supercar",
+  "tags": [
+    "V12",
+    "Naturally aspirated",
+    "RWD",
+    "AWD",
+    "Manual",
+    "Scissor doors"
+  ],
+  "tagline": "The Countach's successor and the first Lamborghini to pass 200 mph, with a 492 CV V12.",
+  "specs": {
+    "engine": "5.7 L V12",
+    "config": "V12",
+    "displacement_cc": 5707,
+    "power": {
+      "ps": 492,
+      "rpm": "7,000"
+    },
+    "torque": {
+      "nm": 580,
+      "rpm": "5,200"
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 4.5,
+    "top_speed": {
+      "kmh": 325
+    },
+    "weight_kg": 1620
+  },
+  "spec_note": "Lamborghini's figures for the original rear-wheel-drive Diablo (1990–1998). A test car reached 337 km/h at Nardò.",
+  "value": {
+    "eur": 350000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. Prices vary a lot with condition, history and originality. Rare versions such as the GT and SE30 cost much more."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Lamborghini Diablo (14315167994).jpg",
+    "by": "nakhon100",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "Lamborghini Diablo (7334693412).jpg",
+      "by": "nakhon100",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "004 - Lamborghini Diablo - Flickr - Price-Photography (cropped).jpg",
+      "by": "Michael Price",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Lamborghini Diablo (1991) (52865640727).jpg",
+      "by": "Charles",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Lamborghini unveiled the Diablo in Monte Carlo in January 1990 to replace the Countach. At 325 km/h, it was the fastest production car in the world at launch.",
+    "Marcello Gandini, who had drawn the Miura and the Countach, designed it. It was developed under Chrysler ownership and later updated under Audi.",
+    "Over 11 years, Lamborghini built 2,903 Diablos in many versions, from four-wheel-drive VTs to the 575 CV GT. It was replaced by the Murciélago in 2001."
+  ],
+  "engineering": [
+    "The 5.7-litre V12 came from the Countach Quattrovalvole but gained electronic fuel injection.",
+    "The VT of 1993 added a viscous-coupled four-wheel-drive system that could send power to the front wheels when the rears slipped.",
+    "The final 6.0 versions, styled by Luc Donckerwolke under Audi, used a 6.0-litre V12."
+  ],
+  "variants": [
+    {
+      "name": "Diablo",
+      "years": "1990–1998",
+      "power": "492 CV",
+      "note": "Original, rear-wheel drive, 873 built"
+    },
+    {
+      "name": "Diablo VT",
+      "years": "1993–1998",
+      "power": "492 CV",
+      "note": "Four-wheel drive, 529 built"
+    },
+    {
+      "name": "Diablo SE30",
+      "years": "1993–1994",
+      "power": "525 CV",
+      "note": "30th-anniversary special"
+    },
+    {
+      "name": "Diablo SV",
+      "years": "1995–1999",
+      "power": "530 CV",
+      "note": "Lighter, rear-wheel drive"
+    },
+    {
+      "name": "Diablo GT",
+      "years": "1999–2000",
+      "power": "575 CV",
+      "note": "6.0-litre, 338 km/h, 83 built"
+    },
+    {
+      "name": "Diablo VT 6.0",
+      "years": "2000–2001",
+      "power": "550 CV",
+      "note": "Final version, Audi era"
+    },
+    {
+      "name": "Countach",
+      "years": "1974–1990",
+      "power": "375–455 CV",
+      "note": "The car it replaced",
+      "link": "/lamborghini/countach/"
+    },
+    {
+      "name": "Murciélago",
+      "years": "2001–2010",
+      "power": "580–670 CV",
+      "note": "Its successor",
+      "link": "/lamborghini/murcielago/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "The devil",
+      "text": "Diablo is Spanish for 'devil', the name of a famous fighting bull."
+    },
+    {
+      "title": "Over 200 mph",
+      "text": "It was the first production Lamborghini able to exceed 200 mph."
+    },
+    {
+      "title": "Monte Carlo debut",
+      "text": "It was unveiled in Monaco, at the start of the 1990 Monte Carlo Rally."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Lamborghini Media: Diablo, celebrating 35 years",
+      "url": "https://media.lamborghini.com/english/heritage/lamborghini-diablo--celebrating-35-years-of-an-icon/s/ca5da944-1cc1-4288-9756-fc3b770afc15"
+    },
+    {
+      "label": "Lamborghini: Diablo history",
+      "url": "https://www.lamborghini.com/en-en/history/diablo"
+    },
+    {
+      "label": "Wikipedia: Lamborghini Diablo",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Diablo"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

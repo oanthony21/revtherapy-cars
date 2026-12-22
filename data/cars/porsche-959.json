@@ -1,0 +1,151 @@
+{
+  "make": "Porsche",
+  "model": "959",
+  "slug": "959",
+  "generation": "959",
+  "years": "1987–1988",
+  "year_start": 1987,
+  "year_end": 1988,
+  "body": "Coupe",
+  "origin": "Germany",
+  "category": "Twin-turbo supercar",
+  "tags": [
+    "Flat-six",
+    "Twin-turbo",
+    "AWD",
+    "Manual"
+  ],
+  "tagline": "Porsche's 1980s technology showcase: sequential twin turbos, adjustable four-wheel drive, and 292 cars.",
+  "specs": {
+    "engine": "2.85 L flat-six twin-turbo",
+    "config": "Flat-6",
+    "displacement_cc": 2849,
+    "power": {
+      "ps": 450,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "nm": 500,
+      "rpm": "5,000"
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "AWD",
+    "layout": "Rear engine",
+    "zero_to_100": 3.7,
+    "top_speed": {
+      "kmh": 315
+    }
+  },
+  "spec_note": "Porsche quotes 315 km/h for the 959 'Komfort'. auto motor und sport measured 317 km/h and 3.7 s to 100 km/h. The 959 Sport had 515 PS and reached 339 km/h.",
+  "value": {
+    "eur": 1800000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. Prices vary a lot with condition, history and originality. The 29 Sport versions cost more."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1993 Porsche 959.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Porsche 959 (25869848833).jpg",
+      "by": "ilikewaffles11",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "1992 Porsche 959.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "1985 Porsche 959 LC25.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The 959 started as a car for the new Group B racing rules and became a technology demonstrator based on the 911. Porsche delivered the first customer cars in 1987.",
+    "Its 2.85-litre twin-turbo flat-six made 450 PS, and it was one of the fastest road cars of its time at 315 km/h.",
+    "Porsche built 292 production 959s in 1987 and 1988, in 'Komfort' and 'Sport' versions, at DM 420,000 each. It sold out quickly."
+  ],
+  "engineering": [
+    "Its engine was the first production engine with sequential turbocharging: a small turbo works at low revs, and the larger one joins in from about 4,300 rpm.",
+    "The engine has an air-cooled block with water-cooled four-valve heads, derived from the 956 and 962 race cars.",
+    "Its electronically controlled four-wheel drive varies the split of power between the axles. Ride height could also be adjusted, and the car lowered itself at speed."
+  ],
+  "variants": [
+    {
+      "name": "959 Komfort",
+      "years": "1987–1988",
+      "power": "450 PS",
+      "note": "The standard road car"
+    },
+    {
+      "name": "959 Sport",
+      "years": "1987–1988",
+      "power": "515 PS",
+      "note": "29 built, lighter, 339 km/h"
+    },
+    {
+      "name": "959 Paris–Dakar",
+      "years": "1985–1986",
+      "power": "",
+      "note": "Rally version; won the 1986 Dakar"
+    },
+    {
+      "name": "911 Turbo (930)",
+      "years": "1975–1989",
+      "power": "260–300 PS",
+      "note": "The turbo 911 of the same era",
+      "link": "/porsche/911-turbo-930/"
+    },
+    {
+      "name": "Carrera GT",
+      "years": "2004–2006",
+      "power": "612 PS",
+      "note": "Porsche's next supercar",
+      "link": "/porsche/carrera-gt/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Sequential first",
+      "text": "The 959 had the first production engine with sequential (register) turbocharging."
+    },
+    {
+      "title": "Dakar winner",
+      "text": "A 959 won the 1986 Paris–Dakar rally."
+    },
+    {
+      "title": "DM 420,000",
+      "text": "That was the price of a new 959, and the waiting list was much longer than the 292 cars built."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Porsche Newsroom: 40 years of the 959",
+      "url": "https://newsroom.porsche.com/en/press-kits/Exhibition-Kit-2025/40Y-959.html"
+    },
+    {
+      "label": "Porsche Museum: 959 Coupé",
+      "url": "https://media.porsche.com/mediakit/porsche-museum/en/the-porsche-museum/exhibitions/cars/959-1987"
+    },
+    {
+      "label": "auto motor und sport: the Porsche 959 in detail",
+      "url": "https://www.auto-motor-und-sport.de/oldtimer/der-porsche-959-im-detail-technik-ikone-mit-rallye-genen/"
+    },
+    {
+      "label": "Wikipedia: Porsche 959",
+      "url": "https://en.wikipedia.org/wiki/Porsche_959"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}
