@@ -1,0 +1,143 @@
+{
+  "make": "Aston Martin",
+  "model": "Vantage",
+  "slug": "vantage",
+  "generation": "Vantage (2024)",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "Coupe / Roadster",
+  "origin": "United Kingdom",
+  "category": "Sports car",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "RWD"
+  ],
+  "tagline": "The most powerful V8 Vantage yet: 665 PS, 800 Nm and 325 km/h, all to the rear wheels.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8",
+    "config": "V8",
+    "displacement_cc": 3982,
+    "power": {
+      "ps": 665,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 800,
+      "rpm": "2,750–6,000"
+    },
+    "transmission": "8-speed automatic (ZF)",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.5,
+    "top_speed": {
+      "kmh": 325
+    },
+    "weight_kg": 1605
+  },
+  "spec_note": "Aston Martin's figures for the 2024 Vantage coupe. The Vantage S of 2025 has 680 PS.",
+  "value": {
+    "eur": 198000,
+    "as_of": "2026",
+    "note": "Approximate German new price."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Aston Martin Vantage Coupé (2025) (54801016631).jpg",
+    "by": "Charles",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "Aston Martin Vantage Coupé (2025) (54801016666).jpg",
+      "by": "Charles",
+      "lic": "CC0"
+    },
+    {
+      "file": "Aston Martin Vantage Coupé (2025) (54801256659).jpg",
+      "by": "Charles",
+      "lic": "CC0"
+    },
+    {
+      "file": "Aston Martin Vantage S (IV, facelift) 001.jpg",
+      "by": "JustAnotherCarDesigner",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Aston Martin launched the reworked Vantage in February 2024. Power rose by 155 PS over the previous model, to 665 PS.",
+    "Its Mercedes-AMG-sourced 4.0-litre V8 got bigger turbos and many internal changes, and the car reaches 325 km/h.",
+    "A more powerful Vantage S with 680 PS followed in July 2025."
+  ],
+  "engineering": [
+    "Torque rose from 685 to 800 Nm, delivered between 2,750 and 6,000 rpm.",
+    "Power goes to the rear wheels through a ZF eight-speed automatic and an electronic limited-slip differential.",
+    "Aston Martin stiffened the underbody and gave the car 50:50 weight distribution."
+  ],
+  "variants": [
+    {
+      "name": "Vantage (2018–2023)",
+      "years": "2018–2023",
+      "power": "510–535 PS",
+      "note": "Previous version"
+    },
+    {
+      "name": "Vantage",
+      "years": "2024–",
+      "power": "665 PS",
+      "note": "Coupe"
+    },
+    {
+      "name": "Vantage Roadster",
+      "years": "2024–",
+      "power": "665 PS",
+      "note": "Fabric roof"
+    },
+    {
+      "name": "Vantage S",
+      "years": "2025–",
+      "power": "680 PS",
+      "note": "More power, sharper chassis"
+    }
+  ],
+  "facts": [
+    {
+      "title": "+155 PS",
+      "text": "The 2024 car gained 155 PS over the 2018 Vantage, about 30%."
+    },
+    {
+      "title": "AMG power",
+      "text": "Its V8 comes from Mercedes-AMG."
+    },
+    {
+      "title": "Balanced",
+      "text": "Weight is split 50:50 between the front and rear axles."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Auto Bild: Aston Martin Vantage, new look and 665 PS",
+      "url": "https://www.autobild.de/artikel/aston-martin-vantage-neuer-look-und-665-ps-25214505.html"
+    },
+    {
+      "label": "km77: Aston Martin Vantage (2024)",
+      "url": "https://www.km77.com/coches/aston-martin/vantage/2024/informacion"
+    },
+    {
+      "label": "auto motor und sport: Vantage 4.0 V8 test data",
+      "url": "https://www.auto-motor-und-sport.de/test/aston-martin-vantage-4-0-v8-im-test/technische-daten/"
+    },
+    {
+      "label": "Wikipedia: Aston Martin Vantage (2018)",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_Vantage_(2018)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

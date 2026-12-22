@@ -1,0 +1,143 @@
+{
+  "make": "Dodge",
+  "model": "Charger Daytona (electric)",
+  "slug": "charger-daytona",
+  "generation": "Charger (2024)",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "Coupe / Saloon",
+  "origin": "Canada",
+  "category": "Muscle car",
+  "tags": [
+    "Electric",
+    "AWD",
+    "Dual motor"
+  ],
+  "tagline": "The electric muscle car: up to 670 hp, all-wheel drive and a synthetic exhaust sound.",
+  "specs": {
+    "engine": "Two electric motors",
+    "config": "Electric",
+    "power": {
+      "hp": 670
+    },
+    "torque": {
+      "lbft": 627
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "AWD",
+    "layout": "Dual motor",
+    "zero_to_60": 3.3
+  },
+  "spec_note": "US figures for the Scat Pack. 670 hp is the peak with the PowerShot boost; without it the Scat Pack makes 630 hp.",
+  "value": {
+    "eur": 51000,
+    "as_of": "2026",
+    "note": "2026 US price of the Scat Pack ($59,995), converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2024 Dodge Charger Daytona Scat Pack in Redeye, front left, 2026-08-30.jpg",
+    "by": "Elise240SX",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2024 Dodge Charger Daytona Scat Pack in Redeye, rear left, 2026-08-30.jpg",
+      "by": "Elise240SX",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "26 Dodge Charger Daytona Scat Pack Sedan.jpg",
+      "by": "HJUdall",
+      "lic": "CC0"
+    },
+    {
+      "file": "Dodge Charger Daytona (2024) MYLE Festival 2025 DSC 9748.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The new Charger arrived in 2024 as the electric Charger Daytona, replacing both the old Charger saloon and the Challenger. It is built in Windsor, Ontario.",
+    "It launched as a two-door in R/T (496 hp) and Scat Pack (670 hp) versions. A four-door followed for 2026.",
+    "Sales were slow: Dodge dropped the R/T for 2026, leaving the Scat Pack as the only electric Charger, and cut its price to $59,995."
+  ],
+  "engineering": [
+    "Two motors give all-wheel drive. The Scat Pack's PowerShot button adds a short burst of power, up to 670 hp.",
+    "A system called Fratzonic plays an engineered exhaust-style sound through speakers at the back of the car.",
+    "Petrol versions with a twin-turbo straight-six (Sixpack) are sold alongside the electric car."
+  ],
+  "variants": [
+    {
+      "name": "Charger Daytona R/T",
+      "years": "2024–2025",
+      "power": "496 hp",
+      "note": "Postponed for 2026"
+    },
+    {
+      "name": "Charger Daytona Scat Pack (2-door)",
+      "years": "2024–",
+      "power": "630–670 hp",
+      "note": "0–60 mph in 3.3 s"
+    },
+    {
+      "name": "Charger Daytona Scat Pack (4-door)",
+      "years": "2026–",
+      "power": "630–670 hp",
+      "note": "Saloon body"
+    },
+    {
+      "name": "Charger Sixpack",
+      "years": "2025–",
+      "power": "420–550 hp",
+      "note": "Petrol twin-turbo straight-six"
+    },
+    {
+      "name": "Challenger SRT Hellcat",
+      "years": "2015–2023",
+      "power": "707–807 hp",
+      "note": "The V8 muscle car it replaced",
+      "link": "/dodge/challenger-srt-hellcat/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Fake exhaust",
+      "text": "Its Fratzonic system makes an exhaust-like sound for an electric car."
+    },
+    {
+      "title": "Price cut",
+      "text": "Dodge cut the 2026 Scat Pack's US price to $59,995."
+    },
+    {
+      "title": "Made in Canada",
+      "text": "It is built at Stellantis' Windsor Assembly Plant in Ontario."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Kelley Blue Book: Dodge delays cheaper electric Charger",
+      "url": "https://www.kbb.com/car-news/dodge-delays-cheaper-electric-charger"
+    },
+    {
+      "label": "Carscoops: Dodge slashes Charger EV price",
+      "url": "https://www.carscoops.com/2025/09/no-one-wants-the-charger-ev-so-dodge-is-slashing-its-price/"
+    },
+    {
+      "label": "Electrek: Dodge scrapping the Charger Daytona R/T",
+      "url": "https://electrek.co/2025/05/16/dodge-scrapping-charger-daytona-r-t-ev-but-theres-more/"
+    },
+    {
+      "label": "Wikipedia: Dodge Charger (2024)",
+      "url": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

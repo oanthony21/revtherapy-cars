@@ -1,0 +1,137 @@
+{
+  "make": "Ferrari",
+  "model": "Purosangue",
+  "slug": "purosangue",
+  "generation": "Purosangue",
+  "years": "2022–",
+  "year_start": 2022,
+  "year_end": null,
+  "body": "Four-door crossover",
+  "origin": "Italy",
+  "category": "Super SUV",
+  "tags": [
+    "V12",
+    "Naturally aspirated",
+    "AWD",
+    "Four doors"
+  ],
+  "tagline": "Ferrari's first four-door, four-seater, with a naturally aspirated 725 cv V12 under the bonnet.",
+  "specs": {
+    "engine": "6.5 L V12",
+    "config": "V12",
+    "displacement_cc": 6496,
+    "power": {
+      "ps": 725,
+      "rpm": "7,750"
+    },
+    "torque": {
+      "nm": 716,
+      "rpm": "6,250"
+    },
+    "redline": "8,250",
+    "transmission": "8-speed dual-clutch",
+    "drivetrain": "AWD",
+    "layout": "Front-mid engine",
+    "zero_to_100": 3.3,
+    "top_speed": {
+      "kmh": 310,
+      "plus": true
+    }
+  },
+  "spec_note": "Ferrari's figures. 0–200 km/h takes 10.6 seconds.",
+  "value": {
+    "eur": 450000,
+    "as_of": "2026",
+    "note": "Approximate Italian list price before options, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Ferrari Purosangue 1.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2024 Ferrari Purosangue 4.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "(SGP-Singapore) Private Ferrari Purosangue EW88W 2024-08-25.jpg",
+      "by": "S5A-0043",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "2024 Ferrari Purosangue in Grigio Titanio, front left (Miller).jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Ferrari revealed the Purosangue in September 2022. It is the first Ferrari with four doors and four seats, though Ferrari avoids calling it an SUV.",
+    "Its naturally aspirated 6.5-litre V12 is mounted behind the front axle and makes 725 cv at 7,750 rpm.",
+    "80% of its 716 Nm is available from 2,100 rpm, and it reaches 100 km/h in 3.3 seconds."
+  ],
+  "engineering": [
+    "The V12 (F140IA) is derived from the 812 Superfast's engine, with a redesigned intake, timing and exhaust.",
+    "Its all-wheel-drive system is a development of the one first used in the Ferrari FF.",
+    "The rear doors are hinged at the back and open the opposite way from the front doors."
+  ],
+  "variants": [
+    {
+      "name": "Purosangue",
+      "years": "2022–",
+      "power": "725 cv",
+      "note": "One version so far"
+    },
+    {
+      "name": "812 Superfast",
+      "years": "2017–2023",
+      "power": "800 cv",
+      "note": "Source of its V12",
+      "link": "/ferrari/812-superfast/"
+    },
+    {
+      "name": "Urus",
+      "years": "2018–",
+      "power": "650–800 CV",
+      "note": "Its closest rival",
+      "link": "/lamborghini/urus/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Thoroughbred",
+      "text": "Purosangue is Italian for 'thoroughbred'."
+    },
+    {
+      "title": "No turbos",
+      "text": "Its 725 cv V12 is naturally aspirated."
+    },
+    {
+      "title": "Back-hinged doors",
+      "text": "The rear doors are hinged at the back, like a coach door."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ferrari: Purosangue, unlike any other",
+      "url": "https://ferrari.com/en-EN/corporate/articles/ferrari-purosangue-unlike-any-other"
+    },
+    {
+      "label": "km77: Ferrari Purosangue",
+      "url": "https://www.km77.com/coches/ferrari/purosangue/2023/informacion?amp=1"
+    },
+    {
+      "label": "Wikipedia: Ferrari Purosangue",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_Purosangue"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

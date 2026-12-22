@@ -1,0 +1,169 @@
+{
+  "make": "Chevrolet",
+  "model": "Corvette (C8)",
+  "slug": "corvette-c8",
+  "generation": "C8",
+  "years": "2020–",
+  "year_start": 2020,
+  "year_end": null,
+  "body": "Coupe / Convertible",
+  "origin": "USA",
+  "category": "Sports car",
+  "tags": [
+    "V8",
+    "Naturally aspirated",
+    "Mid engine",
+    "RWD",
+    "Dual-clutch"
+  ],
+  "tagline": "The first mid-engined production Corvette, now with a 6.7-litre V8 as standard.",
+  "specs": {
+    "engine": "6.7 L V8 (LS6)",
+    "config": "V8",
+    "displacement_cc": 6700,
+    "power": {
+      "hp": 535,
+      "rpm": "6,100"
+    },
+    "torque": {
+      "lbft": 520,
+      "rpm": "4,600"
+    },
+    "transmission": "8-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine"
+  },
+  "spec_note": "Chevrolet's figures for the 2027 Stingray with the new LS6 engine. From 2020 to 2026 the Stingray used the 6.2-litre LT2 with 490 hp, or 495 hp with the performance exhaust.",
+  "value": {
+    "eur": 63000,
+    "as_of": "2026",
+    "note": "US starting price of a 2027 Stingray coupe ($73,495 with destination), converted to euros. European prices are higher."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2021 Chevrolet Corvette C8.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2022 Chevrolet Corvette C8.jpg",
+      "by": "Calreyn88",
+      "lic": "CC0"
+    },
+    {
+      "file": "2021 Cunningham 60th Anniversary C8 Corvette, front right.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "2023 Chevrolet Corvette C8 Stingray Auto gfos25.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The eighth-generation Corvette moved the engine behind the seats for the first time in a production Corvette. It went on sale as a 2020 model.",
+    "For 2027 the Stingray gets the LS6, the first of a new, sixth generation of Chevrolet small-block V8s: 6.7 litres, 535 hp and 520 lb-ft.",
+    "The C8 family now runs from the Stingray to the hybrid E-Ray, the flat-plane-crank Z06, and the twin-turbo ZR1 and ZR1X."
+  ],
+  "engineering": [
+    "Chevrolet says the LS6's 520 lb-ft is the highest torque of any naturally aspirated production V8.",
+    "Every C8 uses an eight-speed dual-clutch gearbox; there is no manual.",
+    "The E-Ray and ZR1X add an electric motor on the front axle, giving the Corvette all-wheel drive for the first time."
+  ],
+  "variants": [
+    {
+      "name": "Stingray (LT2)",
+      "years": "2020–2026",
+      "power": "490–495 hp",
+      "note": "6.2-litre V8"
+    },
+    {
+      "name": "Stingray (LS6)",
+      "years": "2027–",
+      "power": "535 hp",
+      "note": "New 6.7-litre V8"
+    },
+    {
+      "name": "Grand Sport / Grand Sport X",
+      "years": "2027–",
+      "power": "535 hp",
+      "note": "Returns with the LS6; the X has eAWD"
+    },
+    {
+      "name": "E-Ray",
+      "years": "2024–",
+      "power": "655 hp",
+      "note": "Hybrid, all-wheel drive"
+    },
+    {
+      "name": "Z06",
+      "years": "2023–",
+      "power": "670 hp",
+      "note": "5.5-litre flat-plane-crank V8"
+    },
+    {
+      "name": "ZR1",
+      "years": "2025–",
+      "power": "1,064 hp",
+      "note": "Twin-turbo 5.5-litre V8"
+    },
+    {
+      "name": "ZR1X",
+      "years": "2026–",
+      "power": "1,250 hp",
+      "note": "ZR1 plus a front electric motor"
+    },
+    {
+      "name": "Corvette Z06 (C6)",
+      "years": "2006–2013",
+      "power": "505 hp",
+      "note": "An older front-engined Corvette",
+      "link": "/chevrolet/corvette-z06-c6/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Engine moved back",
+      "text": "The C8 is the first production Corvette with a mid-mounted engine."
+    },
+    {
+      "title": "200 mph base car",
+      "text": "A 2027 Stingray with the new LS6 passed 200 mph in testing."
+    },
+    {
+      "title": "Sixth small-block",
+      "text": "The LS6 is only the sixth generation of Chevrolet's small-block V8 in 72 years."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Chevrolet: deep dive on the 2027 Corvette's next-generation V8",
+      "url": "https://news.chevrolet.com/newsroom.detail.html/Pages/topic/us/en/2026/mar/0326-Deep-dive-2027-Chevrolet-Corvettes-next-generation-V8.html"
+    },
+    {
+      "label": "Edmunds: 2027 Corvette Stingray track tested",
+      "url": "https://www.edmunds.com/car-news/2027-chevrolet-corvette-stingray-track-tested.html"
+    },
+    {
+      "label": "Edmunds: Stingray vs E-Ray vs Z06 vs ZR1",
+      "url": "https://edmunds.com/car-news/chevy-corvette-stingray-e-ray-z06-zr1-comparison.html"
+    },
+    {
+      "label": "Cars.com: 2027 Corvette",
+      "url": "https://www.cars.com/research/chevrolet-corvette-2027/"
+    },
+    {
+      "label": "Wikipedia: Chevrolet Corvette (C8)",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

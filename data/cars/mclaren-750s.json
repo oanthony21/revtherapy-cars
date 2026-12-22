@@ -1,0 +1,141 @@
+{
+  "make": "McLaren",
+  "model": "750S",
+  "slug": "750s",
+  "generation": "750S",
+  "years": "2023–",
+  "year_start": 2023,
+  "year_end": null,
+  "body": "Coupe / Spider",
+  "origin": "United Kingdom",
+  "category": "Twin-turbo supercar",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "RWD",
+    "Carbon tub"
+  ],
+  "tagline": "The 720S made lighter and stronger: 750 PS, 800 Nm and 0–100 km/h in 2.8 seconds.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8 (M840T)",
+    "config": "V8",
+    "displacement_cc": 3994,
+    "power": {
+      "ps": 750,
+      "rpm": "7,500"
+    },
+    "torque": {
+      "nm": 800,
+      "rpm": "5,500"
+    },
+    "transmission": "7-speed dual-clutch (SSG)",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.8,
+    "top_speed": {
+      "kmh": 332
+    },
+    "weight_kg": 1389
+  },
+  "spec_note": "McLaren's figures for the coupe. 1,389 kg is the DIN kerb weight; the lightest dry weight is 1,277 kg. 0–200 km/h takes 7.2 seconds.",
+  "value": {
+    "eur": 280000,
+    "as_of": "2026",
+    "note": "Rough new price before options, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "McLaren 750S (53048147656).jpg",
+    "by": "Andrew Basterfield",
+    "lic": "CC BY-SA 2.0"
+  },
+  "gallery": [
+    {
+      "file": "2024 McLaren 750S 2.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "McLaren 750S Washington DC Metro Area, USA.jpg",
+      "by": "OWS Photography",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "2024 McLaren 750S Spider.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "McLaren launched the 750S in April 2023 as the successor to the 720S, in coupe and Spider form.",
+    "McLaren called it its lightest and most powerful series-production supercar at launch, with 750 PS and 800 Nm from a twin-turbo 4.0-litre V8.",
+    "It reaches 100 km/h in 2.8 seconds, 200 km/h in 7.2 seconds and a top speed of 332 km/h."
+  ],
+  "engineering": [
+    "It is built around McLaren's carbon-fibre Monocage II tub, with the M840T V8 mounted behind the cabin.",
+    "The seven-speed gearbox gained revised ratios to sharpen acceleration.",
+    "McLaren quotes both a dry weight (1,277 kg) and a full-fluid DIN kerb weight (1,389 kg) for the coupe."
+  ],
+  "variants": [
+    {
+      "name": "750S Coupe",
+      "years": "2023–",
+      "power": "750 PS",
+      "note": "1,389 kg kerb weight"
+    },
+    {
+      "name": "750S Spider",
+      "years": "2023–",
+      "power": "750 PS",
+      "note": "Folding hard top"
+    },
+    {
+      "name": "720S",
+      "years": "2017–2023",
+      "power": "720 PS",
+      "note": "The car it replaced"
+    },
+    {
+      "name": "P1",
+      "years": "2013–2015",
+      "power": "916 PS",
+      "note": "McLaren's hybrid hypercar",
+      "link": "/mclaren/p1/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Lightest and strongest",
+      "text": "At launch it was the lightest and most powerful series-production McLaren supercar."
+    },
+    {
+      "title": "Two weights",
+      "text": "McLaren publishes both dry and kerb weights, which few makers do."
+    },
+    {
+      "title": "Same speed, both bodies",
+      "text": "Coupe and Spider share the 332 km/h top speed and 2.8 s sprint."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Carscoops: McLaren 750S debuts",
+      "url": "https://www.carscoops.com/2023/04/new-2024-mclaren-750s-debuts-as-lightest-and-most-powerful-production-supercar-from-brand/"
+    },
+    {
+      "label": "Supercars.net: McLaren 750S specifications",
+      "url": "https://www.supercars.net/blog/mclaren-announces-the-2024-750s"
+    },
+    {
+      "label": "Wikipedia: McLaren 750S",
+      "url": "https://en.wikipedia.org/wiki/McLaren_750S"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

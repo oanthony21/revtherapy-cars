@@ -1,0 +1,152 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "AMG G 63",
+  "slug": "amg-g-63",
+  "generation": "W463A",
+  "years": "2018–",
+  "year_start": 2018,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "Germany",
+  "category": "Super SUV",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "Mild hybrid",
+    "AWD",
+    "Off-road"
+  ],
+  "tagline": "The boxy off-roader turned status symbol: a hand-built twin-turbo V8 with 585 PS and three locking differentials.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8 + 48 V mild hybrid",
+    "config": "V8",
+    "displacement_cc": 3982,
+    "power": {
+      "ps": 585,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 850,
+      "rpm": "2,500–3,500"
+    },
+    "transmission": "9-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 4.4,
+    "top_speed": {
+      "kmh": 220,
+      "limited": true
+    }
+  },
+  "spec_note": "Figures for the 2024 facelift. The 48-volt starter-generator can add 20 PS and 200 Nm for short bursts. With the AMG Performance package: 4.3 s and up to 240 km/h.",
+  "value": {
+    "eur": 200000,
+    "as_of": "2026",
+    "note": "Approximate German new price after the 2024 facelift."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Mercedes-AMG G 63 (2024–) DSC 0681.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2025 Mercedes-Benz G 63 AMG front.jpg",
+      "by": "LuvsMG481",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2025 Mercedes-Benz G 63 AMG rear.jpg",
+      "by": "LuvsMG481",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2018 Mercedes-AMG G 63 4MATIC Automatic 4.0 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The G-Class has been built in Graz, Austria, since 1979. The current W463A version arrived in 2018, and the AMG G 63 is the version most buyers choose.",
+    "Its hand-built 4.0-litre twin-turbo V8 makes 585 PS and 850 Nm.",
+    "The 2024 facelift added a 48-volt mild-hybrid system, a revised interior and updated suspension, while keeping the familiar boxy shape."
+  ],
+  "engineering": [
+    "Even the AMG version keeps a ladder frame and three locking differentials for serious off-road use.",
+    "AMG engines follow the 'one man, one engine' principle: one technician builds each V8 and signs it.",
+    "The integrated starter-generator fills in the moment before the turbos build boost."
+  ],
+  "variants": [
+    {
+      "name": "G 63 (W463A)",
+      "years": "2018–2024",
+      "power": "585 PS",
+      "note": "First version of the current car"
+    },
+    {
+      "name": "G 63 facelift",
+      "years": "2024–",
+      "power": "585 PS",
+      "note": "48 V mild hybrid"
+    },
+    {
+      "name": "G 63 4×4²",
+      "years": "2022–",
+      "power": "585 PS",
+      "note": "Portal axles, huge ground clearance"
+    },
+    {
+      "name": "G 580 with EQ Technology",
+      "years": "2024–",
+      "power": "587 PS",
+      "note": "Electric G-Class with four motors"
+    },
+    {
+      "name": "Urus",
+      "years": "2018–",
+      "power": "650–800 CV",
+      "note": "A super SUV rival",
+      "link": "/lamborghini/urus/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Since 1979",
+      "text": "The G-Class has been made in Graz since 1979."
+    },
+    {
+      "title": "Three lockers",
+      "text": "It keeps three locking differentials, even in AMG form."
+    },
+    {
+      "title": "Signed engine",
+      "text": "Each AMG V8 carries the signature of the person who built it."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mercedes-AMG: G 63",
+      "url": "https://customerracing.mercedes-amg.com/en/g-class-suv"
+    },
+    {
+      "label": "L'argus: Mercedes G-Class 2024 facelift",
+      "url": "https://www.largus.fr/actualite-automobile/le-mercedes-classe-g-s-offre-un-restylage-pour-ses-45-ans-30032920.html"
+    },
+    {
+      "label": "Top Gear: new Mercedes-AMG G63",
+      "url": "https://www.topgear.com/car-news/suvs/new-585bhp-mercedes-amg-g63-has-supercar-spec-suspension-and-a-gnarly-offroad-pro"
+    },
+    {
+      "label": "Wikipedia: Mercedes-Benz G-Class",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

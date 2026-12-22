@@ -1,0 +1,146 @@
+{
+  "make": "Lamborghini",
+  "model": "Temerario",
+  "slug": "temerario",
+  "generation": "Temerario",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "Coupe",
+  "origin": "Italy",
+  "category": "Hybrid supercar",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "Plug-in hybrid",
+    "AWD",
+    "10,000 rpm"
+  ],
+  "tagline": "The Huracán's successor: a twin-turbo V8 that revs to 10,000 rpm, three electric motors and 920 CV.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8 + 3 electric motors",
+    "config": "V8",
+    "displacement_cc": 3995,
+    "power": {
+      "ps": 920
+    },
+    "torque": {
+      "nm": 730,
+      "rpm": "4,000–7,000",
+      "note": "petrol engine alone"
+    },
+    "transmission": "8-speed dual-clutch",
+    "drivetrain": "AWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.7,
+    "top_speed": {
+      "kmh": 343
+    }
+  },
+  "spec_note": "920 CV is the combined output (Lamborghini). The V8 alone makes 800 CV between 9,000 and 9,750 rpm.",
+  "value": {
+    "eur": 300000,
+    "as_of": "2026",
+    "note": "Approximate new price before options, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Lamborghini Temerario.jpg",
+    "by": "Alexandre Prevot",
+    "lic": "CC BY-SA 2.0"
+  },
+  "gallery": [
+    {
+      "file": "Lamborghini Temerario MYLE Festival 2025 DSC 9639.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Lamborghini Temerario 2025 5.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Lamborghini Temerario IMG 5358.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Temerario replaces the Huracán. It is the second model in Lamborghini's High-Performance Electrified Vehicle range, after the Revuelto.",
+    "It swaps the Huracán's V10 for a new twin-turbo V8 designed in Sant'Agata Bolognese, combined with three electric motors for 920 CV in total.",
+    "Lamborghini quotes 0–100 km/h in 2.7 seconds and a top speed of 343 km/h."
+  ],
+  "engineering": [
+    "The V8, code L411, has a flat-plane crankshaft and its two turbochargers sit inside the 'V' (a 'hot V' layout). Lamborghini says it is the only production supercar engine that revs to 10,000 rpm.",
+    "Two electric motors drive the front wheels, and a third sits between the engine and gearbox, so the car is all-wheel drive.",
+    "A small battery of about 3.8 kWh gives only a short electric range; it is there mainly for performance."
+  ],
+  "variants": [
+    {
+      "name": "Temerario",
+      "years": "2024–",
+      "power": "920 CV",
+      "note": "Standard car"
+    },
+    {
+      "name": "Temerario Alleggerita",
+      "years": "2024–",
+      "power": "920 CV",
+      "note": "Lightweight package with more aero"
+    },
+    {
+      "name": "Huracán",
+      "years": "2014–2024",
+      "power": "610–640 CV",
+      "note": "The V10 car it replaced",
+      "link": "/lamborghini/huracan/"
+    },
+    {
+      "name": "Revuelto",
+      "years": "2023–",
+      "power": "1,015 CV",
+      "note": "Its V12 hybrid big brother",
+      "link": "/lamborghini/revuelto/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "10,000 rpm",
+      "text": "The Temerario's V8 is the only production supercar engine able to reach 10,000 rpm."
+    },
+    {
+      "title": "V8 for a V10",
+      "text": "It loses two cylinders compared with the Huracán but gains about 300 CV."
+    },
+    {
+      "title": "Police car",
+      "text": "A Temerario has joined the Italian State Police fleet."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Lamborghini: Temerario",
+      "url": "https://lamborghini.com/en-en/models/temerario"
+    },
+    {
+      "label": "Lamborghini: Temerario, a mechanical masterpiece",
+      "url": "https://www.lamborghini.com/en-en/news/lamborghini-temerario-a-mechanical-masterpiece"
+    },
+    {
+      "label": "Lamborghini Media: Temerario launch in India (engine data)",
+      "url": "https://media.lamborghini.com/english/multimedia/temerario-roars-into-india--920-cv-of-electrifying-performance/s/fdbae061-e882-4add-8bf8-3d9bd57eccd8"
+    },
+    {
+      "label": "Wikipedia: Lamborghini Temerario",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Temerario"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,150 @@
+{
+  "make": "Volkswagen",
+  "model": "Golf GTE (Mk7)",
+  "slug": "golf-gte-mk7",
+  "generation": "Golf VII",
+  "years": "2014–2020",
+  "year_start": 2014,
+  "year_end": 2020,
+  "body": "Hatchback",
+  "origin": "Germany",
+  "category": "Hot hatch",
+  "tags": [
+    "Plug-in hybrid",
+    "Turbo",
+    "FWD",
+    "DSG"
+  ],
+  "tagline": "The plug-in member of the GTI family: 204 PS, 350 Nm and about 50 km on electric power. Rev.Therapy's own car.",
+  "specs": {
+    "engine": "1.4 L TSI turbo + electric motor",
+    "config": "I4",
+    "displacement_cc": 1395,
+    "power": {
+      "ps": 204
+    },
+    "torque": {
+      "nm": 350
+    },
+    "transmission": "6-speed DSG",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 7.6,
+    "top_speed": {
+      "kmh": 222
+    },
+    "weight_kg": 1615
+  },
+  "spec_note": "System output of the 2019 Golf GTE: a 150 PS 1.4 TSI plus a 102 PS electric motor. In electric mode it is limited to 130 km/h.",
+  "value": {
+    "eur": 18000,
+    "as_of": "2026",
+    "note": "Rough 2026 used-market estimate for a 2019 car in good condition."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "VW Golf GTE (VII, Facelift) – f 18042021.jpg",
+    "by": "M 93",
+    "lic": "CC BY-SA 3.0 de"
+  },
+  "gallery": [
+    {
+      "file": "VW Golf GTE (VII, Facelift) – h 18042021.jpg",
+      "by": "M 93",
+      "lic": "CC BY-SA 3.0 de"
+    },
+    {
+      "file": "2017 Volkswagen Golf GTE S-A 1.4.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "VW Golf VII GTE (side) (1).jpg",
+      "by": "Fiver, der Hellseher",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Volkswagen launched the Golf GTE in 2014 as the third 'GT' Golf, after the GTI and GTD. It is a plug-in hybrid with the same sporty styling cues, in blue instead of red.",
+    "A 150 PS 1.4 TSI and a 102 PS electric motor give 204 PS and 350 Nm together, enough for 0–100 km/h in 7.6 seconds and 222 km/h.",
+    "Its battery gives roughly 45–50 km of electric driving. The car on this page is the generation Rev.Therapy drives every day: a 2019 GTE."
+  ],
+  "engineering": [
+    "The electric motor sits between the petrol engine and the six-speed DSG gearbox, so both can drive the front wheels together.",
+    "The lithium-ion battery (about 8.7 kWh gross) sits under the rear seat.",
+    "The GTE button switches to a sport mode that uses both power sources at once; E-mode keeps it fully electric up to 130 km/h."
+  ],
+  "variants": [
+    {
+      "name": "Golf GTE",
+      "years": "2014–2017",
+      "power": "204 PS",
+      "note": "Original Mk7"
+    },
+    {
+      "name": "Golf GTE (facelift)",
+      "years": "2017–2020",
+      "power": "204 PS",
+      "note": "Mk7.5 styling, updated tech"
+    },
+    {
+      "name": "Golf GTE (Mk8)",
+      "years": "2020–",
+      "power": "245 PS",
+      "note": "Next generation, 13 kWh battery"
+    },
+    {
+      "name": "Golf GTI (Mk7)",
+      "years": "2013–2020",
+      "power": "220–310 PS",
+      "note": "Its petrol sister",
+      "link": "/volkswagen/golf-gti-mk7/"
+    },
+    {
+      "name": "Golf GTI (Mk8)",
+      "years": "2020–",
+      "power": "245–325 PS",
+      "note": "The current GTI",
+      "link": "/volkswagen/golf-gti-mk8/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "The third GT",
+      "text": "After the GTI and GTD, the GTE was the third sporty 'GT' Golf."
+    },
+    {
+      "title": "Blue, not red",
+      "text": "GTE details are blue where a GTI's are red."
+    },
+    {
+      "title": "Our car",
+      "text": "Rev.Therapy runs a 2019 Golf GTE."
+    }
+  ],
+  "sources": [
+    {
+      "label": "InsideEVs: just the facts, Volkswagen Golf GTE",
+      "url": "https://insideevs.com/news/323342/just-the-facts-volkswagen-golf-gte/"
+    },
+    {
+      "label": "auto motor und sport: VW Golf GTE test data",
+      "url": "https://www.auto-motor-und-sport.de/test/vw-golf-gte/technische-daten/"
+    },
+    {
+      "label": "auto-data.net: Golf VII facelift GTE (2019)",
+      "url": "https://www.auto-data.net/en/volkswagen-golf-vii-5-door-facelift-2017-gte-1.4-tsi-204hp-plug-in-hybrid-dsg-opf-52612"
+    },
+    {
+      "label": "Wikipedia: Volkswagen Golf Mk7",
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk7"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

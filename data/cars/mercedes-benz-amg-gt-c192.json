@@ -1,0 +1,144 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "AMG GT (2nd gen)",
+  "slug": "amg-gt-c192",
+  "generation": "C192",
+  "years": "2023–",
+  "year_start": 2023,
+  "year_end": null,
+  "body": "Coupe (2+2)",
+  "origin": "Germany",
+  "category": "Grand tourer",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "AWD",
+    "2+2"
+  ],
+  "tagline": "The second AMG GT grew up into a 2+2 grand tourer with all-wheel drive and 585 PS.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8",
+    "config": "V8",
+    "displacement_cc": 3982,
+    "power": {
+      "ps": 585,
+      "rpm": "5,500–6,500"
+    },
+    "torque": {
+      "nm": 800,
+      "rpm": "2,500–5,000"
+    },
+    "transmission": "9-speed MCT",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.2,
+    "top_speed": {
+      "kmh": 315,
+      "limited": true
+    }
+  },
+  "spec_note": "Mercedes-AMG's figures for the GT 63 4MATIC+ Coupé.",
+  "value": {
+    "eur": 180000,
+    "as_of": "2026",
+    "note": "Approximate new price of a GT 63 4MATIC+ in Germany."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "The frontview of Mercedes-AMG GT 63 4MATIC+ Coupé (C192).jpg",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Mercedes-AMG GT 63 4MATIC+ Coupé (C192) rear.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mercedes-AMG GT 63, Auto 2024, Zurich (PANA0088).jpg",
+      "by": "Matti Blume",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 Mercedes-Benz AMG GT back.jpg",
+      "by": "Teves 9",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second-generation AMG GT Coupé was revealed in 2023. Unlike the first, two-seat car, it is a 2+2 and shares its platform with the SL roadster.",
+    "The GT 63 4MATIC+ has a 585 PS twin-turbo V8 and reaches 100 km/h in 3.2 seconds, with a top speed of 315 km/h.",
+    "Deliveries of the GT 63 began in January 2024, with the 476 PS GT 55 following later."
+  ],
+  "engineering": [
+    "All-wheel drive (AMG Performance 4MATIC+) is standard on the V8 versions, a first for the GT coupe.",
+    "Active roll stabilisation and rear-wheel steering help disguise the extra size and weight.",
+    "Each V8 is hand-built in Affalterbach under AMG's 'one man, one engine' principle."
+  ],
+  "variants": [
+    {
+      "name": "AMG GT 43",
+      "years": "2024–",
+      "power": "421 PS",
+      "note": "Four-cylinder, rear-wheel drive"
+    },
+    {
+      "name": "AMG GT 55 4MATIC+",
+      "years": "2024–",
+      "power": "476 PS",
+      "note": "3.9 s, 295 km/h"
+    },
+    {
+      "name": "AMG GT 63 4MATIC+",
+      "years": "2023–",
+      "power": "585 PS",
+      "note": "3.2 s, 315 km/h"
+    },
+    {
+      "name": "AMG GT 63 S E Performance",
+      "years": "2024–",
+      "power": "816 PS",
+      "note": "Plug-in hybrid"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Two more seats",
+      "text": "The second-generation GT added two small rear seats."
+    },
+    {
+      "title": "Shared with the SL",
+      "text": "It uses the same platform as the current Mercedes-AMG SL."
+    },
+    {
+      "title": "Four-cylinder too",
+      "text": "A GT 43 with a four-cylinder engine joined the range."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mercedes-AMG: GT Coupé",
+      "url": "https://mercedes-amg.com/en/vehicles/gt/coupe.html"
+    },
+    {
+      "label": "auto motor und sport: AMG GT 63 test data",
+      "url": "https://www.auto-motor-und-sport.de/test/mercedes-amg-gt-63-4matic/technische-daten/"
+    },
+    {
+      "label": "WardsAuto: new AMG GT coupe unveiled",
+      "url": "https://www.wardsauto.com/news/archive-wards-mercedes-unveils-new-amg-gt-coupe-in-monterey/797305/"
+    },
+    {
+      "label": "Wikipedia: Mercedes-AMG GT",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

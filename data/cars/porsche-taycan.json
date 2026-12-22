@@ -1,0 +1,156 @@
+{
+  "make": "Porsche",
+  "model": "Taycan",
+  "slug": "taycan",
+  "generation": "Taycan (J1)",
+  "years": "2019–",
+  "year_start": 2019,
+  "year_end": null,
+  "body": "Saloon / Estate",
+  "origin": "Germany",
+  "category": "Electric sports saloon",
+  "tags": [
+    "Electric",
+    "AWD",
+    "800-volt",
+    "2-speed gearbox"
+  ],
+  "tagline": "Porsche's first electric car, and in Turbo GT form the most powerful production Porsche: up to 1,108 PS.",
+  "specs": {
+    "engine": "Two electric motors",
+    "config": "Electric",
+    "power": {
+      "ps": 1108
+    },
+    "transmission": "2-speed (rear axle)",
+    "drivetrain": "AWD",
+    "layout": "Dual motor",
+    "zero_to_100": 2.2,
+    "top_speed": {
+      "kmh": 305
+    }
+  },
+  "spec_note": "Figures for the Taycan Turbo GT with Weissach package. 1,108 PS is available for up to two seconds with Launch Control and Overboost; the continuous output is 580 kW (789 PS). Without the Weissach package: 2.3 s and 290 km/h.",
+  "value": {
+    "eur": 230000,
+    "as_of": "2026",
+    "note": "Approximate German new price for a Turbo GT, 2026. Other Taycans start far lower."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Porsche Taycan Turbo GT (53877763941).jpg",
+    "by": "David Merrett",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "Porsche Taycan Turbo GT MYLE Festival 2025 DSC 9441.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2025 Porsche Taycan Turbo GT - 01.jpg",
+      "by": "Oleg Yunakov",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Porsche Taycan IAA 2019 JM 0774.jpg",
+      "by": "Johannes Maximilian",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Taycan was Porsche's first all-electric production car, revealed in 2019. It is offered as a saloon and as Sport Turismo and Cross Turismo estates.",
+    "The 2024 update raised power and range across the range. The Turbo S makes up to 952 PS, and the new Turbo GT up to 1,108 PS.",
+    "Porsche calls the Turbo GT its most powerful production car. With the Weissach package it reaches 100 km/h in 2.2 seconds and 200 km/h in 6.4 seconds."
+  ],
+  "engineering": [
+    "Like the Audi e-tron GT, it uses an 800-volt architecture, which allows fast charging.",
+    "Unusually for an electric car, the rear motor drives through a two-speed gearbox.",
+    "The Turbo GT's Attack Mode gives 120 kW of extra power for ten seconds at a time."
+  ],
+  "variants": [
+    {
+      "name": "Taycan (RWD)",
+      "years": "2019–",
+      "power": "",
+      "note": "Single rear motor"
+    },
+    {
+      "name": "Taycan 4S",
+      "years": "2019–",
+      "power": "",
+      "note": "Dual motor, AWD"
+    },
+    {
+      "name": "Taycan GTS",
+      "years": "2021–",
+      "power": "",
+      "note": "Sportier tune"
+    },
+    {
+      "name": "Taycan Turbo S",
+      "years": "2019–",
+      "power": "952 PS",
+      "note": "2.4 s to 100 km/h (2024 update)"
+    },
+    {
+      "name": "Taycan Turbo GT",
+      "years": "2024–",
+      "power": "1,108 PS",
+      "note": "Most powerful production Porsche"
+    },
+    {
+      "name": "Sport Turismo / Cross Turismo",
+      "years": "2021–",
+      "power": "",
+      "note": "Estate and raised estate bodies"
+    },
+    {
+      "name": "RS e-tron GT",
+      "years": "2021–",
+      "power": "up to 925 PS",
+      "note": "Its Audi sister car",
+      "link": "/audi/rs-e-tron-gt/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Most powerful Porsche",
+      "text": "The Turbo GT is the most powerful production car Porsche has built."
+    },
+    {
+      "title": "Two gears",
+      "text": "The rear motor uses a two-speed gearbox, rare for an EV."
+    },
+    {
+      "title": "Records",
+      "text": "In 2024 the Turbo GT with Weissach package set three track records on three continents."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Porsche Newsroom: Taycan Turbo GT, the most powerful production Porsche",
+      "url": "https://newsroom.porsche.com/en/2025/products/porsche-taycan-turbo-gt-most-powerful-poduction-porsche-38431.html"
+    },
+    {
+      "label": "Porsche Christophorus: what makes the Taycan Turbo GT",
+      "url": "https://newsroom.porsche.com/christophorus/en/2024/413/taycan-turbo-gt.html"
+    },
+    {
+      "label": "Motor1: Porsche Taycan Turbo GT",
+      "url": "https://es.motor1.com/news/711853/porsche-taycan-turbo-gt-1108cv/"
+    },
+    {
+      "label": "Wikipedia: Porsche Taycan",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Taycan"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

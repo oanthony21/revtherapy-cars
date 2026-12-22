@@ -1,0 +1,153 @@
+{
+  "make": "Porsche",
+  "model": "718 Cayman GT4 RS",
+  "slug": "718-cayman-gt4-rs",
+  "generation": "982",
+  "years": "2021–2025",
+  "year_start": 2021,
+  "year_end": 2025,
+  "body": "Coupe",
+  "origin": "Germany",
+  "category": "Sports car",
+  "tags": [
+    "Flat-six",
+    "Naturally aspirated",
+    "9,000 rpm",
+    "PDK",
+    "Mid engine"
+  ],
+  "tagline": "The 911 GT3's 9,000 rpm engine in the mid-engined Cayman: 500 PS, 1,415 kg, and the last great combustion Cayman.",
+  "specs": {
+    "engine": "4.0 L flat-six",
+    "config": "Flat-6",
+    "displacement_cc": 3996,
+    "power": {
+      "ps": 500,
+      "rpm": "8,400"
+    },
+    "torque": {
+      "nm": 450,
+      "rpm": "6,750"
+    },
+    "redline": "9,000",
+    "transmission": "7-speed PDK",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 3.4,
+    "top_speed": {
+      "kmh": 315
+    },
+    "weight_kg": 1415
+  },
+  "spec_note": "Porsche's figures. It was only available with the PDK gearbox.",
+  "value": {
+    "eur": 190000,
+    "as_of": "2026",
+    "note": "Rough 2026 market estimate. The German list price was €141,338 at launch; production has ended."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2022 Porsche Cayman GT4 RS.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2022 Porsche 718 Cayman GT4 RS 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 Porsche 718 Cayman GT4 RS JCR.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "2022 Porsche 718 Cayman GT4 RS Weissach Yellow.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Porsche revealed the 718 Cayman GT4 RS at the Los Angeles show in November 2021. It was the most extreme Cayman ever built.",
+    "It uses the naturally aspirated 4.0-litre flat-six from the 992 911 GT3, with 500 PS at 8,400 rpm and a 9,000 rpm limit.",
+    "Production of the 718 family ended in 2025, which makes the GT4 RS the last and fastest of the combustion Caymans."
+  ],
+  "engineering": [
+    "Its engine takes air through intakes where the rear side windows would normally be, so the intake roar is right behind the driver's ears.",
+    "Carbon-fibre parts, lighter carpets and less insulation make it 35 kg lighter than the 718 Cayman GT4.",
+    "On the Nürburgring Nordschleife it lapped in 7:09.300 on the full 20.832 km layout, 23.6 seconds faster than the GT4."
+  ],
+  "variants": [
+    {
+      "name": "718 Cayman GT4",
+      "years": "2019–2025",
+      "power": "420 PS",
+      "note": "Manual or PDK"
+    },
+    {
+      "name": "718 Cayman GT4 RS",
+      "years": "2021–2025",
+      "power": "500 PS",
+      "note": "PDK only"
+    },
+    {
+      "name": "GT4 RS Weissach package",
+      "years": "2021–2025",
+      "power": "500 PS",
+      "note": "More carbon, titanium exhaust"
+    },
+    {
+      "name": "718 Cayman GT4 RS Clubsport",
+      "years": "2022–",
+      "power": "500 PS",
+      "note": "Race-only version"
+    },
+    {
+      "name": "911 GT3 RS (992)",
+      "years": "2022–",
+      "power": "525 PS",
+      "note": "Uses a related engine",
+      "link": "/porsche/911-gt3-rs/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Windows into intakes",
+      "text": "The rear side windows were replaced by air intakes for the engine."
+    },
+    {
+      "title": "7:04.511",
+      "text": "Its time on the shorter 20.6 km Nordschleife layout, the old benchmark."
+    },
+    {
+      "title": "End of an era",
+      "text": "The 718 Cayman and Boxster ended production in 2025, before an electric successor."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Porsche Newsroom: the new 718 Cayman GT4 RS",
+      "url": "https://newsroom.porsche.com/en/2021/products/porsche-718-cayman-gt4-rs-la-auto-show-26459.html"
+    },
+    {
+      "label": "Porsche: 718 Cayman GT4 RS technical data",
+      "url": "https://porsche.com/international/models/718/718-cayman-gt4-rs"
+    },
+    {
+      "label": "Motor1: Porsche ending gas Boxster and Cayman production",
+      "url": "https://www.motor1.com/news/760364/porsche-ending-gas-boxster-cayman-production/"
+    },
+    {
+      "label": "Wikipedia: Porsche Cayman",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Cayman"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}
