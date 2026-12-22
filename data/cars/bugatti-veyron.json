@@ -1,0 +1,152 @@
+{
+  "make": "Bugatti",
+  "model": "Veyron 16.4",
+  "slug": "veyron",
+  "generation": "Veyron",
+  "years": "2005–2015",
+  "year_start": 2005,
+  "year_end": 2015,
+  "body": "Coupe / Roadster",
+  "origin": "France",
+  "category": "W16 hypercar",
+  "tags": [
+    "W16",
+    "Quad-turbo",
+    "AWD"
+  ],
+  "tagline": "The car that started the hypercar era: 1,001 PS, 407 km/h, and later a 431 km/h world record.",
+  "specs": {
+    "engine": "8.0 L W16 quad-turbo",
+    "config": "W16",
+    "displacement_cc": 7993,
+    "power": {
+      "ps": 1001,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 1250
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "AWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.5,
+    "top_speed": {
+      "kmh": 407
+    }
+  },
+  "spec_note": "Bugatti's figures for the original Veyron 16.4 coupe. 0–200 km/h takes 7.3 seconds. A special 'speed key' unlocks the top-speed mode.",
+  "value": {
+    "eur": 1800000,
+    "as_of": "2026",
+    "note": "Rough market estimate for an original Veyron 16.4 coupe, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2008 Bugatti Veyron 16.4.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Bugatti (6197074274).jpg",
+      "by": "Ben",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "2008 Bugatti Veyron.jpg",
+      "by": "UltraTech66",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2008 Bugatti Veyron 16.4 in Blue and Silver, front left (New Canaan).jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Veyron 16.4 went into production in 2005 as the first production car with more than 1,000 PS and a top speed over 400 km/h. It was the fastest series-production car in the world at launch.",
+    "Its 8.0-litre W16 with four turbochargers made 1,001 PS, enough for 0–100 km/h in 2.5 seconds and 407 km/h flat out.",
+    "Bugatti built 450 Veyrons over ten years: 300 coupes and 150 Grand Sport roadsters. The last one, a Grand Sport Vitesse called 'La Finale', was shown at Geneva in 2015."
+  ],
+  "engineering": [
+    "The W16 has four turbochargers and needs ten radiators to keep it cool.",
+    "To go beyond normal top speed, the driver turns a separate speed key, which lowers the car and flattens the rear wing.",
+    "The Super Sport of 2010 raised power to 1,200 PS and 1,500 Nm with larger turbos and intercoolers. It set a record of 431.072 km/h at Ehra-Lessien; customer cars are limited to 415 km/h."
+  ],
+  "variants": [
+    {
+      "name": "Veyron 16.4",
+      "years": "2005–2011",
+      "power": "1,001 PS",
+      "note": "Original coupe, 407 km/h"
+    },
+    {
+      "name": "Veyron 16.4 Grand Sport",
+      "years": "2009–2015",
+      "power": "1,001 PS",
+      "note": "Targa-roof roadster"
+    },
+    {
+      "name": "Veyron 16.4 Super Sport",
+      "years": "2010–2011",
+      "power": "1,200 PS",
+      "note": "431.072 km/h record car, customer cars 415 km/h"
+    },
+    {
+      "name": "Veyron 16.4 Grand Sport Vitesse",
+      "years": "2012–2015",
+      "power": "1,200 PS",
+      "note": "Fastest open car of its time, 410 km/h"
+    },
+    {
+      "name": "Chiron",
+      "years": "2016–2024",
+      "power": "1,500 PS",
+      "note": "Its successor",
+      "link": "/bugatti/chiron/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "431.072 km/h",
+      "text": "The Veyron Super Sport set a production car speed record on 3 July 2010."
+    },
+    {
+      "title": "450 built",
+      "text": "Bugatti built 300 Veyron coupes and 150 Grand Sport roadsters."
+    },
+    {
+      "title": "Car of the Decade",
+      "text": "Top Gear named the Veyron its car of the decade for the 2000s."
+    },
+    {
+      "title": "Speed key",
+      "text": "Top-speed mode needs a second key, turned in a lock next to the driver's seat."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bugatti Newsroom: Veyron, the modern-day hyper sports car",
+      "url": "https://newsroom.bugatti.com/press-releases/bugatti-veyron-legends-the-modern-day-hyper-sports-car"
+    },
+    {
+      "label": "Bugatti Newsroom: Veyron Super Sport land speed record",
+      "url": "https://newsroom.bugatti.com/press-releases/bugatti-presents-veyron-16-4-super-sport-to-public"
+    },
+    {
+      "label": "Bugatti Newsroom: Geneva 2015, the 450th Veyron",
+      "url": "https://newsroom.bugatti.com/press-releases/geneva-international-motor-show-2015"
+    },
+    {
+      "label": "Wikipedia: Bugatti Veyron",
+      "url": "https://en.wikipedia.org/wiki/Bugatti_Veyron"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

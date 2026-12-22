@@ -1,0 +1,136 @@
+{
+  "make": "Pagani",
+  "model": "Huayra",
+  "slug": "huayra",
+  "generation": "Huayra",
+  "years": "2011–2018",
+  "year_start": 2011,
+  "year_end": 2018,
+  "body": "Coupe (gullwing)",
+  "origin": "Italy",
+  "category": "V12 hypercar",
+  "tags": [
+    "Twin-turbo",
+    "V12",
+    "RWD"
+  ],
+  "tagline": "Pagani's second car: a carbon-titanium coupe with gullwing doors and a 730 PS twin-turbo V12 from AMG.",
+  "specs": {
+    "engine": "6.0 L twin-turbo V12 (Mercedes-AMG M158)",
+    "config": "V12",
+    "displacement_cc": 5980,
+    "power": {
+      "ps": 730,
+      "rpm": "5,800"
+    },
+    "torque": {
+      "nm": 1000
+    },
+    "transmission": "7-speed sequential (single-clutch, automated)",
+    "drivetrain": "RWD",
+    "layout": "Mid engine"
+  },
+  "spec_note": "Pagani's figures for the Huayra coupe. Pagani does not publish an official 0–100 km/h time or top speed for it.",
+  "value": {
+    "eur": 3000000,
+    "as_of": "2026",
+    "note": "Rough market estimate for a Huayra coupe, 2026. The new price was about £1 million."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2015 Pagani Huayra (19244929734).jpg",
+    "by": "Edvvc",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "Beauty (9254769391-crop).jpg",
+      "by": "Ben",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "Classic Gallery, GIMS 2024, Le Grand-Saconnex (GIMS0128-2-RR).jpg",
+      "by": "Matti Blume",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2013 Pagani Huayra VEdizione.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Pagani revealed the Huayra online on 25 January 2011 and showed it at the Geneva motor show that year, as the successor to the Zonda.",
+    "It is named after Huayra-tata, a wind god of the Quechua people. The coupe has gullwing doors and a carbon-titanium monocoque.",
+    "Pagani's deal with Mercedes-AMG limited the coupe to 100 cars; the last one was delivered in Miami. Roadster, BC and other versions followed."
+  ],
+  "engineering": [
+    "Mercedes-AMG built the M158 twin-turbo V12 specially for Pagani. It makes 730 PS at 5,800 rpm and 1,000 Nm.",
+    "Pagani chose a seven-speed single-clutch sequential gearbox rather than a dual-clutch, mainly to save weight.",
+    "Active flaps at the front and rear move on their own to adjust downforce and balance in corners and under braking."
+  ],
+  "variants": [
+    {
+      "name": "Huayra",
+      "years": "2011–2018",
+      "power": "730 PS",
+      "note": "Coupe, 100 cars"
+    },
+    {
+      "name": "Huayra BC",
+      "years": "2016–2018",
+      "power": "about 750 hp",
+      "note": "Lighter, more powerful coupe, 20 cars"
+    },
+    {
+      "name": "Huayra Roadster",
+      "years": "2017–2020",
+      "power": "764 hp",
+      "note": "Open version, 100 cars"
+    },
+    {
+      "name": "Huayra R",
+      "years": "2021–",
+      "power": "850 hp",
+      "note": "Track-only, naturally aspirated V12, 30 cars"
+    },
+    {
+      "name": "Zonda",
+      "years": "1999–2019",
+      "power": "394–760 PS",
+      "note": "Pagani's first car",
+      "link": "/pagani/zonda/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "God of wind",
+      "text": "Huayra-tata is a wind god of the Quechua people in the Andes."
+    },
+    {
+      "title": "100 coupes",
+      "text": "Pagani's agreement with Mercedes-AMG limited the coupe to 100 cars."
+    },
+    {
+      "title": "Single clutch",
+      "text": "Pagani skipped a dual-clutch gearbox to keep weight down."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Pagani: Huayra",
+      "url": "https://www.pagani.com/huayra/"
+    },
+    {
+      "label": "Wikipedia: Pagani Huayra",
+      "url": "https://en.wikipedia.org/wiki/Pagani_Huayra"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

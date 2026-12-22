@@ -1,0 +1,142 @@
+{
+  "make": "Ferrari",
+  "model": "F80",
+  "slug": "f80",
+  "generation": "F80",
+  "years": "2025–",
+  "year_start": 2025,
+  "body": "Coupe",
+  "origin": "Italy",
+  "category": "Hybrid hypercar",
+  "tags": [
+    "Hybrid",
+    "Twin-turbo",
+    "V6",
+    "AWD"
+  ],
+  "tagline": "Ferrari's most powerful road car: a Le Mans-derived V6 hybrid with 1,200 cv and 0–100 km/h in 2.15 seconds.",
+  "specs": {
+    "engine": "3.0 L 120° twin-turbo V6 + three electric motors",
+    "config": "V6",
+    "displacement_cc": 2992,
+    "power": {
+      "ps": 1200
+    },
+    "torque": {
+      "nm": 850,
+      "rpm": "5,500",
+      "note": "petrol engine"
+    },
+    "transmission": "8-speed dual-clutch",
+    "drivetrain": "AWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.15,
+    "top_speed": {
+      "kmh": 350,
+      "limited": true
+    }
+  },
+  "spec_note": "Ferrari's figures. The V6 alone makes 900 cv; 0–200 km/h takes 5.75 seconds. It is not a plug-in hybrid.",
+  "value": {
+    "eur": 3600000,
+    "as_of": "2026",
+    "note": "List price, about €3.6 million."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2025 Ferrari F80.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2025 Ferrari F80 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "FerrariF80 (resized) (cropped).jpg",
+      "by": "Pauls.127",
+      "lic": "CC0"
+    },
+    {
+      "file": "2025 Ferrari F80 3.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Ferrari revealed the F80 in October 2024 as the successor to the LaFerrari, in the line of the GTO, F40, F50 and Enzo.",
+    "Its V6 hybrid powertrain makes 1,200 cv, which makes it the most powerful road car Ferrari has built. It reaches 100 km/h in 2.15 seconds and 200 km/h in 5.75 seconds.",
+    "Only 799 will be built, through 2027, Ferrari's 80th anniversary year. Every car was assigned to a customer before the launch."
+  ],
+  "engineering": [
+    "The 3.0-litre 120° V6 comes from Ferrari's Le Mans-winning 499P. It makes 900 cv at 8,750 rpm and revs to 9,000.",
+    "Three electric motors add 300 cv: one on the rear and two driving the front wheels, giving Ferrari's top hypercar four-wheel drive for the first time.",
+    "Unlike the SF90, the F80 cannot be plugged in and does not drive on electricity alone."
+  ],
+  "variants": [
+    {
+      "name": "F80",
+      "years": "2025–2027",
+      "power": "1,200 cv",
+      "note": "799 cars"
+    },
+    {
+      "name": "LaFerrari",
+      "years": "2013–2016",
+      "power": "963 cv",
+      "note": "Its predecessor",
+      "link": "/ferrari/laferrari/"
+    },
+    {
+      "name": "Enzo",
+      "years": "2002–2004",
+      "power": "660 cv",
+      "note": "An earlier flagship",
+      "link": "/ferrari/enzo/"
+    },
+    {
+      "name": "F40",
+      "years": "1987–1992",
+      "power": "478 cv",
+      "note": "The car its name nods to",
+      "link": "/ferrari/f40/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "1,200 cv",
+      "text": "The F80 is the most powerful road Ferrari ever built."
+    },
+    {
+      "title": "From Le Mans",
+      "text": "Its V6 is derived from the 499P that won Le Mans."
+    },
+    {
+      "title": "799 cars",
+      "text": "Requests came to about three times the planned production."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ferrari: F80, Ferrari's new supercar",
+      "url": "https://www.ferrari.com/en-EN/corporate/articles/f80-ferraris-new-supercar-corporate"
+    },
+    {
+      "label": "Motor1: Ferrari F80 revealed",
+      "url": "https://www.motor1.com/news/737736/ferrari-f80-hypercar-debut-information-engine-price/"
+    },
+    {
+      "label": "Paul Tan: Ferrari F80 debuts",
+      "url": "https://paultan.org/2024/10/17/ferrari-f80-debuts/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

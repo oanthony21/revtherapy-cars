@@ -1,0 +1,157 @@
+{
+  "make": "Bugatti",
+  "model": "Chiron",
+  "slug": "chiron",
+  "generation": "Chiron",
+  "years": "2016–2024",
+  "year_start": 2016,
+  "year_end": 2024,
+  "body": "Coupe",
+  "origin": "France",
+  "category": "W16 hypercar",
+  "tags": [
+    "W16",
+    "Quad-turbo",
+    "AWD"
+  ],
+  "tagline": "The first road car with 1,500 PS: an 8.0-litre quad-turbo W16, and the first production car past 300 mph.",
+  "specs": {
+    "engine": "8.0 L W16 quad-turbo",
+    "config": "W16",
+    "displacement_cc": 7993,
+    "power": {
+      "ps": 1500,
+      "rpm": "6,700"
+    },
+    "torque": {
+      "nm": 1600,
+      "rpm": "2,000–6,000"
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "AWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.4,
+    "top_speed": {
+      "kmh": 420,
+      "limited": true
+    },
+    "weight_kg": 1995
+  },
+  "spec_note": "Bugatti's figures for the standard Chiron. 0–200 km/h takes 6.1 seconds. The Super Sport versions have 1,600 PS.",
+  "value": {
+    "eur": 3000000,
+    "as_of": "2026",
+    "note": "Rough market estimate for a standard Chiron, 2026. The new price was about €2.4 million before tax."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2017 Chiron.jpg",
+    "by": "MrWalkr",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2018 Blue Bugatti Chiron at Grand Basel (Ank Kumar) 08.jpg",
+      "by": "Ank Kumar",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "A Bugatti Chiron.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Bugatti Chiron 'La Mer Argentée' (51929748021).jpg",
+      "by": "Alexandre Prevot",
+      "lic": "CC BY-SA 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Bugatti revealed the Chiron at the Geneva motor show in March 2016 as the successor to the Veyron. It was hand-built in Molsheim, Alsace.",
+    "Its 8.0-litre W16 with four turbochargers made it the first road car with 1,500 PS, along with 1,600 Nm of torque. It reaches 100 km/h in 2.4 seconds and 200 km/h in 6.1 seconds.",
+    "Production was limited to 500 cars. The 500th and last, a Chiron Super Sport called L'Ultime, left the line in May 2024."
+  ],
+  "engineering": [
+    "The W16 is in effect two narrow V8s joined on one crankshaft. Its four turbochargers work in two stages: two run at low revs and the other two join from about 3,800 rpm.",
+    "Power goes to all four wheels through a seven-speed dual-clutch gearbox.",
+    "The Super Sport versions raise power to 1,600 PS. A long-tail Chiron Super Sport 300+ prototype reached 490.48 km/h in 2019, the first production-based car past 300 mph."
+  ],
+  "variants": [
+    {
+      "name": "Chiron",
+      "years": "2016–2024",
+      "power": "1,500 PS",
+      "note": "Standard car, 420 km/h limited"
+    },
+    {
+      "name": "Chiron Sport",
+      "years": "2018–2022",
+      "power": "1,500 PS",
+      "note": "Lighter, with sharper handling"
+    },
+    {
+      "name": "Chiron Pur Sport",
+      "years": "2020–2022",
+      "power": "1,500 PS",
+      "note": "Track-focused, with a fixed rear wing"
+    },
+    {
+      "name": "Chiron Super Sport 300+",
+      "years": "2021–2022",
+      "power": "1,600 PS",
+      "note": "Long-tail edition after the 300 mph run"
+    },
+    {
+      "name": "Chiron Super Sport",
+      "years": "2021–2024",
+      "power": "1,600 PS",
+      "note": "Up to 440 km/h"
+    },
+    {
+      "name": "Veyron 16.4",
+      "years": "2005–2015",
+      "power": "1,001 PS",
+      "note": "The car it replaced",
+      "link": "/bugatti/veyron/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "1,500 PS first",
+      "text": "The Chiron was the first road car with 1,500 PS."
+    },
+    {
+      "title": "Past 300 mph",
+      "text": "A Chiron Super Sport 300+ prototype was the first production-based car to pass 300 mph."
+    },
+    {
+      "title": "500 and done",
+      "text": "Bugatti built exactly 500 Chirons; the last one was named L'Ultime."
+    },
+    {
+      "title": "Named for a racer",
+      "text": "The car is named after Louis Chiron, who raced Bugattis in the 1920s and 1930s."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bugatti Newsroom: the importance of the Chiron",
+      "url": "https://newsroom.bugatti.com/press-releases/bugatti-chiron-the-importance-of-the-chiron-in-the-automotive-world"
+    },
+    {
+      "label": "Bugatti Newsroom: celebrating the end of the Chiron era",
+      "url": "https://newsroom.bugatti.com/press-releases/celebrating-the-end-of-the-incomparable-chiron-era"
+    },
+    {
+      "label": "Wikipedia: Bugatti Chiron",
+      "url": "https://en.wikipedia.org/wiki/Bugatti_Chiron"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

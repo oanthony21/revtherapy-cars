@@ -1,0 +1,122 @@
+{
+  "make": "Rimac",
+  "model": "Nevera",
+  "slug": "nevera",
+  "generation": "Nevera",
+  "years": "2021–",
+  "year_start": 2021,
+  "body": "Coupe",
+  "origin": "Croatia",
+  "category": "Electric hypercar",
+  "tags": [
+    "Electric",
+    "AWD",
+    "Four motors"
+  ],
+  "tagline": "The Croatian electric hypercar: four motors, 1,914 hp, 0–100 km/h in 1.81 seconds and 412 km/h.",
+  "specs": {
+    "engine": "Four electric motors, one per wheel",
+    "config": "Electric",
+    "power": {
+      "hp": 1914
+    },
+    "torque": {
+      "nm": 2360
+    },
+    "transmission": "Single-speed gearboxes front and rear",
+    "drivetrain": "AWD (torque vectoring)",
+    "layout": "Motors front and rear",
+    "zero_to_100": 1.81,
+    "top_speed": {
+      "kmh": 412
+    }
+  },
+  "spec_note": "Rimac's figures: 0–100 km/h in 1.81 s, 0–300 km/h in 9.22 s, 120 kWh battery. Torque was announced as 2,360 Nm; Rimac's site now lists 2,340 Nm.",
+  "value": {
+    "eur": 2000000,
+    "as_of": "2026",
+    "note": "Launch price, about €2 million."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Rimac - Nevera 01.jpg",
+    "by": "Miroslav.vajdic",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Goodwood Festival of Speed 2022 (52172809131).jpg",
+      "by": "Andrew Basterfield",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "Rimac Nevera in Bridgehampton, rear left.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Rimac Nevera, IAA Open Space 2023, Munich (P1120123).jpg",
+      "by": "Matti Blume",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Rimac showed the car as the C_Two concept in 2018 and launched the production Nevera in June 2021. It is named after a sudden Mediterranean storm.",
+    "Four electric motors, one at each wheel, give it 1,914 hp. A 120 kWh battery gives a WLTP range of about 550 km.",
+    "Production is limited to 150 cars. In November 2022 it reached 412 km/h at Papenburg, and in May 2023 it set 23 performance records in a single day."
+  ],
+  "engineering": [
+    "Each wheel has its own motor, so the car can send exactly the right torque to each corner (torque vectoring).",
+    "The H-shaped, liquid-cooled battery sits in the carbon monocoque.",
+    "Rimac quotes 0–100 km/h in 1.81 seconds and 0–300 km/h in 9.22 seconds."
+  ],
+  "variants": [
+    {
+      "name": "Nevera",
+      "years": "2021–",
+      "power": "1,914 hp",
+      "note": "150 cars"
+    },
+    {
+      "name": "Nevera R",
+      "years": "2024–",
+      "power": "—",
+      "note": "More powerful, track-focused version"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Named after a storm",
+      "text": "A nevera is a sudden, powerful storm on the Croatian coast."
+    },
+    {
+      "title": "23 records",
+      "text": "The Nevera set 23 performance records in one day in May 2023."
+    },
+    {
+      "title": "412 km/h",
+      "text": "It reached 412 km/h at the Papenburg test track in November 2022."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Rimac: Nevera",
+      "url": "https://www.rimac-automobili.com/?p=6841"
+    },
+    {
+      "label": "Carscoops: Rimac Nevera launch",
+      "url": "https://www.carscoops.com/2021/06/new-rimac-nevera-takes-electric-supercars-by-storm-with-1914hp-0-62mph-in-1-85-sec-and-340-miles-range/"
+    },
+    {
+      "label": "Wikipedia: Rimac Nevera",
+      "url": "https://en.wikipedia.org/wiki/Rimac_Nevera"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,144 @@
+{
+  "make": "McLaren",
+  "model": "F1",
+  "slug": "f1",
+  "generation": "F1",
+  "years": "1992–1998",
+  "year_start": 1992,
+  "year_end": 1998,
+  "body": "Coupe (three seats)",
+  "origin": "United Kingdom",
+  "category": "V12 supercar",
+  "tags": [
+    "V12",
+    "Naturally aspirated",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "Gordon Murray's three-seat masterpiece: a 627 PS BMW V12, a central driving seat and a 386 km/h record.",
+  "specs": {
+    "engine": "6.1 L V12 (BMW S70/2)",
+    "config": "V12",
+    "displacement_cc": 6064,
+    "power": {
+      "ps": 627,
+      "rpm": "7,400"
+    },
+    "torque": {
+      "nm": 650
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 3.2,
+    "top_speed": {
+      "kmh": 386
+    },
+    "weight_kg": 1138
+  },
+  "spec_note": "Top speed is the 386.4 km/h (240.1 mph) record set by prototype XP5 with a raised rev limiter in 1998. 0–100 km/h and weight as quoted by auto motor und sport.",
+  "value": {
+    "eur": 21000000,
+    "as_of": "2026",
+    "note": "Based on auction results: a 1994 F1 sold for $25.3 million (about €21.8 million) at RM Sotheby's in December 2025."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1995 McLaren F1 (19638003335).jpg",
+    "by": "Edvvc",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "McLaren F1 (29055325197).jpg",
+      "by": "Neil",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "1996 McLaren F1 Chassis No 63 6.1 Rear.jpg",
+      "by": "Chelsea Jay",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "McLaren F1 3.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Designed by Gordon Murray, the F1 was built in Woking between 1992 and 1998. The driver sits in the middle, with a passenger seat on each side slightly behind.",
+    "McLaren built 106 cars in all: 64 road cars, 28 F1 GTR racers, 5 F1 LMs, 2 F1 GTs and 7 prototypes.",
+    "On 31 March 1998 prototype XP5 reached 386.4 km/h at Ehra-Lessien, a world record for a production car. It is still the fastest naturally aspirated production car."
+  ],
+  "engineering": [
+    "BMW's motorsport division built the S70/2 V12 for Murray. It ended up 14 per cent more powerful than he had asked for, at 627 PS.",
+    "The F1 was the first production road car with a full carbon-fibre monocoque.",
+    "The engine bay is lined with gold foil, which reflects heat well. Each car used about 25 grams of gold."
+  ],
+  "variants": [
+    {
+      "name": "F1",
+      "years": "1992–1998",
+      "power": "627 PS",
+      "note": "Road car, 64 built"
+    },
+    {
+      "name": "F1 GTR",
+      "years": "1995–1997",
+      "power": "—",
+      "note": "Racing version that won Le Mans in 1995, 28 built"
+    },
+    {
+      "name": "F1 LM",
+      "years": "1995",
+      "power": "680 PS",
+      "note": "Road car celebrating the Le Mans win, 5 built"
+    },
+    {
+      "name": "P1",
+      "years": "2013–2015",
+      "power": "916 PS",
+      "note": "McLaren's next hypercar",
+      "link": "/mclaren/p1/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Driver in the middle",
+      "text": "The F1 has three seats, with the driver in the centre."
+    },
+    {
+      "title": "Gold engine bay",
+      "text": "Gold foil lines the engine bay because it reflects heat so well."
+    },
+    {
+      "title": "240.1 mph",
+      "text": "Its 1998 record still stands for naturally aspirated production cars."
+    },
+    {
+      "title": "$25.3 million",
+      "text": "A 1994 F1 set a new auction record for the model in December 2025."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: McLaren F1",
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1"
+    },
+    {
+      "label": "RM Sotheby's: 1994 McLaren F1, sold December 2025",
+      "url": "https://rmsothebys.com/auctions/ad25/lots/r0004-1994-mclaren-f1/"
+    },
+    {
+      "label": "auto motor und sport: McLaren F1 #14 record sale",
+      "url": "https://www.auto-motor-und-sport.de/oldtimer/mclaren-f1-14-391-km-h-supercar-fuer-18-millionen-euro/"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

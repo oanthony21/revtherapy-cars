@@ -1,0 +1,144 @@
+{
+  "make": "Ford",
+  "model": "GT",
+  "slug": "gt-2nd-gen",
+  "generation": "2nd gen",
+  "years": "2017–2022",
+  "year_start": 2017,
+  "year_end": 2022,
+  "body": "Coupe",
+  "origin": "United States",
+  "category": "Twin-turbo supercar",
+  "tags": [
+    "Twin-turbo",
+    "V6",
+    "RWD"
+  ],
+  "tagline": "Ford's Le Mans-bred supercar: a 647 hp twin-turbo EcoBoost V6, 216 mph, and the fastest Ford ever.",
+  "specs": {
+    "engine": "3.5 L twin-turbo V6 (EcoBoost)",
+    "config": "V6",
+    "displacement_cc": 3497,
+    "power": {
+      "hp": 647,
+      "rpm": "6,250"
+    },
+    "torque": {
+      "lbft": 550,
+      "rpm": "5,900"
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "top_speed": {
+      "mph": 216
+    },
+    "weight_kg": 1385,
+    "weight_note": "dry"
+  },
+  "spec_note": "Ford's US figures for the 2017 car. From 2020 power rose to 660 hp. Ford did not publish an official 0–60 mph time.",
+  "value": {
+    "eur": 950000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. The US base price was about $450,000."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2017 Ford GT 1.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2019 Ford GT Heritage 6 Edition.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2018 Ford GT.jpg",
+      "by": "Ruben de Rijcke",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2021 Ford GT Carbon Edition.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Ford revealed the second-generation GT at the Detroit motor show in January 2015. It was built from 2017 to 2022.",
+    "Its 3.5-litre twin-turbo EcoBoost V6 grew out of Ford's endurance-racing engine and makes 647 hp. At 216 mph it is the fastest production Ford ever.",
+    "Ford received 6,506 applications for the first 500 cars, built over two years. Production was later extended to 2022."
+  ],
+  "engineering": [
+    "90 per cent of the 550 lb-ft of torque is available from 3,500 rpm.",
+    "The body and tub are carbon fibre, and the flying buttresses behind the cabin channel air to the rear.",
+    "Active suspension can drop the car into a lower track setting, and the rear wing adjusts itself; in V-Max mode the wing stays down for top speed."
+  ],
+  "variants": [
+    {
+      "name": "GT",
+      "years": "2017–2019",
+      "power": "647 hp",
+      "note": "First run"
+    },
+    {
+      "name": "GT (update)",
+      "years": "2020–2022",
+      "power": "660 hp",
+      "note": "More power, titanium exhaust as standard"
+    },
+    {
+      "name": "GT Heritage Editions",
+      "years": "2017–2022",
+      "power": "647–660 hp",
+      "note": "Liveries celebrating Ford's Le Mans history"
+    },
+    {
+      "name": "F-150",
+      "years": "2021–",
+      "power": "325–720 hp",
+      "note": "Uses a related 3.5 EcoBoost V6",
+      "link": "/ford/f-150/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Fastest Ford",
+      "text": "At 216 mph, it is the fastest production car Ford has built."
+    },
+    {
+      "title": "6,506 applications",
+      "text": "That many people applied for the first 500 cars."
+    },
+    {
+      "title": "V6, not V8",
+      "text": "Ford chose a twin-turbo V6 derived from its endurance racing programme."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ford Media: Ford GT top speed and lap times",
+      "url": "https://media.ford.com/content/fordmedia/feu/en/news/2017/01/25/ford-gt-delivers-highest-top-speed-fastest-lap-times.html"
+    },
+    {
+      "label": "Ford Media: 2017 GT technical specifications (EU)",
+      "url": "https://media.ford.com/content/dam/fordmedia/Europe/documents/en/2017_GT_Tech_Specs_EU.pdf"
+    },
+    {
+      "label": "KBB: 2020 Ford GT first look",
+      "url": "https://www.kbb.com/car-news/2020-ford-gt-first-look"
+    },
+    {
+      "label": "Wikipedia: Ford GT",
+      "url": "https://en.wikipedia.org/wiki/Ford_GT"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

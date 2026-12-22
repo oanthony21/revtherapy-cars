@@ -1,0 +1,148 @@
+{
+  "make": "Pagani",
+  "model": "Zonda",
+  "slug": "zonda",
+  "generation": "Zonda F",
+  "years": "1999–2019",
+  "year_start": 1999,
+  "year_end": 2019,
+  "body": "Coupe / Roadster",
+  "origin": "Italy",
+  "category": "V12 supercar",
+  "tags": [
+    "V12",
+    "Naturally aspirated",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "Horacio Pagani's first car, a naturally aspirated AMG V12 supercar; the Zonda F has 602 PS and a manual.",
+  "specs": {
+    "engine": "7.3 L V12 (Mercedes-AMG M297)",
+    "config": "V12",
+    "displacement_cc": 7291,
+    "power": {
+      "ps": 602
+    },
+    "torque": {
+      "nm": 760
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 3.6,
+    "top_speed": {
+      "kmh": 345
+    }
+  },
+  "spec_note": "Main figures are for the Zonda F coupe (2005), 0–200 km/h in 9.8 seconds. Earlier and later Zondas are in the variants table.",
+  "value": {
+    "eur": 5000000,
+    "as_of": "2026",
+    "note": "Rough estimate for a Zonda F, 2026; very few cars are sold publicly. The new price was about €631,000."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Pagani Zonda F.jpg",
+    "by": "MrWalkr",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Pagani Zonda F Rear.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Pagani Zonda (7481128472).jpg",
+      "by": "Andrew Basterfield",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "Pagani Zonda (3507033594).jpg",
+      "by": "Mic from Reading",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Zonda C12 was shown at the Geneva motor show in 1999 as the first car from Horacio Pagani's company in San Cesario sul Panaro, near Modena.",
+    "Every Zonda uses a naturally aspirated Mercedes-AMG V12. Over two decades it grew from a 6.0-litre with 394 PS to 7.3 litres and well over 600 PS.",
+    "The Zonda F of 2005 was named after Juan Manuel Fangio, Pagani's hero. Only 25 coupes were built. One-offs and specials kept appearing long after the regular cars ended."
+  ],
+  "engineering": [
+    "The Zonda F's 7.3-litre V12 got new intake manifolds, exhaust and engine software for 602 PS and 760 Nm.",
+    "About 60 per cent of the Zonda F's parts were new compared with the Zonda S 7.3 it replaced.",
+    "Pagani used titanium, aluminium and inconel parts to keep weight down."
+  ],
+  "variants": [
+    {
+      "name": "Zonda C12",
+      "years": "1999–2000",
+      "power": "394 PS",
+      "note": "The first Zonda, 6.0 V12"
+    },
+    {
+      "name": "Zonda S 7.3",
+      "years": "2002–2005",
+      "power": "555 PS",
+      "note": "7.3 V12"
+    },
+    {
+      "name": "Zonda F",
+      "years": "2005–2009",
+      "power": "602 PS",
+      "note": "Named after Fangio, 25 coupes"
+    },
+    {
+      "name": "Zonda Roadster F",
+      "years": "2006–2009",
+      "power": "650 PS",
+      "note": "Open version"
+    },
+    {
+      "name": "Huayra",
+      "years": "2011–2018",
+      "power": "730 PS",
+      "note": "Its successor",
+      "link": "/pagani/huayra/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "F for Fangio",
+      "text": "The Zonda F honours five-time Formula 1 champion Juan Manuel Fangio."
+    },
+    {
+      "title": "Always naturally aspirated",
+      "text": "Every Zonda used a naturally aspirated AMG V12."
+    },
+    {
+      "title": "25 cars",
+      "text": "Pagani built only 25 Zonda F coupes."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Pagani: Zonda F",
+      "url": "https://www.pagani.com/?p=232"
+    },
+    {
+      "label": "Auto Bild: Pagani Zonda F",
+      "url": "https://www.autobild.de/artikel/pagani-zonda-f-51934.html"
+    },
+    {
+      "label": "auto motor und sport: Pagani Zonda",
+      "url": "https://www.auto-motor-und-sport.de/marken-modelle/pagani/zonda/"
+    },
+    {
+      "label": "Wikipedia: Pagani Zonda",
+      "url": "https://en.wikipedia.org/wiki/Pagani_Zonda"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

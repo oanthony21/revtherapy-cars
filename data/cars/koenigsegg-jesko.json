@@ -1,0 +1,130 @@
+{
+  "make": "Koenigsegg",
+  "model": "Jesko",
+  "slug": "jesko",
+  "generation": "Jesko",
+  "years": "2021–",
+  "year_start": 2021,
+  "body": "Coupe (targa roof)",
+  "origin": "Sweden",
+  "category": "Twin-turbo hypercar",
+  "tags": [
+    "Twin-turbo",
+    "V8",
+    "RWD"
+  ],
+  "tagline": "Up to 1,600 hp on E85 from a 5.0 twin-turbo V8, and a nine-speed gearbox with seven clutches.",
+  "specs": {
+    "engine": "5.0 L twin-turbo V8 (flat-plane crank)",
+    "config": "V8",
+    "displacement_cc": 5065,
+    "power": {
+      "hp": 1600,
+      "rpm": "7,800"
+    },
+    "torque": {
+      "nm": 1500,
+      "rpm": "5,100"
+    },
+    "redline": "8,500 rpm",
+    "transmission": "9-speed Light Speed Transmission (LST)",
+    "drivetrain": "RWD",
+    "layout": "Mid engine"
+  },
+  "spec_note": "Koenigsegg's figures on E85. On regular petrol the engine makes 1,280 hp at 7,800 rpm. Koenigsegg has not published an official 0–100 km/h time or top speed.",
+  "value": {
+    "eur": 3200000,
+    "as_of": "2026",
+    "note": "Approx. list price (km77 lists €3,190,125)."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Koenigsegg Jesko LC24.jpg",
+    "by": "MrWalkr",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2023 Koenigsegg Jesko Driving LC24.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Koenigsegg Jesko 5.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Koenigsegg Jesko, Auto 2024, Zurich (PANA0936).jpg",
+      "by": "Matti Blume",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Koenigsegg revealed the Jesko at the Geneva motor show in 2019 as the replacement for the Agera. It is named after Jesko von Koenigsegg, the founder's father.",
+    "It is built in Ängelholm, Sweden, in two versions: the high-downforce Jesko Attack and the low-drag Jesko Absolut. Together they are limited to 125 cars.",
+    "Its twin-turbo V8 makes 1,280 hp on regular petrol and 1,600 hp on E85 biofuel, sent to the rear wheels only."
+  ],
+  "engineering": [
+    "The 5.0-litre V8 has a flat-plane crankshaft that Koenigsegg says is the lightest V8 crank in the world, at 12.5 kg. It revs to 8,500 rpm.",
+    "The nine-speed Light Speed Transmission uses seven wet clutches and can jump between any two gears almost instantly, for example from 7th to 4th. It weighs 90 kg.",
+    "The Jesko Attack makes up to 1,400 kg of downforce. The Absolut has a drag coefficient of just 0.278 and is built for top speed."
+  ],
+  "variants": [
+    {
+      "name": "Jesko Attack",
+      "years": "2021–",
+      "power": "1,600 hp (E85)",
+      "note": "High-downforce version, up to 1,400 kg"
+    },
+    {
+      "name": "Jesko Absolut",
+      "years": "2021–",
+      "power": "1,600 hp (E85)",
+      "note": "Low-drag version, Cd 0.278"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Named after a father",
+      "text": "Jesko von Koenigsegg is the father of company founder Christian von Koenigsegg."
+    },
+    {
+      "title": "Seven clutches",
+      "text": "The LST gearbox uses seven wet clutches for its nine gears."
+    },
+    {
+      "title": "12.5 kg crank",
+      "text": "Koenigsegg calls it the world's lightest V8 crankshaft."
+    },
+    {
+      "title": "125 cars",
+      "text": "Jesko Attack and Jesko Absolut production is limited to 125 cars in total."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Koenigsegg: Jesko Absolut technical specifications",
+      "url": "https://www.koenigsegg.com/technical-specifications-jesko-absolut"
+    },
+    {
+      "label": "Koenigsegg: Jesko Attack",
+      "url": "https://www.koenigsegg.com/model/jesko-attack"
+    },
+    {
+      "label": "Autocar: Koenigsegg Jesko production debut",
+      "url": "https://www.autocar.co.uk/node/111410"
+    },
+    {
+      "label": "Wikipedia: Koenigsegg Jesko",
+      "url": "https://en.wikipedia.org/wiki/Koenigsegg_Jesko"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

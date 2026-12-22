@@ -1,0 +1,154 @@
+{
+  "make": "McLaren",
+  "model": "P1",
+  "slug": "p1",
+  "generation": "P1",
+  "years": "2013–2015",
+  "year_start": 2013,
+  "year_end": 2015,
+  "body": "Coupe",
+  "origin": "United Kingdom",
+  "category": "Hybrid hypercar",
+  "tags": [
+    "Hybrid",
+    "Twin-turbo",
+    "V8",
+    "RWD"
+  ],
+  "tagline": "McLaren's hybrid hypercar: a 3.8 twin-turbo V8 plus an electric motor for 916 PS, limited to 375 cars.",
+  "specs": {
+    "engine": "3.8 L twin-turbo V8 + electric motor (M838TQ)",
+    "config": "V8",
+    "displacement_cc": 3799,
+    "power": {
+      "ps": 916
+    },
+    "torque": {
+      "nm": 900
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.8,
+    "top_speed": {
+      "kmh": 350,
+      "limited": true
+    },
+    "weight_kg": 1490
+  },
+  "spec_note": "McLaren's figures. The V8 makes 737 PS and the electric motor 179 PS.",
+  "value": {
+    "eur": 1600000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026; German listings range from about €1.35 to €2 million. The new price was £866,000."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2013 McLaren P1 XP05.jpg",
+    "by": "MrWalkr",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2014 McLaren P1 (Volcano Orange, rear left), leaving Greenwich 2018.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "2014 McLaren P1 HDK Low.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2013 McLaren P1 Purple MSO.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "McLaren showed the P1 as a concept at the Paris motor show in 2012 and the production car at Geneva in 2013. The first cars were built in October 2013 and the last in December 2015.",
+    "Production was limited to 375 cars, all sold. McLaren then built 58 track-only P1 GTRs and 5 road-legal P1 LMs.",
+    "It formed the 'holy trinity' of hybrid hypercars of its time with the Porsche 918 Spyder and the LaFerrari."
+  ],
+  "engineering": [
+    "The 3.8-litre twin-turbo V8 makes 737 PS on its own. An electric motor adds 179 PS for 916 PS and 900 Nm in total.",
+    "The P1 is built around a carbon-fibre monocoque that weighs about 90 kg.",
+    "It can lower itself in Race mode, and its rear wing extends for extra downforce. A drag-reduction system flattens the wing for more speed on straights."
+  ],
+  "variants": [
+    {
+      "name": "P1",
+      "years": "2013–2015",
+      "power": "916 PS",
+      "note": "375 cars"
+    },
+    {
+      "name": "P1 GTR",
+      "years": "2015",
+      "power": "about 1,000 PS",
+      "note": "Track-only, 58 cars"
+    },
+    {
+      "name": "P1 LM",
+      "years": "2016",
+      "power": "about 1,000 PS",
+      "note": "Road-legal GTR conversion by Lanzante, 5 cars"
+    },
+    {
+      "name": "McLaren F1",
+      "years": "1992–1998",
+      "power": "627 PS",
+      "note": "Its spiritual predecessor",
+      "link": "/mclaren/f1/"
+    },
+    {
+      "name": "Porsche 918 Spyder",
+      "years": "2013–2015",
+      "power": "887 PS",
+      "note": "Rival hybrid hypercar",
+      "link": "/porsche/918-spyder/"
+    },
+    {
+      "name": "Ferrari LaFerrari",
+      "years": "2013–2016",
+      "power": "963 CV",
+      "note": "Rival hybrid hypercar",
+      "link": "/ferrari/laferrari/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "375 cars",
+      "text": "McLaren capped P1 production at 375 cars to keep it exclusive."
+    },
+    {
+      "title": "Holy trinity",
+      "text": "With the 918 Spyder and LaFerrari, it is one of three hybrid hypercars launched in 2013."
+    },
+    {
+      "title": "90 kg tub",
+      "text": "The carbon monocoque weighs only about 90 kg."
+    }
+  ],
+  "sources": [
+    {
+      "label": "McLaren: P1 facts and figures",
+      "url": "https://cars.mclaren.com/ultimate-series/p1/specification"
+    },
+    {
+      "label": "evo: McLaren P1 review, history and specs",
+      "url": "https://www.evo.co.uk/mclaren/p1/203345/mclaren-p1-review-history-prices-and-specs"
+    },
+    {
+      "label": "Wikipedia: McLaren P1",
+      "url": "https://en.wikipedia.org/wiki/McLaren_P1"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}

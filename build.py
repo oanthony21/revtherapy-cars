@@ -21,6 +21,11 @@ BASE = SITE["base_url"].rstrip("/")
 ASSET_V = date.today().strftime("%Y%m%d")
 
 # ---------------------------------------------------------------- helpers
+def fmt_s(z):
+    t = f"{z:.2f}".rstrip("0")
+    return t + "0" if t.endswith(".") else t
+
+
 def e(s):
     return html.escape("" if s is None else str(s), quote=True)
 
@@ -127,11 +132,11 @@ def topspeed(s):
 
 def accel(s):
     z = s.get("zero_to_100")
-    return (z, f"{z:.1f} s", "0–100 km/h") if z else (None, None, None)
+    return (z, f"{fmt_s(z)} s", "0–100 km/h") if z else (None, None, None)
 
 def accel60(s):
     z = s.get("zero_to_60")
-    return f"{z:.1f} s" if z else None
+    return f"{fmt_s(z)} s" if z else None
 
 def car_numbers(c):
     s = c["specs"]
@@ -545,6 +550,7 @@ def make_pages(cars, comps):
 # Add new categories here as the Vault grows — unmapped ones fall back to a slug and warn.
 CATEGORY_CLASS = {
     "hybrid hypercar": "hypercar", "v12 hypercar": "hypercar", "v10 hypercar": "hypercar",
+    "w16 hypercar": "hypercar", "electric hypercar": "hypercar", "twin-turbo hypercar": "hypercar",
     "supercar": "supercar", "v10 supercar": "supercar", "v12 supercar": "supercar",
     "twin-turbo supercar": "supercar", "track-focused supercar": "supercar",
     "sports car": "sports-car", "sports coupe": "sports-car", "track car": "sports-car",
