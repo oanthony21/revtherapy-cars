@@ -176,11 +176,11 @@ def load_comparisons(by_id):
 
 # ---------------------------------------------------------------- layout
 def nav(active=""):
-    links = [("Car Vault", "/", "vault"), ("Compare", "/compare/", "compare"),
+    links = [("Car Vault", "/", "vault"), ("My Garage", "/garage/", "garage"), ("Compare", "/compare/", "compare"),
              ("Garage Lab", SITE["lab_url"], ""), ("Games", SITE["games_url"], ""),
              ("Wallpapers", SITE["walls_url"], ""), ("Videos", SITE["socials"]["instagram"], ""),
              ("Blog", SITE["blog_url"], ""), ("Gear", SITE["gear_url"], "")]
-    items = "".join(f'<a href="{e(h)}"{" class=on" if k and k == active else ""}>{e(t)}</a>' for t, h, k in links)
+    items = "".join(f'<a href="{e(h)}"{" class=on" if k and k == active else ""}>{e(t)}{"<i class=g-n hidden></i>" if k == "garage" else ""}</a>' for t, h, k in links)
     return (f'<div class="prog"></div><nav class="nav"><div class="wrap">'
             f'<a class="logo" href="{e(SITE["main_site"])}">REV<b>.</b>THERAPY</a>'
             f'<div class="menu">{items}</div>'
@@ -200,10 +200,11 @@ def footer():
             f'<span>Specs come from manufacturers and are checked before publishing. Spotted a wrong number? '
             f'<a href="mailto:{e(SITE["contact_email"])}">{e(SITE["contact_email"])}</a></span></div></footer>')
 
-def page(path, title, desc, body, *, image=None, jsonld=None, active="", og_type="website", noindex=False):
+def page(path, title, desc, body, *, image=None, jsonld=None, active="", og_type="website", noindex=False, script=None):
     canon = BASE + path
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in (jsonld or []))
-    umami = (f'<script defer src="https://cloud.umami.is/script.js" data-website-id="{e(SITE["umami_id"])}"></script>'
+    # a page with its own script (the Garage) keeps its state in the ?query: leave that out of the stats
+    umami = (f'<script defer src="https://cloud.umami.is/script.js" data-website-id="{e(SITE["umami_id"])}"{" data-exclude-search=true" if script else ""}></script>'
              if SITE.get("umami_id") else "")
     img = image or ""
     doc = f"""<!DOCTYPE html>
@@ -229,7 +230,7 @@ def page(path, title, desc, body, *, image=None, jsonld=None, active="", og_type
 <main>{body}</main>
 {footer()}
 <div class="lb" hidden><button class="lb-x" type="button" aria-label="Close">&times;</button><img alt=""><p></p></div>
-<script src="/assets/vault.js?v={ASSET_V}" defer></script>
+<script src="/assets/vault.js?v={ASSET_V}" defer></script>{f'<script src="/assets/{script}?v={ASSET_V}" defer></script>' if script else ""}
 </body></html>"""
     dest = OUT / path.strip("/") / "index.html" if path.endswith("/") else OUT / path.lstrip("/")
     dest.parent.mkdir(parents=True, exist_ok=True)
@@ -395,7 +396,7 @@ def car_page(c, cars, comps):
     <h1 class="h">{e(c["make"])} <span>{e(c["model"])}</span></h1>
     <p class="tag">{e(c.get("tagline", ""))}</p>
     <div class="quick">{quick}</div>
-    <div class="row"><a class="btn" href="#specs">Full specs</a><a class="btn ghost" href="/compare/?a={e(c["id"])}">Compare</a></div>
+    <div class="row"><button class="btn" type="button" data-garage="{e(c["id"])}">+ Add to my Garage</button><a class="btn ghost" href="#specs">Full specs</a><a class="btn ghost" href="/compare/?a={e(c["id"])}">Compare</a></div>
   </div>
   <div class="hero-cred">{credit(c["hero"])}</div>
 </header>
@@ -507,6 +508,36 @@ def compare_tool(cars, comps):
          "Pick any two cars from the Rev.Therapy Car Vault and compare power, torque, 0–100 km/h, top speed and more side by side. Share the result and vote.",
          body, image=photo(cars[0]["hero"], 1280), active="compare")
 
+def garage_page(cars):
+    """/garage/ : the visitor's own collection. assets/garage.js draws it from /cars.json.
+    Saved on the visitor's device, and also written in the page address so a link can carry a garage."""
+    n = len(cars)
+    body = f"""
+<header class="page-hero g-top"><div class="wrap">{crumbs_html([("Car Vault", "/"), ("My Garage", "/garage/")])}
+<div class="g-head"><div><h1 class="h" id="g-title">My <span>Garage</span></h1>
+<p class="tag" id="g-tag">Pick your dream cars from the Vault, stay on budget, then show it to your friends.</p></div>
+<div class="row" id="g-main"></div></div>
+<div id="g-panel" aria-live="polite"></div></div></header>
+<section class="g-body"><div class="wrap">
+<div class="g-pick" id="g-pick" hidden>
+<div class="search"><input type="search" id="g-q" placeholder="Porsche, V12, SUV, Japan…" aria-label="Search the {n} cars in the Vault" autocomplete="off"><span id="g-count">{n} cars</span></div>
+<div class="chips" id="g-chips"></div><div id="g-results"></div></div>
+<div class="g-stats" id="g-stats"></div>
+<div class="g-budget" id="g-budget"></div>
+<div class="g-bar" id="g-bar"></div>
+<div class="g-cars" id="g-cars"><p class="note">Opening the garage…</p></div>
+<p class="note">Values are rough market estimates, not offers or valuations. Your garage is saved on this device only. To open it on another one, use your share link.</p>
+<details class="g-credits"><summary>Photo credits</summary><p id="g-credits"></p></details>
+<noscript><p class="note">The Garage needs JavaScript. You can still <a href="/">browse all {n} cars</a>.</p></noscript>
+</div></section>"""
+    ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": "My Garage", "url": BASE + "/garage/",
+          "applicationCategory": "EntertainmentApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript",
+          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+          "publisher": {"@type": "Organization", "name": "Rev.Therapy", "url": SITE["main_site"]}}
+    page("/garage/", "Dream Garage Builder: What Would You Buy? | The Car Vault",
+         f"Build your dream garage from {n} real cars. Pick a budget of €250K, €1M or €5M, see the total power and value, then share it with your friends.",
+         body, image=BASE + "/assets/garage-share.jpg", jsonld=[ld], active="garage", script="garage.js")
+
 def index_page(cars, comps):
     makes = sorted({(c["make"], c["make_slug"]) for c in cars})
     chips = '<button type="button" class="chip on" data-make="">All</button>' + "".join(
@@ -612,7 +643,8 @@ def data_json(cars, comps):
                      # feature-facing fields (Dream Garage / Guess The Car):
                      "category": c.get("category"), "class": car_class(c), "config": engine_config(c),
                      "origin": c.get("origin"), "body": c.get("body"), "tags": c.get("tags", []),
-                     "year_start": c.get("year_start"), "price_eur": price_eur(c)})
+                     "year_start": c.get("year_start"), "price_eur": price_eur(c),
+                     "gen": c.get("generation"), "photo_by": ", ".join(x for x in (c["hero"].get("by"), c["hero"].get("lic")) if x)})
     pairs = {f'{k["a"]}|{k["b"]}': {"url": k["url"], "vote": k.get("vote_id") or k["id"]} for k in comps}
     (OUT / "cars.json").write_text(json.dumps({"cars": rows, "comparisons": pairs}, ensure_ascii=False), encoding="utf-8")
     if _unmapped_cats:
@@ -673,10 +705,11 @@ def main():
     for k in comps:
         comparison_page(k, comps)
     compare_tool(cars, comps)
+    garage_page(cars)
     makes = make_pages(cars, comps)
     data_json(cars, comps)
     not_found(cars)
-    urls = [("/", None), ("/compare/", None)] + [(m, None) for m in makes] + \
+    urls = [("/", None), ("/garage/", None), ("/compare/", None)] + [(m, None) for m in makes] + \
            [(c["url"], c.get("updated")) for c in cars] + [(k["url"], k.get("updated")) for k in comps]
     sitemap(urls)
     print(f"Built {len(cars)} car pages, {len(comps)} comparisons, {len(makes)} make pages -> {OUT}")

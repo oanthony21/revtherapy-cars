@@ -6,6 +6,7 @@ One data file per car. The site builds itself.
 data/site.json              links, Umami id, vote counter, gear picks
 data/cars/*.json            one file per car         -> cars.revtherapy.co/<make>/<slug>/
 data/comparisons/*.json     one file per head-to-head -> cars.revtherapy.co/compare/<file-name>/
+/garage/                   My Garage: built by garage_page() in build.py, runs on assets/garage.js + cars.json (new cars appear by themselves)
 assets/vault.css, vault.js  design + behaviour (search, compare tool, votes, gallery, gear strip)
 build.py                    turns the data into pages (you never run it yourself, GitHub does)
 car-template.json           copy this to start a new car

@@ -282,3 +282,101 @@ figcaption,.credits{font-size:12px;color:rgba(255,255,255,.45);margin-top:8px}
 .labx i{grid-column:2;grid-row:1/3;font-style:normal;font-size:28px;color:var(--r)}
 .menu a{white-space:nowrap}
 @media(min-width:981px) and (max-width:1180px){.menu{gap:16px;font-size:12px;letter-spacing:.08em}}
+
+/* ---------- My Garage ---------- */
+@media(min-width:1181px){.menu{gap:19px;letter-spacing:.1em}}
+.g-n{display:inline-block;min-width:20px;margin-left:7px;padding:0 6px;border-radius:10px;background:var(--r);color:#fff;font:700 12px/20px Barlow,sans-serif;letter-spacing:0;text-align:center}
+.btn.added{background:#fff;border-color:#fff;color:var(--k)}
+.g-top{padding-bottom:30px}
+.g-top .wrap{position:relative;z-index:1}
+.g-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px}
+.g-head>div:first-child{flex:1 1 340px}
+.g-head .tag{margin:0;max-width:560px}
+.g-body{padding:0 0 72px}
+.g-body .wrap{display:flex;flex-direction:column;gap:28px}
+.g-body .note,.g-credits p{margin:0}
+.g-t{min-height:44px;padding:0;border:0;background:none;color:rgba(255,255,255,.78);font:500 15px Barlow,sans-serif;text-decoration:underline;text-decoration-color:rgba(255,255,255,.35);text-underline-offset:4px;cursor:pointer;display:inline-flex;align-items:center}
+.g-t:hover{color:#fff;text-decoration-color:var(--r)}
+.g-body :focus-visible,.g-top :focus-visible{outline:2px solid #fff;outline-offset:3px}
+.g-pick,.g-share,.g-ask{border:1px solid var(--r);background:var(--k2);padding:24px}
+.g-pick .search{max-width:none}
+.g-pick .chip,.g-budget .chip{min-height:44px;font-size:14px;letter-spacing:.04em;text-transform:none}
+.g-r{display:flex;align-items:center;gap:18px;padding:12px 0;border-bottom:1px solid var(--l)}
+.g-r img{width:108px;height:70px;object-fit:cover;background:#1b1b1b;flex:none}
+.g-r>div:nth-child(2){flex:1;min-width:0}
+.g-r b,.g-r span{display:block;line-height:1.3}
+.g-r b{font-size:18px}
+.g-r span{font-size:15px;color:var(--m)}
+.g-rb{display:flex;gap:8px;flex:none}
+.g-rb .btn{padding:0 18px;min-height:44px;font-size:14px;letter-spacing:.04em;text-transform:none;clip-path:none}
+.g-pick>#g-results{margin-top:12px}
+.g-pick .g-t,.g-pick .note{margin-top:14px}
+.g-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--l);border-bottom:1px solid var(--l)}
+.g-stats div{padding:18px 12px 16px 0}
+.g-stats b{display:block;font:normal clamp(32px,4vw,48px)/1 'Bebas Neue',Impact,sans-serif}
+.g-stats span{font-size:15px;color:var(--m)}
+.g-budget{background:var(--k2);border:1px solid var(--l);padding:22px 24px}
+.g-bh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
+.g-budget h2,.g-share h2,.g-empty h2{font:normal 32px/1 'Bebas Neue',Impact,sans-serif;letter-spacing:.02em;margin:0}
+.g-budget p{margin:6px 0 0;font-size:15px;color:var(--m)}
+.g-meter{height:14px;margin-top:20px;background:#2a2a2a}
+.g-meter i{display:block;height:100%;background:#fff;transition:width .5s cubic-bezier(.2,.8,.2,1),background .3s}
+.g-meter.over i{background:var(--r)}
+.g-left{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;margin-top:12px}
+.g-left span{color:rgba(255,255,255,.8)}
+.g-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;margin-bottom:-8px}
+.g-tabs{display:flex;gap:4px}
+.g-tabs button{min-height:44px;padding:0 16px;border:0;border-bottom:3px solid transparent;background:none;color:#fff;font:700 17px Barlow,sans-serif;cursor:pointer}
+.g-tabs button[aria-pressed=true]{border-color:var(--r)}
+.g-cars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.g-cars>.note,.g-empty{grid-column:1/-1}
+.g-car{display:flex;flex-direction:column;background:var(--k2);border:1px solid var(--l);transition:border-color .3s}
+.g-car:hover{border-color:var(--r)}
+.g-img2{position:relative;display:block;aspect-ratio:16/10;background:#1b1b1b;overflow:hidden}
+.g-img2 img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.g-img2 em{position:absolute;left:0;bottom:0;padding:5px 12px;background:var(--k);font:700 14px/1.4 Barlow,sans-serif}
+.g-img2 em.own{background:#fff;color:var(--k)}
+.g-cb{padding:16px 20px 6px}
+.g-cb small{font-size:14px;color:var(--m)}
+.g-cb h3{font-size:34px;margin:2px 0 8px}
+.g-cb h3 a:hover{color:var(--r)}
+.g-cb p{margin:0;font-size:16px;line-height:1.4;color:rgba(255,255,255,.85)}
+.g-cb div{display:flex;justify-content:space-between;gap:12px;margin-top:12px;padding-top:12px;border-top:1px solid var(--l)}
+.g-cb b{font:normal 26px/1.1 'Bebas Neue',Impact,sans-serif}
+.g-ca{display:flex;justify-content:space-between;gap:12px;margin-top:auto;padding:2px 20px 10px}
+.g-empty{border:2px dashed rgba(255,255,255,.22);padding:56px 24px;text-align:center}
+.g-empty h2{font-size:48px}
+.g-empty p{margin:10px 0 0;color:var(--m)}
+.g-empty .btn{margin-top:22px}
+#g-panel:not(:empty){margin-top:28px}
+.g-share{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:start}
+.g-shot{aspect-ratio:4/5;background:var(--k);border:1px solid var(--l);display:grid;place-items:center;text-align:center}
+.g-shot img{width:100%}
+.g-sh .note{margin:10px 0 18px;font-size:16px}
+.g-sh #g-hold{margin:14px 0 0;font-size:14px}
+.g-sh label{display:block;font-size:15px;font-weight:700;margin-bottom:6px}
+.g-sh input{width:100%;margin-bottom:16px;padding:12px 14px;border:1px solid rgba(255,255,255,.25);background:var(--k);color:rgba(255,255,255,.85);font:16px Barlow,sans-serif}
+.g-sh .g-t{margin-top:8px}
+.g-ask{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.g-ask p{margin:0;flex:1 1 260px;font-size:18px}
+/* a friend opening a link sees the cars first */
+.g-body.shared .g-bar,.g-body.shared .g-cars{order:-1}
+.g-credits{font-size:14px;color:var(--m)}
+.g-credits summary{cursor:pointer;min-height:32px}
+@media(max-width:980px){.g-cars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+  .g-top{padding:36px 0 24px}
+  .g-body .wrap{gap:22px}
+  .g-pick,.g-share,.g-ask,.g-budget{padding:18px}
+  .g-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g-stats div{padding:12px 8px 10px 0}
+  .g-cars{grid-template-columns:1fr}
+  .g-r{flex-wrap:wrap;gap:10px 14px}
+  .g-r img{width:92px;height:62px}
+  .g-rb{width:100%}.g-rb .btn{flex:1;justify-content:center}
+  .g-pick .chips{flex-wrap:nowrap;overflow-x:auto;margin:0 -18px;padding:0 18px 6px;scrollbar-width:none}
+  .g-pick .chip{flex:none}
+  .g-share{grid-template-columns:1fr}
+  .g-shot{max-width:300px;width:100%;margin:0 auto}
+  .search input{min-width:0;font-size:19px}
+}

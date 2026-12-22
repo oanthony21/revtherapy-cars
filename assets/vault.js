@@ -98,6 +98,43 @@
     });
   }
 
+  /* ---------- My Garage: the saved cars, the menu counter, the button on car pages ----------
+     Saved on this device as {cars:[{id,own}], budget}. budget 0 = no limit. */
+  var GKEY = "rt-garage", gMem = null;
+  function gClean(d) {
+    var seen = {}, cars = [];
+    ((d && Array.isArray(d.cars)) ? d.cars : []).forEach(function (c) {
+      if (c && typeof c.id === "string" && !seen[c.id]) { seen[c.id] = 1; cars.push({ id: c.id, own: !!c.own }); }
+    });
+    var b = d ? +d.budget : NaN;
+    return { cars: cars, budget: b >= 0 && isFinite(b) ? b : 1000000 };
+  }
+  function gRead() {
+    var raw = store(GKEY), d = null;
+    if (raw) { try { d = JSON.parse(raw); } catch (e) {} }
+    return gClean(d || gMem);
+  }
+  function gWrite(g) { gMem = gClean(g); store(GKEY, JSON.stringify(gMem)); gPaint(); }
+  function gPaint() {
+    var g = gRead(), n = g.cars.length, badge = $(".g-n");
+    if (badge) { badge.textContent = n; badge.hidden = !n; }
+    $$("[data-garage]").forEach(function (b) {
+      var id = b.getAttribute("data-garage"), inside = g.cars.some(function (c) { return c.id === id; });
+      b.classList.toggle("added", inside);
+      b.textContent = inside ? "In my Garage. Open it" : "+ Add to my Garage";
+    });
+  }
+  $$("[data-garage]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var id = b.getAttribute("data-garage"), g = gRead();
+      if (g.cars.some(function (c) { return c.id === id; })) { location.href = "/garage/"; return; }
+      g.cars.push({ id: id, own: false }); gWrite(g); track("garage-add", { car: id, from: "car-page" });
+    });
+  });
+  addEventListener("pageshow", gPaint); addEventListener("storage", function (ev) { if (ev.key === GKEY) gPaint(); });
+  gPaint();
+  window.RTGarage = { read: gRead, write: gWrite, esc: esc, track: track };
+
   /* ---------- voting (same Google Sheet counter as the homepage) ---------- */
   var API = B.getAttribute("data-vote-api");
   function voteApi(id, side) {
