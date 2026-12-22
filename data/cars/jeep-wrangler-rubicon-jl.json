@@ -1,0 +1,165 @@
+{
+  "make": "Jeep",
+  "model": "Wrangler Rubicon",
+  "slug": "wrangler-rubicon-jl",
+  "generation": "JL",
+  "years": "2018–",
+  "year_start": 2018,
+  "year_end": null,
+  "body": "SUV (2-door / 4-door)",
+  "origin": "USA",
+  "category": "Off-roader",
+  "tags": [
+    "V6",
+    "4x4",
+    "Off-road",
+    "Removable doors"
+  ],
+  "tagline": "The hardcore Wrangler: Rock-Trac 4x4 with a 4:1 low range, locking diffs and a disconnecting front anti-roll bar.",
+  "specs": {
+    "engine": "3.6 L V6 (Pentastar)",
+    "config": "V6",
+    "displacement_cc": 3604,
+    "power": {
+      "hp": 285,
+      "rpm": "6,400"
+    },
+    "torque": {
+      "lbft": 260,
+      "rpm": "4,800"
+    },
+    "transmission": "6-speed manual or 8-speed automatic",
+    "drivetrain": "4WD",
+    "layout": "Front engine"
+  },
+  "spec_note": "US figures for the 2026 Wrangler Rubicon with the 3.6 V6. In Europe the Rubicon is sold as the 4xe plug-in hybrid with 380 PS and 637 Nm.",
+  "value": {
+    "eur": 83500,
+    "as_of": "2026",
+    "note": "German list price of the Wrangler Unlimited Rubicon 4xe (ADAC). US V6 Rubicons cost less."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "26 Jeep Wrangler Rubicon.jpg",
+    "by": "HJUdall",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "2024 Jeep Wrangler Unlimited Rubicon, front NYIAS 2023.jpg",
+      "by": "Kevauto",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Jeep Wrangler Rubicon (JL) 4xe 1X7A0285.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "25 Jeep Wrangler Unlimited Rubicon 392 Final Edition.jpg",
+      "by": "HJUdall",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The JL Wrangler arrived for 2018, and the Rubicon is its most off-road-ready version. It is built in Toledo, Ohio.",
+    "The US Rubicon uses a 3.6-litre V6 with 285 hp, with a six-speed manual or eight-speed automatic. Europe gets the Rubicon 4xe plug-in hybrid with 380 PS and 637 Nm, which Jeep says can drive in four-wheel drive on electric power alone.",
+    "From 2021 to 2025 the range was topped by the Rubicon 392 with a 470 hp Hemi V8, ending with a Final Edition."
+  ],
+  "engineering": [
+    "Rubicons use the Rock-Trac 4x4 system with a 4:1 low range, for slow, controlled rock crawling.",
+    "Jeep quotes crawl ratios of up to 100:1 for the Wrangler when properly equipped.",
+    "Like every Wrangler, it has solid axles front and rear, removable doors and roof, and a fold-down windscreen."
+  ],
+  "variants": [
+    {
+      "name": "Rubicon (3.6 V6)",
+      "years": "2018–",
+      "power": "285 hp",
+      "note": "Manual or automatic"
+    },
+    {
+      "name": "Rubicon (2.0 turbo)",
+      "years": "2018–",
+      "power": "270 hp",
+      "note": "Four-cylinder, automatic only"
+    },
+    {
+      "name": "Rubicon 4xe",
+      "years": "2021–",
+      "power": "380 PS",
+      "note": "Plug-in hybrid; dropped in North America after 2025, still sold in Europe"
+    },
+    {
+      "name": "Rubicon 392",
+      "years": "2021–2025",
+      "power": "470 hp",
+      "note": "6.4 Hemi V8; 0–60 mph in 4.5 s"
+    },
+    {
+      "name": "Rubicon 392 Final Edition",
+      "years": "2024–2025",
+      "power": "470 hp",
+      "note": "3,700 built for 2024, from $101,890"
+    },
+    {
+      "name": "Rubicon X",
+      "years": "2024–",
+      "power": "285 hp",
+      "note": "Top-trim Rubicon"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Named after a trail",
+      "text": "Rubicon comes from the Rubicon Trail in California's Sierra Nevada, a famous off-road route."
+    },
+    {
+      "title": "4:1 low range",
+      "text": "Rubicons get the toughest transfer case in the Wrangler range."
+    },
+    {
+      "title": "Open air",
+      "text": "Doors and roof come off, and the windscreen folds down."
+    }
+  ],
+  "wallpaper": {
+    "name": "Jeep Wrangler Rubicon",
+    "page": "https://walls.revtherapy.co/jeep-wrangler-rubicon-wallpaper/",
+    "img": "https://walls.revtherapy.co/img/jeep-wrangler-rubicon-wallpaper.jpg",
+    "text": "A black Wrangler Rubicon crawling over wet rocks under a full moon. Free 4K phone wallpaper."
+  },
+  "sources": [
+    {
+      "label": "Stellantis: 2026 Jeep Wrangler specifications (PDF)",
+      "url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2026_JP_Wrangler_SPl4u58u77eeicb0t51n2lc8s5fg.pdf"
+    },
+    {
+      "label": "Stellantis: what's new for the 2026 Wrangler",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27217"
+    },
+    {
+      "label": "Stellantis Europe: Wrangler 4xe",
+      "url": "https://www.media.stellantis.com/em-en/jeep/press/new-jeep-wrangler-4xe-the-best-of-4x4-goes-electric-to-go-anywhere"
+    },
+    {
+      "label": "MotorWeek: Wrangler Rubicon 392 Final Edition",
+      "url": "https://motorweek.org/this-just-in/jeep-wrangler-salutes-v8-with-rubicon-392-final-edition"
+    },
+    {
+      "label": "ADAC: Wrangler Unlimited Rubicon 4xe",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl-facelift/330708"
+    },
+    {
+      "label": "Wikipedia: Jeep Wrangler (JL)",
+      "url": "https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-22"
+}
