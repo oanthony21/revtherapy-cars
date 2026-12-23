@@ -1,0 +1,147 @@
+{
+  "make": "McLaren",
+  "model": "720S",
+  "slug": "720s",
+  "generation": "720S",
+  "years": "2017–2023",
+  "year_start": 2017,
+  "year_end": 2023,
+  "body": "Coupe",
+  "origin": "United Kingdom",
+  "category": "Supercar",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "Mid engine",
+    "RWD",
+    "Carbon tub"
+  ],
+  "tagline": "McLaren's second-generation Super Series: 720 PS, a carbon tub and 0–200 km/h in 7.8 seconds.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8 (M840T)",
+    "config": "V8",
+    "displacement_cc": 3994,
+    "power": {
+      "ps": 720,
+      "rpm": "7,500"
+    },
+    "torque": {
+      "nm": 770,
+      "rpm": "5,500"
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.9,
+    "top_speed": {
+      "kmh": 341
+    },
+    "weight_kg": 1283,
+    "weight_note": "dry"
+  },
+  "spec_note": "McLaren's figures for the 720S coupe. Kerb weight is 1,419 kg.",
+  "value": {
+    "eur": 200000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2018 McLaren 720S front, Hagerty 6.1.19.jpg",
+    "by": "Kevauto",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2018 McLaren 720S in Azores Orange, front right.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "The frontview of McLaren 720S Coupé.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mc Laren 720 s 2017-av.jpg",
+      "by": "Éric Manesse",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "McLaren revealed the 720S at the 2017 Geneva motor show to replace the 650S.",
+    "Its new M840T V8 makes 720 PS and 770 Nm, and McLaren claimed 0–200 km/h in 7.8 seconds.",
+    "It was replaced by the 750S in 2023."
+  ],
+  "engineering": [
+    "It is built around a carbon-fibre tub called Monocage II, which includes the roof structure.",
+    "The engine is an evolution of the 650S's M838T, with 41% new parts.",
+    "Linked hydraulic suspension replaces conventional anti-roll bars."
+  ],
+  "variants": [
+    {
+      "name": "720S",
+      "years": "2017–2023",
+      "power": "720 PS",
+      "note": "Coupe"
+    },
+    {
+      "name": "720S Spider",
+      "years": "2018–2023",
+      "power": "720 PS",
+      "note": "Retractable hard-top"
+    },
+    {
+      "name": "765LT",
+      "years": "2020–2022",
+      "power": "765 PS",
+      "note": "Lighter 'Longtail'"
+    },
+    {
+      "name": "750S",
+      "years": "2023–",
+      "power": "750 PS",
+      "note": "Its successor",
+      "link": "/mclaren/750s/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "7.8 seconds",
+      "text": "McLaren's claimed time from 0 to 200 km/h."
+    },
+    {
+      "title": "Name",
+      "text": "720 is its power in PS; S stands for Super Series."
+    },
+    {
+      "title": "Dry weight",
+      "text": "McLaren quoted 1,283 kg dry, the lightest in its class at launch."
+    }
+  ],
+  "sources": [
+    {
+      "label": "McLaren: 720S",
+      "url": "https://cars.mclaren.com/super-series/720s"
+    },
+    {
+      "label": "Goodwood: the 720S by numbers",
+      "url": "https://www.goodwood.com/grr/road/news/mclarens-spectacular-720s-by-numbers/"
+    },
+    {
+      "label": "evo: 720S review",
+      "url": "https://www.evo.co.uk/reviews/20757/mclaren-720s-review-the-new-supercar-benchmark/page/0/1"
+    },
+    {
+      "label": "Wikipedia: McLaren 720S",
+      "url": "https://en.wikipedia.org/wiki/McLaren_720S"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-23"
+}

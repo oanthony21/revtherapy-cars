@@ -1,0 +1,134 @@
+{
+  "make": "Lexus",
+  "model": "LFA",
+  "slug": "lfa",
+  "generation": "LFA",
+  "years": "2010–2012",
+  "year_start": 2010,
+  "year_end": 2012,
+  "body": "Coupe",
+  "origin": "Japan",
+  "category": "Supercar",
+  "tags": [
+    "V10",
+    "Naturally aspirated",
+    "Front-mid engine",
+    "RWD",
+    "9,000 rpm",
+    "Carbon fibre"
+  ],
+  "tagline": "Japan's V10 masterpiece: 560 PS at 8,700 rpm, a carbon body and only 500 ever built.",
+  "specs": {
+    "engine": "4.8 L V10 (1LR-GUE)",
+    "config": "V10",
+    "displacement_cc": 4805,
+    "power": {
+      "ps": 560,
+      "rpm": "8,700"
+    },
+    "torque": {
+      "nm": 480,
+      "rpm": "6,800"
+    },
+    "redline": "9,000",
+    "transmission": "6-speed automated sequential",
+    "drivetrain": "RWD",
+    "layout": "Front-mid engine",
+    "zero_to_100": 3.7,
+    "top_speed": {
+      "kmh": 325
+    }
+  },
+  "spec_note": "Lexus figures. The Nürburgring Package raised power to 570 PS.",
+  "value": {
+    "eur": 900000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. LFA prices have risen sharply in recent years."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Lexus LFA (LFA10) front.JPG",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "LEXUS LFA EUROPE LHD.jpg",
+      "by": "Raiko",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Lexus LFA on the move - Flickr - Supermac1961.jpg",
+      "by": "Supermac1961",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "023 - Lexus LFA - Flickr - Price-Photography.jpg",
+      "by": "Michael Price",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The LFA took about ten years to develop. Production ran from late 2010 to December 2012, and only 500 were built.",
+    "Its 4.8-litre V10 was developed with Yamaha. It makes 560 PS at 8,700 rpm and revs to 9,000 rpm.",
+    "It cost around €375,000 new in Europe; today it is one of the most sought-after Japanese cars."
+  ],
+  "engineering": [
+    "The body is made from carbon-fibre reinforced plastic, which replaced the aluminium of early prototypes.",
+    "The engine sits behind the front axle, and the gearbox at the rear, for better weight balance.",
+    "The rev counter is digital, because Lexus said a needle could not keep up with how fast the V10 revs."
+  ],
+  "variants": [
+    {
+      "name": "LFA",
+      "years": "2010–2012",
+      "power": "560 PS",
+      "note": "500 built in total"
+    },
+    {
+      "name": "LFA Nürburgring Package",
+      "years": "2012",
+      "power": "570 PS",
+      "note": "Fixed rear wing, track setup"
+    }
+  ],
+  "facts": [
+    {
+      "title": "500 cars",
+      "text": "Lexus built only 500 LFAs."
+    },
+    {
+      "title": "Tuned with Yamaha",
+      "text": "Yamaha helped develop the V10 and tune its sound."
+    },
+    {
+      "title": "Digital tacho",
+      "text": "An analogue needle couldn't keep up with the revs, so it got a digital one."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Auto Bild: Lexus LFA",
+      "url": "https://www.autobild.de/artikel/lexus-lfa-2010-v10-ps-preis-zehnzylinder-21515893.html"
+    },
+    {
+      "label": "PistonHeads: LFA technical specifications",
+      "url": "https://www.pistonheads.com/news/general-pistonheads/lexus-lfa-technical-specifications/22220"
+    },
+    {
+      "label": "Motor1: the LFA's V10",
+      "url": "https://es.motor1.com/news/577270/lexus-lfa-motor-v10-analisis/"
+    },
+    {
+      "label": "Wikipedia: Lexus LFA",
+      "url": "https://en.wikipedia.org/wiki/Lexus_LFA"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-23"
+}

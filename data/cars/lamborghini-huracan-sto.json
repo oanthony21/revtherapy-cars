@@ -1,0 +1,148 @@
+{
+  "make": "Lamborghini",
+  "model": "Huracán STO",
+  "slug": "huracan-sto",
+  "generation": "Huracán",
+  "years": "2021–2024",
+  "year_start": 2021,
+  "year_end": 2024,
+  "body": "Coupe",
+  "origin": "Italy",
+  "category": "V10 supercar",
+  "tags": [
+    "V10",
+    "Naturally aspirated",
+    "Mid engine",
+    "RWD",
+    "Track"
+  ],
+  "tagline": "A Super Trofeo race car for the road: 640 CV V10, rear-wheel drive and 75% carbon body panels.",
+  "specs": {
+    "engine": "5.2 L V10",
+    "config": "V10",
+    "displacement_cc": 5204,
+    "power": {
+      "ps": 640,
+      "rpm": "8,000"
+    },
+    "torque": {
+      "nm": 565,
+      "rpm": "6,500"
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 3.0,
+    "top_speed": {
+      "kmh": 310
+    },
+    "weight_kg": 1339,
+    "weight_note": "dry"
+  },
+  "spec_note": "Lamborghini's figures.",
+  "value": {
+    "eur": 350000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. New, it cost about €297,000 in Germany."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2021 Lamborghini Huracan Super Trofeo Omologato Front.jpg",
+    "by": "Liam Walker",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2022 Lamborghini Huracan STO Front.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Lamborghini Huracan STO IMG 6722.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Lamborghini Huracan STO Auto Zuerich 2021 IMG 0266.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "STO stands for Super Trofeo Omologata: a road-legal car based on Lamborghini's Super Trofeo and GT3 race cars.",
+    "It keeps the 640 CV V10 but drives only the rear wheels, and is 43 kg lighter than the Huracán Performante.",
+    "It was built from 2021 to 2024, near the end of the Huracán's life."
+  ],
+  "engineering": [
+    "More than 75% of the outer body panels are carbon fibre.",
+    "The bonnet, wings and bumper are one piece, called the 'cofango', a nod to the Miura.",
+    "It has carbon-ceramic CCM-R brakes and magnesium wheels."
+  ],
+  "variants": [
+    {
+      "name": "Huracán STO",
+      "years": "2021–2024",
+      "power": "640 CV",
+      "note": "Road car"
+    },
+    {
+      "name": "Huracán Performante",
+      "years": "2017–2019",
+      "power": "640 CV",
+      "note": "Earlier track version, all-wheel drive"
+    },
+    {
+      "name": "Huracán (all versions)",
+      "years": "2014–2024",
+      "power": "580–640 CV",
+      "note": "The full Huracán range",
+      "link": "/lamborghini/huracan/"
+    },
+    {
+      "name": "Temerario",
+      "years": "2024–",
+      "power": "920 CV",
+      "note": "The Huracán's successor",
+      "link": "/lamborghini/temerario/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Race-car name",
+      "text": "STO means Super Trofeo Omologata: a homologated Super Trofeo."
+    },
+    {
+      "title": "Cofango",
+      "text": "Its one-piece front clamshell takes its idea from the Miura."
+    },
+    {
+      "title": "Rear-drive only",
+      "text": "Unlike the Performante, it drives just the rear wheels."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Lamborghini Media: Huracán STO",
+      "url": "https://media.lamborghini.com/english/latest-news/racetrack-to-road--the-new-lamborghini-hurac-n-sto/s/b85db4c2-ffbd-43df-9cfa-b7a2c1fed4dc"
+    },
+    {
+      "label": "auto motor und sport: Huracán STO test data",
+      "url": "https://www.auto-motor-und-sport.de/test/lamborghini-huracan-sto/technische-daten/"
+    },
+    {
+      "label": "ADAC: Huracán STO",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lamborghini/huracan/1generation-facelift/317858"
+    },
+    {
+      "label": "Wikipedia: Lamborghini Huracán",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Huracán"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-23"
+}

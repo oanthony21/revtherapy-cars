@@ -1,0 +1,147 @@
+{
+  "make": "Ferrari",
+  "model": "296 GTB",
+  "slug": "296-gtb",
+  "generation": "296",
+  "years": "2021–",
+  "year_start": 2021,
+  "year_end": null,
+  "body": "Coupe",
+  "origin": "Italy",
+  "category": "Hybrid supercar",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "Plug-in hybrid",
+    "Mid engine",
+    "RWD"
+  ],
+  "tagline": "A V6 Ferrari: a 120-degree twin-turbo V6 plus an electric motor, 830 CV in total.",
+  "specs": {
+    "engine": "3.0 L twin-turbo V6 + electric motor",
+    "config": "V6",
+    "displacement_cc": 2992,
+    "power": {
+      "ps": 830
+    },
+    "torque": {
+      "nm": 740
+    },
+    "transmission": "8-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.9,
+    "top_speed": {
+      "kmh": 330,
+      "plus": true
+    },
+    "weight_kg": 1470,
+    "weight_note": "dry"
+  },
+  "spec_note": "Ferrari's system figures. The V6 alone makes 663 CV at 8,000 rpm; the electric motor adds 167 CV.",
+  "value": {
+    "eur": 270000,
+    "as_of": "2026",
+    "note": "Approximate new price in Europe, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Ferrari 296 GTB (7LA-171K) right.jpg",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "Ferrari 296 GTB.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Ferrari 296 GTB - Paris 08.jpg",
+      "by": "Y.Leclercq",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 Ferrari 296 GTB.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Ferrari revealed the 296 GTB in June 2021. It is a mid-engined, rear-wheel-drive plug-in hybrid.",
+    "Its 3.0-litre V6, with the cylinder banks 120 degrees apart, makes 663 CV. An electric motor between the engine and the gearbox raises the total to 830 CV.",
+    "A battery of about 7.5 kWh gives around 25 km of electric-only driving."
+  ],
+  "engineering": [
+    "The two turbochargers sit inside the wide 'V' of the engine, which keeps it compact and low.",
+    "It is Ferrari's first V6 road car since the Dino of the 1960s and 70s.",
+    "An Assetto Fiorano package saves weight and adds track-focused dampers and aero."
+  ],
+  "variants": [
+    {
+      "name": "296 GTB",
+      "years": "2021–",
+      "power": "830 CV",
+      "note": "Coupe"
+    },
+    {
+      "name": "296 GTS",
+      "years": "2022–",
+      "power": "830 CV",
+      "note": "Folding hard-top"
+    },
+    {
+      "name": "SF90 Stradale",
+      "years": "2019–",
+      "power": "1,000 CV",
+      "note": "Ferrari's V8 hybrid flagship",
+      "link": "/ferrari/sf90-stradale/"
+    },
+    {
+      "name": "F8 Tributo",
+      "years": "2019–2023",
+      "power": "720 CV",
+      "note": "The V8 berlinetta before it",
+      "link": "/ferrari/f8-tributo/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "296",
+      "text": "The name stands for 2.9 litres and 6 cylinders."
+    },
+    {
+      "title": "Electric mode",
+      "text": "It can drive about 25 km on electricity alone."
+    },
+    {
+      "title": "Hot V",
+      "text": "Its turbos sit inside the V of the engine."
+    }
+  ],
+  "sources": [
+    {
+      "label": "auto motor und sport: 296 GTB test data",
+      "url": "https://www.auto-motor-und-sport.de/test/ferrari-296-gtb/technische-daten/"
+    },
+    {
+      "label": "km77: Ferrari 296 GTB",
+      "url": "https://www.km77.com/coches/ferrari/296/2022/coupe/estandar/296-gtb/datos"
+    },
+    {
+      "label": "evo: 296 GTB unveiled",
+      "url": "https://www.evo.co.uk/ferrari/203962/2022-ferrari-296-gtb-unveiled-v6-hybrid-to-pack-818bhp-punch"
+    },
+    {
+      "label": "Wikipedia: Ferrari 296",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_296"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-23"
+}

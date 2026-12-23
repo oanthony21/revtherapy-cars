@@ -1,0 +1,155 @@
+{
+  "make": "Ferrari",
+  "model": "458 Italia",
+  "slug": "458-italia",
+  "generation": "458",
+  "years": "2009–2015",
+  "year_start": 2009,
+  "year_end": 2015,
+  "body": "Coupe",
+  "origin": "Italy",
+  "category": "Supercar",
+  "tags": [
+    "V8",
+    "Naturally aspirated",
+    "Mid engine",
+    "RWD",
+    "9,000 rpm"
+  ],
+  "tagline": "The last mid-engined Ferrari V8 without turbos: 570 CV at 9,000 rpm, and one of the great engine sounds.",
+  "specs": {
+    "engine": "4.5 L V8, flat-plane crank",
+    "config": "V8",
+    "displacement_cc": 4499,
+    "power": {
+      "ps": 570,
+      "rpm": "9,000"
+    },
+    "torque": {
+      "nm": 540,
+      "rpm": "6,000"
+    },
+    "redline": "9,000",
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 3.4,
+    "top_speed": {
+      "kmh": 325,
+      "plus": true
+    },
+    "weight_kg": 1380,
+    "weight_note": "dry"
+  },
+  "spec_note": "Ferrari's figures for the 458 Italia coupe.",
+  "value": {
+    "eur": 200000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2014 Ferrari 458 Italia Rosso Scuderia front three quarter.jpg",
+    "by": "Trans-nyan",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2011 Ferrari 458 Italia DCT S-A 4.5 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Front View of Ferrari 458 Italia 20260426.jpg",
+      "by": "4084470 0.smil",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "12-08 Trips-Fahrt 13.JPG",
+      "by": "Achim Raschka",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Ferrari revealed the 458 Italia at the 2009 Frankfurt motor show as the replacement for the F430. It was designed by Donato Coco with Pininfarina.",
+    "Its 4.5-litre direct-injection V8 makes 570 CV at 9,000 rpm. At 127 CV per litre, it set a new record for a naturally aspirated Ferrari road engine.",
+    "It was built until 2015, when the turbocharged 488 GTB replaced it. That makes the 458 family the last mid-engined Ferrari V8s without turbos."
+  ],
+  "engineering": [
+    "The V8 uses a flat-plane crankshaft, which gives it its high-pitched howl and lets it rev to 9,000 rpm.",
+    "It was the first mid-engined Ferrari V8 with a seven-speed dual-clutch gearbox; no manual was offered.",
+    "Ferrari quoted a dry weight of 1,380 kg and a 42/58 front-to-rear weight split."
+  ],
+  "variants": [
+    {
+      "name": "458 Italia",
+      "years": "2009–2015",
+      "power": "570 CV",
+      "note": "Coupe"
+    },
+    {
+      "name": "458 Spider",
+      "years": "2011–2015",
+      "power": "570 CV",
+      "note": "Folding hard-top"
+    },
+    {
+      "name": "458 Speciale",
+      "years": "2013–2015",
+      "power": "605 CV",
+      "note": "Lighter, sharper track-focused version"
+    },
+    {
+      "name": "458 Speciale A",
+      "years": "2014–2015",
+      "power": "605 CV",
+      "note": "Open Speciale, 499 built"
+    },
+    {
+      "name": "488 GTB",
+      "years": "2015–2019",
+      "power": "670 CV",
+      "note": "Its turbocharged successor",
+      "link": "/ferrari/488-gtb/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "127 CV per litre",
+      "text": "A record output per litre for a naturally aspirated Ferrari road engine at launch."
+    },
+    {
+      "title": "9,000 rpm",
+      "text": "Peak power arrives right at the redline."
+    },
+    {
+      "title": "End of an era",
+      "text": "Its successor, the 488, switched to turbocharging."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ferrari: 458 Italia",
+      "url": "https://www.ferrari.com/auto/458-italia"
+    },
+    {
+      "label": "auto motor und sport: 458 Italia test data",
+      "url": "https://www.auto-motor-und-sport.de/test/ferrari-458-italia-im-test-ein-rennwagen-der-auch-alltag-kann/technische-daten/"
+    },
+    {
+      "label": "Carsales: 458 Italia in detail",
+      "url": "https://www.carsales.com.au/editorial/details/ferrari-458-italia-in-detail-16027"
+    },
+    {
+      "label": "Wikipedia: Ferrari 458",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_458"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-23"
+}

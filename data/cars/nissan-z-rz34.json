@@ -1,0 +1,151 @@
+{
+  "make": "Nissan",
+  "model": "Z (RZ34)",
+  "slug": "z-rz34",
+  "generation": "RZ34",
+  "years": "2022–",
+  "year_start": 2022,
+  "year_end": null,
+  "body": "Coupe",
+  "origin": "Japan",
+  "category": "Sports car",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "The seventh Z: a 400 hp twin-turbo V6, a six-speed manual and styling that nods to the 240Z.",
+  "specs": {
+    "engine": "3.0 L twin-turbo V6 (VR30DDTT)",
+    "config": "V6",
+    "displacement_cc": 2997,
+    "power": {
+      "hp": 400,
+      "rpm": "6,400"
+    },
+    "torque": {
+      "lbft": 350,
+      "rpm": "1,600–5,600"
+    },
+    "transmission": "6-speed manual or 9-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "top_speed": {
+      "mph": 155,
+      "limited": true
+    }
+  },
+  "spec_note": "US figures for the Z Sport and Performance. The NISMO has 420 hp and 384 lb-ft, automatic only.",
+  "value": {
+    "eur": 45000,
+    "as_of": "2026",
+    "note": "Rough new price in the US, converted to euros. Not sold in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Nissan Z Performance in Seiran Blue, front right (NYIAS 2022).jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "2023 Nissan Z, NYIAS 2022.jpg",
+      "by": "Kevauto",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 Nissan Z Performance 6MT in Passion Red TriCoat, Rear Left, 05-17-2023.jpg",
+      "by": "Elise240SX",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "PIMS 2024 - Nissan Z test drive unit (Ikazuchi Yellow TriCoat, front).jpg",
+      "by": "Ethan Llamas",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The new Nissan Z went on sale in 2022 (in the US as a 2023 model) to replace the 370Z. In Japan it is called the Fairlady Z.",
+    "It swaps the 370Z's naturally aspirated V6 for a 3.0-litre twin-turbo V6 with 400 hp.",
+    "Its long bonnet and rear lights take ideas from the original 240Z and the 300ZX."
+  ],
+  "engineering": [
+    "The VR30DDTT engine is shared with Infiniti's Red Sport 400 models.",
+    "A six-speed manual remains available alongside a nine-speed automatic.",
+    "The NISMO version adds 20 hp and 34 lb-ft, with stiffer suspension and bigger brakes."
+  ],
+  "variants": [
+    {
+      "name": "Z Sport",
+      "years": "2022–",
+      "power": "400 hp",
+      "note": "Manual or automatic"
+    },
+    {
+      "name": "Z Performance",
+      "years": "2022–",
+      "power": "400 hp",
+      "note": "Limited-slip differential, bigger brakes"
+    },
+    {
+      "name": "Z NISMO",
+      "years": "2023–",
+      "power": "420 hp",
+      "note": "Automatic only"
+    },
+    {
+      "name": "370Z (Z34)",
+      "years": "2009–2020",
+      "power": "332 hp",
+      "note": "Its predecessor",
+      "link": "/nissan/370z/"
+    },
+    {
+      "name": "350Z (Z33)",
+      "years": "2002–2008",
+      "power": "287–306 hp",
+      "note": "The Z before that",
+      "link": "/nissan/350z/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Fairlady",
+      "text": "In Japan it is sold as the Fairlady Z, as every Z has been."
+    },
+    {
+      "title": "Manual kept",
+      "text": "It still offers a six-speed manual."
+    },
+    {
+      "title": "240Z nods",
+      "text": "Its nose and side window line echo the original 1969 240Z."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Nissan Canada News: 2024 Z press kit",
+      "url": "https://canada.nissannews.com/releases/2024-nissan-z-press-kit"
+    },
+    {
+      "label": "Nissan USA: 2024 Z brochure",
+      "url": "https://Nissanusa.Com/content/dam/Nissan/us/vehicle-brochures/2024/2024-nissan-nissan-z-brochure-en.pdf"
+    },
+    {
+      "label": "Kelley Blue Book: 2024 Nissan Z specs",
+      "url": "https://www.kbb.com/nissan/z/2024/specs/"
+    },
+    {
+      "label": "Wikipedia: Nissan Z (RZ34)",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Z_(RZ34)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-23"
+}

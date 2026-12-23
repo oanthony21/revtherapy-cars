@@ -1,0 +1,159 @@
+{
+  "make": "Audi",
+  "model": "R8 (1st gen)",
+  "slug": "r8-42",
+  "generation": "R8 (Type 42)",
+  "years": "2006–2015",
+  "year_start": 2006,
+  "year_end": 2015,
+  "body": "Coupe / Spyder",
+  "origin": "Germany",
+  "category": "Supercar",
+  "tags": [
+    "V10",
+    "Naturally aspirated",
+    "Mid engine",
+    "AWD",
+    "Manual"
+  ],
+  "tagline": "Audi's first supercar: a mid-engined quattro with a gated manual, and later a 525 PS V10.",
+  "specs": {
+    "engine": "5.2 L V10 FSI",
+    "config": "V10",
+    "displacement_cc": 5204,
+    "power": {
+      "ps": 525,
+      "rpm": "8,000"
+    },
+    "torque": {
+      "nm": 530,
+      "rpm": "6,500"
+    },
+    "transmission": "6-speed manual or 6-speed R tronic",
+    "drivetrain": "AWD",
+    "layout": "Mid engine",
+    "zero_to_100": 3.9,
+    "top_speed": {
+      "kmh": 316
+    },
+    "weight_kg": 1620
+  },
+  "spec_note": "Audi's figures for the 2009 R8 5.2 FSI quattro with R tronic. The 4.2 V8 had 420 PS.",
+  "value": {
+    "eur": 70000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a V10 coupe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Audi R8 5.2 FSI.JPG",
+    "by": "Thomas doerfer",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "Audi R8 V10 2009.jpg",
+      "by": "charlo.be",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Audi R8, Bj. 2011 (2011-08-13 Sp B).JPG",
+      "by": "Lothar Spurzem",
+      "lic": "CC BY-SA 2.0 de"
+    },
+    {
+      "file": "Audi R8 front 20080123.jpg",
+      "by": "Rudolf Stricker",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The first R8 went on sale in 2007 with a 4.2-litre V8 of 420 PS. It took its name from Audi's Le Mans-winning race car.",
+    "In 2009 Audi added a 5.2-litre V10 with 525 PS, related to the engine in the Lamborghini Gallardo.",
+    "A 2012 update brought a seven-speed S tronic gearbox. The second-generation R8 replaced it in 2015."
+  ],
+  "engineering": [
+    "The body uses Audi Space Frame aluminium construction.",
+    "Early cars could be ordered with a six-speed manual in an open metal gate.",
+    "Magnetic Ride adaptive dampers were offered from the start."
+  ],
+  "variants": [
+    {
+      "name": "R8 4.2 FSI",
+      "years": "2007–2015",
+      "power": "420–430 PS",
+      "note": "V8, the original"
+    },
+    {
+      "name": "R8 5.2 FSI",
+      "years": "2009–2015",
+      "power": "525 PS",
+      "note": "V10"
+    },
+    {
+      "name": "R8 GT",
+      "years": "2010–2012",
+      "power": "560 PS",
+      "note": "Lighter limited edition"
+    },
+    {
+      "name": "R8 V10 plus",
+      "years": "2013–2015",
+      "power": "550 PS",
+      "note": "Lighter, more powerful V10"
+    },
+    {
+      "name": "Lamborghini Gallardo",
+      "years": "2003–2013",
+      "power": "500–570 CV",
+      "note": "Its V10 relative",
+      "link": "/lamborghini/gallardo/"
+    },
+    {
+      "name": "R8 (2nd gen)",
+      "years": "2015–2024",
+      "power": "540–620 PS",
+      "note": "Its successor",
+      "link": "/audi/r8-4s/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Le Mans name",
+      "text": "It shares its name with Audi's five-time Le Mans-winning R8 race car."
+    },
+    {
+      "title": "Gated manual",
+      "text": "Its open-gate six-speed manual is now highly prized."
+    },
+    {
+      "title": "Movie car",
+      "text": "Tony Stark drives an R8 in the first Iron Man film (2008)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Audi MediaCenter: R8 5.2 FSI quattro",
+      "url": "https://www.audi-mediacenter.com/en/the-audi-r8-5-dot-2-fsi-quattro-2559/a-new-dimension-in-dynamics-2587"
+    },
+    {
+      "label": "Motor1: R8 V10 test",
+      "url": "https://de.motor1.com/reviews/165555/test-audi-r8-52-fsi-quattro-zehn-zylinder-525-ps-530-newtonmeter/"
+    },
+    {
+      "label": "km77: R8 5.2 FSI V10 quattro",
+      "url": "https://www.km77.com/coches/audi/r8/2007/coupe/estandar/r8-52-fsi-v10-quattro/datos"
+    },
+    {
+      "label": "Wikipedia: Audi R8 (Type 42)",
+      "url": "https://en.wikipedia.org/wiki/Audi_R8_(Type_42)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-23"
+}

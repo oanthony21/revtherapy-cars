@@ -1,0 +1,144 @@
+{
+  "make": "Aston Martin",
+  "model": "DBS Superleggera",
+  "slug": "dbs-superleggera",
+  "generation": "DBS (2018)",
+  "years": "2018–2023",
+  "year_start": 2018,
+  "year_end": 2023,
+  "body": "Coupe / Volante",
+  "origin": "United Kingdom",
+  "category": "Grand tourer",
+  "tags": [
+    "V12",
+    "Twin-turbo",
+    "Front engine",
+    "RWD"
+  ],
+  "tagline": "Aston's V12 super GT: 725 PS, 900 Nm from 1,800 rpm and 340 km/h.",
+  "specs": {
+    "engine": "5.2 L twin-turbo V12",
+    "config": "V12",
+    "displacement_cc": 5204,
+    "power": {
+      "ps": 725,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "nm": 900,
+      "rpm": "1,800–5,000"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.4,
+    "top_speed": {
+      "kmh": 340
+    }
+  },
+  "spec_note": "Aston Martin's figures for the coupe (725 PS = 715 hp).",
+  "value": {
+    "eur": 200000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. It cost about €280,000 new in Germany."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2018 Aston Martin DBS Superleggera V12 Automatic 5.2 Front.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2019 Aston Martin DBS Superleggera V12 Automatic 5.2 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Aston Martin DBS Superleggera Filderstadt 1Y7A4897.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2019 Aston Martin DBS Superleggera in White Stone, front left.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Aston Martin revealed the DBS Superleggera in June 2018 as its flagship, above the DB11.",
+    "Its 5.2-litre twin-turbo V12 makes 725 PS and 900 Nm, sent to the rear wheels through an eight-speed ZF gearbox at the back.",
+    "It was built until 2023, ending with the 770 PS DBS 770 Ultimate. The Vanquish replaced it."
+  ],
+  "engineering": [
+    "The gearbox is mounted at the rear axle (transaxle) to balance the weight.",
+    "Carbon-fibre body panels help keep weight down; 'Superleggera' means 'super light'.",
+    "Aston said it made 180 kg of downforce, the most of any of its series cars at the time."
+  ],
+  "variants": [
+    {
+      "name": "DBS Superleggera",
+      "years": "2018–2023",
+      "power": "725 PS",
+      "note": "Coupe"
+    },
+    {
+      "name": "DBS Superleggera Volante",
+      "years": "2019–2023",
+      "power": "725 PS",
+      "note": "Convertible"
+    },
+    {
+      "name": "DBS 770 Ultimate",
+      "years": "2023",
+      "power": "770 PS",
+      "note": "Final edition, 499 built"
+    },
+    {
+      "name": "Vantage (2024)",
+      "years": "2024–",
+      "power": "665 PS",
+      "note": "Aston's V8 sports car",
+      "link": "/aston-martin/vantage/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Superleggera",
+      "text": "The name comes from Touring's 'super light' body construction of the 1950s and 60s."
+    },
+    {
+      "title": "900 Nm",
+      "text": "Peak torque arrives from just 1,800 rpm."
+    },
+    {
+      "title": "Final 770",
+      "text": "The DBS 770 Ultimate closed the line with 770 PS."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Auto Bild: DBS Superleggera test",
+      "url": "https://www.autobild.de/artikel/aston-martin-dbs-superleggera-test-13978501.html"
+    },
+    {
+      "label": "Auto Zeitung: DBS Superleggera and 770 Ultimate",
+      "url": "https://www.autozeitung.de/aston-martin-dbs-superleggera-2018-preis-technische-daten-194332.html"
+    },
+    {
+      "label": "km77: DBS Superleggera",
+      "url": "https://www.km77.com/coches/aston-martin/dbs/2018/coupe/superleggera/dbs-superleggera/datos"
+    },
+    {
+      "label": "Wikipedia: Aston Martin DBS Superleggera",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_DBS_Superleggera"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-23"
+}

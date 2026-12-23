@@ -1,0 +1,143 @@
+{
+  "make": "Ferrari",
+  "model": "F8 Tributo",
+  "slug": "f8-tributo",
+  "generation": "F8",
+  "years": "2019–2023",
+  "year_start": 2019,
+  "year_end": 2023,
+  "body": "Coupe",
+  "origin": "Italy",
+  "category": "Supercar",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "Mid engine",
+    "RWD"
+  ],
+  "tagline": "A tribute to Ferrari's V8: the 488 Pista's 720 CV engine in a road car, 2.9 seconds to 100 km/h.",
+  "specs": {
+    "engine": "3.9 L twin-turbo V8",
+    "config": "V8",
+    "displacement_cc": 3902,
+    "power": {
+      "ps": 720,
+      "rpm": "7,000"
+    },
+    "torque": {
+      "nm": 770,
+      "rpm": "3,250"
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.9,
+    "top_speed": {
+      "kmh": 340
+    },
+    "weight_kg": 1330,
+    "weight_note": "dry"
+  },
+  "spec_note": "Ferrari's figures for the F8 Tributo coupe.",
+  "value": {
+    "eur": 260000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Ferrari F8 Tributo IMG 4352.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Ferrari F8 Tributo Genf 2019 1Y7A5665.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Ferrari F8 Tributo Genf 2019 1Y7A5666.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2020 Ferrari F8 Tributo in yellow, rear right (Amagansett).jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Ferrari revealed the F8 Tributo at the 2019 Geneva motor show to replace the 488 GTB.",
+    "Its name is a tribute to Ferrari's twin-turbo V8 engine, which it used in the 720 CV form from the track-focused 488 Pista.",
+    "The coupe was built until 2023, with the F8 Spider alongside it."
+  ],
+  "engineering": [
+    "Power rose by 50 CV over the 488 GTB, and dry weight fell by 40 kg.",
+    "The engine's V8 family won the overall International Engine of the Year award several years running.",
+    "An 'S-Duct' in the nose sends air over the bonnet to add downforce at the front."
+  ],
+  "variants": [
+    {
+      "name": "F8 Tributo",
+      "years": "2019–2023",
+      "power": "720 CV",
+      "note": "Coupe"
+    },
+    {
+      "name": "F8 Spider",
+      "years": "2019–2023",
+      "power": "720 CV",
+      "note": "Folding hard-top"
+    },
+    {
+      "name": "488 GTB",
+      "years": "2015–2019",
+      "power": "670 CV",
+      "note": "Its predecessor",
+      "link": "/ferrari/488-gtb/"
+    },
+    {
+      "name": "296 GTB",
+      "years": "2021–",
+      "power": "830 CV",
+      "note": "Ferrari's V6 hybrid berlinetta",
+      "link": "/ferrari/296-gtb/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Pista engine",
+      "text": "It uses the 720 CV V8 from the 488 Pista."
+    },
+    {
+      "title": "Name",
+      "text": "Tributo means 'tribute', to Ferrari's V8 engine."
+    },
+    {
+      "title": "Lighter",
+      "text": "Ferrari says it is 40 kg lighter than the 488 GTB."
+    }
+  ],
+  "sources": [
+    {
+      "label": "auto motor und sport: F8 Tributo test data",
+      "url": "https://www.auto-motor-und-sport.de/fahrbericht/ferrari-f8-tributo-sportwagen-rennstrecke-strasse/technische-daten/"
+    },
+    {
+      "label": "Motor1: F8 Tributo driven",
+      "url": "https://de.motor1.com/reviews/369322/ferrari-f8-tributo-2019-fahrbericht/"
+    },
+    {
+      "label": "Wikipedia: Ferrari F8",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F8"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-23"
+}

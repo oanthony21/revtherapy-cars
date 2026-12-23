@@ -1,0 +1,160 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "SLS AMG",
+  "slug": "sls-amg",
+  "generation": "C197",
+  "years": "2010–2014",
+  "year_start": 2010,
+  "year_end": 2014,
+  "body": "Coupe",
+  "origin": "Germany",
+  "category": "Supercar",
+  "tags": [
+    "V8",
+    "Naturally aspirated",
+    "Front-mid engine",
+    "RWD",
+    "Gullwing"
+  ],
+  "tagline": "The modern Gullwing: a hand-built 6.2 V8, 571 PS, and the first Mercedes developed entirely by AMG.",
+  "specs": {
+    "engine": "6.2 L V8 (M159)",
+    "config": "V8",
+    "displacement_cc": 6208,
+    "power": {
+      "ps": 571,
+      "rpm": "6,800"
+    },
+    "torque": {
+      "nm": 650,
+      "rpm": "4,750"
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Front-mid engine",
+    "zero_to_100": 3.8,
+    "top_speed": {
+      "kmh": 317,
+      "limited": true
+    },
+    "weight_kg": 1620
+  },
+  "spec_note": "Mercedes-AMG figures for the SLS AMG coupe. Weight is DIN kerb weight.",
+  "value": {
+    "eur": 220000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. Black Series cars are worth much more."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Mercedes-Benz SLS AMG (C 197) – Frontansicht (2), 10. August 2011, Düsseldorf.jpg",
+    "by": "M 93",
+    "lic": "CC BY-SA 3.0 de"
+  },
+  "gallery": [
+    {
+      "file": "Mercedes-Benz SLS AMG GT front.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC0"
+    },
+    {
+      "file": "2011 Mercedes-Benz SLS AMG LC22 Front.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mercedes Benz SLS AMG - Flickr - The Car Spy (1).jpg",
+      "by": "The Car Spy",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The SLS AMG was revealed at the 2009 Frankfurt motor show. Its gullwing doors are a tribute to the 1954 300 SL.",
+    "It was the first Mercedes designed and built from scratch by AMG. Its 6.2-litre V8 is hand-built, one engine per technician.",
+    "It was made until 2014 as a coupe and roadster, then replaced by the AMG GT."
+  ],
+  "engineering": [
+    "The body and chassis are made of aluminium.",
+    "The V8 uses dry-sump lubrication, so it can sit lower in the car.",
+    "The gearbox is at the rear axle, linked to the engine by a carbon-fibre drive shaft."
+  ],
+  "variants": [
+    {
+      "name": "SLS AMG",
+      "years": "2010–2014",
+      "power": "571 PS",
+      "note": "Coupe; Roadster from 2011"
+    },
+    {
+      "name": "SLS AMG GT",
+      "years": "2012–2014",
+      "power": "591 PS",
+      "note": "Updated version"
+    },
+    {
+      "name": "SLS AMG Black Series",
+      "years": "2013–2014",
+      "power": "631 PS",
+      "note": "Lighter, track-focused"
+    },
+    {
+      "name": "SLS AMG Electric Drive",
+      "years": "2013",
+      "power": "751 PS",
+      "note": "Four-motor electric version"
+    },
+    {
+      "name": "300 SL Gullwing",
+      "years": "1954–1957",
+      "power": "215 PS",
+      "note": "The original Gullwing",
+      "link": "/mercedes-benz/300-sl-gullwing/"
+    },
+    {
+      "name": "AMG GT (C192)",
+      "years": "2023–",
+      "power": "476–816 PS",
+      "note": "The current AMG GT",
+      "link": "/mercedes-benz/amg-gt-c192/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "One man, one engine",
+      "text": "Each M159 V8 was assembled by one AMG technician, who signed it."
+    },
+    {
+      "title": "Gullwing",
+      "text": "The doors open upwards, like the 1954 300 SL's."
+    },
+    {
+      "title": "All AMG",
+      "text": "It was the first car AMG developed entirely on its own."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mercedes-Benz USA: SLS AMG technology",
+      "url": "https://media.mbusa.com/releases/release-1b43ab318cd141d986ed8410eec2f63d-the-technology-behind-the-new-mercedes-benz-sls-amg-2"
+    },
+    {
+      "label": "mobile.de: SLS AMG (C197) data",
+      "url": "https://www.mobile.de/auto/mercedes/sls/2009/coupe/modell/daten-fakten/"
+    },
+    {
+      "label": "eMercedesBenz: SLS AMG engine",
+      "url": "https://emercedesbenz.com/autos/mercedes-benz/sls-amg/2011-mercedes-benz-sls-amg-gullwing-in-depth-engine-and-power-transfer"
+    },
+    {
+      "label": "Wikipedia: Mercedes-Benz SLS AMG",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-23"
+}
