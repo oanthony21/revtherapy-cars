@@ -1,0 +1,127 @@
+{
+  "make": "Chrysler",
+  "model": "Crossfire",
+  "slug": "crossfire",
+  "generation": "Crossfire",
+  "years": "2003–2007",
+  "year_start": 2003,
+  "year_end": 2007,
+  "body": "Coupe / Roadster",
+  "origin": "Germany",
+  "category": "Sports car",
+  "tags": [
+    "V6",
+    "Mercedes",
+    "RWD"
+  ],
+  "tagline": "Half Chrysler, half Mercedes: art-deco styling on an SLK chassis, built by Karmann.",
+  "specs": {
+    "engine": "3.2 L V6",
+    "config": "V6",
+    "displacement_cc": 3199,
+    "power": {
+      "hp": 215
+    },
+    "torque": {
+      "lbft": 229
+    },
+    "transmission": "6-speed manual or 5-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "top_speed": {
+      "mph": 155,
+      "limited": true
+    }
+  },
+  "spec_note": "US figures for the standard Crossfire. The SRT-6 had 330 hp.",
+  "value": {
+    "eur": 12000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Chrysler Crossfire front 20080220.jpg",
+    "by": "Rudolf Stricker",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "Chrysler Crossfire front 20070831.jpg",
+      "by": "Rudolf Stricker",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Chrysler Crossfire fastback on Decatur Street in New Orleans - front.jpg",
+      "by": "CZmarlin (Christopher Ziemnowicz)",
+      "lic": "CC0"
+    },
+    {
+      "file": "Chrysler Crossfire Roadster front.jpg",
+      "by": "Luftfahrrad",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Crossfire was a product of the DaimlerChrysler merger. It shares about 80% of its parts with the first Mercedes SLK.",
+    "It was built by Karmann in Osnabrück, Germany, for the 2004 to 2008 model years.",
+    "76,014 were made before production ended in December 2007."
+  ],
+  "engineering": [
+    "The V6 is Mercedes' M112 engine.",
+    "The SRT-6 used a supercharged version, close to the SLK 32 AMG's.",
+    "It came as a coupé and a roadster."
+  ],
+  "variants": [
+    {
+      "name": "Crossfire / Limited",
+      "years": "2004–2008",
+      "power": "215 hp",
+      "note": "Manual or automatic"
+    },
+    {
+      "name": "Crossfire SRT-6",
+      "years": "2005–2006",
+      "power": "330 hp",
+      "note": "Supercharged, automatic only"
+    },
+    {
+      "name": "Chrysler 300C",
+      "years": "2005–2010",
+      "power": "340–425 hp",
+      "note": "Chrysler's other Mercedes-era car",
+      "link": "/chrysler/300c/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "80% SLK",
+      "text": "Most of its parts came from the Mercedes SLK."
+    },
+    {
+      "title": "Built in Germany",
+      "text": "Karmann assembled it in Osnabrück."
+    },
+    {
+      "title": "76,014 made",
+      "text": "Production ended on 17 December 2007."
+    }
+  ],
+  "sources": [
+    {
+      "label": "MotorWeek: Crossfire SRT-6 road test",
+      "url": "https://motorweek.org/road_tests/2005_chrysler_crossfire_srt-6_program_2417/"
+    },
+    {
+      "label": "Wikipedia: Chrysler Crossfire",
+      "url": "https://en.wikipedia.org/wiki/Chrysler_Crossfire"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

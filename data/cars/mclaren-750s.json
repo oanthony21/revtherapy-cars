@@ -107,6 +107,20 @@
       "power": "916 PS",
       "note": "McLaren's hybrid hypercar",
       "link": "/mclaren/p1/"
+    },
+    {
+      "name": "Artura",
+      "years": "2021–",
+      "power": "680 PS",
+      "note": "V6 plug-in hybrid",
+      "link": "/mclaren/artura/"
+    },
+    {
+      "name": "Senna",
+      "years": "2018–2019",
+      "power": "800 PS",
+      "note": "Track-focused sibling",
+      "link": "/mclaren/senna/"
     }
   ],
   "facts": [

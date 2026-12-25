@@ -111,6 +111,20 @@
       "power": "725 PS",
       "note": "Aston's V12 flagship",
       "link": "/aston-martin/dbs-superleggera/"
+    },
+    {
+      "name": "DB12",
+      "years": "2023–",
+      "power": "680 PS",
+      "note": "The bigger GT sibling",
+      "link": "/aston-martin/db12/"
+    },
+    {
+      "name": "Valkyrie",
+      "years": "2021–",
+      "power": "1,160 hp",
+      "note": "Aston Martin's hypercar",
+      "link": "/aston-martin/valkyrie/"
     }
   ],
   "facts": [

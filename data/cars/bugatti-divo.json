@@ -1,0 +1,123 @@
+{
+  "make": "Bugatti",
+  "model": "Divo",
+  "slug": "divo",
+  "generation": "Divo",
+  "years": "2019–2021",
+  "year_start": 2019,
+  "year_end": 2021,
+  "body": "Coupe",
+  "origin": "France",
+  "category": "W16 hypercar",
+  "tags": [
+    "W16",
+    "Quad-turbo",
+    "AWD",
+    "Limited"
+  ],
+  "tagline": "A Chiron made for corners: 1,500 PS, 90 kg more downforce, 40 cars at €5 million.",
+  "specs": {
+    "engine": "8.0 L quad-turbo W16",
+    "config": "W16",
+    "displacement_cc": 7993,
+    "power": {
+      "ps": 1500
+    },
+    "torque": {
+      "nm": 1600
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "AWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.4,
+    "top_speed": {
+      "kmh": 380,
+      "limited": true
+    }
+  },
+  "spec_note": "Bugatti's figures.",
+  "value": {
+    "eur": 5000000,
+    "as_of": "2026",
+    "note": "Bugatti's net price at launch."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2020 Bugatti Divo in Comet Grey, front right.jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2021 Bugatti Divo in Exposed Blue Carbon Fiber, rear right.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Bugatti Divo, GIMS 2019, Le Grand-Saconnex (GIMS0944).jpg",
+      "by": "Matti Blume",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Bugatti Divo - Mondial de l'Automobile de Paris 2018 - 001.jpg",
+      "by": "Thesupermat",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Bugatti revealed the Divo in 2018, a Chiron tuned for handling instead of top speed.",
+    "It is 35 kg lighter and makes 90 kg more downforce than the Chiron, and is 8 seconds faster around Nardò's handling track.",
+    "Only 40 were built, at €5 million each; all were sold before the reveal."
+  ],
+  "engineering": [
+    "Top speed is limited to 380 km/h because of the extra camber and downforce.",
+    "The rear wing is 23% wider than the Chiron's.",
+    "It is named after French racing driver Albert Divo, a Targa Florio winner with Bugatti."
+  ],
+  "variants": [
+    {
+      "name": "Divo",
+      "years": "2019–2021",
+      "power": "1,500 PS",
+      "note": "40 cars"
+    },
+    {
+      "name": "Chiron",
+      "years": "2016–2024",
+      "power": "1,500–1,600 PS",
+      "note": "The car it is based on",
+      "link": "/bugatti/chiron/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "€5 million",
+      "text": "Twice the Chiron's price."
+    },
+    {
+      "title": "1.6 g",
+      "text": "Lateral acceleration rose to 1.6 g."
+    },
+    {
+      "title": "Albert Divo",
+      "text": "Named after the 1928–29 Targa Florio winner."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bugatti Newsroom: world premiere for the Divo",
+      "url": "https://newsroom.bugatti.com/press-releases/world-premiere-for-the-divo"
+    },
+    {
+      "label": "Wikipedia: Bugatti Divo",
+      "url": "https://en.wikipedia.org/wiki/Bugatti_Divo"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

@@ -118,6 +118,27 @@
       "power": "1,001 PS",
       "note": "The car it replaced",
       "link": "/bugatti/veyron/"
+    },
+    {
+      "name": "EB110 GT",
+      "years": "1991–1995",
+      "power": "560 PS",
+      "note": "The quad-turbo V12 that started Bugatti's modern era",
+      "link": "/bugatti/eb110/"
+    },
+    {
+      "name": "Divo",
+      "years": "2019–2021",
+      "power": "1,500 PS",
+      "note": "Chiron-based, built for corners; 40 made",
+      "link": "/bugatti/divo/"
+    },
+    {
+      "name": "Tourbillon",
+      "years": "2026–",
+      "power": "1,800 hp",
+      "note": "The V16 hybrid that replaces the Chiron",
+      "link": "/bugatti/tourbillon/"
     }
   ],
   "facts": [

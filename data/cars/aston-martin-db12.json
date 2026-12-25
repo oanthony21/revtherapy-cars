@@ -1,0 +1,139 @@
+{
+  "make": "Aston Martin",
+  "model": "DB12",
+  "slug": "db12",
+  "generation": "DB12",
+  "years": "2023–",
+  "year_start": 2023,
+  "year_end": null,
+  "body": "Coupe / Volante",
+  "origin": "United Kingdom",
+  "category": "Grand tourer",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "RWD"
+  ],
+  "tagline": "Aston calls it the first 'super tourer': 680 PS from an AMG-based V8, 325 km/h.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8",
+    "config": "V8",
+    "displacement_cc": 3982,
+    "power": {
+      "ps": 680,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 800,
+      "rpm": "2,750–6,000"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.6,
+    "top_speed": {
+      "kmh": 325
+    }
+  },
+  "spec_note": "Aston Martin's figures for the coupé.",
+  "value": {
+    "eur": 225000,
+    "as_of": "2026",
+    "note": "German list price (ADAC), 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Aston Martin DB12 Left.jpg",
+    "by": "MrWalkr",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Aston Martin DB12 in Bright Yellow (53520054049).jpg",
+      "by": "crudmucosa",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "2024 Aston Martin DB12 in Storm Purple, front right.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "2023 Aston Martin DB12 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The DB12 replaced the DB11 in 2023. Aston dropped the V12 for this model and used only a V8.",
+    "The Mercedes-AMG-based 4.0 V8 makes 680 PS and 800 Nm, 34% more torque than the DB11 V8.",
+    "A Volante convertible followed, and later a more powerful DB12 S."
+  ],
+  "engineering": [
+    "Larger turbos, revised compression and better cooling raise power.",
+    "An electronic rear differential (E-Diff) is standard.",
+    "It introduced Aston's new in-house infotainment system."
+  ],
+  "variants": [
+    {
+      "name": "DB12",
+      "years": "2023–",
+      "power": "680 PS",
+      "note": "Coupé"
+    },
+    {
+      "name": "DB12 Volante",
+      "years": "2023–",
+      "power": "680 PS",
+      "note": "Convertible, 3.7 s"
+    },
+    {
+      "name": "DB12 S",
+      "years": "2025–",
+      "power": "",
+      "note": "More powerful version"
+    },
+    {
+      "name": "DB11",
+      "years": "2016–2023",
+      "power": "510–639 PS",
+      "note": "Its predecessor",
+      "link": "/aston-martin/db11/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Super tourer",
+      "text": "Aston calls it the world's first super tourer."
+    },
+    {
+      "title": "No V12",
+      "text": "The DB12 is V8 only."
+    },
+    {
+      "title": "800 Nm",
+      "text": "Torque is 34% higher than in the DB11 V8."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ADAC: DB12 Coupé",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/aston-martin/db12/1generation/328723"
+    },
+    {
+      "label": "auto motor und sport: DB12 test data",
+      "url": "https://www.auto-motor-und-sport.de/test/aston-martin-db12/technische-daten/"
+    },
+    {
+      "label": "Wikipedia: Aston Martin DB12",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB12"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

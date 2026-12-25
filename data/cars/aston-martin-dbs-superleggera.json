@@ -105,6 +105,20 @@
       "power": "665 PS",
       "note": "Aston's V8 sports car",
       "link": "/aston-martin/vantage/"
+    },
+    {
+      "name": "Vanquish",
+      "years": "2024–",
+      "power": "835 PS",
+      "note": "The V12 flagship that replaced the DBS",
+      "link": "/aston-martin/vanquish-2024/"
+    },
+    {
+      "name": "DB11",
+      "years": "2016–2023",
+      "power": "up to 639 PS",
+      "note": "The GT it was built on",
+      "link": "/aston-martin/db11/"
     }
   ],
   "facts": [

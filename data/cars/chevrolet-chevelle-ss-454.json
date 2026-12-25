@@ -1,0 +1,130 @@
+{
+  "make": "Chevrolet",
+  "model": "Chevelle SS 454 (1970)",
+  "slug": "chevelle-ss-454",
+  "generation": "Chevelle (2nd gen)",
+  "years": "1970",
+  "year_start": 1970,
+  "year_end": 1970,
+  "body": "Coupe / Convertible",
+  "origin": "USA",
+  "category": "Muscle car",
+  "tags": [
+    "V8",
+    "Big-block",
+    "Manual",
+    "LS6"
+  ],
+  "tagline": "The king of the muscle-car era: an LS6 454 rated at 450 hp and 500 lb-ft.",
+  "specs": {
+    "engine": "7.4 L (454 cu in) V8 (LS6)",
+    "config": "V8",
+    "displacement_cc": 7440,
+    "power": {
+      "hp": 450,
+      "rpm": "5,600"
+    },
+    "torque": {
+      "lbft": 500,
+      "rpm": "3,600"
+    },
+    "transmission": "4-speed manual or 3-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Figures for the LS6. The LS5 454 had 360 hp.",
+  "value": {
+    "eur": 150000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for an LS6 coupé."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Chevelle (3951073482).jpg",
+    "by": "allen watkin",
+    "lic": "CC BY-SA 2.0"
+  },
+  "gallery": [
+    {
+      "file": "CHEVY-Chevelle.jpg",
+      "by": "Accord14",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "1970 Chevrolet Chevelle, green, rear right side, Golden Super Cruise 2026-10-03.jpg",
+      "by": "Xnatedawgx",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "'70 Chevrolet Chevelle Coupe (Les chauds vendredis '12).JPG",
+      "by": "Bull-Doser",
+      "lic": "Public domain"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "For 1970 Chevrolet put its 454 big-block in the Chevelle SS. The LS6 version was rated at 450 hp.",
+    "That was the highest factory horsepower rating of the classic muscle-car era.",
+    "About 4,475 LS6 Chevelles were built, fewer than 200 of them convertibles."
+  ],
+  "engineering": [
+    "The LS6 had 11.25:1 compression, solid lifters and a big Holley four-barrel carburettor.",
+    "Cowl induction fed cold air from the base of the windscreen.",
+    "Many believe its real output was well above 450 hp."
+  ],
+  "variants": [
+    {
+      "name": "Chevelle SS 454 LS5",
+      "years": "1970",
+      "power": "360 hp",
+      "note": "Hydraulic lifters"
+    },
+    {
+      "name": "Chevelle SS 454 LS6",
+      "years": "1970",
+      "power": "450 hp",
+      "note": "About 4,475 built"
+    },
+    {
+      "name": "Impala SS (1964)",
+      "years": "1964",
+      "power": "up to 425 hp",
+      "note": "An earlier Chevy big-block",
+      "link": "/chevrolet/impala-ss-1964/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "450 hp",
+      "text": "The highest rating of the classic muscle era."
+    },
+    {
+      "title": "500 lb-ft",
+      "text": "Huge torque from 454 cubic inches."
+    },
+    {
+      "title": "Rare convertibles",
+      "text": "Fewer than 200 LS6 convertibles."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Old Cars Weekly: the 1970 LS6 Chevelle",
+      "url": "https://www.oldcarsweekly.com/features/car-of-the-week-1970-chevelle-ls6"
+    },
+    {
+      "label": "Hagerty: royal muscle",
+      "url": "https://hagerty.com/media/?p=1886"
+    },
+    {
+      "label": "Wikipedia: Chevrolet Chevelle",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Chevelle"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

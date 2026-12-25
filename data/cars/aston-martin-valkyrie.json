@@ -1,0 +1,134 @@
+{
+  "make": "Aston Martin",
+  "model": "Valkyrie",
+  "slug": "valkyrie",
+  "generation": "Valkyrie",
+  "years": "2021–",
+  "year_start": 2021,
+  "year_end": null,
+  "body": "Coupe / Spider",
+  "origin": "United Kingdom",
+  "category": "Hybrid hypercar",
+  "tags": [
+    "V12",
+    "Naturally aspirated",
+    "Hybrid",
+    "11,100 rpm",
+    "Limited"
+  ],
+  "tagline": "An F1 car for the road: Adrian Newey design, a Cosworth V12 that revs to 11,100 rpm, 1,160 hp.",
+  "specs": {
+    "engine": "6.5 L V12 + electric motor",
+    "config": "V12",
+    "displacement_cc": 6500,
+    "power": {
+      "ps": 1176,
+      "rpm": "10,500"
+    },
+    "redline": "11,100",
+    "transmission": "7-speed sequential",
+    "drivetrain": "RWD",
+    "layout": "Mid engine"
+  },
+  "spec_note": "Combined hybrid output (1,160 hp). The V12 alone makes about 1,000 hp at 10,500 rpm.",
+  "value": {
+    "eur": 3500000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2022 Aston Martin Valkyrie Red.jpg",
+    "by": "MrWalkr",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2022 Aston Martin Valkyrie Red Low.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Aston Martin Valkyrie, GIMS 2019, Le Grand-Saconnex (GIMS1108).jpg",
+      "by": "Matti Blume",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Aston Martin Valkyrie Verification Prototype 001 Genf 2019 1Y7A5569.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Valkyrie came from a partnership between Aston Martin and Red Bull Racing, with F1 designer Adrian Newey.",
+    "Its Cosworth-built 6.5-litre V12 revs to 11,100 rpm and is helped by a small hybrid system.",
+    "150 coupés were built from late 2021, followed by 85 Spiders and a track-only AMR Pro."
+  ],
+  "engineering": [
+    "The V12 weighs just 206 kg and is a stressed part of the car's structure.",
+    "Huge underbody tunnels create most of its downforce.",
+    "The seven-speed gearbox was developed specifically for the car."
+  ],
+  "variants": [
+    {
+      "name": "Valkyrie",
+      "years": "2021–",
+      "power": "1,160 hp",
+      "note": "150 coupés"
+    },
+    {
+      "name": "Valkyrie Spider",
+      "years": "2022–",
+      "power": "1,160 hp",
+      "note": "85 cars"
+    },
+    {
+      "name": "Valkyrie AMR Pro",
+      "years": "2021–",
+      "power": "",
+      "note": "Track-only"
+    },
+    {
+      "name": "One-77",
+      "years": "2009–2012",
+      "power": "760 PS",
+      "note": "Aston's earlier flagship",
+      "link": "/aston-martin/one-77/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "11,100 rpm",
+      "text": "A road-legal V12 that revs like a race engine."
+    },
+    {
+      "title": "Newey",
+      "text": "Designed with Red Bull F1 designer Adrian Newey."
+    },
+    {
+      "title": "206 kg",
+      "text": "The V12 weighs only 206 kg."
+    }
+  ],
+  "sources": [
+    {
+      "label": "CAR magazine: Valkyrie first customer car",
+      "url": "https://carmagazine.co.uk/car-news/first-official-pictures/aston-martin/valkyrie"
+    },
+    {
+      "label": "Carsales: first Valkyrie rolls off the line",
+      "url": "https://www.carsales.com.au/editorial/details/first-aston-martin-valkyrie-rolls-off-the-line-132749"
+    },
+    {
+      "label": "Wikipedia: Aston Martin Valkyrie",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valkyrie"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

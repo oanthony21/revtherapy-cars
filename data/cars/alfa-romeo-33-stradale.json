@@ -1,0 +1,128 @@
+{
+  "make": "Alfa Romeo",
+  "model": "33 Stradale (2023)",
+  "slug": "33-stradale",
+  "generation": "33 Stradale",
+  "years": "2023–",
+  "year_start": 2023,
+  "year_end": null,
+  "body": "Coupe",
+  "origin": "Italy",
+  "category": "Supercar",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "Mid engine",
+    "Limited"
+  ],
+  "tagline": "Only 33 cars: a modern take on the 1967 33 Stradale, with a 620 CV V6 or a 750 CV electric drive.",
+  "specs": {
+    "engine": "3.0 L twin-turbo V6",
+    "config": "V6",
+    "displacement_cc": 3000,
+    "power": {
+      "ps": 620
+    },
+    "transmission": "8-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "top_speed": {
+      "kmh": 333
+    }
+  },
+  "spec_note": "Alfa Romeo's figures for the petrol version. 0–100 km/h in under 3 seconds.",
+  "value": {
+    "eur": 2000000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "33 Stradale exposed for medias.jpg",
+    "by": "Poolboy88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Alfa Romeo 33 Stradale (2026) (55078901894).jpg",
+      "by": "Charles",
+      "lic": "CC0"
+    },
+    {
+      "file": "Alfa Romeo 33 Stradale 2025 MAUTO.jpg",
+      "by": "Marie-Lan Taÿ Pamart",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "Alfa Romeo 33 Stradale - 02.jpg",
+      "by": "Y.Leclercq",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Alfa revealed the new 33 Stradale in August 2023, reinterpreting the 1967 original, of which only 18 were built.",
+    "Buyers could choose a 620 CV twin-turbo V6 or a 750 CV electric drive. All 33 cars sold before the reveal.",
+    "It is based on the Maserati MC20, with a carbon-fibre tub."
+  ],
+  "engineering": [
+    "The V6 is derived from the MC20's Nettuno engine.",
+    "Butterfly doors echo the original car's.",
+    "Active suspension can lift the nose for ramps and speed bumps."
+  ],
+  "variants": [
+    {
+      "name": "33 Stradale V6",
+      "years": "2024–",
+      "power": "620 CV",
+      "note": "Rear-wheel drive"
+    },
+    {
+      "name": "33 Stradale electric",
+      "years": "2024–",
+      "power": "750 CV",
+      "note": "Three motors"
+    },
+    {
+      "name": "Giulia Quadrifoglio",
+      "years": "2016–",
+      "power": "510–520 CV",
+      "note": "Alfa's V6 saloon",
+      "link": "/alfa-romeo/giulia-quadrifoglio/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "33 cars",
+      "text": "All were sold before the public reveal."
+    },
+    {
+      "title": "1967 original",
+      "text": "Only 18 of the original 33 Stradale were made."
+    },
+    {
+      "title": "MC20 base",
+      "text": "It shares its chassis with the Maserati MC20."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Stellantis Media: 33 Stradale",
+      "url": "https://www.media.stellantis.com/em-en/alfa-romeo/press/alfa-romeo-33-stradale-daring-to-dream"
+    },
+    {
+      "label": "Motor1: 33 Stradale debuts",
+      "url": "https://www.motor1.com/news/684235/alfa-romeo-33-stradale-debut/"
+    },
+    {
+      "label": "Wikipedia: Alfa Romeo 33 Stradale",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_33_Stradale"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

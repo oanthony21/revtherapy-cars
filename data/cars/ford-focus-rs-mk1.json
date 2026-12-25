@@ -1,0 +1,130 @@
+{
+  "make": "Ford",
+  "model": "Focus RS (Mk1)",
+  "slug": "focus-rs-mk1",
+  "generation": "Focus Mk1",
+  "years": "2002–2003",
+  "year_start": 2002,
+  "year_end": 2003,
+  "body": "Hatchback",
+  "origin": "Germany",
+  "category": "Hot hatch",
+  "tags": [
+    "Inline-4",
+    "Turbo",
+    "FWD",
+    "Manual",
+    "Limited"
+  ],
+  "tagline": "The first Focus RS: Imperial Blue only, a Quaife diff and 4,501 cars that Ford lost money on.",
+  "specs": {
+    "engine": "2.0 L turbo four-cylinder (Duratec RS)",
+    "config": "I4",
+    "displacement_cc": 1988,
+    "power": {
+      "ps": 215
+    },
+    "torque": {
+      "nm": 310
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Ford's figures.",
+  "value": {
+    "eur": 25000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2003 Ford Focus RS (15111297539).jpg",
+    "by": "Kieran White",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "2003 Ford Focus RS (18402604413).jpg",
+      "by": "Kieran White",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "2003 Ford Focus RS (15109478358).jpg",
+      "by": "Kieran White",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "2003 Ford Focus RS (24713122958).jpg",
+      "by": "Kieran White",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The original Focus RS arrived in 2002, a year late, as a hand-finished special.",
+    "It had a 215 PS turbo engine and a Quaife limited-slip differential.",
+    "Ford built 4,501 in about 13 months and reportedly lost money on every one."
+  ],
+  "engineering": [
+    "The Quaife differential fought the front-wheel drive's torque steer.",
+    "Brembo brakes and Sparco seats were standard.",
+    "Every car was painted Imperial Blue."
+  ],
+  "variants": [
+    {
+      "name": "Focus RS (Mk1)",
+      "years": "2002–2003",
+      "power": "215 PS",
+      "note": "4,501 built"
+    },
+    {
+      "name": "Focus RS (Mk2)",
+      "years": "2009–2010",
+      "power": "305 PS",
+      "note": "Its successor",
+      "link": "/ford/focus-rs-mk2/"
+    },
+    {
+      "name": "Focus RS (Mk3)",
+      "years": "2016–2018",
+      "power": "350 PS",
+      "note": "The all-wheel-drive RS",
+      "link": "/ford/focus-rs-mk3/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "4,501 cars",
+      "text": "Built in about 13 months."
+    },
+    {
+      "title": "Any colour, as long as it's blue",
+      "text": "All were Imperial Blue."
+    },
+    {
+      "title": "Loss-maker",
+      "text": "Ford is said to have lost money on each one."
+    }
+  ],
+  "sources": [
+    {
+      "label": "PistonHeads: Focus RS Mk1",
+      "url": "https://www.pistonheads.com/news/ph-buying-guides/ph/25123"
+    },
+    {
+      "label": "Motoring Research: remembering the Focus RS",
+      "url": "https://www.motoringresearch.com/slideshow/remembering-the-thrilling-ford-focus-rs/"
+    },
+    {
+      "label": "Wikipedia: Ford Focus RS",
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus_RS"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

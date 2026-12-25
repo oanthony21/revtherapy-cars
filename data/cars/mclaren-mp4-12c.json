@@ -1,0 +1,140 @@
+{
+  "make": "McLaren",
+  "model": "MP4-12C",
+  "slug": "mp4-12c",
+  "generation": "12C",
+  "years": "2011–2014",
+  "year_start": 2011,
+  "year_end": 2014,
+  "body": "Coupe / Spider",
+  "origin": "United Kingdom",
+  "category": "Supercar",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "Mid engine",
+    "Carbon tub"
+  ],
+  "tagline": "Where modern McLaren began: the first car of McLaren Automotive, with a carbon MonoCell.",
+  "specs": {
+    "engine": "3.8 L twin-turbo V8 (M838T)",
+    "config": "V8",
+    "displacement_cc": 3799,
+    "power": {
+      "ps": 625,
+      "rpm": "7,500"
+    },
+    "torque": {
+      "nm": 600,
+      "rpm": "3,000–7,000"
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 3.1,
+    "top_speed": {
+      "kmh": 333
+    }
+  },
+  "spec_note": "Figures after the 2012 update (625 PS). The launch car had 600 PS and 330 km/h.",
+  "value": {
+    "eur": 110000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "McLaren MP4-12C (7330308538).jpg",
+    "by": "Miguel Mendez",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "McLaren MP4-12C black on black (8583697123).jpg",
+      "by": "Axion23",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "McLaren MP4-12C (8454630012).jpg",
+      "by": "Axion23",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "McLaren MP4-12C (7024956407).jpg",
+      "by": "Axion23",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The MP4-12C was the first car from McLaren Automotive, on sale from 2011.",
+    "It launched with 600 PS; a 2012 update added 25 PS, free for existing owners.",
+    "It was renamed 12C and replaced by the 650S in 2014."
+  ],
+  "engineering": [
+    "It is built around a one-piece carbon-fibre MonoCell.",
+    "Linked hydraulic suspension replaces anti-roll bars.",
+    "The 'Pre-Cog' gearbox prepares the next shift as you touch the paddle."
+  ],
+  "variants": [
+    {
+      "name": "MP4-12C",
+      "years": "2011–2012",
+      "power": "600 PS",
+      "note": "Launch version"
+    },
+    {
+      "name": "12C (2012 update)",
+      "years": "2012–2014",
+      "power": "625 PS",
+      "note": "More power"
+    },
+    {
+      "name": "12C Spider",
+      "years": "2012–2014",
+      "power": "625 PS",
+      "note": "Folding hard-top"
+    },
+    {
+      "name": "720S",
+      "years": "2017–2023",
+      "power": "720 PS",
+      "note": "A later Super Series car",
+      "link": "/mclaren/720s/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Free upgrade",
+      "text": "Early owners got the 625 PS update free."
+    },
+    {
+      "title": "MonoCell",
+      "text": "Its carbon tub was a first for a car at this price."
+    },
+    {
+      "title": "Name",
+      "text": "MP4 was McLaren's F1 chassis code."
+    }
+  ],
+  "sources": [
+    {
+      "label": "PR Newswire: the enhanced MP4-12C",
+      "url": "https://prnewswire.com/news-releases/even-more-powerful-and-usable-the-enhanced-mclaren-mp4-12c-157909045.html"
+    },
+    {
+      "label": "AllCarIndex: official MP4-12C data",
+      "url": "https://allcarindex.com/blog/official-performance-data-and-technical-specification-for-new-mclaren-mp4-12c-announced"
+    },
+    {
+      "label": "Wikipedia: McLaren 12C",
+      "url": "https://en.wikipedia.org/wiki/McLaren_12C"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

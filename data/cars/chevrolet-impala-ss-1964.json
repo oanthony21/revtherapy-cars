@@ -1,0 +1,121 @@
+{
+  "make": "Chevrolet",
+  "model": "Impala SS (1964)",
+  "slug": "impala-ss-1964",
+  "generation": "Impala (3rd gen)",
+  "years": "1964",
+  "year_start": 1964,
+  "year_end": 1964,
+  "body": "Coupe / Convertible",
+  "origin": "USA",
+  "category": "Classic cruiser",
+  "tags": [
+    "V8",
+    "Big-block",
+    "Classic",
+    "Lowrider"
+  ],
+  "tagline": "Full-size style with a 409 V8 option, and the lowrider icon of all time.",
+  "specs": {
+    "engine": "6.7 L (409 cu in) V8",
+    "config": "V8",
+    "displacement_cc": 6702,
+    "power": {
+      "hp": 425
+    },
+    "transmission": "4-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Figures for the top dual-carburettor 409. Most Impala SS cars had smaller V8s.",
+  "value": {
+    "eur": 60000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1964 Chevrolet Impala Convertible in Azure Aqua, Front Left, 08-26-2023.jpg",
+    "by": "Elise240SX",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "1964 Chevrolet Impala Sport Sedan, front left, 05-26-2025.jpg",
+      "by": "MercurySable99",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "'64 Chevrolet Impala Coupe (Centropolis Laval '10).jpg",
+      "by": "Bull-Doser",
+      "lic": "Public domain"
+    },
+    {
+      "file": "Chevrolet Impala 1964 Lowrider.JPG",
+      "by": "Christian Pogea",
+      "lic": "Public domain"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Impala was Chevrolet's top full-size car, and the SS package added sporty trim and bucket seats.",
+    "In 1964 the most powerful option was the 409 V8, with up to 425 hp.",
+    "Today the '64 Impala is the classic base for lowriders."
+  ],
+  "engineering": [
+    "The 409 was an early big-block V8.",
+    "SS cars came as hardtop coupés and convertibles.",
+    "Its long, low body made it ideal for hydraulic suspension in lowrider culture."
+  ],
+  "variants": [
+    {
+      "name": "Impala SS",
+      "years": "1961–1969",
+      "power": "",
+      "note": "Sporty package"
+    },
+    {
+      "name": "Impala SS 409",
+      "years": "1962–1965",
+      "power": "340–425 hp",
+      "note": "Big-block option"
+    },
+    {
+      "name": "Chevelle SS 454",
+      "years": "1970",
+      "power": "360–450 hp",
+      "note": "Chevrolet's later muscle car",
+      "link": "/chevrolet/chevelle-ss-454/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "409",
+      "text": "Even had a Beach Boys song about it."
+    },
+    {
+      "title": "Lowrider icon",
+      "text": "The '64 is the classic lowrider."
+    },
+    {
+      "title": "Big-block",
+      "text": "The 409 was the top engine until 1965."
+    }
+  ],
+  "sources": [
+    {
+      "label": "SlashGear: impressive Chevy muscle cars",
+      "url": "https://www.slashgear.com/1931890/most-impressive-chevy-muscle-cars/"
+    },
+    {
+      "label": "Wikipedia: Chevrolet Impala",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

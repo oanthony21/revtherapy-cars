@@ -1,0 +1,126 @@
+{
+  "make": "Subaru",
+  "model": "BRZ",
+  "slug": "brz",
+  "generation": "ZD8",
+  "years": "2021–",
+  "year_start": 2021,
+  "year_end": null,
+  "body": "Coupe",
+  "origin": "Japan",
+  "category": "Sports coupe",
+  "tags": [
+    "Flat-4",
+    "Naturally aspirated",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "The GR86's twin: a 2.4 boxer, rear-wheel drive and a manual, tuned the Subaru way.",
+  "specs": {
+    "engine": "2.4 L flat-four (FA24)",
+    "config": "Flat-4",
+    "displacement_cc": 2387,
+    "power": {
+      "ps": 234,
+      "rpm": "7,000"
+    },
+    "torque": {
+      "nm": 250,
+      "rpm": "3,700"
+    },
+    "transmission": "6-speed manual or 6-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "European figures, shared with the Toyota GR86.",
+  "value": {
+    "eur": 38000,
+    "as_of": "2026",
+    "note": "Approximate German new price."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Subaru BRZ S (3BA-ZD8) front.jpg",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2022 Subaru BRZ Limited in Crystal Black Silica, rear right (NYIAS 2022).jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "SUBARU BRZ S (3BA-ZD8).jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Subaru BRZ S\"10th Anniversary Limited\" (3BA-ZD8) front.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second-generation BRZ arrived in 2021, developed alongside the Toyota GR86.",
+    "Its 2.4-litre boxer replaced the old 2.0, with much more mid-range torque.",
+    "Subaru and Toyota tune the suspension and steering slightly differently."
+  ],
+  "engineering": [
+    "Subaru builds both the BRZ and the GR86 in Japan.",
+    "The flat engine sits low for a low centre of gravity.",
+    "Peak torque arrives at 3,700 rpm, far lower than in the old 2.0."
+  ],
+  "variants": [
+    {
+      "name": "BRZ (1st gen)",
+      "years": "2012–2020",
+      "power": "200 PS",
+      "note": "2.0 boxer"
+    },
+    {
+      "name": "BRZ (2nd gen)",
+      "years": "2021–",
+      "power": "234 PS",
+      "note": "2.4 boxer"
+    },
+    {
+      "name": "Toyota GR86",
+      "years": "2021–",
+      "power": "234 PS",
+      "note": "Its twin",
+      "link": "/toyota/gr86/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Built by Subaru",
+      "text": "Subaru makes both twins."
+    },
+    {
+      "title": "BRZ",
+      "text": "Boxer, Rear-wheel drive, Zenith."
+    },
+    {
+      "title": "Twin tuning",
+      "text": "The two cars feel slightly different."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ADAC: Toyota GR86 2.4 (shared drivetrain)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/gt86-gr86/t2/324006/"
+    },
+    {
+      "label": "Wikipedia: Subaru BRZ",
+      "url": "https://en.wikipedia.org/wiki/Subaru_BRZ"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

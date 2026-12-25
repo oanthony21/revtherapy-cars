@@ -1,0 +1,131 @@
+{
+  "make": "Bugatti",
+  "model": "Type 57SC Atlantic",
+  "slug": "type-57sc-atlantic",
+  "generation": "Type 57",
+  "years": "1936–1938",
+  "year_start": 1936,
+  "year_end": 1938,
+  "body": "Coupe",
+  "origin": "France",
+  "category": "Pre-war grand tourer",
+  "tags": [
+    "Inline-8",
+    "Supercharged",
+    "Classic",
+    "Limited"
+  ],
+  "tagline": "Perhaps the most valuable car in the world: four built, three survive, riveted spine and all.",
+  "specs": {
+    "engine": "3.3 L supercharged straight-eight",
+    "config": "I8",
+    "displacement_cc": 3257,
+    "power": {
+      "ps": 200
+    },
+    "transmission": "4-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "top_speed": {
+      "kmh": 200,
+      "plus": true
+    }
+  },
+  "spec_note": "Approximate figures from Bugatti (up to 200 PS, over 200 km/h).",
+  "value": {
+    "eur": 40000000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. No Atlantic has been sold in public for years."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Bugatti Type 57SC Atlantic (53865202154).jpg",
+    "by": "Francisco Antunes",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "Bugatti Type 57 S Atlantic 57473 (1936) - 53514549811.jpg",
+      "by": "Andrew Bone",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Concorso Eleganza Villa d'Este 2013 (8847097844).jpg",
+      "by": "Classic Virus",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Bugatti Type 57SC Atlantic (32727551692).jpg",
+      "by": "Alexandre Prévot",
+      "lic": "CC BY-SA 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Only four Type 57 SC Atlantics were built between 1936 and 1938, designed by Jean Bugatti, son of founder Ettore.",
+    "Three were sold to customers; Jean kept the fourth, 'La Voiture Noire', which disappeared in World War II.",
+    "Ralph Lauren owns the last one built, the 'Pope Atlantic', which won Best of Show at Pebble Beach in 1990."
+  ],
+  "engineering": [
+    "The body seam running along the spine came from the prototype's magnesium alloy panels, which could not be welded.",
+    "It used the low Type 57S chassis with a supercharged engine.",
+    "Speeds over 200 km/h were extraordinary in the 1930s."
+  ],
+  "variants": [
+    {
+      "name": "Type 57",
+      "years": "1934–1940",
+      "power": "135 hp",
+      "note": "Touring car"
+    },
+    {
+      "name": "Type 57S / 57SC",
+      "years": "1936–1938",
+      "power": "175–200 hp",
+      "note": "Sports chassis"
+    },
+    {
+      "name": "Type 57SC Atlantic",
+      "years": "1936–1938",
+      "power": "about 200 PS",
+      "note": "4 built"
+    },
+    {
+      "name": "Bugatti Chiron",
+      "years": "2016–2024",
+      "power": "1,500–1,600 PS",
+      "note": "Modern Bugatti",
+      "link": "/bugatti/chiron/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Four built",
+      "text": "Three survive today."
+    },
+    {
+      "title": "La Voiture Noire",
+      "text": "Jean Bugatti's own car vanished in WWII."
+    },
+    {
+      "title": "Ralph Lauren",
+      "text": "He owns the last Atlantic built, chassis 57591."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bugatti Newsroom: Type 57 SC Atlantic, a style icon",
+      "url": "https://newsroom.bugatti.com/press-releases/bugatti-type-57-sc-atlantic-a-style-icon"
+    },
+    {
+      "label": "Wikipedia: Bugatti Type 57",
+      "url": "https://en.wikipedia.org/wiki/Bugatti_Type_57"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

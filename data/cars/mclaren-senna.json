@@ -1,0 +1,137 @@
+{
+  "make": "McLaren",
+  "model": "Senna",
+  "slug": "senna",
+  "generation": "Senna",
+  "years": "2018–2019",
+  "year_start": 2018,
+  "year_end": 2019,
+  "body": "Coupe",
+  "origin": "United Kingdom",
+  "category": "Track-focused supercar",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "Mid engine",
+    "Limited",
+    "Track"
+  ],
+  "tagline": "Named after Ayrton Senna: 800 PS, 1,198 kg dry and 800 kg of downforce. 500 built.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8 (M840TR)",
+    "config": "V8",
+    "displacement_cc": 3994,
+    "power": {
+      "ps": 800,
+      "rpm": "7,250"
+    },
+    "torque": {
+      "nm": 800,
+      "rpm": "5,500–6,700"
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.8,
+    "top_speed": {
+      "kmh": 335
+    },
+    "weight_kg": 1198,
+    "weight_note": "dry"
+  },
+  "spec_note": "McLaren's figures.",
+  "value": {
+    "eur": 1300000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2019 McLaren Senna, front left (Greenwich 2019).jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "2019 McLaren Senna (Teddy Vlock), rear left.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "McLaren Senna Genf 2018.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "DSC03050-McLaren Senna.jpg",
+      "by": "Y.Leclercq",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Senna was revealed at the 2018 Geneva show as the most extreme road-legal McLaren, built for the track.",
+    "Its V8 makes 800 PS, and it weighs just 1,198 kg dry.",
+    "500 were built, each hand-assembled at Woking; all sold before the reveal."
+  ],
+  "engineering": [
+    "It uses a carbon-fibre tub called Monocage III.",
+    "Active aerodynamics make up to 800 kg of downforce.",
+    "A track-only Senna GTR followed in 75 examples."
+  ],
+  "variants": [
+    {
+      "name": "Senna",
+      "years": "2018–2019",
+      "power": "800 PS",
+      "note": "500 built"
+    },
+    {
+      "name": "Senna GTR",
+      "years": "2019–2020",
+      "power": "835 PS",
+      "note": "Track only, 75 built"
+    },
+    {
+      "name": "P1",
+      "years": "2013–2015",
+      "power": "916 PS",
+      "note": "The Ultimate Series car before it",
+      "link": "/mclaren/p1/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Ayrton Senna",
+      "text": "He won all three F1 titles with McLaren."
+    },
+    {
+      "title": "800 kg downforce",
+      "text": "At 250 km/h."
+    },
+    {
+      "title": "1,198 kg",
+      "text": "Lighter than any McLaren road car since the F1."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Autocar: Senna technical breakdown",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/mclaren-senna-full-technical-breakdown-789bhp-track-hypercar"
+    },
+    {
+      "label": "Wards: Senna most powerful street-legal McLaren",
+      "url": "https://wardsauto.com/industry/senna-mclaren-s-most-powerful-street-legal-supercar"
+    },
+    {
+      "label": "Wikipedia: McLaren Senna",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Senna"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

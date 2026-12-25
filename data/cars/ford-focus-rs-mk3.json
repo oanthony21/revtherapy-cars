@@ -107,6 +107,20 @@
       "power": "280–300 PS",
       "note": "A front-wheel-drive rival",
       "link": "/renault/megane-4-rs/"
+    },
+    {
+      "name": "Focus RS Mk1",
+      "years": "2002–2003",
+      "power": "215 PS",
+      "note": "The first Focus RS, front-wheel drive",
+      "link": "/ford/focus-rs-mk1/"
+    },
+    {
+      "name": "Focus RS Mk2",
+      "years": "2009–2010",
+      "power": "305 PS",
+      "note": "Five-cylinder turbo, front-wheel drive",
+      "link": "/ford/focus-rs-mk2/"
     }
   ],
   "facts": [

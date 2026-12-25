@@ -1,0 +1,140 @@
+{
+  "make": "Subaru",
+  "model": "Impreza WRX STI (GR)",
+  "slug": "wrx-sti-gr",
+  "generation": "GR / GV",
+  "years": "2007–2014",
+  "year_start": 2007,
+  "year_end": 2014,
+  "body": "Hatchback / Saloon",
+  "origin": "Japan",
+  "category": "Hot hatch",
+  "tags": [
+    "Flat-4",
+    "Turbo",
+    "AWD",
+    "Manual"
+  ],
+  "tagline": "The hatchback STI: a 2.5 turbo boxer, 300 PS and an adjustable centre diff.",
+  "specs": {
+    "engine": "2.5 L turbo flat-four (EJ257)",
+    "config": "Flat-4",
+    "displacement_cc": 2457,
+    "power": {
+      "ps": 300,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 407,
+      "rpm": "4,000"
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 5.2,
+    "top_speed": {
+      "kmh": 250
+    }
+  },
+  "spec_note": "European figures. US cars were rated at 305 hp.",
+  "value": {
+    "eur": 25000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Subaru WRX STI 5door (GRB) front.JPG",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "Subaru WRX STI (GRF) front.JPG",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC0"
+    },
+    {
+      "file": "2014 Subaru WRX STI Sport-tech Package 5-door in Ice Silver Metallic, rear left, 2025-05-18.jpg",
+      "by": "Elise240SX",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "SUBARU WRX STI 5Door (GRB) front.JPG",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The third-generation WRX STI launched in 2007 as a five-door hatchback, a big change from the saloon.",
+    "A saloon version (GV) returned in 2010, when the Impreza name was dropped from the STI in some markets.",
+    "It used the 2.5-litre EJ257 boxer with 300 PS in Europe."
+  ],
+  "engineering": [
+    "The driver-controlled centre differential (DCCD) lets you adjust the front–rear torque split.",
+    "SI-Drive offers three engine response modes.",
+    "Its hatchback body was shorter than the old saloon."
+  ],
+  "variants": [
+    {
+      "name": "WRX STI hatchback (GR)",
+      "years": "2007–2014",
+      "power": "300 PS",
+      "note": "Five-door"
+    },
+    {
+      "name": "WRX STI saloon (GV)",
+      "years": "2010–2014",
+      "power": "300 PS",
+      "note": "Four-door"
+    },
+    {
+      "name": "WRX STI 330S",
+      "years": "2009–2010",
+      "power": "330 PS",
+      "note": "UK special"
+    },
+    {
+      "name": "Impreza WRX STI (GD)",
+      "years": "2000–2007",
+      "power": "265–320 PS",
+      "note": "The previous STI",
+      "link": "/subaru/impreza-wrx-sti-gd/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Hatchback STI",
+      "text": "It was the first STI built mainly as a hatchback."
+    },
+    {
+      "title": "DCCD",
+      "text": "The driver can set the centre diff."
+    },
+    {
+      "title": "2.5 boxer",
+      "text": "The EJ257 is a tuner favourite."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Auto Bild: WRX STI (3rd gen)",
+      "url": "https://www.autobild.de/marken-modelle/subaru/impreza-wrx-sti/generation-3-2007/"
+    },
+    {
+      "label": "HonestJohn: Impreza WRX STI (2008–2013)",
+      "url": "https://honestjohn.co.uk/subaru/impreza/wrx-sti"
+    },
+    {
+      "label": "Wikipedia: Subaru Impreza WRX STI",
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza_WRX_STI"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

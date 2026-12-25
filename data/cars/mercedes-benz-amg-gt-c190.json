@@ -1,0 +1,153 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "AMG GT (C190)",
+  "slug": "amg-gt-c190",
+  "generation": "C190",
+  "years": "2014–2021",
+  "year_start": 2014,
+  "year_end": 2021,
+  "body": "Coupe / Roadster",
+  "origin": "Germany",
+  "category": "Sports car",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "RWD",
+    "Transaxle"
+  ],
+  "tagline": "The first AMG GT; as the GT R, 585 PS and 'Green Hell' paint, born on the Nordschleife.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8 (M178)",
+    "config": "V8",
+    "displacement_cc": 3982,
+    "power": {
+      "ps": 585,
+      "rpm": "6,250"
+    },
+    "torque": {
+      "nm": 700,
+      "rpm": "1,900"
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Front-mid engine",
+    "zero_to_100": 3.6,
+    "top_speed": {
+      "kmh": 318
+    }
+  },
+  "spec_note": "Figures for the AMG GT R. The base GT launched with 462 PS, the GT S with 510 PS.",
+  "value": {
+    "eur": 160000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a GT R."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Mercedes AMG GT R Monaco.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Mercedes AMG GT R Monaco 2.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mercedes AMG GT R Monaco 4.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mercedes AMG GT R Monaco 3.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The AMG GT replaced the SLS in 2014, as AMG's second car developed entirely in-house.",
+    "The GT R arrived in 2017 with 585 PS, rear-wheel steering and wider bodywork.",
+    "The final GT Black Series of 2020 had 730 PS and set a Nordschleife production-car record of 6:43.616."
+  ],
+  "engineering": [
+    "The engine sits behind the front axle, with the gearbox at the rear (transaxle).",
+    "The twin turbos sit inside the V of the engine.",
+    "The Black Series switched to a flat-plane crankshaft."
+  ],
+  "variants": [
+    {
+      "name": "AMG GT / GT S",
+      "years": "2014–2021",
+      "power": "462–522 PS",
+      "note": "Coupé and Roadster"
+    },
+    {
+      "name": "AMG GT C",
+      "years": "2017–2021",
+      "power": "557 PS",
+      "note": "Wide body"
+    },
+    {
+      "name": "AMG GT R / R Pro",
+      "years": "2017–2021",
+      "power": "585 PS",
+      "note": "Track-focused"
+    },
+    {
+      "name": "AMG GT Black Series",
+      "years": "2020–2021",
+      "power": "730 PS",
+      "note": "Flat-plane V8, 325 km/h"
+    },
+    {
+      "name": "SLS AMG",
+      "years": "2010–2014",
+      "power": "571–631 PS",
+      "note": "Its predecessor",
+      "link": "/mercedes-benz/sls-amg/"
+    },
+    {
+      "name": "AMG GT (C192)",
+      "years": "2023–",
+      "power": "476–816 PS",
+      "note": "Its successor",
+      "link": "/mercedes-benz/amg-gt-c192/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Green Hell",
+      "text": "The GT R's launch colour was named after the Nordschleife."
+    },
+    {
+      "title": "6:43.616",
+      "text": "The Black Series' Nordschleife record lap in 2020."
+    },
+    {
+      "title": "Transaxle",
+      "text": "Gearbox at the back for balance."
+    }
+  ],
+  "sources": [
+    {
+      "label": "auto motor und sport: AMG GT R test data",
+      "url": "https://www.auto-motor-und-sport.de/test/mercedes-amg-gt-r/technische-daten/"
+    },
+    {
+      "label": "CAR magazine: GT Black Series Nürburgring record",
+      "url": "https://carmagazine.co.uk/car-news/first-official-pictures/mercedes-benz/amg-gt-black-series"
+    },
+    {
+      "label": "Wikipedia: Mercedes-AMG GT",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

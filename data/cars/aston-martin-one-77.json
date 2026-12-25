@@ -1,0 +1,132 @@
+{
+  "make": "Aston Martin",
+  "model": "One-77",
+  "slug": "one-77",
+  "generation": "One-77",
+  "years": "2009–2012",
+  "year_start": 2009,
+  "year_end": 2012,
+  "body": "Coupe",
+  "origin": "United Kingdom",
+  "category": "V12 supercar",
+  "tags": [
+    "V12",
+    "Naturally aspirated",
+    "Carbon fibre",
+    "Limited"
+  ],
+  "tagline": "77 cars, a 7.3-litre V12 and a carbon tub: Aston's million-pound flagship.",
+  "specs": {
+    "engine": "7.3 L V12",
+    "config": "V12",
+    "displacement_cc": 7312,
+    "power": {
+      "ps": 760
+    },
+    "torque": {
+      "nm": 750
+    },
+    "transmission": "6-speed automated manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "top_speed": {
+      "kmh": 354
+    },
+    "weight_kg": 1630
+  },
+  "spec_note": "Aston Martin's figures. A test car reached 220 mph (354 km/h).",
+  "value": {
+    "eur": 2500000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2012 Aston Martin One-77 7.3 Front.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2011 Aston Martin One-77 in Bronze Pearl, rear right.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Brown Aston Martin One-77 fr IAA 2011.jpg",
+      "by": "Matti Blume",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Goodwood Festival of Speed 2011 - IMG 2045 - Flickr - Adam Woodford.jpg",
+      "by": "Adam Woodford",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The One-77 was revealed in 2009 and limited to 77 cars, priced at over £1 million each.",
+    "Its V12, developed with Cosworth and enlarged to 7.3 litres, made 760 PS, then a record for a naturally aspirated road engine.",
+    "Production was completed in 2012, with all 77 sold."
+  ],
+  "engineering": [
+    "It has a carbon-fibre monocoque, built with Multimatic, under a hand-made aluminium body.",
+    "The engine is dry-sumped and sits low in the car.",
+    "Pushrod suspension is adjustable for each owner."
+  ],
+  "variants": [
+    {
+      "name": "One-77",
+      "years": "2009–2012",
+      "power": "760 PS",
+      "note": "77 built"
+    },
+    {
+      "name": "Victor",
+      "years": "2020",
+      "power": "847 PS",
+      "note": "One-off with a manual gearbox"
+    },
+    {
+      "name": "Valkyrie",
+      "years": "2021–",
+      "power": "1,176 PS",
+      "note": "Aston's later hypercar",
+      "link": "/aston-martin/valkyrie/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "77 cars",
+      "text": "The name tells you the production run."
+    },
+    {
+      "title": "220 mph",
+      "text": "A prototype was clocked at 220 mph in 2009."
+    },
+    {
+      "title": "Cosworth V12",
+      "text": "Cosworth helped push the V12 to 7.3 litres."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Aston Martin: One-77",
+      "url": "https://www.astonmartin.com/en/models/past-models/one-77"
+    },
+    {
+      "label": "evo: A–Z supercars, One-77",
+      "url": "https://www.evo.co.uk/aston-martin/v12-vantage/12994/a-z-supercars-aston-martin-one-77"
+    },
+    {
+      "label": "Wikipedia: Aston Martin One-77",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_One-77"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

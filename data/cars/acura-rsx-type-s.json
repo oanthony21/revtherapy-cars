@@ -1,0 +1,138 @@
+{
+  "make": "Acura",
+  "model": "RSX Type-S",
+  "slug": "rsx-type-s",
+  "generation": "DC5",
+  "years": "2002–2006",
+  "year_start": 2002,
+  "year_end": 2006,
+  "body": "Coupe",
+  "origin": "Japan",
+  "category": "Sports coupe",
+  "tags": [
+    "Inline-4",
+    "Naturally aspirated",
+    "i-VTEC",
+    "FWD",
+    "Manual"
+  ],
+  "tagline": "The tuner-era hero: a 200 hp i-VTEC 2.0 that revs past 8,000 rpm, with a short-throw six-speed.",
+  "specs": {
+    "engine": "2.0 L four-cylinder (K20A2), i-VTEC",
+    "config": "I4",
+    "displacement_cc": 1998,
+    "power": {
+      "hp": 200,
+      "rpm": "7,400"
+    },
+    "torque": {
+      "lbft": 142,
+      "rpm": "6,000"
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "weight_kg": 1260
+  },
+  "spec_note": "Acura's US figures for the 2004 RSX Type-S. The 2005–2006 update changed the engine and rating.",
+  "value": {
+    "eur": 12000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a clean Type-S in the US, converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2006 Acura RSX Type-S (front).jpg",
+    "by": "User3204",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Acura RSX S IMG 4943.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "My 2006 RSX Type-S.jpg",
+      "by": "Nate Grigg",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "2006 Acura RSX Type-S (rear).jpg",
+      "by": "User3204",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The RSX replaced the Acura Integra in North America in 2002. In Japan it was sold as the Honda Integra (DC5).",
+    "The Type-S used a K20 engine with i-VTEC: 200 hp at 7,400 rpm, 100 hp per litre.",
+    "It came only with a close-ratio six-speed manual and was hugely popular with tuners."
+  ],
+  "engineering": [
+    "i-VTEC combines variable valve lift with variable cam timing.",
+    "Acura called its 100 hp per litre one of the highest specific outputs of any production engine.",
+    "The six-speed used double- and triple-cone synchros for quick, short shifts."
+  ],
+  "variants": [
+    {
+      "name": "RSX",
+      "years": "2002–2006",
+      "power": "160 hp",
+      "note": "Base model, manual or automatic"
+    },
+    {
+      "name": "RSX Type-S",
+      "years": "2002–2006",
+      "power": "200 hp",
+      "note": "Six-speed manual only"
+    },
+    {
+      "name": "Honda Integra Type R (DC5)",
+      "years": "2001–2006",
+      "power": "220 PS",
+      "note": "The Japanese-market version"
+    },
+    {
+      "name": "Honda Civic (11th gen)",
+      "years": "2021–",
+      "power": "",
+      "note": "Honda today",
+      "link": "/honda/civic/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "100 hp per litre",
+      "text": "The Type-S engine made 200 hp from 2.0 litres without a turbo."
+    },
+    {
+      "title": "Integra in Japan",
+      "text": "At home it was the Integra DC5."
+    },
+    {
+      "title": "Tuner icon",
+      "text": "The K20 engine became a favourite swap in the tuning scene."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Honda News: 2004 Acura RSX specifications",
+      "url": "https://hondanews.com/en-US/releases/release-34d72a086b54bdfac70ff4004c34c4e5-2004-acura-rsx-specifications"
+    },
+    {
+      "label": "Honda News: 2003 Acura RSX powertrain",
+      "url": "https://hondanews.com/en-US/releases/release-044949b06c2055e828cb25004c34c69a-2003-acura-rsx-powertrain"
+    },
+    {
+      "label": "Wikipedia: Acura RSX",
+      "url": "https://en.wikipedia.org/wiki/Acura_RSX"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

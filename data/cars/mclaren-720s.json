@@ -108,6 +108,20 @@
       "power": "750 PS",
       "note": "Its successor",
       "link": "/mclaren/750s/"
+    },
+    {
+      "name": "MP4-12C",
+      "years": "2011–2014",
+      "power": "600 PS",
+      "note": "The car that started McLaren's road range",
+      "link": "/mclaren/mp4-12c/"
+    },
+    {
+      "name": "570S",
+      "years": "2015–2021",
+      "power": "570 PS",
+      "note": "The entry Sports Series model",
+      "link": "/mclaren/570s/"
     }
   ],
   "facts": [

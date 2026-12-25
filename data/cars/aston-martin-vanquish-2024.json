@@ -1,0 +1,133 @@
+{
+  "make": "Aston Martin",
+  "model": "Vanquish (2024)",
+  "slug": "vanquish-2024",
+  "generation": "Vanquish (3rd gen)",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "Coupe / Volante",
+  "origin": "United Kingdom",
+  "category": "Grand tourer",
+  "tags": [
+    "V12",
+    "Twin-turbo",
+    "RWD"
+  ],
+  "tagline": "Aston's fastest series car: a new 835 PS V12, 1,000 Nm and 345 km/h.",
+  "specs": {
+    "engine": "5.2 L twin-turbo V12",
+    "config": "V12",
+    "displacement_cc": 5204,
+    "power": {
+      "ps": 835,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "nm": 1000,
+      "rpm": "2,500–5,000"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.3,
+    "top_speed": {
+      "kmh": 345
+    }
+  },
+  "spec_note": "Aston Martin's figures for the coupé.",
+  "value": {
+    "eur": 380000,
+    "as_of": "2026",
+    "note": "Approximate new price in Europe, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Aston Martin Vanquish (2024) Auto Zuerich 2024 DSC 6828.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Aston Martin Vanquish, Auto 2024, Zurich (PANA0770).jpg",
+      "by": "Matti Blume",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 Aston Martin Vanquish 5.2 V12 (54158354897).jpg",
+      "by": "Rutger van der Maar",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Aston Martin Vanquish (2024) Auto Zuerich 2024 DSC 6450.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Revealed in September 2024, the new Vanquish brought the name back after six years as Aston's flagship.",
+    "Its twin-turbo V12 makes 835 PS and 1,000 Nm, with no hybrid assistance.",
+    "Production is limited to under 1,000 cars per year."
+  ],
+  "engineering": [
+    "The gearbox sits at the rear, with an electronic limited-slip differential.",
+    "Carbon-ceramic brakes and 21-inch wheels are standard.",
+    "Its 345 km/h top speed is the highest of any series-production Aston."
+  ],
+  "variants": [
+    {
+      "name": "Vanquish",
+      "years": "2024–",
+      "power": "835 PS",
+      "note": "Coupé"
+    },
+    {
+      "name": "Vanquish Volante",
+      "years": "2025–",
+      "power": "835 PS",
+      "note": "Convertible"
+    },
+    {
+      "name": "DBS Superleggera",
+      "years": "2018–2023",
+      "power": "725 PS",
+      "note": "The V12 flagship before it",
+      "link": "/aston-martin/dbs-superleggera/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "345 km/h",
+      "text": "The fastest series-production Aston yet."
+    },
+    {
+      "title": "1,000 Nm",
+      "text": "Torque from just 2,500 rpm."
+    },
+    {
+      "title": "Limited",
+      "text": "Fewer than 1,000 built per year."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Motor1: new Vanquish revealed",
+      "url": "https://www.motor1.com/news/732106/aston-martin-vanquish-2024-revealed/"
+    },
+    {
+      "label": "km77: Vanquish (2025)",
+      "url": "https://www.km77.com/coches/aston-martin/vanquish/2025/informacion"
+    },
+    {
+      "label": "Wikipedia: Aston Martin Vanquish",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_Vanquish"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,144 @@
+{
+  "make": "Land Rover",
+  "model": "Range Rover Sport (L461)",
+  "slug": "range-rover-sport-l461",
+  "generation": "L461",
+  "years": "2022–",
+  "year_start": 2022,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "United Kingdom",
+  "category": "Performance SUV",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "Mild hybrid",
+    "AWD"
+  ],
+  "tagline": "The sportiest Range Rover; as the SV, 635 PS from a twin-turbo V8 and 290 km/h.",
+  "specs": {
+    "engine": "4.4 L twin-turbo V8, mild hybrid",
+    "config": "V8",
+    "displacement_cc": 4395,
+    "power": {
+      "ps": 635
+    },
+    "torque": {
+      "nm": 750
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.8,
+    "top_speed": {
+      "kmh": 290
+    }
+  },
+  "spec_note": "Figures for the SV with carbon wheels and carbon-ceramic brakes. Up to 800 Nm in launch mode.",
+  "value": {
+    "eur": 205000,
+    "as_of": "2026",
+    "note": "German list price of the SV Carbon (ADAC), 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Land Rover RANGE ROVER SPORT DYNAMIC HSE 300PS (3CA-L123WA) front.jpg",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "2023 Range Rover Sport P400 Dynamic SE in Fuji White, rear left.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "2022 Land Rover Range Rover Sport.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Land Rover RANGE ROVER SPORT DYNAMIC HSE D300 (L461) front.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The third-generation Range Rover Sport launched in 2022, with mild-hybrid and plug-in hybrid engines.",
+    "The SV arrived in 2023 with a BMW-sourced 4.4 V8 and 635 PS, the most powerful Land Rover yet.",
+    "Land Rover quotes up to about 90 km of real-world electric range for the plug-in hybrids."
+  ],
+  "engineering": [
+    "The SV's 6D Dynamics suspension links the dampers hydraulically, replacing anti-roll bars.",
+    "Options include 23-inch carbon wheels and a carbon bonnet.",
+    "It replaced the supercharged 5.0 V8 of the old SVR."
+  ],
+  "variants": [
+    {
+      "name": "Range Rover Sport P400",
+      "years": "2022–",
+      "power": "400 PS",
+      "note": "Six-cylinder mild hybrid"
+    },
+    {
+      "name": "Range Rover Sport P460e / P550e",
+      "years": "2022–",
+      "power": "460–550 PS",
+      "note": "Plug-in hybrids"
+    },
+    {
+      "name": "Range Rover Sport P530",
+      "years": "2022–",
+      "power": "530 PS",
+      "note": "V8"
+    },
+    {
+      "name": "Range Rover Sport SV",
+      "years": "2023–",
+      "power": "635 PS",
+      "note": "Top model"
+    },
+    {
+      "name": "Defender 110",
+      "years": "2020–",
+      "power": "249–525 PS",
+      "note": "Land Rover's off-roader",
+      "link": "/land-rover/defender-110/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Most powerful",
+      "text": "The SV was the most powerful Land Rover at launch."
+    },
+    {
+      "title": "6D Dynamics",
+      "text": "Hydraulically linked suspension."
+    },
+    {
+      "title": "BMW V8",
+      "text": "The SV's V8 comes from BMW."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Range Rover: Sport SV",
+      "url": "https://www.rangerover.com/en-xi/range-rover-sport/sv.html"
+    },
+    {
+      "label": "ADAC: Range Rover Sport P635 SV Carbon",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/land-rover/range-rover-sport/iii/342214/"
+    },
+    {
+      "label": "Wikipedia: Range Rover Sport",
+      "url": "https://en.wikipedia.org/wiki/Range_Rover_Sport"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

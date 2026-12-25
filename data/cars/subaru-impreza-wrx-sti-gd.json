@@ -118,6 +118,20 @@
       "note": "Final special version, based on the Spec C.",
       "power": "320 PS",
       "years": "2007"
+    },
+    {
+      "name": "22B STi",
+      "years": "1998",
+      "power": "280 PS",
+      "note": "Widebody homologation special, 400 for Japan",
+      "link": "/subaru/impreza-22b-sti/"
+    },
+    {
+      "name": "WRX STI (GR/GV)",
+      "years": "2007–2014",
+      "power": "300 hp+",
+      "note": "The next generation, with a hatchback",
+      "link": "/subaru/wrx-sti-gr/"
     }
   ],
   "facts": [

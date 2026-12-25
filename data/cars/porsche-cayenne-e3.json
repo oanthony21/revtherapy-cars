@@ -1,0 +1,139 @@
+{
+  "make": "Porsche",
+  "model": "Cayenne (E3)",
+  "slug": "cayenne-e3",
+  "generation": "E3",
+  "years": "2017–",
+  "year_start": 2017,
+  "year_end": null,
+  "body": "SUV / Coupé SUV",
+  "origin": "Germany",
+  "category": "Performance SUV",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "Plug-in hybrid",
+    "AWD"
+  ],
+  "tagline": "The SUV that pays for Porsche's sports cars; as a Turbo E-Hybrid, 739 PS and 3.7 seconds to 100 km/h.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8 + electric motor",
+    "config": "V8",
+    "displacement_cc": 3996,
+    "power": {
+      "ps": 739,
+      "rpm": "5,500–6,800"
+    },
+    "torque": {
+      "nm": 950,
+      "rpm": "900–5,130"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.7,
+    "top_speed": {
+      "kmh": 295
+    }
+  },
+  "spec_note": "Porsche's figures for the 2024 Cayenne Turbo E-Hybrid (EU). The V8 alone makes 599 PS; the electric motor adds 176 PS.",
+  "value": {
+    "eur": 190000,
+    "as_of": "2026",
+    "note": "Approximate German new price of a Turbo E-Hybrid, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2018 Porsche Cayenne S Front.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Porsche Cayenne S (PO536) front.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2019 Porsche Cayenne V6 Tiptronic 3.0 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Porsche Cayenne S IMG 0627.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The third-generation Cayenne arrived in 2017; a Coupé body joined in 2019.",
+    "A big update in 2023 brought a new interior and more powerful plug-in hybrids. The Turbo E-Hybrid became the most powerful Cayenne ever, with 739 PS.",
+    "Its 25.9 kWh battery gives roughly 70–80 km of electric range, depending on version and test cycle."
+  ],
+  "engineering": [
+    "The electric motor sits inside the eight-speed automatic gearbox.",
+    "It can drive up to 135 km/h on electricity alone.",
+    "A GT Package for the Coupé cuts 0–100 km/h to 3.6 seconds and raises top speed to 305 km/h."
+  ],
+  "variants": [
+    {
+      "name": "Cayenne / Cayenne S",
+      "years": "2017–",
+      "power": "353–474 PS",
+      "note": "V6 and V8 petrol"
+    },
+    {
+      "name": "Cayenne E-Hybrid / S E-Hybrid",
+      "years": "2018–",
+      "power": "470–519 PS",
+      "note": "Plug-in hybrids"
+    },
+    {
+      "name": "Cayenne Turbo GT",
+      "years": "2021–2023",
+      "power": "640 PS",
+      "note": "Coupé only, track-tuned"
+    },
+    {
+      "name": "Cayenne Turbo E-Hybrid",
+      "years": "2023–",
+      "power": "739 PS",
+      "note": "Most powerful Cayenne"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Most powerful Cayenne",
+      "text": "Porsche called the Turbo E-Hybrid the most powerful Cayenne of all time."
+    },
+    {
+      "title": "Electric to 135",
+      "text": "It can run up to 135 km/h without the engine."
+    },
+    {
+      "title": "Two bodies",
+      "text": "It comes as a classic SUV and a sloping Coupé."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Porsche Newsroom: the most powerful Cayenne of all time",
+      "url": "https://newsroom.porsche.com/en/2023/products/porsche-cayenne-turbo-e-hybrid-models-33580.html"
+    },
+    {
+      "label": "Porsche: Cayenne Turbo E-Hybrid technical data",
+      "url": "https://www.porsche.com/international/models/cayenne/cayenne-models/cayenne-turbo-e-hybrid/"
+    },
+    {
+      "label": "Wikipedia: Porsche Cayenne",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Cayenne"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,141 @@
+{
+  "make": "Maybach",
+  "model": "62",
+  "slug": "62",
+  "generation": "V240",
+  "years": "2002–2013",
+  "year_start": 2002,
+  "year_end": 2013,
+  "body": "Saloon",
+  "origin": "Germany",
+  "category": "Luxury saloon",
+  "tags": [
+    "V12",
+    "Twin-turbo",
+    "RWD",
+    "Luxury"
+  ],
+  "tagline": "Six metres of luxury: the revived Maybach brand's flagship, with a 550 PS twin-turbo V12.",
+  "specs": {
+    "engine": "5.5 L twin-turbo V12",
+    "config": "V12",
+    "displacement_cc": 5513,
+    "power": {
+      "ps": 550,
+      "rpm": "5,250"
+    },
+    "torque": {
+      "nm": 900,
+      "rpm": "2,300–3,000"
+    },
+    "transmission": "5-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 5.4,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Figures for the Maybach 62. The 62 S had a 6.0 V12 with 612 PS.",
+  "value": {
+    "eur": 150000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Maybach62 IAA 2005.jpg",
+    "by": "Ygrek",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "Maybach62friedrichshafen.jpg",
+      "by": "JuergenG",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Black Maybach 62 Steuben.jpg",
+      "by": "Thomas Recke",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Maybach 62 near Astor pl.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "DaimlerChrysler revived the Maybach name in 2002 with the 57 and 62. The numbers refer to their length in decimetres.",
+    "The 62 is over 6.1 metres long, with reclining rear seats.",
+    "Maybach stopped production in 2013 after 3,321 cars of both models, as sales stayed far below Rolls-Royce's."
+  ],
+  "engineering": [
+    "Its 5.5 V12 was the most powerful and torquey engine in a series-production saloon at launch.",
+    "The 62 S used AMG's 6.0 V12 with 612 PS.",
+    "A 62 S Landaulet with an opening rear roof was built in small numbers."
+  ],
+  "variants": [
+    {
+      "name": "Maybach 57",
+      "years": "2002–2013",
+      "power": "550 PS",
+      "note": "Shorter version"
+    },
+    {
+      "name": "Maybach 62",
+      "years": "2002–2013",
+      "power": "550 PS",
+      "note": "Long version"
+    },
+    {
+      "name": "Maybach 62 S",
+      "years": "2006–2013",
+      "power": "612 PS",
+      "note": "AMG V12"
+    },
+    {
+      "name": "Maybach S 680 (Z223)",
+      "years": "2021–",
+      "power": "612 PS",
+      "note": "Today's Maybach",
+      "link": "/mercedes-benz/maybach-s680-z223/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "62 = 6.2 m",
+      "text": "The name hints at its length."
+    },
+    {
+      "title": "3,321 made",
+      "text": "Both models together, 2002–2013."
+    },
+    {
+      "title": "Brand revival",
+      "text": "Maybach returned as a Mercedes sub-brand in 2015."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mercedes-Benz archive: 240 series Maybach",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/240-series-Maybach-Saloons-2002---2013.xhtml?oid=453309"
+    },
+    {
+      "label": "auto motor und sport: Maybach 62",
+      "url": "https://www.auto-motor-und-sport.de/marken-modelle/maybach/62/"
+    },
+    {
+      "label": "Wikipedia: Maybach 57 and 62",
+      "url": "https://en.wikipedia.org/wiki/Maybach_57_and_62"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

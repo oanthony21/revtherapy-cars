@@ -1,0 +1,153 @@
+{
+  "make": "Jaguar",
+  "model": "F-Type",
+  "slug": "f-type",
+  "generation": "F-Type",
+  "years": "2013–2024",
+  "year_start": 2013,
+  "year_end": 2024,
+  "body": "Coupe / Convertible",
+  "origin": "United Kingdom",
+  "category": "Sports car",
+  "tags": [
+    "V8",
+    "Supercharged",
+    "AWD"
+  ],
+  "tagline": "Jaguar's last combustion sports car: in R form, a 575 PS supercharged V8 and a famously loud exhaust.",
+  "specs": {
+    "engine": "5.0 L supercharged V8",
+    "config": "V8",
+    "displacement_cc": 5000,
+    "power": {
+      "ps": 575
+    },
+    "torque": {
+      "nm": 700
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.7,
+    "top_speed": {
+      "kmh": 300
+    }
+  },
+  "spec_note": "Jaguar's figures for the 2020–2024 F-Type R (P575).",
+  "value": {
+    "eur": 80000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for an F-Type R."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2021 Jaguar F-Type R-Dynamic facelift.jpg",
+    "by": "Liam Walker",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Jaguar F-TYPE R-DYNAMIC BLACK COUPE (3BA-J608C) front.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2021 Jaguar F-Type R-Dynamic.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2020 Jaguar F-Type 575 coupe Auto Zuerich 2021 IMG 0178.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The F-Type launched in 2013 as the spiritual successor to the E-Type, first as a convertible and then as a coupé.",
+    "Engines ranged from a turbo four to supercharged V6 and V8s; the top R had 575 PS from 2020.",
+    "Production ended in 2024 as Jaguar prepared to go fully electric. A final ZP Edition was limited to 150 cars."
+  ],
+  "engineering": [
+    "The body is aluminium.",
+    "The R uses all-wheel drive to manage the V8's 700 Nm.",
+    "An active exhaust made it famous for its crackles and pops."
+  ],
+  "variants": [
+    {
+      "name": "F-Type P300",
+      "years": "2017–2023",
+      "power": "300 PS",
+      "note": "Four-cylinder turbo"
+    },
+    {
+      "name": "F-Type V6 / V6 S",
+      "years": "2013–2020",
+      "power": "340–380 PS",
+      "note": "Supercharged V6"
+    },
+    {
+      "name": "F-Type P450",
+      "years": "2020–2024",
+      "power": "450 PS",
+      "note": "V8, rear or all-wheel drive"
+    },
+    {
+      "name": "F-Type R / R75",
+      "years": "2014–2024",
+      "power": "550–575 PS",
+      "note": "Top model"
+    },
+    {
+      "name": "F-Type ZP Edition",
+      "years": "2024",
+      "power": "575 PS",
+      "note": "150 cars, the send-off"
+    },
+    {
+      "name": "E-Type",
+      "years": "1961–1975",
+      "power": "265 bhp",
+      "note": "Its spiritual ancestor",
+      "link": "/jaguar/e-type/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "The last one",
+      "text": "Production ended at Castle Bromwich in 2024."
+    },
+    {
+      "title": "75 years",
+      "text": "The final R75 marked 75 years of Jaguar sports cars."
+    },
+    {
+      "title": "E-Type heir",
+      "text": "Jaguar presented it as the E-Type's successor."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Auto Bild: F-Type R test",
+      "url": "https://www.autobild.de/artikel/jaguar-f-type-fl-test-motor-preis-16384739.html"
+    },
+    {
+      "label": "Motor1: F-Type ZP Edition",
+      "url": "https://de.motor1.com/news/690851/jaguar-ftype-sondermodell-verbrenner-ende/"
+    },
+    {
+      "label": "Top Gear: F-Type R long-term review",
+      "url": "https://www.topgear.com/long-term-car-reviews/jaguar/f-type/50-p575-supercharged-v8-r-75-plus-2dr-auto-awd/report-5"
+    },
+    {
+      "label": "Wikipedia: Jaguar F-Type",
+      "url": "https://en.wikipedia.org/wiki/Jaguar_F-Type"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

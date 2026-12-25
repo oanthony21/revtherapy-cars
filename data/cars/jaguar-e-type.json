@@ -105,6 +105,34 @@
       "years": "1971–1974",
       "power": "5.3 litres",
       "note": "V12 engine, wider track"
+    },
+    {
+      "name": "XK120",
+      "years": "1948–1954",
+      "power": "160 hp",
+      "note": "The E-Type's road-car ancestor",
+      "link": "/jaguar/xk120/"
+    },
+    {
+      "name": "D-Type",
+      "years": "1954–1957",
+      "power": "~250 hp",
+      "note": "Le Mans winner that shaped the E-Type",
+      "link": "/jaguar/d-type/"
+    },
+    {
+      "name": "F-Type",
+      "years": "2013–2024",
+      "power": "up to 575 PS",
+      "note": "The modern spiritual successor",
+      "link": "/jaguar/f-type/"
+    },
+    {
+      "name": "XJ220",
+      "years": "1992–1994",
+      "power": "542 bhp",
+      "note": "Jaguar's 1990s supercar",
+      "link": "/jaguar/xj220/"
     }
   ],
   "facts": [

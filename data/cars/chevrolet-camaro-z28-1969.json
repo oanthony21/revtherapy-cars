@@ -1,0 +1,128 @@
+{
+  "make": "Chevrolet",
+  "model": "Camaro Z/28 (1969)",
+  "slug": "camaro-z28-1969",
+  "generation": "Camaro (1st gen)",
+  "years": "1967–1969",
+  "year_start": 1967,
+  "year_end": 1969,
+  "body": "Coupe",
+  "origin": "USA",
+  "category": "Muscle car",
+  "tags": [
+    "V8",
+    "Small-block",
+    "Manual",
+    "Trans-Am"
+  ],
+  "tagline": "Built to race in Trans-Am: a high-revving 302 V8, officially 290 hp, really much more.",
+  "specs": {
+    "engine": "5.0 L (302 cu in) V8",
+    "config": "V8",
+    "displacement_cc": 4942,
+    "power": {
+      "hp": 290,
+      "rpm": "5,300"
+    },
+    "transmission": "4-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Chevrolet's advertised rating, kept low for insurance and racing rules.",
+  "value": {
+    "eur": 90000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "'69 Chevrolet Camaro Z28 Coupe (Orange Julep) 2.jpg",
+    "by": "Bull-Doser",
+    "lic": "Public domain"
+  },
+  "gallery": [
+    {
+      "file": "1969 Chevrolet Camaro Z28 in Butternut Yellow, Front Left, 06-17-2022.jpg",
+      "by": "Elise240SX",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "'69 Chevrolet Camaro Coupe Z28 (Orange Julep).JPG",
+      "by": "Bull-Doser",
+      "lic": "Public domain"
+    },
+    {
+      "file": "'69 Chevrolet Camaro Z28 Coupe (Orange Julep).jpg",
+      "by": "Bull-Doser",
+      "lic": "Public domain"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Z/28 option arrived in December 1966 so the Camaro could race in the SCCA Trans-Am series, which had a 5.0-litre limit.",
+    "Its 302 V8 was rated at 290 hp, widely seen as underrated.",
+    "Only 602 were made in 1967; numbers grew sharply by 1969, the most famous year."
+  ],
+  "engineering": [
+    "The 302 combined a 327 block with a short-stroke crank to stay under 305 cubic inches.",
+    "A close-ratio manual gearbox was required.",
+    "Front disc brakes and stiffer suspension came with the package."
+  ],
+  "variants": [
+    {
+      "name": "Camaro SS",
+      "years": "1967–1969",
+      "power": "295–375 hp",
+      "note": "350 or 396 V8"
+    },
+    {
+      "name": "Camaro Z/28",
+      "years": "1967–1969",
+      "power": "290 hp",
+      "note": "302 V8, Trans-Am special"
+    },
+    {
+      "name": "Camaro ZL1 (1969)",
+      "years": "1969",
+      "power": "430 hp",
+      "note": "69 built, aluminium 427"
+    },
+    {
+      "name": "Camaro ZL1 (6th gen)",
+      "years": "2017–2024",
+      "power": "650 hp",
+      "note": "The modern ZL1",
+      "link": "/chevrolet/camaro-zl1/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Trans-Am",
+      "text": "It was created to race."
+    },
+    {
+      "title": "602 in 1967",
+      "text": "The first year was very rare."
+    },
+    {
+      "title": "Underrated",
+      "text": "290 hp was kept low on purpose."
+    }
+  ],
+  "sources": [
+    {
+      "label": "HowStuffWorks: Chevy muscle cars",
+      "url": "https://auto.howstuffworks.com/chevy-muscle-cars.htm"
+    },
+    {
+      "label": "Wikipedia: Chevrolet Camaro (first generation)",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(first_generation)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

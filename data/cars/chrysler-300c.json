@@ -1,0 +1,136 @@
+{
+  "make": "Chrysler",
+  "model": "300C",
+  "slug": "300c",
+  "generation": "300 (LX)",
+  "years": "2005–2010",
+  "year_start": 2005,
+  "year_end": 2010,
+  "body": "Saloon",
+  "origin": "Canada",
+  "category": "Luxury saloon",
+  "tags": [
+    "V8",
+    "HEMI",
+    "RWD"
+  ],
+  "tagline": "The 'baby Bentley': a bold rear-drive saloon with a 340 hp HEMI V8, Motor Trend Car of the Year 2005.",
+  "specs": {
+    "engine": "5.7 L HEMI V8",
+    "config": "V8",
+    "displacement_cc": 5654,
+    "power": {
+      "hp": 340,
+      "rpm": "5,000"
+    },
+    "torque": {
+      "lbft": 390,
+      "rpm": "4,000"
+    },
+    "transmission": "5-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "US figures for the 2005 300C. The SRT8 had a 6.1 L HEMI with 425 hp.",
+  "value": {
+    "eur": 15000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Chrysler 300 C LX Bright Silver Metallic (3).jpg",
+    "by": "Damian B Oh",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Chrysler 300 C LX Bright Silver Metallic Modified (1).jpg",
+      "by": "Damian B Oh",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2009 Chrysler 300C Heritage Edition, front left, 10-29-2023.jpg",
+      "by": "MercurySable99",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Chrysler 300 C LX Bright Silver Metallic (1).jpg",
+      "by": "Damian B Oh",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The 300 returned for 2005 as a rear-wheel-drive saloon; the 300C name meant the HEMI V8 version.",
+    "Its upright, chopped-top style earned it the nickname 'baby Bentley'.",
+    "Motor Trend named the Chrysler 300 its Car of the Year for 2005."
+  ],
+  "engineering": [
+    "It used Mercedes-derived parts from the DaimlerChrysler era, including suspension elements.",
+    "The 5.7 HEMI had cylinder deactivation to save fuel when cruising.",
+    "All-wheel drive was available."
+  ],
+  "variants": [
+    {
+      "name": "300C",
+      "years": "2005–2010",
+      "power": "340 hp",
+      "note": "5.7 HEMI V8"
+    },
+    {
+      "name": "300C SRT8",
+      "years": "2005–2010",
+      "power": "425 hp",
+      "note": "6.1 HEMI V8"
+    },
+    {
+      "name": "Chrysler Crossfire",
+      "years": "2003–2007",
+      "power": "215–330 hp",
+      "note": "Chrysler's two-seater",
+      "link": "/chrysler/crossfire/"
+    },
+    {
+      "name": "Dodge Charger SRT Hellcat",
+      "years": "2015–2023",
+      "power": "707–807 hp",
+      "note": "A later LX-platform saloon",
+      "link": "/dodge/charger-srt-hellcat/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Car of the Year",
+      "text": "Motor Trend's 2005 Car of the Year."
+    },
+    {
+      "title": "'Baby Bentley'",
+      "text": "Its looks earned the nickname."
+    },
+    {
+      "title": "C = HEMI",
+      "text": "300C meant the V8 version."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NBC News: 300C tops Motor Trend list",
+      "url": "https://www.nbcnews.com/id/wbna6514246"
+    },
+    {
+      "label": "Cars.com: 2005 Chrysler 300C specs",
+      "url": "https://www.cars.com/research/chrysler-300c-2005/specs"
+    },
+    {
+      "label": "Wikipedia: Chrysler 300 (first generation)",
+      "url": "https://en.wikipedia.org/wiki/Chrysler_300"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

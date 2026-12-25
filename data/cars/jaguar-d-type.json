@@ -1,0 +1,133 @@
+{
+  "make": "Jaguar",
+  "model": "D-Type",
+  "slug": "d-type",
+  "generation": "D-Type",
+  "years": "1954–1957",
+  "year_start": 1954,
+  "year_end": 1957,
+  "body": "Roadster",
+  "origin": "United Kingdom",
+  "category": "Racing sports car",
+  "tags": [
+    "Inline-6",
+    "Naturally aspirated",
+    "Race car",
+    "Le Mans"
+  ],
+  "tagline": "Three Le Mans wins in a row: the aircraft-inspired racer with the famous tail fin.",
+  "specs": {
+    "engine": "3.4 L straight-six (XK)",
+    "config": "I6",
+    "displacement_cc": 3442,
+    "power": {
+      "hp": 250,
+      "rpm": "5,750"
+    },
+    "transmission": "4-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "weight_kg": 992
+  },
+  "spec_note": "Figures for the 1954–1956 3.4-litre car (Top Gear). A 3.8 L engine came in 1957.",
+  "value": {
+    "eur": 6000000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. Le Mans-winning cars are worth far more."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1955 Jaguar D-type (XKD515), front right.jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "Jaguar XKD403.JPG",
+      "by": "Writegeist",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "1956JaguarD-TypeLongNose.jpg",
+      "by": "Brian Snelson",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "1959 Jaguar D-Type JCC56 @ Granville Park,Gingin (Nearside Front).jpg",
+      "by": "ZidaneHartono",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Jaguar built the D-Type to win Le Mans. It shared the XK straight-six with the C-Type but had a radically new structure.",
+    "It won the 24 Hours in 1955, 1956 and 1957. In 1957 D-Types took five of the top six places.",
+    "Jaguar is quoted as building 75; others count 71 true D-Types."
+  ],
+  "engineering": [
+    "It used a monocoque centre section, an idea from aircraft design.",
+    "Dry-sump lubrication let the engine sit lower in the car.",
+    "Disc brakes all round were carried over from the C-Type."
+  ],
+  "variants": [
+    {
+      "name": "D-Type (short nose)",
+      "years": "1954–1955",
+      "power": "250 bhp",
+      "note": "Customer and works cars"
+    },
+    {
+      "name": "D-Type (long nose)",
+      "years": "1955–1956",
+      "power": "",
+      "note": "Works cars"
+    },
+    {
+      "name": "XKSS",
+      "years": "1957",
+      "power": "",
+      "note": "Road version built from unsold D-Types"
+    },
+    {
+      "name": "E-Type",
+      "years": "1961–1975",
+      "power": "265 bhp",
+      "note": "The road car that followed",
+      "link": "/jaguar/e-type/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Hat-trick",
+      "text": "D-Types won Le Mans in 1955, 1956 and 1957."
+    },
+    {
+      "title": "Tail fin",
+      "text": "The fin behind the driver came from aircraft design."
+    },
+    {
+      "title": "Record sale",
+      "text": "The 1956 Le Mans winner sold for over £16.8 million in 2016."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Top Gear: coolest racing cars, D-Type",
+      "url": "https://www.topgear.com/car-news/pioneers/top-gears-coolest-racing-cars-jaguar-d-type"
+    },
+    {
+      "label": "Motor1: everything about the D-Type",
+      "url": "https://www.motor1.com/features/178786/everything-jaguar-dtype/"
+    },
+    {
+      "label": "Wikipedia: Jaguar D-Type",
+      "url": "https://en.wikipedia.org/wiki/Jaguar_D-Type"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

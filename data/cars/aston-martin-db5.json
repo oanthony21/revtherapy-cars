@@ -1,0 +1,139 @@
+{
+  "make": "Aston Martin",
+  "model": "DB5",
+  "slug": "db5",
+  "generation": "DB5",
+  "years": "1963–1965",
+  "year_start": 1963,
+  "year_end": 1965,
+  "body": "Coupe / Convertible",
+  "origin": "United Kingdom",
+  "category": "Grand tourer",
+  "tags": [
+    "Inline-6",
+    "Naturally aspirated",
+    "Classic",
+    "James Bond"
+  ],
+  "tagline": "The most famous Aston of all: a 4.0 straight-six, Touring Superleggera body, and James Bond.",
+  "specs": {
+    "engine": "4.0 L straight-six",
+    "config": "I6",
+    "displacement_cc": 3995,
+    "power": {
+      "hp": 282,
+      "rpm": "5,500"
+    },
+    "torque": {
+      "lbft": 280,
+      "rpm": "4,500"
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "top_speed": {
+      "mph": 145
+    },
+    "weight_kg": 1502
+  },
+  "spec_note": "Aston Martin's figures for the standard DB5. Top speed varies by source (142–145 mph).",
+  "value": {
+    "eur": 900000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "AMDB5No1.jpg",
+    "by": "Olli1800",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "Aston Martin DB5 at british car show.JPG",
+      "by": "Minimac1993",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "110 ans de l'automobile au Grand Palais - Aston Martin DB5 Sports Saloon - 1964 - 008.jpg",
+      "by": "Thesupermat",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "AM DB5 rear.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The DB5 evolved from the last DB4, with a bigger 4.0-litre engine and a five-speed ZF gearbox.",
+    "It was built at Newport Pagnell from 1963 to 1965: 1,059 cars, including 123 convertibles.",
+    "Its role in Goldfinger (1964) made it the most famous Bond car."
+  ],
+  "engineering": [
+    "The aluminium body was built with Touring's Superleggera method, over a tubular frame.",
+    "Three SU carburettors fed the straight-six.",
+    "Vantage versions had more power, with Weber carburettors."
+  ],
+  "variants": [
+    {
+      "name": "DB5",
+      "years": "1963–1965",
+      "power": "282 bhp",
+      "note": "Coupé"
+    },
+    {
+      "name": "DB5 Convertible",
+      "years": "1963–1965",
+      "power": "282 bhp",
+      "note": "123 built"
+    },
+    {
+      "name": "DB5 Vantage",
+      "years": "1964–1965",
+      "power": "314–325 bhp",
+      "note": "Rare high-power version"
+    },
+    {
+      "name": "DB5 Goldfinger Continuation",
+      "years": "2020",
+      "power": "",
+      "note": "25 new cars with gadgets"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Goldfinger",
+      "text": "Bond's DB5 first appeared in 1964."
+    },
+    {
+      "title": "1,059 built",
+      "text": "Production lasted just over two years."
+    },
+    {
+      "title": "DB",
+      "text": "DB stands for David Brown, Aston's owner at the time."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Aston Martin: DB5 and DB5 Convertible",
+      "url": "https://www.astonmartin.com/en/models/past-models/db5-db5-convertible"
+    },
+    {
+      "label": "Car & Classic: DB5 models and specs",
+      "url": "https://www.carandclassic.com/buyer-guides/aston-martin-db5-models-and-specs"
+    },
+    {
+      "label": "Wikipedia: Aston Martin DB5",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB5"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

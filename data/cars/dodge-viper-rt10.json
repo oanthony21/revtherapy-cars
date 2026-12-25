@@ -1,0 +1,132 @@
+{
+  "make": "Dodge",
+  "model": "Viper RT/10",
+  "slug": "viper-rt-10",
+  "generation": "Viper (SR I)",
+  "years": "1992–1995",
+  "year_start": 1992,
+  "year_end": 1995,
+  "body": "Roadster",
+  "origin": "USA",
+  "category": "Sports car",
+  "tags": [
+    "V10",
+    "Naturally aspirated",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "The raw original: an 8.0-litre V10, 400 hp, no roof to speak of and no driver aids.",
+  "specs": {
+    "engine": "8.0 L V10",
+    "config": "V10",
+    "displacement_cc": 7990,
+    "power": {
+      "hp": 400,
+      "rpm": "4,600"
+    },
+    "torque": {
+      "lbft": 465,
+      "rpm": "3,600"
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "US figures.",
+  "value": {
+    "eur": 60000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1995 Dodge Viper RT10 in Greenwich, front left.jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "1995 Dodge Viper RT10 in Greenwich, front right.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Dodge Viper RT-10 - Flickr - Alexandre Prévot (1).jpg",
+      "by": "Alexandre Prévot",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "Dodge Viper RT10 in Yellow, front right (Saratoga).jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Viper RT/10 went on sale in January 1992, born from a 1989 concept.",
+    "Its 8.0-litre V10 made 400 hp and 465 lb-ft; the aluminium version was developed with help from Lamborghini, then owned by Chrysler.",
+    "The first cars had side-exit exhausts, a canvas roof and no air-conditioning."
+  ],
+  "engineering": [
+    "The V10 was based on a truck-engine design but cast in aluminium.",
+    "There was no ABS or traction control.",
+    "Carroll Shelby drove a pre-production car as the 1991 Indy 500 pace car."
+  ],
+  "variants": [
+    {
+      "name": "Viper RT/10 (SR I)",
+      "years": "1992–1995",
+      "power": "400 hp",
+      "note": "Original roadster"
+    },
+    {
+      "name": "Viper GTS",
+      "years": "1996–2002",
+      "power": "450 hp",
+      "note": "Coupé"
+    },
+    {
+      "name": "Viper SRT-10",
+      "years": "2003–2010",
+      "power": "500–600 hp",
+      "note": "8.3–8.4 L"
+    },
+    {
+      "name": "Viper (VX I)",
+      "years": "2013–2017",
+      "power": "640–645 hp",
+      "note": "The final Viper",
+      "link": "/dodge/viper-vx/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "No driver aids",
+      "text": "No ABS, no traction control."
+    },
+    {
+      "title": "Lamborghini help",
+      "text": "Lamborghini helped develop the aluminium V10."
+    },
+    {
+      "title": "Indy pace car",
+      "text": "A pre-production Viper paced the 1991 Indy 500."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Top Gear: best V10s, the Viper",
+      "url": "https://www.topgear.com/car-news/supercars/best-ever-v10s-massive-80-litre-wild-dodge-viper"
+    },
+    {
+      "label": "Wikipedia: Dodge Viper",
+      "url": "https://en.wikipedia.org/wiki/Dodge_Viper"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

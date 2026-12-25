@@ -126,6 +126,20 @@
       "power": "750 PS",
       "note": "A current McLaren supercar",
       "link": "/mclaren/750s/"
+    },
+    {
+      "name": "Senna",
+      "years": "2018–2019",
+      "power": "800 PS",
+      "note": "Track-focused Ultimate Series car",
+      "link": "/mclaren/senna/"
+    },
+    {
+      "name": "Speedtail",
+      "years": "2020–2021",
+      "power": "1,070 PS",
+      "note": "Three-seat hybrid hyper-GT",
+      "link": "/mclaren/speedtail/"
     }
   ],
   "facts": [

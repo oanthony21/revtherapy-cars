@@ -1,0 +1,125 @@
+{
+  "make": "Bugatti",
+  "model": "Tourbillon",
+  "slug": "tourbillon",
+  "generation": "Tourbillon",
+  "years": "2026–",
+  "year_start": 2026,
+  "year_end": null,
+  "body": "Coupe",
+  "origin": "France",
+  "category": "Hybrid hypercar",
+  "tags": [
+    "V16",
+    "Naturally aspirated",
+    "Hybrid",
+    "AWD",
+    "Limited"
+  ],
+  "tagline": "The Chiron's successor: a Cosworth-built V16 with no turbos, three e-motors, 1,800 hp.",
+  "specs": {
+    "engine": "8.3 L V16 + three electric motors",
+    "config": "V16",
+    "displacement_cc": 8300,
+    "power": {
+      "hp": 1800
+    },
+    "redline": "9,000",
+    "transmission": "8-speed dual-clutch",
+    "drivetrain": "AWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.0,
+    "top_speed": {
+      "kmh": 445
+    }
+  },
+  "spec_note": "Bugatti's figures. 445 km/h needs the Speed Key; otherwise 380 km/h. The V16 alone makes 1,000 hp and 900 Nm.",
+  "value": {
+    "eur": 3800000,
+    "as_of": "2026",
+    "note": "Bugatti's starting price."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Bugatti Tourbillon.jpg",
+    "by": "MrWalkr",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Bugatti Tourbillon - 01.jpg",
+      "by": "Y.Leclercq",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Bugatti Tourbillon - 03.jpg",
+      "by": "Y.Leclercq",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Bugatti Tourbillon - 02.jpg",
+      "by": "Y.Leclercq",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Bugatti revealed the Tourbillon in June 2024 as the successor to the Chiron, with deliveries starting in 2026.",
+    "Its naturally aspirated 8.3-litre V16 was developed with Cosworth; three electric motors add 800 hp.",
+    "Production is limited to 250 cars from €3.8 million."
+  ],
+  "engineering": [
+    "The battery and front air ducts are part of the car's structure.",
+    "Suspension parts are 3D-printed to save weight.",
+    "Its instruments were made with Swiss watchmakers; the name comes from a watch mechanism."
+  ],
+  "variants": [
+    {
+      "name": "Tourbillon",
+      "years": "2026–",
+      "power": "1,800 hp",
+      "note": "250 cars"
+    },
+    {
+      "name": "Chiron",
+      "years": "2016–2024",
+      "power": "1,500–1,600 PS",
+      "note": "Its predecessor",
+      "link": "/bugatti/chiron/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "No turbos",
+      "text": "Its V16 is naturally aspirated and revs to 9,000 rpm."
+    },
+    {
+      "title": "Watch name",
+      "text": "A tourbillon is a watch mechanism."
+    },
+    {
+      "title": "2.0 seconds",
+      "text": "0–100 km/h, 0.4 s quicker than the Chiron."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bugatti: Tourbillon",
+      "url": "https://www.bugatti.com/en/models/tourbillon"
+    },
+    {
+      "label": "Motor1: Tourbillon revealed",
+      "url": "https://www.motor1.com/news/724036/bugatti-tourbillon-2026-revealed/"
+    },
+    {
+      "label": "Wikipedia: Bugatti Tourbillon",
+      "url": "https://en.wikipedia.org/wiki/Bugatti_Tourbillon"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

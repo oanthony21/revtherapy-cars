@@ -1,0 +1,124 @@
+{
+  "make": "McLaren",
+  "model": "Speedtail",
+  "slug": "speedtail",
+  "generation": "Speedtail",
+  "years": "2020–2021",
+  "year_start": 2020,
+  "year_end": 2021,
+  "body": "Coupe",
+  "origin": "United Kingdom",
+  "category": "Hybrid hypercar",
+  "tags": [
+    "V8",
+    "Hybrid",
+    "Three seats",
+    "Limited"
+  ],
+  "tagline": "The F1's spiritual heir: three seats with the driver in the middle, 1,070 PS and 403 km/h.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8 + electric motor",
+    "config": "V8",
+    "displacement_cc": 3994,
+    "power": {
+      "ps": 1070
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "top_speed": {
+      "kmh": 403
+    },
+    "weight_kg": 1430,
+    "weight_note": "dry"
+  },
+  "spec_note": "Combined output. McLaren gives 0–300 km/h in 12.8 s instead of a 0–100 time.",
+  "value": {
+    "eur": 2500000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2020 McLaren Speedtail in Kilo Gray, front left (Greenwich 2022).jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "McLaren Speedtail Genf 2019 1Y7A5298.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2020 McLaren Speedtail 4.0 Rear.jpg",
+      "by": "Liam Walker",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2020 McLaren Speedtail in Kilo Gray, rear left (Greenwich 2022).jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "McLaren revealed the Speedtail in 2018 as a 'Hyper-GT' and the spiritual successor to the McLaren F1.",
+    "Like the F1, it has three seats, with the driver in the centre.",
+    "106 were built, matching the F1's production run, priced from £1.75 million."
+  ],
+  "engineering": [
+    "Its hybrid powertrain makes 1,070 PS in total.",
+    "Velocity mode lowers the car and retracts the camera mirrors for top speed.",
+    "Flexible carbon ailerons at the rear act as spoilers without a separate wing."
+  ],
+  "variants": [
+    {
+      "name": "Speedtail",
+      "years": "2020–2021",
+      "power": "1,070 PS",
+      "note": "106 built"
+    },
+    {
+      "name": "McLaren F1",
+      "years": "1992–1998",
+      "power": "627 PS",
+      "note": "The original three-seater",
+      "link": "/mclaren/f1/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "403 km/h",
+      "text": "The fastest McLaren road car."
+    },
+    {
+      "title": "12.8 seconds",
+      "text": "0–300 km/h, against 16.5 s for the P1."
+    },
+    {
+      "title": "106 cars",
+      "text": "The same number as the F1."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Autotrader: McLaren's £1.75m Speedtail",
+      "url": "https://www.autotrader.co.uk/content/news/mclaren-s-new-1-75-million-speedtail-hypercar"
+    },
+    {
+      "label": "Auto Bild: Speedtail",
+      "url": "https://www.autobild.de/artikel/mclaren-speedtail-2018-f1-nachfolger-11465817.html"
+    },
+    {
+      "label": "Wikipedia: McLaren Speedtail",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Speedtail"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

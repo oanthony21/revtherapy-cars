@@ -1,0 +1,139 @@
+{
+  "make": "Ford",
+  "model": "Focus RS (Mk2)",
+  "slug": "focus-rs-mk2",
+  "generation": "Focus Mk2",
+  "years": "2009–2010",
+  "year_start": 2009,
+  "year_end": 2010,
+  "body": "Hatchback",
+  "origin": "Germany",
+  "category": "Hot hatch",
+  "tags": [
+    "Inline-5",
+    "Turbo",
+    "FWD",
+    "Manual"
+  ],
+  "tagline": "305 PS through the front wheels: a Volvo-derived five-cylinder and Ultimate Green paint.",
+  "specs": {
+    "engine": "2.5 L turbo five-cylinder",
+    "config": "I5",
+    "displacement_cc": 2522,
+    "power": {
+      "ps": 305
+    },
+    "torque": {
+      "nm": 440
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 5.9,
+    "top_speed": {
+      "kmh": 263
+    }
+  },
+  "spec_note": "Ford's figures. The RS500 had 350 PS and 460 Nm.",
+  "value": {
+    "eur": 40000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2009 Ford Focus RS 2.5 Front.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "The frontview of Ford FOCUS II RS.JPG",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC0"
+    },
+    {
+      "file": "Ford Focus RS front.jpg",
+      "by": "Rutger van der Maar",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Ford Focus RS.jpg",
+      "by": "Stevenorkney",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second Focus RS went on sale in early 2009 with a 2.5-litre five-cylinder turbo.",
+    "Ford planned 8,000 but built over 11,000, in Ultimate Green, Frozen White and Performance Blue.",
+    "It ended in 2010 with the RS500: 500 cars in matt black with 350 PS."
+  ],
+  "engineering": [
+    "The 'RevoKnuckle' front suspension reduced torque steer.",
+    "A Quaife limited-slip differential was standard.",
+    "The engine is derived from Volvo's five-cylinder."
+  ],
+  "variants": [
+    {
+      "name": "Focus RS (Mk2)",
+      "years": "2009–2010",
+      "power": "305 PS",
+      "note": "Over 11,000 built"
+    },
+    {
+      "name": "Focus RS500",
+      "years": "2010",
+      "power": "350 PS",
+      "note": "500 cars, matt black wrap"
+    },
+    {
+      "name": "Focus RS (Mk1)",
+      "years": "2002–2003",
+      "power": "215 PS",
+      "note": "The original",
+      "link": "/ford/focus-rs-mk1/"
+    },
+    {
+      "name": "Focus RS (Mk3)",
+      "years": "2016–2018",
+      "power": "350 PS",
+      "note": "Its successor",
+      "link": "/ford/focus-rs-mk3/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "RS500",
+      "text": "500 built; 101 for the UK."
+    },
+    {
+      "title": "Ultimate Green",
+      "text": "Its signature colour."
+    },
+    {
+      "title": "Five cylinders",
+      "text": "A warbling Volvo-derived engine."
+    }
+  ],
+  "sources": [
+    {
+      "label": "mobile.de: Focus RS Mk2 and Mk3 buying advice",
+      "url": "https://www.mobile.de/magazin/artikel/ford-focus-rs-mk2-mk3-kaufberatung-46644"
+    },
+    {
+      "label": "Auto Bild: Focus RS500",
+      "url": "https://www.autobild.de/artikel/ford-focus-rs500-gegen-wolf-focus-rs400-1559596.html"
+    },
+    {
+      "label": "Wikipedia: Ford Focus RS",
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus_RS"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

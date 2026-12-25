@@ -1,0 +1,135 @@
+{
+  "make": "Jaguar",
+  "model": "XK120",
+  "slug": "xk120",
+  "generation": "XK120",
+  "years": "1948–1954",
+  "year_start": 1948,
+  "year_end": 1954,
+  "body": "Roadster / Coupe",
+  "origin": "United Kingdom",
+  "category": "Sports car",
+  "tags": [
+    "Inline-6",
+    "Naturally aspirated",
+    "Classic",
+    "Manual"
+  ],
+  "tagline": "The post-war sensation: named for 120 mph, it proved it by hitting 132 mph at Jabbeke in 1949.",
+  "specs": {
+    "engine": "3.4 L straight-six (XK)",
+    "config": "I6",
+    "displacement_cc": 3442,
+    "power": {
+      "hp": 160,
+      "rpm": "5,000"
+    },
+    "torque": {
+      "lbft": 195,
+      "rpm": "2,500"
+    },
+    "transmission": "4-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "top_speed": {
+      "mph": 120
+    }
+  },
+  "spec_note": "Figures for the standard car. SE versions had 180 bhp.",
+  "value": {
+    "eur": 120000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Jaguar XK120 (51440442360).jpg",
+    "by": "Jones028",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "Jaguar XK120 - 1952 01.jpg",
+      "by": "Loudumo",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Jaguar XK 120 (52996769752).jpg",
+      "by": "Alexandre Prevot",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "Jaguar XK 120 Jabbeke.jpg",
+      "by": "Gordon Calder",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The XK120 was shown at the 1948 London Motor Show and caused such a stir that Jaguar put it into production.",
+    "It launched the twin-cam XK straight-six, which Jaguar used for almost four decades.",
+    "12,055 were built until 1954, as roadster, fixed-head coupé and drophead coupé."
+  ],
+  "engineering": [
+    "The first 242 cars had aluminium bodies on wooden frames; steel bodies followed in 1950.",
+    "The chassis was largely carried over from the Jaguar Mark V saloon.",
+    "Special Equipment versions raised power to 180 bhp."
+  ],
+  "variants": [
+    {
+      "name": "XK120 Roadster (aluminium)",
+      "years": "1948–1950",
+      "power": "160 bhp",
+      "note": "First 242 cars"
+    },
+    {
+      "name": "XK120 Roadster (steel)",
+      "years": "1950–1954",
+      "power": "160 bhp",
+      "note": "Main production"
+    },
+    {
+      "name": "XK120 SE",
+      "years": "1951–1954",
+      "power": "180 bhp",
+      "note": "Higher-lift cams"
+    },
+    {
+      "name": "E-Type",
+      "years": "1961–1975",
+      "power": "265 bhp",
+      "note": "A later XK-engined icon",
+      "link": "/jaguar/e-type/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "132.6 mph",
+      "text": "A prototype averaged 132.6 mph at Jabbeke, Belgium, in May 1949."
+    },
+    {
+      "title": "12,055 made",
+      "text": "Production ran from 1948 to 1954."
+    },
+    {
+      "title": "Name",
+      "text": "120 stood for its claimed top speed in mph."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Jaguar Enthusiasts' Club: XK120",
+      "url": "https://jec.org.uk/?p=7710"
+    },
+    {
+      "label": "Wikipedia: Jaguar XK120",
+      "url": "https://en.wikipedia.org/wiki/Jaguar_XK120"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

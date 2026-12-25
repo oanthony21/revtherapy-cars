@@ -1,0 +1,139 @@
+{
+  "make": "McLaren",
+  "model": "Artura",
+  "slug": "artura",
+  "generation": "Artura",
+  "years": "2021–",
+  "year_start": 2021,
+  "year_end": null,
+  "body": "Coupe / Spider",
+  "origin": "United Kingdom",
+  "category": "Hybrid supercar",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "Plug-in hybrid",
+    "Mid engine"
+  ],
+  "tagline": "McLaren's first series plug-in hybrid: a 120° V6 plus an e-motor, 700 PS since 2025.",
+  "specs": {
+    "engine": "3.0 L twin-turbo V6 + electric motor",
+    "config": "V6",
+    "displacement_cc": 2993,
+    "power": {
+      "ps": 700
+    },
+    "torque": {
+      "nm": 720
+    },
+    "transmission": "8-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 3.0,
+    "top_speed": {
+      "kmh": 330
+    }
+  },
+  "spec_note": "McLaren's figures for the 2025 update (680 PS at launch). The V6 alone makes 605 PS.",
+  "value": {
+    "eur": 250000,
+    "as_of": "2026",
+    "note": "Approximate German new price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2021 McLaren Artura (1).jpg",
+    "by": "Liam Walker",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2023 McLaren Artura, front 10.27.23.jpg",
+      "by": "Kevauto",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 McLaren Artura in Supernova Silver, front left.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "The rearview of McLaren ARTURA.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Artura launched in 2021 as McLaren's first series-production plug-in hybrid supercar, replacing the Sports Series.",
+    "Its 3.0 V6 and axial-flux electric motor made 680 PS; the 2025 update raised that to 700 PS, free for earlier owners.",
+    "It can drive around 30 km on electricity, and a Spider version arrived in 2024."
+  ],
+  "engineering": [
+    "It sits on McLaren's new carbon architecture (MCLA).",
+    "The electric motor sits in the gearbox and also handles reverse.",
+    "The V6's banks are 120 degrees apart, with the turbos between them."
+  ],
+  "variants": [
+    {
+      "name": "Artura",
+      "years": "2021–2024",
+      "power": "680 PS",
+      "note": "Launch version"
+    },
+    {
+      "name": "Artura (2025 update)",
+      "years": "2024–",
+      "power": "700 PS",
+      "note": "Coupé and Spider"
+    },
+    {
+      "name": "570S",
+      "years": "2015–2021",
+      "power": "570 PS",
+      "note": "The car it replaced",
+      "link": "/mclaren/570s/"
+    },
+    {
+      "name": "750S",
+      "years": "2023–",
+      "power": "750 PS",
+      "note": "McLaren's V8 supercar",
+      "link": "/mclaren/750s/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "First hybrid series McLaren",
+      "text": "The P1 and Speedtail were limited editions."
+    },
+    {
+      "title": "E-reverse",
+      "text": "The electric motor drives it backwards."
+    },
+    {
+      "title": "Free power",
+      "text": "Existing owners could get the extra 20 PS free."
+    }
+  ],
+  "sources": [
+    {
+      "label": "McLaren: Artura",
+      "url": "https://cars.mclaren.com/en/artura"
+    },
+    {
+      "label": "Auto Bild: Artura Supertest",
+      "url": "https://www.autobild.de/artikel/mclaren-artura-im-supertest-28429471.html"
+    },
+    {
+      "label": "Wikipedia: McLaren Artura",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Artura"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

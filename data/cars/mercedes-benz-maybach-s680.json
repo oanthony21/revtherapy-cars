@@ -1,0 +1,145 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "Maybach S 680 (Z223)",
+  "slug": "maybach-s680-z223",
+  "generation": "Z223",
+  "years": "2021–",
+  "year_start": 2021,
+  "year_end": null,
+  "body": "Saloon",
+  "origin": "Germany",
+  "category": "Luxury saloon",
+  "tags": [
+    "V12",
+    "Twin-turbo",
+    "AWD",
+    "Luxury"
+  ],
+  "tagline": "The long, quiet, V12 limousine: 612 PS, all-wheel drive and rear seats that recline like a jet's.",
+  "specs": {
+    "engine": "6.0 L twin-turbo V12",
+    "config": "V12",
+    "displacement_cc": 5980,
+    "power": {
+      "ps": 612,
+      "rpm": "5,250–5,500"
+    },
+    "torque": {
+      "nm": 900,
+      "rpm": "2,000–4,000"
+    },
+    "transmission": "9-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 4.5,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Figures for the V12 S 680 (2021–2026). From the 2026 update, the S 680 name moved to a 635 PS V8.",
+  "value": {
+    "eur": 250000,
+    "as_of": "2026",
+    "note": "Approximate new price in Europe, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Mercedes-Maybach S 680 (55083988367).jpg",
+    "by": "Alexandre Prevot",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Mercedes-Maybach S 680 4MATIC (Z223, 2026) (55674158456).jpg",
+      "by": "Charles",
+      "lic": "CC0"
+    },
+    {
+      "file": "Mercedes-Maybach S 680 4MATIC (Z223, 2026) (55674158501).jpg",
+      "by": "Charles",
+      "lic": "CC0"
+    },
+    {
+      "file": "Mercedes-Maybach S 680 4MATIC (Z223, 2026) (55674158461).jpg",
+      "by": "Charles",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Mercedes-Maybach S-Class is a stretched, more luxurious S-Class. The S 680 brought back the V12 in 2021.",
+    "Its 6.0-litre twin-turbo V12 makes 612 PS and, unlike the old S 65, drives all four wheels.",
+    "With the 2026 facelift, ADAC lists the S 680 with a 4.0 V8 of 635 PS instead."
+  ],
+  "engineering": [
+    "The V12 is hand-built.",
+    "4MATIC all-wheel drive was new for the V12 S-Class.",
+    "Maybach versions have a longer wheelbase than the long S-Class, with the extra room going to the rear seats."
+  ],
+  "variants": [
+    {
+      "name": "Maybach S 580",
+      "years": "2021–",
+      "power": "503 PS",
+      "note": "V8"
+    },
+    {
+      "name": "Maybach S 680 (V12)",
+      "years": "2021–2026",
+      "power": "612 PS",
+      "note": "Twin-turbo V12"
+    },
+    {
+      "name": "Maybach S 680 (2026 update)",
+      "years": "2026–",
+      "power": "635 PS",
+      "note": "Per ADAC: 4.0 V8"
+    },
+    {
+      "name": "Maybach 62",
+      "years": "2002–2013",
+      "power": "550–612 PS",
+      "note": "The earlier Maybach",
+      "link": "/maybach/62/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "V12 + 4MATIC",
+      "text": "The first V12 S-Class with all-wheel drive."
+    },
+    {
+      "title": "V12 Edition",
+      "text": "A 2025 V12 Edition celebrated the engine."
+    },
+    {
+      "title": "4.5 seconds",
+      "text": "Quick for a car over 2.3 tonnes."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Motor1: Maybach S 680 revealed with V12",
+      "url": "https://de.motor1.com/news/506883/mercedes-maybach-s680-premiere-v12/"
+    },
+    {
+      "label": "km77: Mercedes-Maybach S 680",
+      "url": "https://www.km77.com/coches/mercedes/clase-s/2021/maybach/estandar/maybach-s-680-4matic/datos"
+    },
+    {
+      "label": "ADAC: Maybach S 680 (from 03/26)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/s-klasse/223-facelift/350505/"
+    },
+    {
+      "label": "Wikipedia: Mercedes-Benz S-Class (W223)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W223)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

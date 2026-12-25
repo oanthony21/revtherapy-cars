@@ -1,0 +1,146 @@
+{
+  "make": "Aston Martin",
+  "model": "DB11",
+  "slug": "db11",
+  "generation": "DB11",
+  "years": "2016–2023",
+  "year_start": 2016,
+  "year_end": 2023,
+  "body": "Coupe / Volante",
+  "origin": "United Kingdom",
+  "category": "Grand tourer",
+  "tags": [
+    "V12",
+    "Twin-turbo",
+    "RWD"
+  ],
+  "tagline": "The first turbocharged DB: a new 5.2 V12 with 608 PS, and later an AMG V8 option.",
+  "specs": {
+    "engine": "5.2 L twin-turbo V12",
+    "config": "V12",
+    "displacement_cc": 5204,
+    "power": {
+      "ps": 608,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "nm": 700,
+      "rpm": "1,500–5,000"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.9,
+    "top_speed": {
+      "kmh": 322
+    }
+  },
+  "spec_note": "Figures for the 2016 DB11 V12. The DB11 AMR raised power to 639 PS.",
+  "value": {
+    "eur": 130000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2017 Aston Martin DB11 V12 coupé, Lightning Silver, front right.jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "The frontview of Aston Martin DB11 V8.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "FoS20162016 0624 182339AA (27785161102).jpg",
+      "by": "Matthew Lamb",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "2018 Aston Martin DB11 V8 Automatic 4.0 Front (1).jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The DB11 replaced the DB9 in 2016 with a new twin-turbo 5.2-litre V12, the first turbocharged engine in a DB model.",
+    "A Mercedes-AMG 4.0 V8 version followed, with 510 PS (later 535 PS).",
+    "Production ran until 2023, when the DB12 took over."
+  ],
+  "engineering": [
+    "The eight-speed ZF automatic is mounted at the rear.",
+    "Aston's 'AeroBlade' channels air through the rear pillars to add downforce without a big wing.",
+    "The V8 came through Aston's technical partnership with Mercedes-AMG."
+  ],
+  "variants": [
+    {
+      "name": "DB11 V12",
+      "years": "2016–2018",
+      "power": "608 PS",
+      "note": "Launch model"
+    },
+    {
+      "name": "DB11 V8",
+      "years": "2017–2023",
+      "power": "510–535 PS",
+      "note": "AMG-sourced V8"
+    },
+    {
+      "name": "DB11 AMR",
+      "years": "2018–2023",
+      "power": "639 PS",
+      "note": "Replaced the V12"
+    },
+    {
+      "name": "DB9",
+      "years": "2004–2016",
+      "power": "456–547 PS",
+      "note": "Its predecessor",
+      "link": "/aston-martin/db9/"
+    },
+    {
+      "name": "DB12",
+      "years": "2023–",
+      "power": "680 PS",
+      "note": "Its successor",
+      "link": "/aston-martin/db12/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "First turbo DB",
+      "text": "It was the first DB model with turbocharging."
+    },
+    {
+      "title": "AeroBlade",
+      "text": "Air flows through the rear pillars to keep the tail down."
+    },
+    {
+      "title": "334 km/h",
+      "text": "The AMR raised top speed to 334 km/h."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Auto Bild: DB11 first drive",
+      "url": "https://www.autobild.de/artikel/aston-martin-db11-2016-erste-fahrt-8700801.html"
+    },
+    {
+      "label": "mobile.de: DB11",
+      "url": "https://www.mobile.de/auto/aston-martin/db11/2016/coupe/modell/"
+    },
+    {
+      "label": "Wikipedia: Aston Martin DB11",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB11"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

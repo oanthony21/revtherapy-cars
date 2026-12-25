@@ -1,0 +1,146 @@
+{
+  "make": "McLaren",
+  "model": "570S",
+  "slug": "570s",
+  "generation": "570S",
+  "years": "2015–2021",
+  "year_start": 2015,
+  "year_end": 2021,
+  "body": "Coupe / Spider",
+  "origin": "United Kingdom",
+  "category": "Supercar",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "Mid engine",
+    "Carbon tub"
+  ],
+  "tagline": "McLaren's 'entry' supercar: 570 PS, a carbon tub and proper doors you can climb through.",
+  "specs": {
+    "engine": "3.8 L twin-turbo V8",
+    "config": "V8",
+    "displacement_cc": 3799,
+    "power": {
+      "ps": 570,
+      "rpm": "7,400"
+    },
+    "torque": {
+      "nm": 600,
+      "rpm": "5,000–6,500"
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 3.2,
+    "top_speed": {
+      "kmh": 328
+    }
+  },
+  "spec_note": "McLaren's figures for the 570S Coupé.",
+  "value": {
+    "eur": 135000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "The frontview of McLaren 570S COUPE.JPG",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "2017 McLaren 570S, blue, front left.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "2017 McLaren 570S Coupé in Volcano Yellow, front left.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "McLaren 570S.jpeg",
+      "by": "若生 健",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The 570S launched McLaren's Sports Series at the 2015 New York show, below the Super Series cars.",
+    "It shares the carbon-tub layout with its bigger siblings but has a lower sill for easier entry.",
+    "It was built until 2021, with 540C, 570GT, Spider and 600LT variants."
+  ],
+  "engineering": [
+    "About 30% of the engine's parts were new compared with the 650S.",
+    "It uses conventional anti-roll bars instead of the bigger cars' hydraulic system.",
+    "0–200 km/h takes 9.5 seconds."
+  ],
+  "variants": [
+    {
+      "name": "540C",
+      "years": "2015–2021",
+      "power": "540 PS",
+      "note": "Entry model"
+    },
+    {
+      "name": "570S / 570S Spider",
+      "years": "2015–2021",
+      "power": "570 PS",
+      "note": "Main model"
+    },
+    {
+      "name": "570GT",
+      "years": "2016–2021",
+      "power": "570 PS",
+      "note": "Touring version"
+    },
+    {
+      "name": "600LT",
+      "years": "2018–2020",
+      "power": "600 PS",
+      "note": "Longtail"
+    },
+    {
+      "name": "Artura",
+      "years": "2021–",
+      "power": "680–700 PS",
+      "note": "Its hybrid successor",
+      "link": "/mclaren/artura/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Sports Series",
+      "text": "The first car of McLaren's third, more affordable range."
+    },
+    {
+      "title": "Easier entry",
+      "text": "Narrower sills made it easier to get in."
+    },
+    {
+      "title": "328 km/h",
+      "text": "Over 200 mph for the 'entry' McLaren."
+    }
+  ],
+  "sources": [
+    {
+      "label": "McLaren: 570S",
+      "url": "https://cars.mclaren.com/au_en/legacy/570s"
+    },
+    {
+      "label": "Auto Bild: 570S Coupé test",
+      "url": "https://www.autobild.de/artikel/mclaren-570s-coupe-im-test-fahrbericht-7109895.html"
+    },
+    {
+      "label": "Wikipedia: McLaren 570S",
+      "url": "https://en.wikipedia.org/wiki/McLaren_570S"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

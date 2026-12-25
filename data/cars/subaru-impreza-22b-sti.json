@@ -1,0 +1,133 @@
+{
+  "make": "Subaru",
+  "model": "Impreza 22B STi",
+  "slug": "impreza-22b-sti",
+  "generation": "GC8",
+  "years": "1998",
+  "year_start": 1998,
+  "year_end": 1998,
+  "body": "Coupe",
+  "origin": "Japan",
+  "category": "Sports coupe",
+  "tags": [
+    "Flat-4",
+    "Turbo",
+    "AWD",
+    "Manual",
+    "Rally",
+    "Limited"
+  ],
+  "tagline": "The ultimate Impreza: a widebody coupé in WRC blue, built to celebrate three straight rally titles.",
+  "specs": {
+    "engine": "2.2 L turbo flat-four (EJ22G)",
+    "config": "Flat-4",
+    "displacement_cc": 2212,
+    "power": {
+      "ps": 280,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 363,
+      "rpm": "3,200"
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "weight_kg": 1270
+  },
+  "spec_note": "STI's official figures. Many believe real output was higher than the quoted 280 PS.",
+  "value": {
+    "eur": 350000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1998 Subaru Impreza 22B STi Type UK.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Osaka Auto Messe 2017 (244) - Subaru Impreza 22B-STi Version.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "1999 Subaru Impreza 22B STi Type UK.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Subaru Impreza 22B STi-Version.jpg",
+      "by": "Stephen Hynds",
+      "lic": "CC BY-SA 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Subaru built the 22B in 1998 to mark its 40th anniversary and three consecutive WRC manufacturers' titles.",
+    "400 were made for Japan and sold out almost immediately; a small number went to the UK and Australia.",
+    "It used a bored-out 2.2-litre engine instead of the usual 2.0."
+  ],
+  "engineering": [
+    "The body is about 80 mm wider than a normal Impreza coupé, inspired by the WRC car.",
+    "It had Bilstein suspension and an adjustable rear wing.",
+    "Quick 13:1 steering earned it the nickname of a road-going WRC car."
+  ],
+  "variants": [
+    {
+      "name": "22B STi (Japan)",
+      "years": "1998",
+      "power": "280 PS",
+      "note": "400 units"
+    },
+    {
+      "name": "22B STi Type UK",
+      "years": "1998",
+      "power": "280 PS",
+      "note": "16 cars for the UK"
+    },
+    {
+      "name": "Impreza WRX STI (GD)",
+      "years": "2000–2007",
+      "power": "265–320 PS",
+      "note": "The next generation",
+      "link": "/subaru/impreza-wrx-sti-gd/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "400 units",
+      "text": "The Japanese allocation sold out within days."
+    },
+    {
+      "title": "Three titles",
+      "text": "It celebrated WRC wins in 1995, 1996 and 1997."
+    },
+    {
+      "title": "22B",
+      "text": "Fans often link the name to its 2.2-litre engine."
+    }
+  ],
+  "sources": [
+    {
+      "label": "STI: Impreza 22B-STi Version",
+      "url": "https://www.sti.jp/en/roadcars/1998/impreza-22b.html"
+    },
+    {
+      "label": "PistonHeads: Impreza 22B",
+      "url": "https://www.pistonheads.com/news/default.asp?storyId=51271"
+    },
+    {
+      "label": "Wikipedia: Subaru Impreza WRX STI",
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza_WRX_STI"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

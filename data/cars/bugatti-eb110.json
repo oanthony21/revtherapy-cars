@@ -1,0 +1,134 @@
+{
+  "make": "Bugatti",
+  "model": "EB110",
+  "slug": "eb110",
+  "generation": "EB110",
+  "years": "1991–1995",
+  "year_start": 1991,
+  "year_end": 1995,
+  "body": "Coupe",
+  "origin": "Italy",
+  "category": "Supercar",
+  "tags": [
+    "V12",
+    "Quad-turbo",
+    "AWD",
+    "Manual"
+  ],
+  "tagline": "The forgotten Bugatti: a quad-turbo V12 with all-wheel drive, built in Italy, 351 km/h.",
+  "specs": {
+    "engine": "3.5 L quad-turbo V12",
+    "config": "V12",
+    "displacement_cc": 3500,
+    "power": {
+      "ps": 560,
+      "rpm": "8,000"
+    },
+    "torque": {
+      "nm": 611,
+      "rpm": "4,200"
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "AWD",
+    "layout": "Mid engine",
+    "zero_to_100": 3.5,
+    "top_speed": {
+      "kmh": 342
+    }
+  },
+  "spec_note": "Bugatti's figures for the EB110 GT. The SS had 611 PS, 3.26 s and 351 km/h.",
+  "value": {
+    "eur": 3000000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Bugatti EB110 hcc25.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Bugatti EB110 at Chelsea Auto Legends 2012 (Ank Kumar) 02.jpg",
+      "by": "Ank Kumar",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Bugatti EB110 (51991686316).jpg",
+      "by": "Thomas Vogt",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Rallye Supercars Chantilly 2016.jpg",
+      "by": "Y.Leclercq",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The EB110 was launched on 15 September 1991, Ettore Bugatti's 110th birthday, by the revived Bugatti company.",
+    "It was built in a new factory at Campogalliano, Italy, with a quad-turbo V12 and permanent all-wheel drive.",
+    "The company went bankrupt in 1995; around 128–139 cars were made, depending on the count."
+  ],
+  "engineering": [
+    "The chassis was carbon fibre, built with aerospace firm Aérospatiale.",
+    "Four turbochargers fed a 3.5-litre V12 with 60 valves.",
+    "The SS was the fastest production car of its time, at 351 km/h."
+  ],
+  "variants": [
+    {
+      "name": "EB110 GT",
+      "years": "1991–1995",
+      "power": "560 PS",
+      "note": "342 km/h"
+    },
+    {
+      "name": "EB110 SS",
+      "years": "1992–1995",
+      "power": "611 PS",
+      "note": "351 km/h"
+    },
+    {
+      "name": "Bugatti Veyron",
+      "years": "2005–2015",
+      "power": "1,001–1,200 PS",
+      "note": "The next Bugatti",
+      "link": "/bugatti/veyron/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "110",
+      "text": "Named for Ettore Bugatti's 110th birthday."
+    },
+    {
+      "title": "Schumacher's car",
+      "text": "Michael Schumacher owned a yellow SS."
+    },
+    {
+      "title": "351 km/h",
+      "text": "A world record for a production car at the time."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bugatti: EB110",
+      "url": "https://bugatti.com/en/classic-icons/eb110"
+    },
+    {
+      "label": "Bugatti Newsroom: EB110 vs Chiron",
+      "url": "https://newsroom.bugatti.com/press-releases/bugatti-eb110-vs-chiron-super-sports-and-hyper-sports-cars-compared"
+    },
+    {
+      "label": "Wikipedia: Bugatti EB110",
+      "url": "https://en.wikipedia.org/wiki/Bugatti_EB110"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

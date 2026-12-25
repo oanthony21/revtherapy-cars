@@ -1,0 +1,132 @@
+{
+  "make": "Dodge",
+  "model": "Viper (VX I)",
+  "slug": "viper-vx",
+  "generation": "VX I",
+  "years": "2013–2017",
+  "year_start": 2013,
+  "year_end": 2017,
+  "body": "Coupe",
+  "origin": "USA",
+  "category": "Sports car",
+  "tags": [
+    "V10",
+    "Naturally aspirated",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "The last Viper: an 8.4 V10 with 645 hp and a manual; the ACR set 13 track records.",
+  "specs": {
+    "engine": "8.4 L V10",
+    "config": "V10",
+    "displacement_cc": 8382,
+    "power": {
+      "hp": 645,
+      "rpm": "6,200"
+    },
+    "torque": {
+      "lbft": 600,
+      "rpm": "5,000"
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "US figures for 2015–2017 (640 hp in 2013–2014).",
+  "value": {
+    "eur": 130000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. ACRs are worth much more."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Dodge Viper avant (24190861320).jpg",
+    "by": "Zytonits",
+    "lic": "CC BY-SA 2.0"
+  },
+  "gallery": [
+    {
+      "file": "Car presentation 07.jpg",
+      "by": "Schen Photography",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Dodge Viper TA.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Dodge Viper 2.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The fifth-generation Viper returned for 2013, first as the SRT Viper, then as a Dodge from 2015.",
+    "It kept a naturally aspirated 8.4 V10 and a six-speed manual only.",
+    "Production ended in August 2017 at Conner Avenue in Detroit, closing the Viper's 25-year run."
+  ],
+  "engineering": [
+    "The ACR's huge aero package produced serious downforce.",
+    "The ACR set 13 production-car lap records at US circuits.",
+    "Carbon fibre and aluminium panels saved weight."
+  ],
+  "variants": [
+    {
+      "name": "SRT Viper / GTS",
+      "years": "2013–2014",
+      "power": "640 hp",
+      "note": "SRT brand"
+    },
+    {
+      "name": "Viper SRT / GTS",
+      "years": "2015–2017",
+      "power": "645 hp",
+      "note": "Dodge brand"
+    },
+    {
+      "name": "Viper ACR",
+      "years": "2016–2017",
+      "power": "645 hp",
+      "note": "Track package, 13 lap records"
+    },
+    {
+      "name": "Viper RT/10",
+      "years": "1992–1995",
+      "power": "400 hp",
+      "note": "The original",
+      "link": "/dodge/viper-rt-10/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "13 records",
+      "text": "The ACR set 13 production-car lap records."
+    },
+    {
+      "title": "Manual only",
+      "text": "No automatic was ever offered."
+    },
+    {
+      "title": "End of an era",
+      "text": "Production ended in August 2017."
+    }
+  ],
+  "sources": [
+    {
+      "label": "CarBuzz: Viper ACR",
+      "url": "https://carbuzz.com/news/this-dodge-viper-acr-is-a-beast-but-we-love-it"
+    },
+    {
+      "label": "Wikipedia: Dodge Viper (VX I)",
+      "url": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

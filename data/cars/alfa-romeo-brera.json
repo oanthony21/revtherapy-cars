@@ -1,0 +1,146 @@
+{
+  "make": "Alfa Romeo",
+  "model": "Brera",
+  "slug": "brera",
+  "generation": "Brera (939)",
+  "years": "2005–2010",
+  "year_start": 2005,
+  "year_end": 2010,
+  "body": "Coupe",
+  "origin": "Italy",
+  "category": "Sports coupe",
+  "tags": [
+    "V6",
+    "Naturally aspirated",
+    "AWD",
+    "Giugiaro"
+  ],
+  "tagline": "Giugiaro's concept car made real: a 3.2 V6 with Q4 all-wheel drive and that face.",
+  "specs": {
+    "engine": "3.2 L V6 (JTS)",
+    "config": "V6",
+    "displacement_cc": 3195,
+    "power": {
+      "ps": 260,
+      "rpm": "6,200"
+    },
+    "torque": {
+      "nm": 322,
+      "rpm": "4,500"
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 6.8,
+    "top_speed": {
+      "kmh": 240
+    }
+  },
+  "spec_note": "Figures for the Brera 3.2 JTS V6 Q4 with manual gearbox.",
+  "value": {
+    "eur": 15000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a V6 Q4."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Alfa Romeo Brera Front 20070321.jpg",
+    "by": "Rudolf Stricker",
+    "lic": "Public domain"
+  },
+  "gallery": [
+    {
+      "file": "Alfa Romeo Brera (939) – Frontansicht, 26. Dezember 2013, Düsseldorf.jpg",
+      "by": "M 93",
+      "lic": "CC BY-SA 3.0 de"
+    },
+    {
+      "file": "AlfaRomeoBrera 2.JPG",
+      "by": "Ton1",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "AlfaRomeo Brera front.JPG",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Brera began as a 2002 Giugiaro concept car, which won the Compasso d'Oro design award in 2004.",
+    "The production car arrived at the 2005 Geneva show, built by Pininfarina near Turin.",
+    "21,786 Breras were made until 2010, plus 12,488 of the Spider version."
+  ],
+  "engineering": [
+    "It is based on the Alfa Romeo 159 platform.",
+    "The V6 cars used Q4 permanent all-wheel drive.",
+    "Engines ranged from a 1750 turbo to the 3.2 V6 and diesels."
+  ],
+  "variants": [
+    {
+      "name": "Brera 2.2 JTS",
+      "years": "2005–2010",
+      "power": "185 CV",
+      "note": "Four-cylinder"
+    },
+    {
+      "name": "Brera 1750 TBi",
+      "years": "2009–2010",
+      "power": "200 CV",
+      "note": "Turbo four-cylinder"
+    },
+    {
+      "name": "Brera 3.2 V6 Q4",
+      "years": "2005–2010",
+      "power": "260 CV",
+      "note": "All-wheel drive"
+    },
+    {
+      "name": "Brera S",
+      "years": "2008–2010",
+      "power": "",
+      "note": "Prodrive-tuned, UK market"
+    },
+    {
+      "name": "Alfa Romeo GT",
+      "years": "2003–2010",
+      "power": "140–240 CV",
+      "note": "Alfa's other coupé of the era",
+      "link": "/alfa-romeo/gt/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Concept to road",
+      "text": "It looks almost exactly like the 2002 show car."
+    },
+    {
+      "title": "21,786 built",
+      "text": "Plus 12,488 Spiders."
+    },
+    {
+      "title": "Pininfarina-built",
+      "text": "It was assembled at Pininfarina's plant."
+    }
+  ],
+  "sources": [
+    {
+      "label": "auto-data.net: Brera 3.2 JTS V6 Q4",
+      "url": "https://www.auto-data.net/en/alfa-romeo-brera-3.2-jts-v6-260hp-q4-1568"
+    },
+    {
+      "label": "HonestJohn: Brera review",
+      "url": "https://honestjohn.co.uk/alfa-romeo/brera"
+    },
+    {
+      "label": "Wikipedia: Alfa Romeo Brera and Spider",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Brera_and_Spider"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

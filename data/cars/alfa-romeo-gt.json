@@ -1,0 +1,143 @@
+{
+  "make": "Alfa Romeo",
+  "model": "GT",
+  "slug": "gt",
+  "generation": "GT (937)",
+  "years": "2003–2010",
+  "year_start": 2003,
+  "year_end": 2010,
+  "body": "Coupe",
+  "origin": "Italy",
+  "category": "Sports coupe",
+  "tags": [
+    "V6",
+    "Naturally aspirated",
+    "FWD",
+    "Bertone",
+    "Busso"
+  ],
+  "tagline": "Bertone's practical Alfa coupé, and the last car with the legendary 'Busso' V6.",
+  "specs": {
+    "engine": "3.2 L V6 ('Busso')",
+    "config": "V6",
+    "displacement_cc": 3179,
+    "power": {
+      "ps": 240,
+      "rpm": "6,200"
+    },
+    "torque": {
+      "nm": 300,
+      "rpm": "4,800"
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 6.7,
+    "top_speed": {
+      "kmh": 243
+    }
+  },
+  "spec_note": "Figures for the GT 3.2 V6.",
+  "value": {
+    "eur": 10000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a GT 3.2 V6."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Alfa GT Facelift front.JPG",
+    "by": "M 93",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "Alfa Romeo GT front 20080228.jpg",
+      "by": "Rudolf Stricker",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Alfa Romeo GT red.jpg",
+      "by": "Bravada",
+      "lic": "Public domain"
+    },
+    {
+      "file": "AlfaRomeoGT 1.JPG",
+      "by": "Ton1",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The GT was revealed at the 2003 Geneva show and designed by Bertone.",
+    "It is based on the Alfa 147 and 156, with room for four adults and a usable boot.",
+    "80,832 were built at Pomigliano d'Arco until 2010."
+  ],
+  "engineering": [
+    "The top engine was the 3.2-litre 'Busso' V6, named after its designer Giuseppe Busso.",
+    "Other engines included Twin Spark and JTS petrols and a 1.9 JTD diesel.",
+    "Double wishbone front suspension came from the 156/147."
+  ],
+  "variants": [
+    {
+      "name": "GT 1.8 Twin Spark",
+      "years": "2004–2010",
+      "power": "140 CV",
+      "note": "Entry petrol"
+    },
+    {
+      "name": "GT 2.0 JTS",
+      "years": "2004–2010",
+      "power": "165 CV",
+      "note": "Direct injection"
+    },
+    {
+      "name": "GT 1.9 JTDm",
+      "years": "2004–2010",
+      "power": "150–170 CV",
+      "note": "Diesel"
+    },
+    {
+      "name": "GT 3.2 V6",
+      "years": "2004–2010",
+      "power": "240 CV",
+      "note": "Busso V6"
+    },
+    {
+      "name": "Brera",
+      "years": "2005–2010",
+      "power": "185–260 CV",
+      "note": "Alfa's other coupé",
+      "link": "/alfa-romeo/brera/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "80,832 built",
+      "text": "A big success for an Alfa coupé."
+    },
+    {
+      "title": "Busso V6",
+      "text": "One of the best-sounding V6s ever made."
+    },
+    {
+      "title": "Bertone",
+      "text": "Styled by Bertone's Giuliano Biasio."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Motor1 Italia: Alfa Romeo GT history",
+      "url": "https://it.motor1.com/news/352445/alfa-romeo-gt-coupe-storia/"
+    },
+    {
+      "label": "Wikipedia: Alfa Romeo GT",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_GT"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

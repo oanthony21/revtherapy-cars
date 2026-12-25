@@ -1,0 +1,127 @@
+{
+  "make": "Chevrolet",
+  "model": "Bel Air (1957)",
+  "slug": "bel-air-1957",
+  "generation": "Tri-Five",
+  "years": "1957",
+  "year_start": 1957,
+  "year_end": 1957,
+  "body": "Coupe / Convertible / Saloon",
+  "origin": "USA",
+  "category": "Classic cruiser",
+  "tags": [
+    "V8",
+    "Fuel injection",
+    "Classic",
+    "RWD"
+  ],
+  "tagline": "The American icon: tail fins, chrome, and a fuel-injected 283 V8 with one horsepower per cubic inch.",
+  "specs": {
+    "engine": "4.6 L (283 cu in) V8, fuel injection",
+    "config": "V8",
+    "displacement_cc": 4637,
+    "power": {
+      "hp": 283
+    },
+    "transmission": "3-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Figures for the top 'Fuelie' engine. Most cars had carburettor V8s or a six.",
+  "value": {
+    "eur": 70000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. Fuel-injected convertibles sell for much more."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Chevrolet - Bel Air - 1957 - 75 hp - 6 Cyl - Kolkata 2013-01-13 3422.JPG",
+    "by": "Biswarup Ganguly",
+    "lic": "CC BY 3.0"
+  },
+  "gallery": [
+    {
+      "file": "Bright Red (29778400175).jpg",
+      "by": "Damian Gadal",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "57 Chevrolet Bel Air - Flickr - exfordy.jpg",
+      "by": "Brian Snelson",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "1957 Chevrolet Bel Air back.jpg",
+      "by": "cupcakes2",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The 1957 Chevrolet, in Bel Air, Two-Ten and One-Fifty trims, was the last of the 'Tri-Five' cars (1955–1957).",
+    "The top option was a 283 V8 with Rochester mechanical fuel injection, rated at 283 hp.",
+    "Chevrolet sold about 1.5 million cars in 1957, and the Bel Air is one of the most collected American cars."
+  ],
+  "engineering": [
+    "Fuel injection was a rare, expensive option.",
+    "The 283 V8 was an enlarged version of the 1955 265 small-block.",
+    "It rode on new 14-inch wheels and sat lower than the 1956 car."
+  ],
+  "variants": [
+    {
+      "name": "Bel Air Sport Coupe",
+      "years": "1957",
+      "power": "",
+      "note": "Two-door hardtop"
+    },
+    {
+      "name": "Bel Air Convertible",
+      "years": "1957",
+      "power": "",
+      "note": "Most sought after"
+    },
+    {
+      "name": "Bel Air Nomad",
+      "years": "1957",
+      "power": "",
+      "note": "Two-door wagon"
+    },
+    {
+      "name": "Corvette C8",
+      "years": "2020–",
+      "power": "495–535 hp",
+      "note": "Chevrolet today",
+      "link": "/chevrolet/corvette-c8/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "1 hp per cubic inch",
+      "text": "GM's first production engine to reach it."
+    },
+    {
+      "title": "Tri-Five",
+      "text": "The last of the 1955–57 trio."
+    },
+    {
+      "title": "1.5 million",
+      "text": "Chevrolet's 1957 sales."
+    }
+  ],
+  "sources": [
+    {
+      "label": "RM Sotheby's: 1957 Bel Air fuel-injected convertible",
+      "url": "https://rmsothebys.com/auctions/hf23/lots/r0008-1957-chevrolet-bel-air-fuelinjected-convertible"
+    },
+    {
+      "label": "Wikipedia: 1957 Chevrolet",
+      "url": "https://en.wikipedia.org/wiki/1957_Chevrolet"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

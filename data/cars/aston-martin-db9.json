@@ -1,0 +1,144 @@
+{
+  "make": "Aston Martin",
+  "model": "DB9",
+  "slug": "db9",
+  "generation": "DB9",
+  "years": "2004–2016",
+  "year_start": 2004,
+  "year_end": 2016,
+  "body": "Coupe / Volante",
+  "origin": "United Kingdom",
+  "category": "Grand tourer",
+  "tags": [
+    "V12",
+    "Naturally aspirated",
+    "RWD"
+  ],
+  "tagline": "The car that launched modern Aston: a 6.0 V12 GT built for twelve years at Gaydon.",
+  "specs": {
+    "engine": "5.9 L V12",
+    "config": "V12",
+    "displacement_cc": 5935,
+    "power": {
+      "ps": 456,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 570,
+      "rpm": "5,000"
+    },
+    "transmission": "6-speed manual or 6-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "top_speed": {
+      "kmh": 300
+    }
+  },
+  "spec_note": "Figures for the original 2004 DB9. Later cars had 477, 517 and finally 547 PS (DB9 GT).",
+  "value": {
+    "eur": 55000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for an early DB9."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Aston MARTIN DB9 front.jpg",
+    "by": "Mathious Ier",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "Gumball 3000 - 2007 (483286399).jpg",
+      "by": "johnantoni",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "Gumball 3000 - 2007 (483233514).jpg",
+      "by": "johnantoni",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "Aston Martin DB9 on the Wyndham Street, Sheringham carnival Parade 2009-08-05.jpg",
+      "by": "Stavros1",
+      "lic": "CC BY 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The DB9 was revealed at the 2003 Frankfurt show, designed by Henrik Fisker and Marek Reichman, and was the first car built at Aston's Gaydon factory.",
+    "Its V12, shared with the V12 Vanquish, made 456 PS at launch.",
+    "It was built until 2016, ending with the 547 PS DB9 GT, and was replaced by the DB11."
+  ],
+  "engineering": [
+    "It used Aston's bonded aluminium VH platform.",
+    "The gearbox is at the rear, linked to the engine by a carbon-fibre propshaft in an aluminium torque tube.",
+    "Prototypes covered more than a million miles of testing."
+  ],
+  "variants": [
+    {
+      "name": "DB9",
+      "years": "2004–2008",
+      "power": "456 PS",
+      "note": "Original"
+    },
+    {
+      "name": "DB9 (2008 update)",
+      "years": "2008–2012",
+      "power": "477 PS",
+      "note": "More power"
+    },
+    {
+      "name": "DB9 (2012 facelift)",
+      "years": "2012–2015",
+      "power": "517 PS",
+      "note": "AM11 V12"
+    },
+    {
+      "name": "DB9 GT",
+      "years": "2015–2016",
+      "power": "547 PS",
+      "note": "Final version"
+    },
+    {
+      "name": "DB11",
+      "years": "2016–2023",
+      "power": "510–639 PS",
+      "note": "Its successor",
+      "link": "/aston-martin/db11/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Gaydon first",
+      "text": "It was the first Aston built at Gaydon."
+    },
+    {
+      "title": "Why not DB8?",
+      "text": "Aston skipped DB8 so buyers wouldn't think it had a V8."
+    },
+    {
+      "title": "12 years",
+      "text": "It stayed in production from 2004 to 2016."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Aston Martin: DB9",
+      "url": "https://www.astonmartin.com/en/models/past-models/db9"
+    },
+    {
+      "label": "mobile.de: DB9 (VH1) data",
+      "url": "https://www.mobile.de/auto/aston-martin/db9/2004/coupe/modell/daten-fakten/"
+    },
+    {
+      "label": "Wikipedia: Aston Martin DB9",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB9"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}

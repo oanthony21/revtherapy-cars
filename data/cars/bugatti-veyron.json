@@ -107,8 +107,22 @@
       "name": "Chiron",
       "years": "2016–2024",
       "power": "1,500 PS",
-      "note": "Its successor",
+      "note": "The Veyron's successor",
       "link": "/bugatti/chiron/"
+    },
+    {
+      "name": "EB110 GT",
+      "years": "1991–1995",
+      "power": "560 PS",
+      "note": "The Bugatti before the Veyron",
+      "link": "/bugatti/eb110/"
+    },
+    {
+      "name": "Type 57SC Atlantic",
+      "years": "1936–1938",
+      "power": "about 200 PS",
+      "note": "The pre-war Bugatti icon",
+      "link": "/bugatti/type-57sc-atlantic/"
     }
   ],
   "facts": [

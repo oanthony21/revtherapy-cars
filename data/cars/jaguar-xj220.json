@@ -1,0 +1,142 @@
+{
+  "make": "Jaguar",
+  "model": "XJ220",
+  "slug": "xj220",
+  "generation": "XJ220",
+  "years": "1992–1994",
+  "year_start": 1992,
+  "year_end": 1994,
+  "body": "Coupe",
+  "origin": "United Kingdom",
+  "category": "Supercar",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "Mid engine",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "Jaguar's only purpose-built supercar: a twin-turbo V6, 542 bhp and 213 mph in 1992.",
+  "specs": {
+    "engine": "3.5 L twin-turbo V6",
+    "config": "V6",
+    "displacement_cc": 3498,
+    "power": {
+      "hp": 542,
+      "rpm": "7,000"
+    },
+    "torque": {
+      "lbft": 475,
+      "rpm": "4,500"
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_60": 3.6,
+    "top_speed": {
+      "mph": 213
+    },
+    "weight_kg": 1470
+  },
+  "spec_note": "Jaguar figures. Autocar quotes 0–62 mph in 3.6 s.",
+  "value": {
+    "eur": 550000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1993 Jaguar XJ220 in Monza Red, front left (BBS).jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "Jaguar XJ220 1997 - front.jpg",
+      "by": "DeFacto",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Jaguar XJ220 f silver TCE.jpg",
+      "by": "Stahlkocher",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "JaguarXJ220.jpg",
+      "by": "Brian Snelson",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The XJ220 began as a 1988 concept with a V12 and four-wheel drive. The production car, built from 1992, switched to a twin-turbo V6 and rear drive.",
+    "With 542 bhp it was briefly the most powerful production road car, and it reached 213 mph.",
+    "Only about 281 were built, fewer than planned, as the early-1990s recession hit."
+  ],
+  "engineering": [
+    "The V6 was derived from Jaguar's XJR-10 and XJR-11 Group C race engines.",
+    "The chassis is bonded aluminium honeycomb.",
+    "It was built in a dedicated factory in Bloxham, Oxfordshire."
+  ],
+  "variants": [
+    {
+      "name": "XJ220 concept",
+      "years": "1988",
+      "power": "",
+      "note": "V12, four-wheel drive"
+    },
+    {
+      "name": "XJ220",
+      "years": "1992–1994",
+      "power": "542 bhp",
+      "note": "Production car"
+    },
+    {
+      "name": "XJ220-C",
+      "years": "1993",
+      "power": "",
+      "note": "Le Mans race version"
+    },
+    {
+      "name": "E-Type",
+      "years": "1961–1975",
+      "power": "265 bhp",
+      "note": "An earlier Jaguar icon",
+      "link": "/jaguar/e-type/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "213 mph",
+      "text": "Jaguar quotes it as the fastest production car it has built."
+    },
+    {
+      "title": "About 281 built",
+      "text": "Fewer than the planned 350."
+    },
+    {
+      "title": "Race-bred V6",
+      "text": "Its engine came from Jaguar's Group C sports-car programme."
+    }
+  ],
+  "sources": [
+    {
+      "label": "evo: A–Z supercars, Jaguar XJ220",
+      "url": "https://www.evo.co.uk/jaguar/xk/13423/a-z-supercars-jaguar-xj220"
+    },
+    {
+      "label": "Autocar: the XJ220 revisited",
+      "url": "https://www.autocar.co.uk/node/366393"
+    },
+    {
+      "label": "Wikipedia: Jaguar XJ220",
+      "url": "https://en.wikipedia.org/wiki/Jaguar_XJ220"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-25"
+}
