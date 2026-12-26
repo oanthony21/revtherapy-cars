@@ -66,7 +66,12 @@
       "lic": "CC BY-SA 4.0"
     }
   ],
-  "videos": [],
+  "videos": [
+    {
+      "title": "Bugatti Tourbillon: V16 sound, gauges and flyby",
+      "url": "https://www.tiktok.com/@rev.therapy/video/7723663525226269974"
+    }
+  ],
   "overview": [
     "Bugatti revealed the Tourbillon in June 2024 as the successor to the Chiron, with deliveries starting in 2026.",
     "Its naturally aspirated 8.3-litre V16 was developed with Cosworth; three electric motors add 800 hp.",
@@ -121,5 +126,5 @@
     }
   ],
   "articles": [],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }
