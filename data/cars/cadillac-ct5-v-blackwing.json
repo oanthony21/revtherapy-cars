@@ -1,0 +1,140 @@
+{
+  "make": "Cadillac",
+  "model": "CT5-V Blackwing",
+  "slug": "ct5-v-blackwing",
+  "generation": "CT5-V",
+  "years": "2022–",
+  "year_start": 2022,
+  "year_end": null,
+  "body": "Saloon",
+  "origin": "USA",
+  "category": "Sports saloon",
+  "tags": [
+    "V8",
+    "Supercharged",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "The most powerful Cadillac saloon ever: a hand-built 668 hp supercharged V8, rear drive and a six-speed manual.",
+  "specs": {
+    "engine": "6.2 L supercharged V8 (LT4)",
+    "config": "V8",
+    "displacement_cc": 6162,
+    "power": {
+      "hp": 668,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "lbft": 659,
+      "rpm": "3,600"
+    },
+    "transmission": "6-speed manual (10-speed automatic optional)",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_60": 3.4,
+    "top_speed": {
+      "mph": 200,
+      "plus": true
+    }
+  },
+  "spec_note": "Cadillac's US figures. 0–60 mph is with the automatic; top speed is Cadillac's on-track figure.",
+  "value": {
+    "eur": 90000,
+    "as_of": "2026",
+    "note": "Approximate US starting price converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2022 Cadillac CT5-V Blackwing in Dark Emerald Frost, front left.jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "Cadillac CT5-V Blackwing 6DC79 Black Raven (1).jpg",
+      "by": "Damian B Oh",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "23 Cadillac CT5-V Blackwing (1).jpg",
+      "by": "HJUdall",
+      "lic": "CC0"
+    },
+    {
+      "file": "2022 Cadillac CT5-V Blackwing in Dark Emerald Frost, rear left.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The CT5-V Blackwing replaced the CTS-V in 2021 as Cadillac's flagship performance saloon.",
+    "Cadillac called it the most powerful and fastest production Cadillac when it launched.",
+    "It is one of the last V8 saloons sold with a manual gearbox."
+  ],
+  "engineering": [
+    "The supercharged LT4 is assembled by hand and gained 28 hp over the CTS-V.",
+    "Magnetic Ride Control adaptive dampers and Brembo brakes are standard.",
+    "Cadillac quotes a top track speed of over 200 mph."
+  ],
+  "variants": [
+    {
+      "name": "CT5-V",
+      "years": "2020–",
+      "power": "360 hp",
+      "note": "Twin-turbo V6"
+    },
+    {
+      "name": "CT5-V Blackwing",
+      "years": "2022–",
+      "power": "668 hp",
+      "note": "Supercharged V8"
+    },
+    {
+      "name": "CT5-V Blackwing Le Monstre Edition",
+      "years": "2025",
+      "power": "668 hp",
+      "note": "Limited edition"
+    },
+    {
+      "name": "CT4-V Blackwing",
+      "years": "2022–",
+      "power": "472 hp",
+      "note": "Smaller twin-turbo V6 sibling"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Manual V8",
+      "text": "A six-speed Tremec manual is standard."
+    },
+    {
+      "title": "Hand-built",
+      "text": "Each LT4 is assembled by hand."
+    },
+    {
+      "title": "200 mph",
+      "text": "Cadillac quotes over 200 mph on track."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cadillac Pressroom: The V-Series Blackwings have landed",
+      "url": "https://news.cadillac.com/newsroom.detail.html/Pages/news/us/en/2021/aug/0810-blackwing.html"
+    },
+    {
+      "label": "Cadillac: CT5-V Blackwing specs",
+      "url": "https://www.cadillac.com/sedans/ct5-v-blackwing/specs"
+    },
+    {
+      "label": "Wikipedia: Cadillac CT5",
+      "url": "https://en.wikipedia.org/wiki/Cadillac_CT5"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

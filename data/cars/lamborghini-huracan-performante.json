@@ -1,0 +1,144 @@
+{
+  "make": "Lamborghini",
+  "model": "Huracán Performante",
+  "slug": "huracan-performante",
+  "generation": "LB724",
+  "years": "2017–2019",
+  "year_start": 2017,
+  "year_end": 2019,
+  "body": "Coupe / Spyder",
+  "origin": "Italy",
+  "category": "V10 supercar",
+  "tags": [
+    "V10",
+    "Naturally aspirated",
+    "AWD",
+    "Active aero"
+  ],
+  "tagline": "The Huracán that took the Nürburgring production-car record in 6:52.01, using active aerodynamics called ALA.",
+  "specs": {
+    "engine": "5.2 L naturally aspirated V10",
+    "config": "V10",
+    "displacement_cc": 5204,
+    "power": {
+      "ps": 640,
+      "rpm": "8,000"
+    },
+    "torque": {
+      "nm": 600,
+      "rpm": "6,500"
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "AWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.9,
+    "top_speed": {
+      "kmh": 325,
+      "plus": true
+    },
+    "weight_kg": 1382,
+    "weight_note": "Dry weight"
+  },
+  "spec_note": "Lamborghini's figures for the Huracán Performante coupé.",
+  "value": {
+    "eur": 280000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a Huracán Performante in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2018 Lamborghini Huracán LP 640-6 Performante, front 5.11.19.jpg",
+    "by": "Kevauto",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2018 Lamborghini Huracan Performante coupe front.jpg",
+      "by": "LuvsMG481",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2017 Lamborghini Huracan Performante.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2019 Lamborghini Huracan Performante 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Performante was unveiled at Geneva in March 2017.",
+    "Before its debut it lapped the Nürburgring Nordschleife in 6:52.01, then a production-car record, five seconds quicker than the Porsche 918 Spyder.",
+    "A Spyder followed in 2018, and the Huracán EVO replaced both in 2019."
+  ],
+  "engineering": [
+    "ALA (Aerodinamica Lamborghini Attiva) opens and closes flaps to add downforce or cut drag, and can work on each side separately in corners.",
+    "Forged composite parts helped save 40 kg against the standard Huracán.",
+    "Power rose by 30 CV and torque by 40 Nm over the LP610-4."
+  ],
+  "variants": [
+    {
+      "name": "Huracán Performante",
+      "years": "2017–2019",
+      "power": "640 CV",
+      "note": "Coupé"
+    },
+    {
+      "name": "Huracán Performante Spyder",
+      "years": "2018–2019",
+      "power": "640 CV",
+      "note": "Open-top"
+    },
+    {
+      "name": "Huracán LP610-4",
+      "years": "2014–2019",
+      "power": "610 CV",
+      "note": "The standard car",
+      "link": "/lamborghini/huracan/"
+    },
+    {
+      "name": "Huracán STO",
+      "years": "2021–2024",
+      "power": "640 CV",
+      "note": "Rear-drive track special",
+      "link": "/lamborghini/huracan-sto/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "6:52.01",
+      "text": "A Nordschleife production-car record in 2016."
+    },
+    {
+      "title": "ALA",
+      "text": "Active aero with independent left and right control."
+    },
+    {
+      "title": "Forged composite",
+      "text": "Lamborghini's patented carbon material."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Lamborghini Media: Huracán Performante",
+      "url": "https://media.lamborghini.com/english/models/huracan/huracan-performante"
+    },
+    {
+      "label": "Lamborghini Pre-Owned: Huracán Performante",
+      "url": "https://preowned.lamborghini.com/models/huracan-performante"
+    },
+    {
+      "label": "Wikipedia: Lamborghini Huracán",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Huracán"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

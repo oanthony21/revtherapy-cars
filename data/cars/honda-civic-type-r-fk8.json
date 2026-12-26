@@ -1,0 +1,140 @@
+{
+  "make": "Honda",
+  "model": "Civic Type R (FK8)",
+  "slug": "civic-type-r-fk8",
+  "generation": "FK8",
+  "years": "2017–2021",
+  "year_start": 2017,
+  "year_end": 2021,
+  "body": "Hatchback",
+  "origin": "Japan",
+  "category": "Hot hatch",
+  "tags": [
+    "Inline-4",
+    "Turbo",
+    "FWD",
+    "Manual"
+  ],
+  "tagline": "The wild-winged Type R that set the front-drive Nürburgring record in 7:43.8.",
+  "specs": {
+    "engine": "2.0 L turbo four-cylinder (K20C1), VTEC",
+    "config": "I4",
+    "displacement_cc": 1996,
+    "power": {
+      "ps": 320,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "nm": 400,
+      "rpm": "2,500–4,500"
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 5.8,
+    "top_speed": {
+      "kmh": 272
+    }
+  },
+  "spec_note": "Honda's EU figures for the Civic Type R (FK8). It was built in Swindon, UK.",
+  "value": {
+    "eur": 35000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for an FK8 in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2017 Honda Civic Type R GT i-VTEC Turbo 2.0 Front.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2018 Honda Civic GT Type R VTEC 2.0 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2017 Honda Civic Type-R, Front Right, 09-19-2021.jpg",
+      "by": "Elise240SX",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Honda Civic Type R (FK; France) front view.jpg",
+      "by": "Alexandre Prevot",
+      "lic": "CC BY-SA 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The FK8 arrived in 2017 and was built in Swindon, England.",
+    "It lapped the Nordschleife in 7:43.8, a front-wheel-drive record at the time.",
+    "It was replaced by the FL5 in 2022."
+  ],
+  "engineering": [
+    "Its 2.0-litre turbo makes 160 PS per litre.",
+    "A multi-link rear suspension replaced the FK2's torsion beam.",
+    "A shorter-geared six-speed manual with a single-mass flywheel was the only gearbox."
+  ],
+  "variants": [
+    {
+      "name": "Civic Type R (FK2)",
+      "years": "2015–2017",
+      "power": "310 PS",
+      "note": "The first turbo Type R"
+    },
+    {
+      "name": "Civic Type R (FK8)",
+      "years": "2017–2021",
+      "power": "320 PS",
+      "note": "Including the GT"
+    },
+    {
+      "name": "Civic Type R Limited Edition",
+      "years": "2020–2021",
+      "power": "320 PS",
+      "note": "Lighter, track-focused"
+    },
+    {
+      "name": "Civic Type R (FL5)",
+      "years": "2022–",
+      "power": "329 PS",
+      "note": "Successor",
+      "link": "/honda/civic-type-r-fl5/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "7:43.8",
+      "text": "A front-drive Nordschleife record in 2017."
+    },
+    {
+      "title": "Made in Britain",
+      "text": "Built at Honda's Swindon plant."
+    },
+    {
+      "title": "Manual only",
+      "text": "No automatic was offered."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Top Gear: Honda Civic Type R first drive",
+      "url": "https://www.topgear.com/car-reviews/honda/civic-hatchback-2017/first-drive"
+    },
+    {
+      "label": "evo: Honda Civic Type R sets FWD Nürburgring record again",
+      "url": "https://www.evo.co.uk/honda/civic-type-r/205844/honda-civic-type-r-sets-fwd-nurburgring-record-again"
+    },
+    {
+      "label": "Wikipedia: Honda Civic Type R",
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_Type_R"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

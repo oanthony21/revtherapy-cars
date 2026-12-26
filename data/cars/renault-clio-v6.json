@@ -1,0 +1,135 @@
+{
+  "make": "Renault",
+  "model": "Clio V6",
+  "slug": "clio-v6",
+  "generation": "Phase 2",
+  "years": "2003–2005",
+  "year_start": 2003,
+  "year_end": 2005,
+  "body": "Hatchback",
+  "origin": "France",
+  "category": "Hot hatch",
+  "tags": [
+    "V6",
+    "Naturally aspirated",
+    "Mid-engine",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "A Clio with a 3.0-litre V6 where the rear seats should be: 255 ch, rear-wheel drive and 1,309 Phase 2 cars.",
+  "specs": {
+    "engine": "3.0 L naturally aspirated V6",
+    "config": "V6",
+    "displacement_cc": 2946,
+    "power": {
+      "ps": 255,
+      "rpm": "7,150"
+    },
+    "torque": {
+      "nm": 300,
+      "rpm": "4,650"
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 5.8,
+    "top_speed": {
+      "kmh": 246
+    },
+    "weight_kg": 1400
+  },
+  "spec_note": "Renault's figures for the Clio V6 Phase 2. Some sources quote 250 km/h.",
+  "value": {
+    "eur": 75000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a Phase 2 Clio V6 in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2006 RenaultSport Clio V6 255 (10841651105).jpg",
+    "by": "The Car Spy",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "2003 Renault Sport Lutécia V6 in Bleu Illiade, front left.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "2006 RenaultSport Clio V6 255 (10841715506).jpg",
+      "by": "The Car Spy",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "2006 RenaultSport Clio V6 255 (10841664735).jpg",
+      "by": "The Car Spy",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Clio V6 grew out of the Clio V6 Trophy race series.",
+    "Phase 1 (230 ch) was built by TWR in Uddevalla, Sweden; Phase 2 moved to Alpine's Dieppe factory.",
+    "Renault built 2,822 in total, 1,309 of them Phase 2, before production ended in July 2005."
+  ],
+  "engineering": [
+    "The V6 sits behind the front seats, driving the rear wheels.",
+    "Phase 2 got a longer wheelbase and wider track to tame the handling.",
+    "Power rose from 230 to 255 ch with a revised top end and camshafts."
+  ],
+  "variants": [
+    {
+      "name": "Clio V6 Phase 1",
+      "years": "2001–2003",
+      "power": "230 ch",
+      "note": "Built by TWR in Sweden"
+    },
+    {
+      "name": "Clio V6 Phase 2",
+      "years": "2003–2005",
+      "power": "255 ch",
+      "note": "Built in Dieppe"
+    },
+    {
+      "name": "Clio V6 Trophy",
+      "years": "1999–2003",
+      "power": "285 PS",
+      "note": "Race car"
+    }
+  ],
+  "facts": [
+    {
+      "title": "No rear seats",
+      "text": "The V6 sits where the back seats were."
+    },
+    {
+      "title": "Rare",
+      "text": "Just 2,822 built across both phases."
+    },
+    {
+      "title": "Built by Alpine",
+      "text": "Phase 2 was made in Dieppe."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Renault The Originals: Clio V6",
+      "url": "https://theoriginals.renault.com/en/clio-v6"
+    },
+    {
+      "label": "Planète Renault: Clio 2 V6 Phase 2",
+      "url": "https://www.planeterenault.com/1-gamme/1713-anciennes-renault-sport/4569-clio-2-v6-ph2-2002-2005/"
+    },
+    {
+      "label": "Wikipedia: Renault Clio V6 RS",
+      "url": "https://en.wikipedia.org/wiki/Renault_Clio_V6_RS"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

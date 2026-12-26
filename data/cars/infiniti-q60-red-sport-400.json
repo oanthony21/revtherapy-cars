@@ -1,0 +1,135 @@
+{
+  "make": "Infiniti",
+  "model": "Q60 Red Sport 400",
+  "slug": "q60-red-sport-400",
+  "generation": "CV37",
+  "years": "2017–2022",
+  "year_start": 2017,
+  "year_end": 2022,
+  "body": "Coupe",
+  "origin": "Japan",
+  "category": "Sports coupe",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "RWD",
+    "AWD"
+  ],
+  "tagline": "Infiniti's last coupé: a 400 hp twin-turbo V6, closely related to the new Nissan Z's engine.",
+  "specs": {
+    "engine": "3.0 L twin-turbo V6 (VR30DDTT)",
+    "config": "V6",
+    "displacement_cc": 2997,
+    "power": {
+      "hp": 400,
+      "rpm": "6,400"
+    },
+    "torque": {
+      "lbft": 350,
+      "rpm": "1,600–5,200"
+    },
+    "transmission": "7-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_60": 4.5,
+    "top_speed": {
+      "mph": 155,
+      "limited": true
+    }
+  },
+  "spec_note": "Infiniti's US figures for the 2022 Q60 Red Sport 400.",
+  "value": {
+    "eur": 35000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a Q60 Red Sport 400 in the US, converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2019 Infiniti Q60S 3.0t Red Sport 400 in Dynamic Sunstone Red, Front Left, 08-14-2022.jpg",
+    "by": "Elise240SX",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2018 Infiniti Q60 3.0t Sport AWD (Black Obsidian), front right.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "2017 Infiniti Q60 (V37) front 4.24.18.jpg",
+      "by": "Kevauto",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2018 Infiniti Q60 3.0t Luxe in Pure White, Front Right, 08-06-2022.jpg",
+      "by": "Elise240SX",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Q60 coupé launched for 2017 and was discontinued after the 2022 model year.",
+    "The Red Sport 400 was the top version.",
+    "It was offered with rear- or all-wheel drive."
+  ],
+  "engineering": [
+    "Its twin turbos spin at up to 240,000 rpm.",
+    "Lesser Q60s used a 300 hp version of the same V6.",
+    "The Nissan Z (RZ34) uses a 400 hp version of this engine."
+  ],
+  "variants": [
+    {
+      "name": "Q60 3.0t",
+      "years": "2017–2022",
+      "power": "300 hp",
+      "note": "Same V6, lower boost"
+    },
+    {
+      "name": "Q60 Red Sport 400",
+      "years": "2017–2022",
+      "power": "400 hp",
+      "note": "Top version"
+    },
+    {
+      "name": "Nissan Z (RZ34)",
+      "years": "2023–",
+      "power": "400 hp",
+      "note": "Shares the engine family",
+      "link": "/nissan/z-rz34/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Last Infiniti coupé",
+      "text": "Discontinued after 2022."
+    },
+    {
+      "title": "400 hp",
+      "text": "Hence the name."
+    },
+    {
+      "title": "Z connection",
+      "text": "The Nissan Z's engine is closely related."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Infiniti USA: Q60 (discontinued) specs",
+      "url": "https://www.infinitiusa.com/coupe/q60/"
+    },
+    {
+      "label": "Infiniti USA newsroom: 2022 Q60 press kit",
+      "url": "https://usa.infinitinews.com/en-US/releases/2022-infiniti-q60-press-kit"
+    },
+    {
+      "label": "Wikipedia: Infiniti Q60",
+      "url": "https://en.wikipedia.org/wiki/Infiniti_Q60"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

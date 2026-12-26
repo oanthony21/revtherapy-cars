@@ -1,0 +1,144 @@
+{
+  "make": "McLaren",
+  "model": "765LT",
+  "slug": "765lt",
+  "generation": "Super Series",
+  "years": "2020–2023",
+  "year_start": 2020,
+  "year_end": 2023,
+  "body": "Coupe / Spider",
+  "origin": "United Kingdom",
+  "category": "Track-focused supercar",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "Mid-engine",
+    "RWD",
+    "Longtail"
+  ],
+  "tagline": "The Longtail version of the 720S: 765 PS, less weight, and 765 coupés plus 765 Spiders.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8 (M840T)",
+    "config": "V8",
+    "displacement_cc": 3994,
+    "power": {
+      "ps": 765,
+      "rpm": "7,500"
+    },
+    "torque": {
+      "nm": 800,
+      "rpm": "5,500"
+    },
+    "transmission": "7-speed dual-clutch (SSG)",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.8,
+    "top_speed": {
+      "kmh": 330
+    },
+    "weight_kg": 1229,
+    "weight_note": "Lightest dry weight"
+  },
+  "spec_note": "McLaren's figures for the 765LT coupé.",
+  "value": {
+    "eur": 420000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a 765LT in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2021 McLaren 765LT Coupé in White, front left.jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "2020 McLaren 765LT 4.0.jpg",
+      "by": "Liam Walker",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 McLaren 765LT.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2021 McLaren 765LT 3.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The 765LT was revealed in March 2020 as the fifth McLaren Longtail.",
+    "It is based on the 720S, with more power, less weight and longer, more aggressive aero.",
+    "McLaren built 765 coupés and 765 Spiders."
+  ],
+  "engineering": [
+    "A titanium quad exhaust saves weight and changes the sound.",
+    "Gear ratios are shorter than the 720S's for quicker acceleration.",
+    "McLaren quotes 622 PS per tonne at the lightest dry weight."
+  ],
+  "variants": [
+    {
+      "name": "765LT coupé",
+      "years": "From 2020",
+      "power": "765 PS",
+      "note": "765 cars"
+    },
+    {
+      "name": "765LT Spider",
+      "years": "From 2021",
+      "power": "765 PS",
+      "note": "765 cars, 0–200 km/h in 7.2 s"
+    },
+    {
+      "name": "720S",
+      "years": "2017–2023",
+      "power": "720 PS",
+      "note": "The car it is based on",
+      "link": "/mclaren/720s/"
+    },
+    {
+      "name": "750S",
+      "years": "2023–",
+      "power": "750 PS",
+      "note": "The 720S's successor",
+      "link": "/mclaren/750s/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Longtail",
+      "text": "The LT name started with the 1997 F1 GTR Longtail."
+    },
+    {
+      "title": "765 + 765",
+      "text": "765 coupés and 765 Spiders."
+    },
+    {
+      "title": "622 PS per tonne",
+      "text": "At its lightest dry weight."
+    }
+  ],
+  "sources": [
+    {
+      "label": "McLaren: 765LT",
+      "url": "https://cars.mclaren.com/gl_en/legacy/765lt"
+    },
+    {
+      "label": "McLaren: 765LT Spider",
+      "url": "https://cars.mclaren.com/en/super-series/765lt-spider"
+    },
+    {
+      "label": "Wikipedia: McLaren 720S",
+      "url": "https://en.wikipedia.org/wiki/McLaren_720S"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

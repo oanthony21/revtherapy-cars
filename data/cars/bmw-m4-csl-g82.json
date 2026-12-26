@@ -1,0 +1,143 @@
+{
+  "make": "BMW",
+  "model": "M4 CSL (G82)",
+  "slug": "m4-csl-g82",
+  "generation": "G82",
+  "years": "2022–2023",
+  "year_start": 2022,
+  "year_end": 2023,
+  "body": "Coupe",
+  "origin": "Germany",
+  "category": "Sports coupe",
+  "tags": [
+    "Inline-six",
+    "Twin-turbo",
+    "RWD",
+    "Limited edition"
+  ],
+  "tagline": "1,000 cars, 100 kg lighter than an M4 Competition, and BMW's fastest road car around the Nordschleife at launch.",
+  "specs": {
+    "engine": "3.0 L twin-turbo inline-six (S58)",
+    "config": "Inline-6",
+    "displacement_cc": 2993,
+    "power": {
+      "ps": 550,
+      "rpm": "6,250"
+    },
+    "torque": {
+      "nm": 650,
+      "rpm": "2,750–5,950"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.7,
+    "top_speed": {
+      "kmh": 307,
+      "limited": true
+    },
+    "weight_kg": 1625,
+    "weight_note": "DIN kerb weight"
+  },
+  "spec_note": "BMW's figures for the M4 CSL.",
+  "value": {
+    "eur": 170000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for an M4 CSL in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2022 BMW M4 CSL (TH).jpg",
+    "by": "Chanokchon",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2022 BMW M4 CSL.jpg",
+      "by": "MrWalkr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "BMW M4 CSL Coupé (G82, 2022) (52569511013).jpg",
+      "by": "Charles",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "BMW M4 CSL Coupé (G82, 2022) (52569263004).jpg",
+      "by": "Charles",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The M4 CSL was built for BMW M's 50th anniversary in 2022.",
+    "It was the first CSL since the E46 M3 CSL of 2003.",
+    "Production at Dingolfing was limited to 1,000 cars."
+  ],
+  "engineering": [
+    "It loses 100 kg against an M4 Competition, partly through carbon-fibre roof, bonnet and boot lid, and by removing the rear seats.",
+    "Power rose by 40 PS to 550 PS.",
+    "It lapped the full 20.8 km Nordschleife in 7:20.207 (7:15.677 on the shorter 20.6 km layout), the best time for a BMW road car at the time."
+  ],
+  "variants": [
+    {
+      "name": "M4 CSL",
+      "years": "2022–2023",
+      "power": "550 PS",
+      "note": "1,000 cars"
+    },
+    {
+      "name": "M4 Competition (G82)",
+      "years": "2021–",
+      "power": "510–530 PS",
+      "note": "The car it is based on",
+      "link": "/bmw/m4-g82/"
+    },
+    {
+      "name": "M4 CS (G82)",
+      "years": "2024–",
+      "power": "550 PS",
+      "note": "Four seats, xDrive, 0–100 km/h in 3.4 s"
+    },
+    {
+      "name": "M3 CSL (E46)",
+      "years": "2003",
+      "power": "360 PS",
+      "note": "The original CSL"
+    }
+  ],
+  "facts": [
+    {
+      "title": "1,000 cars",
+      "text": "Production was limited to 1,000."
+    },
+    {
+      "title": "Two seats",
+      "text": "The rear seats were removed to save weight."
+    },
+    {
+      "title": "CSL",
+      "text": "Competition, Sport, Lightweight."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BMW Group press: the new BMW M4 CSL",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0386533EN/"
+    },
+    {
+      "label": "BMW Group UK press: the new BMW M4 CSL",
+      "url": "https://www.press.bmwgroup.com/united-kingdom/article/detail/T0392113EN_GB/the-new-bmw-m4-csl"
+    },
+    {
+      "label": "Wikipedia: BMW M4",
+      "url": "https://en.wikipedia.org/wiki/BMW_M4"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

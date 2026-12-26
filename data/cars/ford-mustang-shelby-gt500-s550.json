@@ -1,0 +1,142 @@
+{
+  "make": "Ford",
+  "model": "Mustang Shelby GT500 (S550)",
+  "slug": "mustang-shelby-gt500-s550",
+  "generation": "S550",
+  "years": "2020–2022",
+  "year_start": 2020,
+  "year_end": 2022,
+  "body": "Coupe",
+  "origin": "USA",
+  "category": "Muscle car",
+  "tags": [
+    "V8",
+    "Supercharged",
+    "RWD",
+    "Dual-clutch"
+  ],
+  "tagline": "The most powerful street-legal Ford of its day: 760 hp from a supercharged 5.2-litre V8.",
+  "specs": {
+    "engine": "5.2 L supercharged V8 (Predator)",
+    "config": "V8",
+    "displacement_cc": 5163,
+    "power": {
+      "hp": 760,
+      "rpm": "7,300"
+    },
+    "torque": {
+      "lbft": 625,
+      "rpm": "5,000"
+    },
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_60": 3.3,
+    "top_speed": {
+      "mph": 180,
+      "limited": true
+    }
+  },
+  "spec_note": "Ford's US figures for the 2020 Shelby GT500.",
+  "value": {
+    "eur": 80000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a GT500 in the US, converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2020 Ford Mustang Shelby GT500 Coupe, Cleveland Auto Show.jpg",
+    "by": "Syntaxlord",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2020 Ford Mustang Shelby GT500 Coupe, Cleveland Auto Show (Rear).jpg",
+      "by": "Syntaxlord",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2020 Ford Mustang Shelby GT500 in Oxford White, 05-31-2024.jpg",
+      "by": "Ethan Llamas",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2020-shelby-gt500-grabber-lime.jpg",
+      "by": "Joe.sanchez1631",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The GT500 returned for 2020 after a six-year absence.",
+    "Ford said it was the most powerful street-legal Ford ever built.",
+    "Ford claimed 0–60 mph in 3.3 s and a 10.7-second quarter mile."
+  ],
+  "engineering": [
+    "The Predator V8 uses a 2.65-litre Eaton supercharger with up to about 12 psi of boost.",
+    "It uses a cross-plane crank, unlike the flat-plane GT350.",
+    "A Tremec seven-speed dual-clutch was the only gearbox; no manual was offered."
+  ],
+  "variants": [
+    {
+      "name": "Shelby GT500",
+      "years": "2020–2022",
+      "power": "760 hp",
+      "note": "Supercharged 5.2 V8"
+    },
+    {
+      "name": "GT500 Carbon Fiber Track Package",
+      "years": "2020–2022",
+      "power": "760 hp",
+      "note": "Carbon wheels and wing"
+    },
+    {
+      "name": "Shelby GT350 (S550)",
+      "years": "2015–2020",
+      "power": "526 hp",
+      "note": "Naturally aspirated flat-plane V8",
+      "link": "/ford/shelby-gt350-s550/"
+    },
+    {
+      "name": "Mustang Dark Horse",
+      "years": "2024–",
+      "power": "500 hp",
+      "note": "Today's top Mustang",
+      "link": "/ford/mustang-dark-horse/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Most powerful Ford",
+      "text": "At launch it was the most powerful street-legal Ford ever."
+    },
+    {
+      "title": "No manual",
+      "text": "Ford used a dual-clutch to handle the torque."
+    },
+    {
+      "title": "Quarter mile",
+      "text": "Ford claimed 10.7 seconds."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Car and Driver (via Yahoo): Ford reveals acceleration times for the GT500",
+      "url": "https://autos.yahoo.com/ford-reveals-acceleration-times-760-100000786.html"
+    },
+    {
+      "label": "The Drive: 2020 Mustang Shelby GT500 review",
+      "url": "https://www.thedrive.com/new-cars/30681/2020-ford-mustang-shelby-gt500-review-a-911-gt2-rs-clone-with-fewer-homicidal-tendencies"
+    },
+    {
+      "label": "Wikipedia: Ford Mustang (sixth generation)",
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(sixth_generation)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

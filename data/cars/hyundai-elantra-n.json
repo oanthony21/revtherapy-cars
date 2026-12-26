@@ -1,0 +1,129 @@
+{
+  "make": "Hyundai",
+  "model": "Elantra N",
+  "slug": "elantra-n",
+  "generation": "CN7",
+  "years": "2022–",
+  "year_start": 2022,
+  "year_end": null,
+  "body": "Saloon",
+  "origin": "South Korea",
+  "category": "Sports saloon",
+  "tags": [
+    "Inline-4",
+    "Turbo",
+    "FWD",
+    "Manual"
+  ],
+  "tagline": "A 276 hp front-drive saloon with a six-speed manual or eight-speed dual-clutch, tuned at the Nürburgring.",
+  "specs": {
+    "engine": "2.0 L turbo four-cylinder",
+    "config": "I4",
+    "displacement_cc": 1998,
+    "power": {
+      "hp": 276,
+      "rpm": "5,500"
+    },
+    "torque": {
+      "lbft": 289
+    },
+    "transmission": "6-speed manual (8-speed dual-clutch optional)",
+    "drivetrain": "FWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Hyundai's US figures for the 2026 Elantra N. Premium fuel is needed for full power.",
+  "value": {
+    "eur": 34000,
+    "as_of": "2026",
+    "note": "Approximate US starting price converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2022 Hyundai Elantra N in Fiery Red, Front Left, 04-01-2022.jpg",
+    "by": "Elise240SX",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2024 Hyundai Elantra N 2.0T in Performance Blue, top front left, 06-16-2024.jpg",
+      "by": "Ethan Llamas",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2025 Hyundai Elantra N, rear left, 03-29-2026.jpg",
+      "by": "MercurySable99",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2022 Hyundai Elantra N in Fiery Red, Rear Right, 04-01-2022.jpg",
+      "by": "Elise240SX",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Elantra N arrived for 2022 as Hyundai's performance saloon.",
+    "It is sold mainly in North America and Korea, not in Europe.",
+    "A track-focused N TCR Edition arrived for 2026."
+  ],
+  "engineering": [
+    "An electronic limited-slip differential is standard.",
+    "N Grin Shift gives a short burst of extra performance with the dual-clutch.",
+    "Track presets are built into the infotainment system."
+  ],
+  "variants": [
+    {
+      "name": "Elantra N",
+      "years": "2022–",
+      "power": "276 hp",
+      "note": "Manual or dual-clutch"
+    },
+    {
+      "name": "Elantra N TCR Edition",
+      "years": "2026–",
+      "power": "276 hp",
+      "note": "Bigger front brakes"
+    },
+    {
+      "name": "i30 N",
+      "years": "2017–2024",
+      "power": "250–280 PS",
+      "note": "The European hot hatch",
+      "link": "/hyundai/i30-n/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "N for Namyang",
+      "text": "Hyundai's N brand is named after its Namyang R&D centre and the Nürburgring."
+    },
+    {
+      "title": "Manual or DCT",
+      "text": "Buyers can still choose a manual."
+    },
+    {
+      "title": "Push-to-pass",
+      "text": "N Grin Shift."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hyundai USA: Elantra N",
+      "url": "https://www.hyundaiusa.com/us/en/vehicles/elantra-n"
+    },
+    {
+      "label": "Kelley Blue Book: 2026 Elantra N specs",
+      "url": "https://www.kbb.com/hyundai/elantra-n/2026/specs"
+    },
+    {
+      "label": "Wikipedia: Hyundai Elantra",
+      "url": "https://en.wikipedia.org/wiki/Hyundai_Elantra"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

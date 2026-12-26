@@ -1,0 +1,130 @@
+{
+  "make": "Genesis",
+  "model": "G70",
+  "slug": "g70",
+  "generation": "IK",
+  "years": "2018–",
+  "year_start": 2018,
+  "year_end": null,
+  "body": "Saloon",
+  "origin": "South Korea",
+  "category": "Sports saloon",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "RWD",
+    "AWD"
+  ],
+  "tagline": "Genesis's compact sports saloon: rear-drive, with a 365 hp twin-turbo V6 at the top of the range.",
+  "specs": {
+    "engine": "3.3 L twin-turbo V6",
+    "config": "V6",
+    "displacement_cc": 3342,
+    "power": {
+      "hp": 365,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "lbft": 376,
+      "rpm": "1,300"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "US figures for the 2026 G70 3.3T. All-wheel drive is optional.",
+  "value": {
+    "eur": 50000,
+    "as_of": "2026",
+    "note": "Approximate US price of a G70 3.3T converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Genesis G70 3.3T Sport AWD in Uyuni White, Front Left, 05-02-2023.jpg",
+    "by": "Elise240SX",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Genesis G70 sport IK FL blue (1).jpg",
+      "by": "Damian B Oh",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2019 Genesis G70 2.0T, front 8.11.19.jpg",
+      "by": "Kevauto",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "GENESIS (Hyundai) G70 2.0 Brunei (RHD first export shot - Front View) 2018-11-23.jpg",
+      "by": "AIMHO'S REBELLION 8490s",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The G70 launched in 2017 for the 2018 model year as Genesis's smallest saloon.",
+    "It shares its platform and V6 with the Kia Stinger.",
+    "A Shooting Brake estate was offered in Europe."
+  ],
+  "engineering": [
+    "A 2.5-litre turbo four with 300 hp is the base engine.",
+    "The 3.3T Sport Prestige adds a limited-slip differential and sport exhaust.",
+    "Brembo brakes are standard."
+  ],
+  "variants": [
+    {
+      "name": "G70 2.5T",
+      "years": "2022–",
+      "power": "300 hp",
+      "note": "Turbo four-cylinder"
+    },
+    {
+      "name": "G70 3.3T",
+      "years": "2018–",
+      "power": "365 hp",
+      "note": "Twin-turbo V6"
+    },
+    {
+      "name": "Kia Stinger GT",
+      "years": "2017–2023",
+      "power": "366–370 PS",
+      "note": "Platform sibling",
+      "link": "/kia/stinger-gt/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Stinger sibling",
+      "text": "Shares its platform and V6 with the Stinger."
+    },
+    {
+      "title": "Rear-drive",
+      "text": "RWD as standard."
+    },
+    {
+      "title": "Estate in Europe",
+      "text": "A Shooting Brake was sold in Europe."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Kelley Blue Book: 2026 Genesis G70 specs",
+      "url": "https://www.kbb.com/genesis/g70/2026/specs/"
+    },
+    {
+      "label": "Edmunds: 2026 Genesis G70 trims",
+      "url": "https://www.edmunds.com/genesis/g70/2026/trims"
+    },
+    {
+      "label": "Wikipedia: Genesis G70",
+      "url": "https://en.wikipedia.org/wiki/Genesis_G70"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

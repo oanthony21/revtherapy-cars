@@ -114,6 +114,20 @@
       "power": "490–1,250 hp",
       "note": "The mid-engined Corvette",
       "link": "/chevrolet/corvette-c8/"
+    },
+    {
+      "name": "Corvette ZR1 (C7)",
+      "years": "2019",
+      "power": "755 hp",
+      "note": "Supercharged C7",
+      "link": "/chevrolet/corvette-zr1-c7/"
+    },
+    {
+      "name": "Corvette Z06 (C8)",
+      "years": "2023–",
+      "power": "670 hp",
+      "note": "Mid-engine Z06",
+      "link": "/chevrolet/corvette-z06-c8/"
     }
   ],
   "facts": [

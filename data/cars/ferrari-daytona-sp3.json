@@ -1,0 +1,139 @@
+{
+  "make": "Ferrari",
+  "model": "Daytona SP3",
+  "slug": "daytona-sp3",
+  "generation": "Icona",
+  "years": "2022–",
+  "year_start": 2022,
+  "year_end": null,
+  "body": "Targa",
+  "origin": "Italy",
+  "category": "V12 supercar",
+  "tags": [
+    "V12",
+    "Naturally aspirated",
+    "Mid-engine",
+    "RWD",
+    "Limited edition"
+  ],
+  "tagline": "599 cars, a mid-mounted 840 cv V12 that revs to 9,500 rpm, and styling from Ferrari's 1960s sports prototypes.",
+  "specs": {
+    "engine": "6.5 L naturally aspirated V12 (F140HC)",
+    "config": "V12",
+    "displacement_cc": 6496,
+    "power": {
+      "ps": 840,
+      "rpm": "9,250"
+    },
+    "torque": {
+      "nm": 697,
+      "rpm": "7,250"
+    },
+    "redline": "9,500",
+    "transmission": "7-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.85,
+    "top_speed": {
+      "kmh": 340,
+      "plus": true
+    },
+    "weight_kg": 1485,
+    "weight_note": "Dry weight"
+  },
+  "spec_note": "Ferrari's figures for the Daytona SP3.",
+  "value": {
+    "eur": 3000000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. The list price was about €2 million before taxes."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Ferrari Daytona SP3 front side at CF 2022.jpg",
+    "by": "Prova MO",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Ferrari Daytona SP3 front at CF 2022.jpg",
+      "by": "Prova MO",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Ferrari Daytona SP3 (front three-quarter view) at Osaka Auto Messe 2026.jpg",
+      "by": "Aos.1905",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 Ferrari Daytona SP3.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Daytona SP3 is the third car in Ferrari's Icona series, after the Monza SP1 and SP2.",
+    "Its name recalls Ferrari's 1-2-3 finish at the 1967 Daytona 24 Hours with the 330 P3/4, 330 P4 and 412 P.",
+    "All 599 cars were sold before the reveal, mostly to Monza SP1 and SP2 owners."
+  ],
+  "engineering": [
+    "Its V12 was Ferrari's most powerful combustion engine when it launched.",
+    "It is the first road Ferrari with a mid-mounted V12 and no hybrid help since the Enzo.",
+    "The removable roof makes it a targa."
+  ],
+  "variants": [
+    {
+      "name": "Daytona SP3",
+      "years": "2022–",
+      "power": "840 cv",
+      "note": "599 cars"
+    },
+    {
+      "name": "Monza SP1 / SP2",
+      "years": "2019–2020",
+      "power": "810 cv",
+      "note": "Earlier Icona cars"
+    },
+    {
+      "name": "LaFerrari",
+      "years": "2013–2016",
+      "power": "963 cv",
+      "note": "Hybrid V12",
+      "link": "/ferrari/laferrari/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Icona series",
+      "text": "Ferrari's limited series inspired by its history."
+    },
+    {
+      "title": "9,500 rpm",
+      "text": "Peak power arrives at 9,250 rpm."
+    },
+    {
+      "title": "1-2-3 at Daytona",
+      "text": "The name honours the 1967 result."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ferrari: A new Icona is born",
+      "url": "https://www.ferrari.com/en-CA/magazine/articles/a-new-icona-is-born"
+    },
+    {
+      "label": "km77: Ferrari Daytona SP3 information",
+      "url": "https://www.km77.com/coches/ferrari/daytona/informacion"
+    },
+    {
+      "label": "Wikipedia: Ferrari Daytona SP3",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_Daytona_SP3"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

@@ -148,6 +148,13 @@
       "power": "400 hp",
       "note": "Dodge's V10 roadster",
       "link": "/dodge/viper-rt-10/"
+    },
+    {
+      "name": "Challenger SRT Demon 170",
+      "years": "2023",
+      "power": "1,025 hp",
+      "note": "Final Hemi Challenger, on E85",
+      "link": "/dodge/challenger-srt-demon-170/"
     }
   ],
   "facts": [

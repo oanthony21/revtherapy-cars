@@ -1,0 +1,140 @@
+{
+  "make": "Audi",
+  "model": "RS 4 Avant (B9)",
+  "slug": "rs4-avant-b9",
+  "generation": "B9",
+  "years": "2017–2024",
+  "year_start": 2017,
+  "year_end": 2024,
+  "body": "Estate",
+  "origin": "Germany",
+  "category": "Performance estate",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "AWD",
+    "quattro"
+  ],
+  "tagline": "The fast Audi estate in its final combustion form: a 2.9-litre twin-turbo V6 with 450 PS and 600 Nm.",
+  "specs": {
+    "engine": "2.9 L twin-turbo V6 (TFSI)",
+    "config": "V6",
+    "displacement_cc": 2894,
+    "power": {
+      "ps": 450,
+      "rpm": "5,700–6,700"
+    },
+    "torque": {
+      "nm": 600,
+      "rpm": "2,000–5,000"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 4.1,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Audi's figures for the RS 4 Avant. Optional packages raise top speed to 280 or 290 km/h.",
+  "value": {
+    "eur": 75000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a late RS 4 Avant in Germany."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2018 Audi RS 4 Avant Front.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2018 Audi RS 4 Avant Rear.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2018 Audi RS4 TFSi Quattro Automatic 2.9 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Audi RS4 Avant B9 (49692696133).jpg",
+      "by": "Alexandre Prevot",
+      "lic": "CC BY-SA 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The B9 RS 4 Avant arrived in 2017, replacing the B8's naturally aspirated V8 with a twin-turbo V6.",
+    "Audi sold it only as an estate.",
+    "The 2024 edition 25 years, limited to 250 cars in Europe, was the most powerful RS 4 ever."
+  ],
+  "engineering": [
+    "Both turbochargers sit inside the V of the engine for quicker response.",
+    "quattro all-wheel drive is standard, with an optional sport differential.",
+    "Its successor is the RS 5 (B10) plug-in hybrid."
+  ],
+  "variants": [
+    {
+      "name": "RS 4 Avant (B5)",
+      "years": "1999–2001",
+      "power": "380 PS",
+      "note": "The original"
+    },
+    {
+      "name": "RS 4 (B7)",
+      "years": "2005–2009",
+      "power": "420 PS",
+      "note": "High-revving V8"
+    },
+    {
+      "name": "RS 4 Avant (B9)",
+      "years": "2017–2024",
+      "power": "450 PS",
+      "note": "Twin-turbo V6"
+    },
+    {
+      "name": "RS 4 Avant edition 25 years",
+      "years": "2024",
+      "power": "470 PS",
+      "note": "250 cars, 0–100 km/h in 3.7 s"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Estate only",
+      "text": "The B9 RS 4 came only as an Avant."
+    },
+    {
+      "title": "Hot V",
+      "text": "The turbos sit between the cylinder banks."
+    },
+    {
+      "title": "25-year send-off",
+      "text": "The final edition marked 25 years of the RS 4."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Audi: RS 4 Avant (until 2024) technical data",
+      "url": "https://www.audi.com/en/rs-4-avant-until-2024-21/technical-data"
+    },
+    {
+      "label": "Audi MediaCenter: RS 4 Avant edition 25 years",
+      "url": "https://audi-mediacenter.com/en/press-releases/high-performance-in-everyday-use-and-on-the-racetrack-the-audi-rs-4-avant-edition-25-years-16035"
+    },
+    {
+      "label": "Wikipedia: Audi RS 4",
+      "url": "https://en.wikipedia.org/wiki/Audi_RS_4"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

@@ -35,7 +35,8 @@
   },
   "spec_note": "Chevrolet's figures for the 2027 Stingray with the new LS6 engine. From 2020 to 2026 the Stingray used the 6.2-litre LT2 with 490 hp, or 495 hp with the performance exhaust.",
   "value": {
-    "eur": 63000, "usd": 73495,
+    "eur": 63000,
+    "usd": 73495,
     "as_of": "2026",
     "note": "US starting price of a 2027 Stingray coupe ($73,495 with destination), converted to euros. European prices are higher."
   },
@@ -126,6 +127,13 @@
       "power": "505 hp",
       "note": "An older front-engined Corvette",
       "link": "/chevrolet/corvette-z06-c6/"
+    },
+    {
+      "name": "Corvette Z06 (C8)",
+      "years": "2023–",
+      "power": "670 hp",
+      "note": "Flat-plane V8",
+      "link": "/chevrolet/corvette-z06-c8/"
     }
   ],
   "facts": [

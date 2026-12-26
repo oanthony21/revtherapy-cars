@@ -1,0 +1,136 @@
+{
+  "make": "Mitsubishi",
+  "model": "Lancer Evolution X",
+  "slug": "lancer-evolution-x",
+  "generation": "CZ4A",
+  "years": "2007–2016",
+  "year_start": 2007,
+  "year_end": 2016,
+  "body": "Saloon",
+  "origin": "Japan",
+  "category": "Sports saloon",
+  "tags": [
+    "Inline-4",
+    "Turbo",
+    "AWD",
+    "Rally"
+  ],
+  "tagline": "The last Evo: an all-aluminium 4B11T turbo four and Super All Wheel Control.",
+  "specs": {
+    "engine": "2.0 L turbo four-cylinder (4B11T)",
+    "config": "I4",
+    "displacement_cc": 1998,
+    "power": {
+      "hp": 291,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "lbft": 300,
+      "rpm": "4,000"
+    },
+    "redline": "7,000",
+    "transmission": "5-speed manual or 6-speed twin-clutch (TC-SST)",
+    "drivetrain": "AWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Mitsubishi's US figures for the 2015 Evolution GSR.",
+  "value": {
+    "eur": 30000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a good Evo X in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "'13 Mitsubishi Lancer Evolution -- Front (MIAS '13).jpg",
+    "by": "Bull-Doser",
+    "lic": "Public domain"
+  },
+  "gallery": [
+    {
+      "file": "2011 Mitsubishi Lancer Evolution MR in Wicked White, Front Left, 05-29-2022.jpg",
+      "by": "Elise240SX",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mitsubishi Lancer Evolution X front view (United States).jpg",
+      "by": "Greg Gjerdingen",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "2008 Mitsubishi Lancer Evolution X.jpg",
+      "by": "IFCAR",
+      "lic": "Public domain"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The tenth and final Lancer Evolution launched in Japan in 2007.",
+    "It introduced the 4B11T all-aluminium engine and a twin-clutch gearbox option.",
+    "Production ended in 2016 with no successor."
+  ],
+  "engineering": [
+    "Super All Wheel Control manages torque between all four wheels and front to rear.",
+    "The roof, bonnet and front wings are aluminium.",
+    "UK FQ versions went up to the FQ-400 with 409 PS."
+  ],
+  "variants": [
+    {
+      "name": "Evolution X FQ-300",
+      "years": "UK",
+      "power": "295 PS",
+      "note": "UK"
+    },
+    {
+      "name": "Evolution X FQ-360",
+      "years": "UK",
+      "power": "359 PS",
+      "note": "UK"
+    },
+    {
+      "name": "Evolution X FQ-400",
+      "years": "UK",
+      "power": "409 PS",
+      "note": "UK range-topper"
+    },
+    {
+      "name": "Evolution X Final Edition",
+      "years": "2015",
+      "power": "303 hp",
+      "note": "1,600 for the US"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Last Evo",
+      "text": "The line ended in 2016 after ten generations."
+    },
+    {
+      "title": "Twin-clutch",
+      "text": "TC-SST was a first for the Evo."
+    },
+    {
+      "title": "FQ-400",
+      "text": "409 PS in UK trim."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mitsubishi Media: 2015 Lancer Evolution Final Edition",
+      "url": "https://media.mitsubishicars.com/en-US/releases/2015-mitsubishi-lancer-evolution-final-edition-most-powerful-mass-production-evolution-ever"
+    },
+    {
+      "label": "evo: Mitsubishi Lancer Evolution X review",
+      "url": "https://www.evo.co.uk/mitsubishi/lancer/evo-x"
+    },
+    {
+      "label": "Wikipedia: Mitsubishi Lancer Evolution X",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution_X"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

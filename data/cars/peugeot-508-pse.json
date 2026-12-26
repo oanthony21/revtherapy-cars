@@ -1,0 +1,136 @@
+{
+  "make": "Peugeot",
+  "model": "508 PSE",
+  "slug": "508-pse",
+  "generation": "R8",
+  "years": "2020–2024",
+  "year_start": 2020,
+  "year_end": 2024,
+  "body": "Saloon / Estate",
+  "origin": "France",
+  "category": "Sports saloon",
+  "tags": [
+    "Inline-4",
+    "Turbo",
+    "Plug-in hybrid",
+    "AWD"
+  ],
+  "tagline": "Peugeot Sport's first road car: a 360 PS plug-in hybrid with three motors and all-wheel drive.",
+  "specs": {
+    "engine": "1.6 L turbo four-cylinder + two electric motors",
+    "config": "I4",
+    "displacement_cc": 1598,
+    "power": {
+      "ps": 360
+    },
+    "torque": {
+      "nm": 520
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 5.2,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Peugeot's figures for the 508 PSE saloon and SW. Electric range is 42 km (WLTP).",
+  "value": {
+    "eur": 35000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. The list price in France was €67,100."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Face avant - Peugeot 508 SW PSE.jpg",
+    "by": "Futurhit12",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2021 Peugeot 508 SW PSE PHEV Auto.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2021 Peugeot 508 PSE SW PHEV Auto.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "Face arrière - Peugeot 508 SW PSE.jpg",
+      "by": "Futurhit12",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The 508 PSE (Peugeot Sport Engineered) launched in 2020 as the most powerful Peugeot road car ever.",
+    "It came as a saloon and as an SW estate.",
+    "It was the only PSE road car; the sub-brand ended when the 508 was dropped in 2024, and the last 508s were built in May 2025."
+  ],
+  "engineering": [
+    "A 200 PS 1.6-litre petrol drives the front wheels with one electric motor; a second motor drives the rear.",
+    "It can run on electricity alone up to 140 km/h.",
+    "The 11.5 kWh battery gives around 42 km of electric range."
+  ],
+  "variants": [
+    {
+      "name": "508 PSE saloon",
+      "years": "2020–2024",
+      "power": "360 PS",
+      "note": "Plug-in hybrid"
+    },
+    {
+      "name": "508 PSE SW",
+      "years": "2020–2024",
+      "power": "360 PS",
+      "note": "Estate"
+    },
+    {
+      "name": "405 T16",
+      "years": "1993",
+      "power": "200 PS",
+      "note": "Peugeot's earlier performance saloon"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Most powerful Peugeot",
+      "text": "At launch it was Peugeot's most powerful road car."
+    },
+    {
+      "title": "Three motors",
+      "text": "One petrol, two electric."
+    },
+    {
+      "title": "Estate too",
+      "text": "The SW had the same 360 PS."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Stellantis Media: Peugeot 508 PSE",
+      "url": "https://www.media.stellantis.com/de-de/peugeot/press/hochleistung-neu-definiert-aus-peugeot-405-t16-wird-peugeot-508-pse"
+    },
+    {
+      "label": "L'argus: Peugeot 508 PSE, prix et performances",
+      "url": "https://www.largus.fr/actualite-automobile/peugeot-508-pse-prix-performances-tout-sur-la-508-sportive-10607392.html"
+    },
+    {
+      "label": "Autocar: Peugeot 508 to go off sale in December",
+      "url": "https://www.autocar.co.uk/node/150056"
+    },
+    {
+      "label": "Wikipedia: Peugeot 508",
+      "url": "https://en.wikipedia.org/wiki/Peugeot_508"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,134 @@
+{
+  "make": "Porsche",
+  "model": "Panamera Turbo S E-Hybrid (G3)",
+  "slug": "panamera-turbo-s-e-hybrid",
+  "generation": "G3",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "Saloon",
+  "origin": "Germany",
+  "category": "Sports saloon",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "Plug-in hybrid",
+    "AWD"
+  ],
+  "tagline": "The most powerful Panamera ever: 782 PS, 1,000 Nm and 0–100 km/h in 2.9 seconds.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8 + electric motor",
+    "config": "V8",
+    "displacement_cc": 3996,
+    "power": {
+      "ps": 782,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 1000,
+      "rpm": "1,860–5,260"
+    },
+    "transmission": "8-speed PDK",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 2.9,
+    "top_speed": {
+      "kmh": 325
+    }
+  },
+  "spec_note": "Porsche's figures for the 2024 Panamera Turbo S E-Hybrid (EU). The V8 alone makes 599 PS.",
+  "value": {
+    "eur": 230000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a new Turbo S E-Hybrid in Germany."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Porsche Panamera Turbo S E-Hybrid (54389762887).jpg",
+    "by": "Alexandre Prevot",
+    "lic": "CC BY-SA 2.0"
+  },
+  "gallery": [
+    {
+      "file": "Porsche Panamera Turbo S E-Hybrid (54375467911).jpg",
+      "by": "Alexandre Prevot",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "Porsche Panamera 4S e-Hybrid (2024) (54731488552).jpg",
+      "by": "Charles",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The third-generation Panamera's top model arrived in 2024.",
+    "Porsche said it set a record for luxury saloons on the Nürburgring Nordschleife.",
+    "It is 102 PS and 150 Nm stronger than the version it replaced."
+  ],
+  "engineering": [
+    "A 190 PS electric motor sits inside the PDK gearbox.",
+    "It can drive at up to 140 km/h on electricity alone, with around 90 km of electric range (WLTP).",
+    "Active Ride suspension is standard."
+  ],
+  "variants": [
+    {
+      "name": "Panamera 4 E-Hybrid",
+      "years": "2024–",
+      "power": "470 PS",
+      "note": "Entry plug-in hybrid"
+    },
+    {
+      "name": "Panamera 4S E-Hybrid",
+      "years": "2024–",
+      "power": "544 PS",
+      "note": "0–100 km/h in 3.7 s"
+    },
+    {
+      "name": "Panamera GTS",
+      "years": "2024–",
+      "power": "500 PS",
+      "note": "V8 without hybrid"
+    },
+    {
+      "name": "Panamera Turbo S E-Hybrid",
+      "years": "2024–",
+      "power": "782 PS",
+      "note": "Most powerful Panamera"
+    }
+  ],
+  "facts": [
+    {
+      "title": "1,000 Nm",
+      "text": "System torque reaches 1,000 Nm."
+    },
+    {
+      "title": "Ring record",
+      "text": "Fastest luxury saloon on the Nordschleife, per Porsche."
+    },
+    {
+      "title": "Electric to 140",
+      "text": "It can run electrically up to 140 km/h."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Porsche Newsroom: Panamera Turbo S E-Hybrid and Panamera GTS",
+      "url": "https://newsroom.porsche.com/en/2024/products/porsche-panamera-turbo-s-e-hybrid-and-panamera-gts-36864.html"
+    },
+    {
+      "label": "Porsche: Panamera Turbo S E-Hybrid technical data (PDF)",
+      "url": "https://newsroom.porsche.com/dam/jcr:5aaa7065-9d46-4a87-bcbe-932acc671f60/pag-panamera-turbo-s-e-hybrid-td-en.pdf"
+    },
+    {
+      "label": "Wikipedia: Porsche Panamera",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Panamera"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

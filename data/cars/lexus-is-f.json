@@ -1,0 +1,133 @@
+{
+  "make": "Lexus",
+  "model": "IS F",
+  "slug": "is-f",
+  "generation": "USE20",
+  "years": "2008–2014",
+  "year_start": 2008,
+  "year_end": 2014,
+  "body": "Saloon",
+  "origin": "Japan",
+  "category": "Sports saloon",
+  "tags": [
+    "V8",
+    "Naturally aspirated",
+    "RWD"
+  ],
+  "tagline": "Lexus's first F car: a Yamaha-developed 5.0-litre V8 with 423 PS in a compact saloon.",
+  "specs": {
+    "engine": "5.0 L naturally aspirated V8 (2UR-GSE)",
+    "config": "V8",
+    "displacement_cc": 4969,
+    "power": {
+      "ps": 423,
+      "rpm": "6,600"
+    },
+    "torque": {
+      "nm": 505,
+      "rpm": "5,200"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 4.8,
+    "top_speed": {
+      "kmh": 270,
+      "limited": true
+    }
+  },
+  "spec_note": "Lexus's EU figures for the IS F.",
+  "value": {
+    "eur": 30000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a good IS F in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "LEXUS IS F (USE20) front.JPG",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "Lexus IS F front.JPG",
+      "by": "The359",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Lexus IS F (DBA-USE20) front.JPG",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC0"
+    },
+    {
+      "file": "Lexus IS-F front.JPG",
+      "by": "Luftfahrrad",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The IS F arrived in 2008 as the first Lexus F performance model.",
+    "It took on the BMW M3 and Mercedes C 63 AMG.",
+    "It led to the RC F, GS F and the LFA supercar."
+  ],
+  "engineering": [
+    "Yamaha helped develop the V8.",
+    "Stacked exhaust tips became its trademark."
+  ],
+  "variants": [
+    {
+      "name": "IS F",
+      "years": "2008–2014",
+      "power": "423 PS",
+      "note": "5.0 L V8"
+    },
+    {
+      "name": "RC F",
+      "years": "2014–",
+      "power": "477 PS",
+      "note": "Coupé successor"
+    },
+    {
+      "name": "LFA",
+      "years": "2010–2012",
+      "power": "560 PS",
+      "note": "Lexus's V10 supercar",
+      "link": "/lexus/lfa/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "First F car",
+      "text": "It started Lexus's F performance line."
+    },
+    {
+      "title": "Stacked exhausts",
+      "text": "Four tips stacked in pairs."
+    },
+    {
+      "title": "270 km/h",
+      "text": "Limited at 270, not the usual 250."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Lexus UK: IS F launch pack 2008 (PDF)",
+      "url": "https://media.lexus.co.uk/wp-content/uploads/sites/3/pdf/Lexus-IS-F-launch-pack-2008.pdf"
+    },
+    {
+      "label": "Auto Bild: Lexus IS F",
+      "url": "https://www.autobild.de/marken-modelle/lexus/is-f/"
+    },
+    {
+      "label": "Wikipedia: Lexus IS",
+      "url": "https://en.wikipedia.org/wiki/Lexus_IS"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

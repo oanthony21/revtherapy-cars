@@ -1,0 +1,139 @@
+{
+  "make": "Maserati",
+  "model": "GranTurismo (2nd gen)",
+  "slug": "granturismo-2",
+  "generation": "Second generation",
+  "years": "2023–",
+  "year_start": 2023,
+  "year_end": null,
+  "body": "Coupe / Convertible",
+  "origin": "Italy",
+  "category": "Grand tourer",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "AWD",
+    "Electric option"
+  ],
+  "tagline": "A four-seat GT with the MC20's V6 up front, or three electric motors in the Folgore.",
+  "specs": {
+    "engine": "3.0 L twin-turbo V6 (Nettuno)",
+    "config": "V6",
+    "displacement_cc": 2992,
+    "power": {
+      "ps": 550,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "nm": 650
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.5,
+    "top_speed": {
+      "kmh": 320
+    }
+  },
+  "spec_note": "Maserati's figures for the GranTurismo Trofeo.",
+  "value": {
+    "eur": 222204,
+    "as_of": "2026",
+    "note": "German list price of a GranTurismo Trofeo quoted by Auto Bild."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2024 Maserati GranTurismo Trofeo in Grigio Cangiante, front right.jpg",
+    "by": "Ethan Llamas",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Maserati GranTurismo Modena 2023 Front View.jpg",
+      "by": "Stefan Oberreuter",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Maserati GranTurismo II 1X7A7206.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "The frontview of Maserati GranTurismo II Trofeo.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second GranTurismo arrived in 2023, 16 years after the first.",
+    "It comes with petrol V6 power as the Modena and Trofeo, or fully electric as the Folgore, Maserati's first electric car.",
+    "A convertible GranCabrio followed."
+  ],
+  "engineering": [
+    "The Nettuno V6 sits behind the front axle and drives all four wheels.",
+    "Under light load the engine can shut down one cylinder bank to save fuel.",
+    "The Trofeo is the most powerful combustion GranTurismo ever made."
+  ],
+  "variants": [
+    {
+      "name": "GranTurismo Modena",
+      "years": "2023–",
+      "power": "490 CV",
+      "note": "0–100 km/h in 3.9 s, 302 km/h"
+    },
+    {
+      "name": "GranTurismo Trofeo",
+      "years": "2023–",
+      "power": "550 CV",
+      "note": "0–100 km/h in 3.5 s, 320 km/h"
+    },
+    {
+      "name": "GranTurismo Folgore",
+      "years": "2023–",
+      "power": "761 CV",
+      "note": "Three electric motors, 0–100 km/h in 2.7 s"
+    },
+    {
+      "name": "MC20",
+      "years": "2020–2025",
+      "power": "630 CV",
+      "note": "The supercar that shares its V6",
+      "link": "/maserati/mc20/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "First electric Maserati",
+      "text": "The GranTurismo Folgore was the first Maserati with a fully electric powertrain."
+    },
+    {
+      "title": "A real four-seater",
+      "text": "Unlike most rivals at this speed, it carries four adults."
+    },
+    {
+      "title": "Shared heart",
+      "text": "The Trofeo uses a version of the MC20's Nettuno V6."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Maserati: GranTurismo Trofeo",
+      "url": "https://maserati.com/gb/en/models/granturismo/granturismo-trofeo"
+    },
+    {
+      "label": "Stellantis Media: the new Maserati GranTurismo",
+      "url": "https://www.media.stellantis.com/us-en/maserati/press/new-maserati-granturismo"
+    },
+    {
+      "label": "Wikipedia: Maserati GranTurismo",
+      "url": "https://en.wikipedia.org/wiki/Maserati_GranTurismo"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

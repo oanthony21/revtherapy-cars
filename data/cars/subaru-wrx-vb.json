@@ -1,0 +1,130 @@
+{
+  "make": "Subaru",
+  "model": "WRX (VB)",
+  "slug": "wrx-vb",
+  "generation": "VB",
+  "years": "2022–",
+  "year_start": 2022,
+  "year_end": null,
+  "body": "Saloon",
+  "origin": "Japan",
+  "category": "Sports saloon",
+  "tags": [
+    "Flat-4",
+    "Turbo",
+    "AWD",
+    "Manual"
+  ],
+  "tagline": "Today's WRX: a 2.4-litre turbo boxer, symmetrical AWD and a six-speed manual on most trims.",
+  "specs": {
+    "engine": "2.4 L turbo flat-four (FA24)",
+    "config": "Flat-4",
+    "displacement_cc": 2387,
+    "power": {
+      "hp": 271,
+      "rpm": "5,600"
+    },
+    "torque": {
+      "lbft": 258,
+      "rpm": "2,000–5,200"
+    },
+    "transmission": "6-speed manual (CVT optional)",
+    "drivetrain": "AWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Subaru's US figures for the 2026 WRX. There is no STI version of this generation.",
+  "value": {
+    "eur": 30000,
+    "as_of": "2026",
+    "note": "Approximate US starting price converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Subaru WRX S4 GT-H EX (5BA-VBH) front.jpg",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2022 Subaru WRX Sport-Tech in World Rally Blue Pearl, Front Left, 06-03-2022.jpg",
+      "by": "Elise240SX",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2022 Subaru WRX Limited in Ignition Red, front right (NYIAS 2022).jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "2022 Subaru WRX front.jpg",
+      "by": "DestinationFearFan",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The current WRX arrived for 2022.",
+    "There is no STI version this time.",
+    "The tS trim adds STI-tuned adaptive dampers, Brembo brakes and Recaro seats."
+  ],
+  "engineering": [
+    "The FA24 runs 12 psi of boost through a twin-scroll turbo.",
+    "Symmetrical all-wheel drive is standard.",
+    "The optional Subaru Performance Transmission is a CVT with stepped ratios in manual mode."
+  ],
+  "variants": [
+    {
+      "name": "WRX (VB)",
+      "years": "2022–",
+      "power": "271 hp",
+      "note": "Base to Limited"
+    },
+    {
+      "name": "WRX tS",
+      "years": "2024–",
+      "power": "271 hp",
+      "note": "STI-tuned dampers, Brembos"
+    },
+    {
+      "name": "WRX STI (GR)",
+      "years": "2007–2014",
+      "power": "300 hp+",
+      "note": "Earlier STI",
+      "link": "/subaru/wrx-sti-gr/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "No STI",
+      "text": "Subaru has not made an STI of this WRX."
+    },
+    {
+      "title": "Boxer",
+      "text": "Its flat-four sits low in the chassis."
+    },
+    {
+      "title": "Rally pedigree",
+      "text": "Subaru counts 19 US rally titles with the WRX."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Subaru: 2026 WRX press kit",
+      "url": "https://media.subaru.com/pressrelease/2417/1/2026-subaru-wrx-press-kit"
+    },
+    {
+      "label": "Subaru: 2026 WRX specs (PDF)",
+      "url": "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/attachments/26MY_WRX_Specs.pdf"
+    },
+    {
+      "label": "Wikipedia: Subaru WRX",
+      "url": "https://en.wikipedia.org/wiki/Subaru_WRX"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

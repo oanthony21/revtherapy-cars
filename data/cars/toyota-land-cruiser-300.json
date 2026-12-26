@@ -1,0 +1,113 @@
+{
+  "make": "Toyota",
+  "model": "Land Cruiser 300",
+  "slug": "land-cruiser-300",
+  "generation": "J300",
+  "years": "2021–",
+  "year_start": 2021,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "Japan",
+  "category": "Off-roader",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "4WD",
+    "Off-road"
+  ],
+  "tagline": "The flagship Land Cruiser: a ladder frame, a twin-turbo V6 and a 10-speed automatic.",
+  "specs": {
+    "engine": "3.5 L twin-turbo V6 (V35A-FTS)",
+    "config": "V6",
+    "displacement_cc": 3444,
+    "power": {
+      "ps": 415,
+      "rpm": "5,200"
+    },
+    "torque": {
+      "nm": 650,
+      "rpm": "2,000–3,600"
+    },
+    "transmission": "10-speed automatic",
+    "drivetrain": "4WD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Toyota's Japanese figures for the petrol Land Cruiser 300. Gulf-market cars are rated at 409 hp. It is not sold in Western Europe.",
+  "value": {
+    "eur": 100000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. based on Gulf and Australian prices, converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2025 Hakone Ekiden Headquarter car No 2 Land Cruiser J300 GR Sport.jpg",
+    "by": "Comyu",
+    "lic": "CC0"
+  },
+  "gallery": [],
+  "videos": [],
+  "overview": [
+    "The Land Cruiser 300 was revealed in 2021, replacing the 200 Series.",
+    "It keeps a body-on-frame design on Toyota's new TNGA-F platform.",
+    "Toyota dropped the old V8s for twin-turbo V6 engines."
+  ],
+  "engineering": [
+    "The petrol V35A-FTS is a newly developed 3.5-litre twin-turbo V6.",
+    "The diesel is a 3.3-litre twin-turbo V6 with 309 PS and 700 Nm.",
+    "Toyota said the new platform and engines cut CO₂ by around 10% versus the 200 Series."
+  ],
+  "variants": [
+    {
+      "name": "Land Cruiser 300 3.3 diesel",
+      "years": "2021–",
+      "power": "309 PS",
+      "note": "700 Nm"
+    },
+    {
+      "name": "Land Cruiser 300 3.5 petrol",
+      "years": "2021–",
+      "power": "415 PS",
+      "note": "650 Nm"
+    },
+    {
+      "name": "Land Cruiser 250",
+      "years": "2024–",
+      "power": "",
+      "note": "The smaller Land Cruiser sold in Europe"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Ladder frame",
+      "text": "Still body-on-frame, on a new platform."
+    },
+    {
+      "title": "No more V8",
+      "text": "Both engines are twin-turbo V6s."
+    },
+    {
+      "title": "10 speeds",
+      "text": "Both engines use a 10-speed automatic."
+    }
+  ],
+  "sources": [
+    {
+      "label": "auto motor und sport: Toyota Land Cruiser 300 world premiere",
+      "url": "https://www.auto-motor-und-sport.de/news/toyota-land-cruiser-300-station-weltpremiere-dubai/"
+    },
+    {
+      "label": "Toyota UAE: Land Cruiser 300",
+      "url": "https://www.toyota.ae/immersive/lc300"
+    },
+    {
+      "label": "Wikipedia: Toyota Land Cruiser",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

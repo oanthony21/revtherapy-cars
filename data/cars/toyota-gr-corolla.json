@@ -1,0 +1,130 @@
+{
+  "make": "Toyota",
+  "model": "GR Corolla",
+  "slug": "gr-corolla",
+  "generation": "E210",
+  "years": "2023–",
+  "year_start": 2023,
+  "year_end": null,
+  "body": "Hatchback",
+  "origin": "Japan",
+  "category": "Hot hatch",
+  "tags": [
+    "Inline-3",
+    "Turbo",
+    "AWD",
+    "Manual"
+  ],
+  "tagline": "The GR Yaris's bigger brother: a 300 hp three-cylinder, GR-FOUR all-wheel drive and a manual.",
+  "specs": {
+    "engine": "1.6 L turbo three-cylinder (G16E-GTS)",
+    "config": "I3",
+    "displacement_cc": 1618,
+    "power": {
+      "hp": 300,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "lbft": 295,
+      "rpm": "3,250–4,600"
+    },
+    "transmission": "6-speed manual (8-speed automatic optional)",
+    "drivetrain": "AWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Toyota's US figures for the 2026 GR Corolla. Torque rose from 273 to 295 lb-ft for 2025.",
+  "value": {
+    "eur": 36000,
+    "as_of": "2026",
+    "note": "Approximate US starting price converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "The frontview of oyota GR COROLLA RZ (4BA-GZEA14H-BHFRZ).jpg",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "GRCorollaGZEA14KitaIkebukuro.jpg",
+      "by": "Celica21gtfour",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 Cleveland Auto Show (52789860586).jpg",
+      "by": "Erik Drost",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "GRCorollaGZEA14KitaIkebukuroR.jpg",
+      "by": "Celica21gtfour",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The GR Corolla arrived for 2023, mainly for North America and Japan.",
+    "It shares its engine and GR-FOUR all-wheel drive with the GR Yaris.",
+    "An eight-speed automatic became available in 2025."
+  ],
+  "engineering": [
+    "GR-FOUR lets the driver vary the front-to-rear torque split.",
+    "Torsen limited-slip differentials front and rear are standard.",
+    "The engine has three cylinders and a single turbocharger."
+  ],
+  "variants": [
+    {
+      "name": "GR Corolla",
+      "years": "2023–",
+      "power": "300 hp",
+      "note": "6-speed manual or 8-speed auto"
+    },
+    {
+      "name": "GR Corolla Morizo Edition",
+      "years": "2023–2024",
+      "power": "300 hp",
+      "note": "Lighter, two seats, 302 lb-ft"
+    },
+    {
+      "name": "GR Yaris",
+      "years": "2020–",
+      "power": "261–280 PS",
+      "note": "Its smaller sibling",
+      "link": "/toyota/gr-yaris/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Three cylinders",
+      "text": "300 hp from a 1.6-litre triple."
+    },
+    {
+      "title": "Adjustable AWD",
+      "text": "GR-FOUR changes the torque split."
+    },
+    {
+      "title": "Rally roots",
+      "text": "Developed with Toyota's rally experience."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Toyota Pressroom: 2026 GR Corolla",
+      "url": "https://pressroom.toyota.com/?generate_pdf=109886"
+    },
+    {
+      "label": "Toyota Canada: GR Corolla features",
+      "url": "https://www.toyota.ca/en/vehicles/gr-corolla/features-benefits/"
+    },
+    {
+      "label": "Wikipedia: Toyota GR Corolla",
+      "url": "https://en.wikipedia.org/wiki/Toyota_GR_Corolla"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

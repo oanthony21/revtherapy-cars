@@ -99,6 +99,13 @@
       "power": "",
       "note": "The car it is based on",
       "link": "/honda/civic/"
+    },
+    {
+      "name": "Civic Type R (FK8)",
+      "years": "2017–2021",
+      "power": "320 PS",
+      "note": "Predecessor",
+      "link": "/honda/civic-type-r-fk8/"
     }
   ],
   "facts": [

@@ -1,0 +1,133 @@
+{
+  "make": "Ferrari",
+  "model": "Roma",
+  "slug": "roma",
+  "generation": "Roma",
+  "years": "2020–2025",
+  "year_start": 2020,
+  "year_end": 2025,
+  "body": "Coupe / Spider",
+  "origin": "Italy",
+  "category": "Grand tourer",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "RWD",
+    "Front-mid engine"
+  ],
+  "tagline": "Ferrari's 'nuova Dolce Vita' coupé: a 620 cv twin-turbo V8 in an elegant 2+ body.",
+  "specs": {
+    "engine": "3.9 L twin-turbo V8",
+    "config": "V8",
+    "displacement_cc": 3855,
+    "power": {
+      "ps": 620,
+      "rpm": "5,750–7,500"
+    },
+    "torque": {
+      "nm": 760,
+      "rpm": "3,000–5,750"
+    },
+    "transmission": "8-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Front-mid engine",
+    "zero_to_100": 3.4,
+    "top_speed": {
+      "kmh": 320
+    }
+  },
+  "spec_note": "Ferrari's figures for the Roma coupé.",
+  "value": {
+    "eur": 200000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a Roma in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2021 Ferrari Roma Front.jpg",
+    "by": "Max B",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2021 Ferrari Roma in Rosso Fiorano, front right.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Ferrari Roma (7BA-F164BAA) front.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2020 Ferrari Roma.jpg",
+      "by": "Dylan Johnson",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Roma launched in 2019 as Ferrari's entry coupé, inspired by 1950s and 60s Ferrari GTs.",
+    "A Roma Spider followed in 2023.",
+    "In July 2025 the Amalfi replaced it, with 640 cv from the same V8."
+  ],
+  "engineering": [
+    "The V8 comes from Ferrari's F154 family.",
+    "An eight-speed dual-clutch gearbox drives the rear wheels.",
+    "A rear spoiler deploys automatically at speed."
+  ],
+  "variants": [
+    {
+      "name": "Roma",
+      "years": "2020–2025",
+      "power": "620 cv",
+      "note": "Coupé"
+    },
+    {
+      "name": "Roma Spider",
+      "years": "2023–2025",
+      "power": "620 cv",
+      "note": "Fabric roof"
+    },
+    {
+      "name": "Amalfi",
+      "years": "2025–",
+      "power": "640 cv",
+      "note": "Successor, 0–100 km/h in 3.3 s"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Dolce Vita",
+      "text": "Ferrari marketed it with the line 'La Nuova Dolce Vita'."
+    },
+    {
+      "title": "2+ seats",
+      "text": "Two small rear seats."
+    },
+    {
+      "title": "Replaced by Amalfi",
+      "text": "Named after another Italian place."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ferrari: Ferrari Amalfi replaces the Roma",
+      "url": "https://www.ferrari.com/en-EN/corporate/articles/ferrari-amalfi"
+    },
+    {
+      "label": "Motor1 France: Ferrari Amalfi vs Roma",
+      "url": "https://fr.motor1.com/news/764603/ferrari-amalfi-ferrari-roma/"
+    },
+    {
+      "label": "Wikipedia: Ferrari Roma",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_Roma"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

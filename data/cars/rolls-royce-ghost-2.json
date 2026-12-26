@@ -1,0 +1,137 @@
+{
+  "make": "Rolls-Royce",
+  "model": "Ghost (2nd gen)",
+  "slug": "ghost-2",
+  "generation": "Second generation",
+  "years": "2020–",
+  "year_start": 2020,
+  "year_end": null,
+  "body": "Saloon",
+  "origin": "United Kingdom",
+  "category": "Luxury saloon",
+  "tags": [
+    "V12",
+    "Twin-turbo",
+    "AWD",
+    "Luxury"
+  ],
+  "tagline": "The 'smaller' Rolls-Royce: 5.5 metres, a 6.75-litre twin-turbo V12 and 850 Nm from 1,600 rpm.",
+  "specs": {
+    "engine": "6.75 L twin-turbo V12",
+    "config": "V12",
+    "displacement_cc": 6749,
+    "power": {
+      "ps": 571,
+      "rpm": "5,000"
+    },
+    "torque": {
+      "nm": 850,
+      "rpm": "1,600"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 4.8,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Rolls-Royce figures for the Ghost (2020) and Ghost Series II (2024).",
+  "value": {
+    "eur": 330000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a new Ghost in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2022 Rolls-Royce Ghost front.jpg",
+    "by": "DestinationFearFan",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2020 Rolls-Royce Ghost V12 4X4 Automatic 6.75.jpg",
+      "by": "Liam Walker",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2020 Rolls-Royce Ghost V12 4x4 Auto.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Rolls-Royce Ghost Series II English White - front.jpg",
+      "by": "Ethan Llamas",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second-generation Ghost launched in 2020 on Rolls-Royce's own aluminium architecture.",
+    "It brought all-wheel drive and four-wheel steering to the model.",
+    "A Series II update arrived in 2024 with new lights and a revised interior."
+  ],
+  "engineering": [
+    "Peak torque of 850 Nm arrives at just 1,600 rpm.",
+    "Top speed is limited to 250 km/h.",
+    "The Extended version adds rear legroom for chauffeured owners."
+  ],
+  "variants": [
+    {
+      "name": "Ghost (1st gen)",
+      "years": "2009–2019",
+      "power": "570 PS",
+      "note": "BMW 7 Series-based"
+    },
+    {
+      "name": "Ghost",
+      "years": "2020–2024",
+      "power": "571 PS",
+      "note": "Second generation"
+    },
+    {
+      "name": "Ghost Series II",
+      "years": "2024–",
+      "power": "571 PS",
+      "note": "Facelift"
+    },
+    {
+      "name": "Cullinan",
+      "years": "2018–",
+      "power": "571–600 PS",
+      "note": "The SUV with the same V12",
+      "link": "/rolls-royce/cullinan/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Low-down torque",
+      "text": "All 850 Nm are there from 1,600 rpm."
+    },
+    {
+      "title": "AWD and rear steering",
+      "text": "Both arrived with the second generation."
+    },
+    {
+      "title": "Sibling",
+      "text": "It shares its V12 with the Cullinan."
+    }
+  ],
+  "sources": [
+    {
+      "label": "HR Owen: Rolls-Royce Ghost Series II specification",
+      "url": "https://www.hrowen.co.uk/rolls-royce/new-cars/ghost-range/ghost"
+    },
+    {
+      "label": "Wikipedia: Rolls-Royce Ghost",
+      "url": "https://en.wikipedia.org/wiki/Rolls-Royce_Ghost"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

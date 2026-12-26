@@ -1,0 +1,138 @@
+{
+  "make": "Kia",
+  "model": "Stinger GT",
+  "slug": "stinger-gt",
+  "generation": "CK",
+  "years": "2017–2023",
+  "year_start": 2017,
+  "year_end": 2023,
+  "body": "Fastback saloon",
+  "origin": "South Korea",
+  "category": "Sports saloon",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "AWD"
+  ],
+  "tagline": "Kia's surprise grand tourer: a 3.3-litre twin-turbo V6, rear-biased drive and up to 270 km/h.",
+  "specs": {
+    "engine": "3.3 L twin-turbo V6 (T-GDi)",
+    "config": "V6",
+    "displacement_cc": 3342,
+    "power": {
+      "ps": 366,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 510,
+      "rpm": "1,300–4,500"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 5.4,
+    "top_speed": {
+      "kmh": 270
+    }
+  },
+  "spec_note": "Kia's EU figures for the 2020–2023 Stinger GT AWD (ADAC). Early rear-drive cars were rated at 370 PS and 4.9 s.",
+  "value": {
+    "eur": 35000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. The last German list price was €60,620 (ADAC)."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2018 Kia Stinger GT Limited front 4.2.18.jpg",
+    "by": "Kevauto",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2018 Kia Stinger GT2 3.3L AWD in Hichroma red front 5.23.18.jpg",
+      "by": "Kevauto",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2022 Kia Stinger GT2 AWD, Front Right, 06-06-2021.jpg",
+      "by": "SsmIntrigue",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2018 Kia Stinger GT, Front Left, 09-26-2021.jpg",
+      "by": "Elise240SX",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Stinger launched in 2017 as Kia's first rear-wheel-drive-based sports saloon.",
+    "It was developed with input from former BMW M chief Albert Biermann.",
+    "Production ended in 2023."
+  ],
+  "engineering": [
+    "The twin-turbo V6 makes its torque from 1,300 rpm.",
+    "Its five-door fastback body has a hatch-style boot."
+  ],
+  "variants": [
+    {
+      "name": "Stinger 2.0 T-GDI",
+      "years": "2017–2020",
+      "power": "245–255 PS",
+      "note": "Four-cylinder"
+    },
+    {
+      "name": "Stinger GT (early)",
+      "years": "2017–2020",
+      "power": "370 PS",
+      "note": "0–100 km/h in 4.9 s"
+    },
+    {
+      "name": "Stinger GT AWD",
+      "years": "2020–2023",
+      "power": "366 PS",
+      "note": "0–100 km/h in 5.4 s"
+    },
+    {
+      "name": "Genesis G70",
+      "years": "2018–",
+      "power": "up to 365 hp",
+      "note": "Related sports saloon",
+      "link": "/genesis/g70/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Fastest Kia",
+      "text": "The GT was the fastest production Kia at launch."
+    },
+    {
+      "title": "Biermann",
+      "text": "Tuned under former BMW M chief Albert Biermann."
+    },
+    {
+      "title": "Fastback",
+      "text": "A five-door with a big tailgate."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ADAC: Kia Stinger 3.3 T-GDI V6 GT AWD",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/stinger/ck/316883/"
+    },
+    {
+      "label": "Auto Bild: Kia Stinger",
+      "url": "https://www.autobild.de/marken-modelle/kia/stinger/"
+    },
+    {
+      "label": "Wikipedia: Kia Stinger",
+      "url": "https://en.wikipedia.org/wiki/Kia_Stinger"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

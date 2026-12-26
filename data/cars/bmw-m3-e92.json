@@ -1,0 +1,140 @@
+{
+  "make": "BMW",
+  "model": "M3 (E92)",
+  "slug": "m3-e92",
+  "generation": "E90 / E92 / E93",
+  "years": "2007–2013",
+  "year_start": 2007,
+  "year_end": 2013,
+  "body": "Coupe / Saloon / Convertible",
+  "origin": "Germany",
+  "category": "Sports coupe",
+  "tags": [
+    "V8",
+    "Naturally aspirated",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "The only V8 M3: a 4.0-litre engine with 420 PS at 8,300 rpm.",
+  "specs": {
+    "engine": "4.0 L naturally aspirated V8 (S65)",
+    "config": "V8",
+    "displacement_cc": 3999,
+    "power": {
+      "ps": 420,
+      "rpm": "8,300"
+    },
+    "torque": {
+      "nm": 400,
+      "rpm": "3,900"
+    },
+    "transmission": "6-speed manual or 7-speed M DCT",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_100": 4.8,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "BMW's figures for the coupé with the manual gearbox. With M DCT, 0–100 km/h takes 4.6 s.",
+  "value": {
+    "eur": 35000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a good E92 M3 coupé in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2011 BMW M3 E92, front left, 05-05-2024.jpg",
+    "by": "Ethan Llamas",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "BMW E92 front 20080325.jpg",
+      "by": "Rudolf Stricker",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "2012 BMW M3 M Performance Edition 4.0 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2008 BMW M3 DC.JPG",
+      "by": "IFCAR",
+      "lic": "Public domain"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The fourth-generation M3 was the first and only M3 with a V8.",
+    "It came as a coupé (E92), saloon (E90) and folding hard-top convertible (E93).",
+    "Production ran from 2007 to 2013."
+  ],
+  "engineering": [
+    "The S65 is closely related to the E60 M5's V10, with two fewer cylinders.",
+    "About 85% of peak torque is available across a 6,500 rpm range.",
+    "The seven-speed M DCT dual-clutch arrived in 2008."
+  ],
+  "variants": [
+    {
+      "name": "M3 Coupé (E92)",
+      "years": "2007–2013",
+      "power": "420 PS",
+      "note": "Carbon roof"
+    },
+    {
+      "name": "M3 Saloon (E90)",
+      "years": "2008–2011",
+      "power": "420 PS",
+      "note": "Four doors"
+    },
+    {
+      "name": "M3 Convertible (E93)",
+      "years": "2008–2013",
+      "power": "420 PS",
+      "note": "Folding hard-top, 0–100 km/h in 5.1 s"
+    },
+    {
+      "name": "M3 GTS",
+      "years": "2010",
+      "power": "450 PS",
+      "note": "4.4 L, track-focused"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Only V8 M3",
+      "text": "Before and after it, M3s used six cylinders."
+    },
+    {
+      "title": "High revs",
+      "text": "Peak power at 8,300 rpm."
+    },
+    {
+      "title": "Carbon roof",
+      "text": "The coupé had a carbon-fibre roof."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BMW M: BMW M3 E92, E90 and E93",
+      "url": "https://www.bmw-m.com/en_PM/topics/magazine-article-pool/bmw-m3-e92-e90-and-e93.html"
+    },
+    {
+      "label": "BMW Group press kit: the new BMW M3",
+      "url": "https://www.press.bmwgroup.com/asia/article/attachment/T0046061EN/69575"
+    },
+    {
+      "label": "Wikipedia: BMW M3",
+      "url": "https://en.wikipedia.org/wiki/BMW_M3"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

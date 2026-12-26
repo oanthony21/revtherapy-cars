@@ -1,0 +1,129 @@
+{
+  "make": "Nissan",
+  "model": "Patrol (Y63)",
+  "slug": "patrol-y63",
+  "generation": "Y63",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "Japan",
+  "category": "Off-roader",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "4WD",
+    "Off-road"
+  ],
+  "tagline": "The seventh Patrol swaps the V8 for a twin-turbo V6 from the GT-R engine family: 425 hp and 700 Nm.",
+  "specs": {
+    "engine": "3.5 L twin-turbo V6 (VR35DDTT)",
+    "config": "V6",
+    "displacement_cc": 3492,
+    "power": {
+      "hp": 425,
+      "rpm": "5,600"
+    },
+    "torque": {
+      "nm": 700,
+      "rpm": "3,600"
+    },
+    "transmission": "9-speed automatic",
+    "drivetrain": "4WD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Nissan's figures for the twin-turbo Patrol (Gulf and Asia-Pacific markets). The Patrol is not sold in Europe.",
+  "value": {
+    "eur": 80000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. based on Gulf and Australian prices, converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Nissan Patrol Y63 3.5 V6T LE Granite Black - front.jpg",
+    "by": "Ethan Llamas",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Nissan Patrol 2025.jpg",
+      "by": "ToyGTone",
+      "lic": "CC0"
+    },
+    {
+      "file": "Nissan Patrol Y63 3.5 V6T LE Everest White.jpg",
+      "by": "Ethan Llamas",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Nissan Patrol V6T LE Titanium rear.jpg",
+      "by": "TTTNIS",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The seventh-generation Patrol was revealed in Abu Dhabi in 2024.",
+    "It replaced the old 5.6-litre V8 with a smaller twin-turbo V6 that makes more power and 140 Nm more torque.",
+    "A NISMO version with 495 hp followed in 2025."
+  ],
+  "engineering": [
+    "The VR35DDTT belongs to the same engine family as the GT-R's V6.",
+    "Full-time four-wheel drive and a Jatco nine-speed automatic are standard.",
+    "Some markets also get a 3.8-litre naturally aspirated V6."
+  ],
+  "variants": [
+    {
+      "name": "Patrol (Y62)",
+      "years": "2010–2024",
+      "power": "405 PS",
+      "note": "5.6 L V8"
+    },
+    {
+      "name": "Patrol 3.5 twin-turbo (Y63)",
+      "years": "2024–",
+      "power": "425 hp",
+      "note": "700 Nm"
+    },
+    {
+      "name": "Patrol NISMO (Y63)",
+      "years": "2025–",
+      "power": "495 hp",
+      "note": "700 Nm"
+    }
+  ],
+  "facts": [
+    {
+      "title": "V8 out, V6 in",
+      "text": "The twin-turbo V6 beats the old V8 on power and torque."
+    },
+    {
+      "title": "GT-R family",
+      "text": "Its engine is related to the GT-R's."
+    },
+    {
+      "title": "Two V6s",
+      "text": "Some markets also get a 3.8-litre naturally aspirated V6."
+    }
+  ],
+  "sources": [
+    {
+      "label": "CarExpert: 2025 Nissan Patrol revealed",
+      "url": "https://carexpert.com.au/car-news/2025-nissan-patrol-revealed-nissans-landcruiser-killer-has-landed"
+    },
+    {
+      "label": "4X4 Australia: Patrol NISMO revealed",
+      "url": "https://www.4x4australia.com.au/news/2025-nissan-patrol-nismo-revealed"
+    },
+    {
+      "label": "Wikipedia: Nissan Patrol",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Patrol"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

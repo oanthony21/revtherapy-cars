@@ -1,0 +1,133 @@
+{
+  "make": "Alfa Romeo",
+  "model": "Stelvio Quadrifoglio",
+  "slug": "stelvio-quadrifoglio",
+  "generation": "949",
+  "years": "2017–",
+  "year_start": 2017,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "Italy",
+  "category": "Performance SUV",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "AWD"
+  ],
+  "tagline": "The Giulia QV's V6 in an SUV: 520 CV, Q4 all-wheel drive and 0–100 km/h in 3.8 seconds.",
+  "specs": {
+    "engine": "2.9 L twin-turbo V6",
+    "config": "V6",
+    "displacement_cc": 2891,
+    "power": {
+      "ps": 520,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "nm": 600,
+      "rpm": "2,500"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.8,
+    "top_speed": {
+      "kmh": 285
+    }
+  },
+  "spec_note": "Alfa Romeo's figures for the 2026 Stelvio Quadrifoglio (ADAC). Early cars had 510 CV.",
+  "value": {
+    "eur": 108800,
+    "as_of": "2026",
+    "note": "German list price of the 2026 Stelvio Quadrifoglio (ADAC)."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2019 Alfa Romeo Stelvio Quadrifoglio 4WD (Vesuvio Gray), front right.jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "Alfa Romeo Stelvio at 2016 LA Auto Show.jpg",
+      "by": "Bahooka",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "ALFA-Stelvio.jpg",
+      "by": "Accord14",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2019 Alfa Romeo Stelvio Quadrifoglio 4WD (Vesuvio Gray), rear left.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Stelvio Quadrifoglio launched in 2017, sharing the Giulia QV's Ferrari-related V6.",
+    "Production paused, then restarted in March 2026.",
+    "Alfa Romeo plans to keep the V6 Quadrifoglio models on sale through 2027."
+  ],
+  "engineering": [
+    "Q4 all-wheel drive sends most torque to the rear wheels.",
+    "Power rose from 510 to 520 CV in 2023.",
+    "It shares the Giorgio platform with the Giulia."
+  ],
+  "variants": [
+    {
+      "name": "Stelvio Quadrifoglio",
+      "years": "2017–2022",
+      "power": "510 CV",
+      "note": "0–100 km/h in 3.8 s"
+    },
+    {
+      "name": "Stelvio Quadrifoglio",
+      "years": "2023–",
+      "power": "520 CV",
+      "note": "Facelift"
+    },
+    {
+      "name": "Giulia Quadrifoglio",
+      "years": "2016–",
+      "power": "510–520 CV",
+      "note": "The saloon sibling",
+      "link": "/alfa-romeo/giulia-quadrifoglio/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Back for 2026",
+      "text": "Quadrifoglio production restarted in March 2026."
+    },
+    {
+      "title": "Four-leaf clover",
+      "text": "Quadrifoglio is Alfa's racing badge."
+    },
+    {
+      "title": "AWD",
+      "text": "Unlike the RWD Giulia QV."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ADAC: Alfa Romeo Stelvio Quadrifoglio (from 03/26)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/alfa-romeo/stelvio/949-facelift/349982/"
+    },
+    {
+      "label": "Carscoops: Alfa restarts Quadrifoglio production",
+      "url": "https://www.carscoops.com/?p=3376738"
+    },
+    {
+      "label": "Wikipedia: Alfa Romeo Stelvio",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

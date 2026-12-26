@@ -1,0 +1,129 @@
+{
+  "make": "GMC",
+  "model": "Hummer EV Pickup",
+  "slug": "hummer-ev-pickup",
+  "generation": "Hummer EV",
+  "years": "2022–",
+  "year_start": 2022,
+  "year_end": null,
+  "body": "Pickup truck",
+  "origin": "USA",
+  "category": "Pickup truck",
+  "tags": [
+    "Electric",
+    "AWD",
+    "Off-road"
+  ],
+  "tagline": "An electric supertruck that GMC says reaches 60 mph in about 2.8 seconds, and can drive diagonally.",
+  "specs": {
+    "engine": "Three electric motors (Ultium)",
+    "config": "Electric",
+    "power": {
+      "hp": 1160
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "AWD",
+    "layout": "Electric",
+    "zero_to_60": 2.8
+  },
+  "spec_note": "GMC's 2026 figures for the best-equipped Hummer EV Pickup: up to 1,160 hp, and about 2.8 s to 60 mph for the Carbon Fiber Edition with the 24-module battery. GMC's torque claim (13,000 lb-ft) is measured at the wheels, so it is not listed here.",
+  "value": {
+    "eur": 100000,
+    "as_of": "2026",
+    "note": "Approximate US price of a 3X pickup converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2022 GMC Hummer EV front.jpg",
+    "by": "UltraTech66",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2022 GMC Hummer EV pickup front.jpg",
+      "by": "DestinationFearFan",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 GMC Hummer EV Pickup 2X 4WD Sport Package in Meteorite Metallic, front left, 2024-03-31.jpg",
+      "by": "Elise240SX",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2022 Cleveland Auto Show (51939224446).jpg",
+      "by": "Erik Drost",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "GMC revived the Hummer name in 2020 for an electric pickup and, later, an SUV.",
+    "It is built on GM's Ultium battery platform.",
+    "The 2026 Carbon Fiber Edition became the quickest Hummer EV yet."
+  ],
+  "engineering": [
+    "Rear-wheel steering allows CrabWalk, a diagonal driving mode, and a newer King Crab mode.",
+    "Watts to Freedom mode temporarily raises motor output for launches.",
+    "Extract Mode raises the air suspension for off-road obstacles."
+  ],
+  "variants": [
+    {
+      "name": "Hummer EV 2X",
+      "years": "2024–",
+      "power": "570 hp",
+      "note": "Two motors"
+    },
+    {
+      "name": "Hummer EV 3X",
+      "years": "2022–",
+      "power": "1,000 hp",
+      "note": "Three motors"
+    },
+    {
+      "name": "Carbon Fiber Edition",
+      "years": "2026",
+      "power": "up to 1,160 hp",
+      "note": "24-module battery, 0–60 mph in about 2.8 s"
+    },
+    {
+      "name": "Hummer EV SUV",
+      "years": "2024–",
+      "power": "up to 830 hp",
+      "note": "Shorter SUV body"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Watts to Freedom",
+      "text": "Yes, it spells WTF. It is the launch mode."
+    },
+    {
+      "title": "CrabWalk",
+      "text": "All four wheels steer the same way to move diagonally."
+    },
+    {
+      "title": "Name revived",
+      "text": "The Hummer name returned as an electric GMC."
+    }
+  ],
+  "sources": [
+    {
+      "label": "GM News: 2026 GMC Hummer EV",
+      "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2025/may/0515-2026-GMC-HUMMER-EV-capable-advanced-supertruck.html"
+    },
+    {
+      "label": "GMC: Hummer EV Pickup",
+      "url": "https://www.gmc.com/electric-truck/hummer-ev"
+    },
+    {
+      "label": "Wikipedia: GMC Hummer EV",
+      "url": "https://en.wikipedia.org/wiki/GMC_Hummer_EV"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,140 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "AMG A 45 S (W177)",
+  "slug": "amg-a45-s",
+  "generation": "W177",
+  "years": "2019–",
+  "year_start": 2019,
+  "year_end": null,
+  "body": "Hatchback",
+  "origin": "Germany",
+  "category": "Hot hatch",
+  "tags": [
+    "Inline-4",
+    "Turbo",
+    "AWD",
+    "Drift Mode"
+  ],
+  "tagline": "The world's most powerful series-production four-cylinder: 421 PS from 2.0 litres.",
+  "specs": {
+    "engine": "2.0 L turbo four-cylinder (M139)",
+    "config": "I4",
+    "displacement_cc": 1991,
+    "power": {
+      "ps": 421,
+      "rpm": "6,750"
+    },
+    "torque": {
+      "nm": 500,
+      "rpm": "5,000–5,250"
+    },
+    "transmission": "8-speed dual-clutch",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.9,
+    "top_speed": {
+      "kmh": 270,
+      "limited": true
+    }
+  },
+  "spec_note": "Mercedes-AMG's figures for the A 45 S 4MATIC+.",
+  "value": {
+    "eur": 80000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a new A 45 S in Germany."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Mercedes-AMG A 45 S 4MATIC+ Edition 1 (W177) front.jpg",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Mercedes-AMG A45 S 4MATIC+ (W177) front.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mercedes-AMG A 45 S 4MATIC+ (W177) at IAA 2019 IMG 0660.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mercedes-AMG A 45 S 4MATIC+ (W177) front.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second A 45 arrived in 2019 in two versions, A 45 and A 45 S.",
+    "Its M139 engine is hand-built in Affalterbach and was billed as the most powerful series-production four-cylinder.",
+    "A Final Edition was listed in Germany from July 2026."
+  ],
+  "engineering": [
+    "The M139 is mounted rotated 180 degrees, with the turbo and exhaust at the back.",
+    "Peak power arrives at 6,750 rpm and the engine revs to 7,200 rpm.",
+    "Drift Mode is standard on the S."
+  ],
+  "variants": [
+    {
+      "name": "A 45 4MATIC+",
+      "years": "2019–",
+      "power": "387 PS",
+      "note": "480 Nm, 250 km/h"
+    },
+    {
+      "name": "A 45 S 4MATIC+",
+      "years": "2019–",
+      "power": "421 PS",
+      "note": "500 Nm, 270 km/h"
+    },
+    {
+      "name": "CLA 45 S 4MATIC+",
+      "years": "2019–",
+      "power": "421 PS",
+      "note": "Four-door coupé, 0–100 km/h in 4.0 s"
+    },
+    {
+      "name": "A 45 S Final Edition",
+      "years": "2026",
+      "power": "421 PS",
+      "note": "Run-out model"
+    }
+  ],
+  "facts": [
+    {
+      "title": "421 PS from 2.0 L",
+      "text": "That is 211 PS per litre."
+    },
+    {
+      "title": "Hand-built",
+      "text": "Built in Affalterbach."
+    },
+    {
+      "title": "Drift Mode",
+      "text": "Standard on the A 45 S."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ADAC: Mercedes-AMG A 45 S Final Edition data",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/a-klasse/177-facelift/352003/"
+    },
+    {
+      "label": "auto motor und sport: Mercedes-AMG A 45 (2019) with up to 421 PS",
+      "url": "https://www.auto-motor-und-sport.de/neuheiten/mercedes-amg-a-klasse-a-45-2019/"
+    },
+    {
+      "label": "Wikipedia: Mercedes-Benz A-Class (W177)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_A-Class_(W177)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

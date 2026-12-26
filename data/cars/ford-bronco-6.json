@@ -1,0 +1,133 @@
+{
+  "make": "Ford",
+  "model": "Bronco (6th gen)",
+  "slug": "bronco-6",
+  "generation": "Sixth generation",
+  "years": "2021–",
+  "year_start": 2021,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "USA",
+  "category": "Off-roader",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "4WD",
+    "Off-road"
+  ],
+  "tagline": "Ford's answer to the Wrangler, with removable doors and roof; as the Raptor, a 418 hp twin-turbo V6 and long-travel suspension.",
+  "specs": {
+    "engine": "3.0 L twin-turbo V6 (EcoBoost)",
+    "config": "V6",
+    "power": {
+      "hp": 418,
+      "rpm": "5,750"
+    },
+    "torque": {
+      "lbft": 440
+    },
+    "transmission": "10-speed automatic",
+    "drivetrain": "4WD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Ford's US figures for the 2026 Bronco Raptor.",
+  "value": {
+    "eur": 75000,
+    "as_of": "2026",
+    "note": "Approximate US starting price of a Bronco Raptor converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Ford Bronco Raptor.jpg",
+    "by": "UltraTech66",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Ford Bronco Raptor 2024 au SIAM 2024.jpg",
+      "by": "Bull-Doser",
+      "lic": "Public domain"
+    },
+    {
+      "file": "2021 Ford Bronco Big Bend, Front Right, 07-11-2021.jpg",
+      "by": "SsmIntrigue",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 Ford Bronco Raptor in Bold Colors (53519776736).jpg",
+      "by": "crudmucosa",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Bronco name returned in 2020 after 24 years away, as a two- or four-door off-roader.",
+    "Doors and roof can be removed.",
+    "For 2027 Ford replaced the 2.7-litre V6 with a 380 hp version of the Raptor's 3.0-litre engine."
+  ],
+  "engineering": [
+    "The Raptor uses FOX Live Valve dampers.",
+    "G.O.A.T. drive modes adjust the 4x4 system for different terrain.",
+    "Only the Raptor got the 418 hp tune."
+  ],
+  "variants": [
+    {
+      "name": "Bronco 2.3 EcoBoost",
+      "years": "2021–",
+      "power": "275–300 hp",
+      "note": "Four-cylinder, figure depends on year and market"
+    },
+    {
+      "name": "Bronco 2.7 EcoBoost",
+      "years": "2021–2026",
+      "power": "330 hp",
+      "note": "Twin-turbo V6"
+    },
+    {
+      "name": "Bronco 3.0 (non-Raptor)",
+      "years": "2027–",
+      "power": "380 hp",
+      "note": "Replaces the 2.7"
+    },
+    {
+      "name": "Bronco Raptor",
+      "years": "2022–",
+      "power": "418 hp",
+      "note": "Long-travel suspension"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Comeback",
+      "text": "The Bronco returned for 2021 after a 24-year break."
+    },
+    {
+      "title": "Removable doors",
+      "text": "Both doors and roof come off."
+    },
+    {
+      "title": "Raptor power",
+      "text": "418 hp from a 3.0-litre twin-turbo V6."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ford Canada: 2026 Bronco Raptor",
+      "url": "https://www.ford.ca/suvs/bronco/models/bronco-raptor/"
+    },
+    {
+      "label": "Motor1: 2027 Ford Bronco gets the Raptor's V6",
+      "url": "https://motor1.com/news/811906/2027-ford-bronco-adds-raptor/"
+    },
+    {
+      "label": "Wikipedia: Ford Bronco",
+      "url": "https://en.wikipedia.org/wiki/Ford_Bronco"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

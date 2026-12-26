@@ -1,0 +1,141 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "AMG E 63 S (W213)",
+  "slug": "amg-e63-s-w213",
+  "generation": "W213 / S213",
+  "years": "2016–2023",
+  "year_start": 2016,
+  "year_end": 2023,
+  "body": "Saloon / Estate",
+  "origin": "Germany",
+  "category": "Sports saloon",
+  "tags": [
+    "V8",
+    "Twin-turbo",
+    "AWD",
+    "Drift Mode"
+  ],
+  "tagline": "612 PS, 850 Nm and all-wheel drive that can switch to rear-drive only in Drift Mode.",
+  "specs": {
+    "engine": "4.0 L twin-turbo V8 (M177)",
+    "config": "V8",
+    "displacement_cc": 3982,
+    "power": {
+      "ps": 612,
+      "rpm": "5,750–6,500"
+    },
+    "torque": {
+      "nm": 850,
+      "rpm": "2,500–4,500"
+    },
+    "transmission": "9-speed AMG Speedshift MCT",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 3.4,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Mercedes-AMG's figures for the E 63 S saloon. With the AMG Driver's Package, top speed rises to 300 km/h (estate 290 km/h).",
+  "value": {
+    "eur": 60000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a used E 63 S in Germany."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2018 Mercedes-AMG E 63 S Premium 4MATIC 4.0 Front.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Mercedes-AMG E 63 S 4MATIC+ (W213) FL IMG 3422.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mercedes-AMG E 63 S 4MATIC+ (W213) FL IMG 3425.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Mercedes-AMG E 63 S 4MATIC (S213) FL IMG 5246.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The W213 E 63 arrived in 2016 with 4MATIC+ all-wheel drive as standard.",
+    "It came as a saloon and as an estate (S213).",
+    "Mercedes said it was the most powerful E-Class yet."
+  ],
+  "engineering": [
+    "4MATIC+ varies the torque split between the axles.",
+    "Drift Mode, on the S only, sends all the power to the rear wheels.",
+    "The nine-speed MCT uses a wet start-off clutch instead of a torque converter."
+  ],
+  "variants": [
+    {
+      "name": "E 63 4MATIC+",
+      "years": "2016–2023",
+      "power": "571 PS",
+      "note": "750 Nm, 0–100 km/h in 3.5 s"
+    },
+    {
+      "name": "E 63 S 4MATIC+",
+      "years": "2016–2023",
+      "power": "612 PS",
+      "note": "850 Nm, Drift Mode"
+    },
+    {
+      "name": "E 63 S Estate",
+      "years": "2017–2023",
+      "power": "612 PS",
+      "note": "0–100 km/h in 3.5 s"
+    },
+    {
+      "name": "CLS 63 AMG (W218)",
+      "years": "2011–2017",
+      "power": "525–585 PS",
+      "note": "Related four-door coupé",
+      "link": "/mercedes-benz/cls-63-amg-w218/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Drift Mode",
+      "text": "Turns the AWD car into a rear-driver."
+    },
+    {
+      "title": "Super estate",
+      "text": "The estate does 0–100 km/h in 3.5 s."
+    },
+    {
+      "title": "300 km/h",
+      "text": "With the Driver's Package."
+    }
+  ],
+  "sources": [
+    {
+      "label": "mobile.de: Mercedes-AMG E-Class (W213/S213) data",
+      "url": "https://www.mobile.de/auto/mercedes/amg-e-klasse/2016/limousine/modell/daten-fakten/"
+    },
+    {
+      "label": "Top Gear: the new Mercedes-AMG E63 has a drift mode",
+      "url": "https://www.topgear.com/car-news/first-look/new-mercedes-amg-e63-and-it-has-a-drift-mode"
+    },
+    {
+      "label": "Wikipedia: Mercedes-Benz E-Class (W213)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W213)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

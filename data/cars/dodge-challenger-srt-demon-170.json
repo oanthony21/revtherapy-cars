@@ -1,0 +1,131 @@
+{
+  "make": "Dodge",
+  "model": "Challenger SRT Demon 170",
+  "slug": "challenger-srt-demon-170",
+  "generation": "LC",
+  "years": "2023",
+  "year_start": 2023,
+  "year_end": 2023,
+  "body": "Coupe",
+  "origin": "USA",
+  "category": "Muscle car",
+  "tags": [
+    "V8",
+    "Supercharged",
+    "RWD",
+    "E85"
+  ],
+  "tagline": "The final Hemi Challenger: 1,025 hp on E85, 0–60 mph in 1.66 s and an 8.91-second quarter mile.",
+  "specs": {
+    "engine": "6.2 L supercharged V8 (Hemi)",
+    "config": "V8",
+    "displacement_cc": 6166,
+    "power": {
+      "hp": 1025,
+      "rpm": "6,500"
+    },
+    "torque": {
+      "lbft": 945,
+      "rpm": "4,200"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_60": 1.66
+  },
+  "spec_note": "Dodge's figures on E85. On E10 pump fuel it makes 900 hp and 810 lb-ft. 0–60 mph is with a one-foot rollout on a prepared surface.",
+  "value": {
+    "eur": 130000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a Demon 170 in the US, converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Dodge Challenger SRT Demon 170, orange, front right side, Golden Super Cruise 2026-10-03.jpg",
+    "by": "Xnatedawgx",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "23 Dodge Challenger SRT Demon 170.jpg",
+      "by": "HJUdall",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Demon 170 was Dodge's seventh and final 'Last Call' special, unveiled in March 2023.",
+    "Its name refers to E85 ethanol, which is 170 proof.",
+    "Dodge capped production at 3,300 cars: 3,000 for the US and 300 for Canada."
+  ],
+  "engineering": [
+    "The engine adjusts its tune to the ethanol content it detects in the fuel.",
+    "It ran an NHRA-certified 8.91-second quarter mile at 151.17 mph, the first factory eight-second muscle car.",
+    "Dodge said it pulls 2.004 g at launch, the most of any production car."
+  ],
+  "variants": [
+    {
+      "name": "Demon 170 on E85",
+      "years": "2023",
+      "power": "1,025 hp",
+      "note": "945 lb-ft"
+    },
+    {
+      "name": "Demon 170 on E10",
+      "years": "2023",
+      "power": "900 hp",
+      "note": "810 lb-ft"
+    },
+    {
+      "name": "Challenger SRT Demon",
+      "years": "2018",
+      "power": "840 hp",
+      "note": "The original Demon"
+    },
+    {
+      "name": "Challenger SRT Hellcat",
+      "years": "2015–2023",
+      "power": "717 hp",
+      "note": "The Hellcat",
+      "link": "/dodge/challenger-srt-hellcat/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Eight-second car",
+      "text": "First factory muscle car to run the quarter mile in the eights."
+    },
+    {
+      "title": "2 g launch",
+      "text": "Dodge measured 2.004 g."
+    },
+    {
+      "title": "Final Hemi Challenger",
+      "text": "The last of the 'Last Call' specials."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Dodge: Challenger SRT Demon 170",
+      "url": "https://www.dodge.com/news/challenger-srt-demon-170-edition.html"
+    },
+    {
+      "label": "NHRA: Demon 170 debuts in Las Vegas",
+      "url": "https://nhra.com/news/2023/1-025-hp-dodge-challenger-srt-demon-170-streetcar-debuts-las-vegas"
+    },
+    {
+      "label": "Stellantis North America: Demon 170 production",
+      "url": "https://blog.stellantisnorthamerica.com/?p=12557"
+    },
+    {
+      "label": "Wikipedia: Dodge Challenger",
+      "url": "https://en.wikipedia.org/wiki/Dodge_Challenger"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

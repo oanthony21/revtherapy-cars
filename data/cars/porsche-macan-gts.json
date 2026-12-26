@@ -1,0 +1,140 @@
+{
+  "make": "Porsche",
+  "model": "Macan GTS (95B)",
+  "slug": "macan-gts",
+  "generation": "95B",
+  "years": "2021–2024",
+  "year_start": 2021,
+  "year_end": 2024,
+  "body": "SUV",
+  "origin": "Germany",
+  "category": "Performance SUV",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "AWD",
+    "PDK"
+  ],
+  "tagline": "The sportiest combustion Macan: a 440 PS twin-turbo V6 and sport air suspension.",
+  "specs": {
+    "engine": "2.9 L twin-turbo V6",
+    "config": "V6",
+    "displacement_cc": 2894,
+    "power": {
+      "ps": 440,
+      "rpm": "5,700–6,600"
+    },
+    "torque": {
+      "nm": 550,
+      "rpm": "1,900–5,600"
+    },
+    "transmission": "7-speed PDK",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 4.5,
+    "top_speed": {
+      "kmh": 272
+    },
+    "weight_kg": 1960,
+    "weight_note": "DIN unladen weight"
+  },
+  "spec_note": "Porsche's EU figures for the 2021 Macan GTS. With the Sport Chrono Package, 0–100 km/h takes 4.3 s. In Europe the petrol Macan ended in 2024; some other markets kept it longer.",
+  "value": {
+    "eur": 70000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a used Macan GTS in Germany."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Porsche Macan GTS (2021) (front three-quarter view) in Osaka.jpg",
+    "by": "Aos.1905",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "The frontview of Porsche Macan GTS (95B).jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC0"
+    },
+    {
+      "file": "Porsche Macan GTS (95B) front.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The 2021 update made the GTS the most powerful Macan in the line-up.",
+    "Power rose by 60 PS over the previous GTS.",
+    "In October 2025 Porsche launched an all-electric Macan GTS."
+  ],
+  "engineering": [
+    "The V6 has two turbochargers and 2.9 litres.",
+    "Sport air suspension is standard, stiffer than before.",
+    "The electric GTS makes up to 571 PS with launch control."
+  ],
+  "variants": [
+    {
+      "name": "Macan GTS",
+      "years": "2015–2018",
+      "power": "360 PS",
+      "note": "First GTS"
+    },
+    {
+      "name": "Macan GTS",
+      "years": "2019–2021",
+      "power": "380 PS",
+      "note": "Facelift"
+    },
+    {
+      "name": "Macan GTS",
+      "years": "2021–2024",
+      "power": "440 PS",
+      "note": "Twin-turbo 2.9 V6"
+    },
+    {
+      "name": "Macan GTS Electric",
+      "years": "2025–",
+      "power": "516 PS (571 PS overboost)",
+      "note": "955 Nm, 0–100 km/h in 3.8 s"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Most powerful petrol Macan",
+      "text": "The 2021 GTS topped the range."
+    },
+    {
+      "title": "Now electric",
+      "text": "The GTS badge moved to the electric Macan in 2025."
+    },
+    {
+      "title": "Air suspension",
+      "text": "Standard on the GTS."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Porsche Media: the new Macan GTS powertrain and performance",
+      "url": "https://media.porsche.com/mediakit/macan/en/the-new-macan/macan-macan-s-macan-gts/powertrain-and-performance"
+    },
+    {
+      "label": "Porsche: Macan GTS technical data (PDF)",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:2d37daf0-4a15-4a3b-810b-f3c4b4a72c76/PAG_MacanGTS_TD_EN.pdf"
+    },
+    {
+      "label": "Porsche Newsroom: the first electric Macan GTS",
+      "url": "https://newsroom.porsche.com/en/2025/products/porsche-macan-gts-electric-40880.html"
+    },
+    {
+      "label": "Wikipedia: Porsche Macan",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Macan"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

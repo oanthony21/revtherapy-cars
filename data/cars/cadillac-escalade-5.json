@@ -1,0 +1,135 @@
+{
+  "make": "Cadillac",
+  "model": "Escalade (5th gen)",
+  "slug": "escalade-5",
+  "generation": "Fifth generation",
+  "years": "2021–",
+  "year_start": 2021,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "USA",
+  "category": "Super SUV",
+  "tags": [
+    "V8",
+    "Supercharged",
+    "AWD",
+    "Luxury"
+  ],
+  "tagline": "America's luxury SUV icon; as the Escalade-V, a hand-built supercharged V8 with 682 hp.",
+  "specs": {
+    "engine": "6.2 L supercharged V8",
+    "config": "V8",
+    "displacement_cc": 6162,
+    "power": {
+      "hp": 682
+    },
+    "torque": {
+      "lbft": 653,
+      "rpm": "4,400"
+    },
+    "transmission": "10-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "US figures for the 2026 Escalade-V. The standard Escalade has a 420 hp, 460 lb-ft 6.2-litre V8.",
+  "value": {
+    "eur": 155000,
+    "as_of": "2026",
+    "note": "Approximate US starting price of the Escalade-V converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2021CadillacEscaladeFrontLeft.jpg",
+    "by": "2007DodgeRam",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2024 Cadillac Escalade Premium Luxury in Black Raven, front left.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Cadillac ESCALADE Sport (7BA-T1UL) front.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2021 Cadillac Escalade ESV, front 6.2.21.jpg",
+      "by": "Kevauto",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The fifth-generation Escalade arrived for 2021 with independent rear suspension and a much larger cabin.",
+    "It comes in standard and long-wheelbase ESV versions.",
+    "The 2025 update brought a 55-inch curved display across the dashboard."
+  ],
+  "engineering": [
+    "Most Escalades use a 6.2-litre V8 with Dynamic Fuel Management.",
+    "The Escalade-V adds a supercharger and comes with AWD only.",
+    "All versions use a 10-speed automatic."
+  ],
+  "variants": [
+    {
+      "name": "Escalade",
+      "years": "2021–",
+      "power": "420 hp",
+      "note": "6.2 L V8"
+    },
+    {
+      "name": "Escalade ESV",
+      "years": "2021–",
+      "power": "420 hp",
+      "note": "Long-wheelbase version"
+    },
+    {
+      "name": "Escalade-V / Escalade-V ESV",
+      "years": "2023–",
+      "power": "682 hp",
+      "note": "Supercharged V8, AWD"
+    },
+    {
+      "name": "CT5-V Blackwing",
+      "years": "2022–",
+      "power": "668 hp",
+      "note": "Cadillac's V8 saloon",
+      "link": "/cadillac/ct5-v-blackwing/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Most powerful Cadillac SUV",
+      "text": "The Escalade-V's supercharged V8 makes 682 hp."
+    },
+    {
+      "title": "Curved screen",
+      "text": "A 55-inch display spans the dashboard."
+    },
+    {
+      "title": "Two lengths",
+      "text": "Standard and ESV long-wheelbase."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cadillac: Escalade specs",
+      "url": "https://www.cadillac.com/suvs/escalade/specs"
+    },
+    {
+      "label": "Kelley Blue Book: 2026 Cadillac Escalade specs",
+      "url": "https://www.kbb.com/cadillac/escalade/2026/specs/"
+    },
+    {
+      "label": "Wikipedia: Cadillac Escalade",
+      "url": "https://en.wikipedia.org/wiki/Cadillac_Escalade"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

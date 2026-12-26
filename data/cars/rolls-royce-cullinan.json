@@ -1,0 +1,141 @@
+{
+  "make": "Rolls-Royce",
+  "model": "Cullinan",
+  "slug": "cullinan",
+  "generation": "RR31",
+  "years": "2018–",
+  "year_start": 2018,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "United Kingdom",
+  "category": "Super SUV",
+  "tags": [
+    "V12",
+    "Twin-turbo",
+    "AWD",
+    "Luxury"
+  ],
+  "tagline": "Rolls-Royce's first SUV, and now its best-seller, with the same 6.75-litre V12 as the Ghost.",
+  "specs": {
+    "engine": "6.75 L twin-turbo V12",
+    "config": "V12",
+    "displacement_cc": 6749,
+    "power": {
+      "ps": 571,
+      "rpm": "5,000"
+    },
+    "torque": {
+      "nm": 850,
+      "rpm": "1,600"
+    },
+    "transmission": "8-speed automatic",
+    "drivetrain": "AWD",
+    "layout": "Front engine",
+    "zero_to_100": 5.2,
+    "top_speed": {
+      "kmh": 250,
+      "limited": true
+    }
+  },
+  "spec_note": "Figures for the standard Cullinan. The Black Badge makes 600 PS and 900 Nm (0–100 km/h in 4.9 s for the Series II, per ADAC).",
+  "value": {
+    "eur": 340000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a new Cullinan in Europe."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2019 Rolls-Royce Cullinan in Arctic White, front left.jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "2023 Rolls-Royce Cullinan in light blue, front left.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "2024 Rolls-Royce Cullinan V12 - 6749cc 6.75 (571PS) Petrol - Salamanca Blue - 01-2025, Front.jpg",
+      "by": "Harvey Bold",
+      "lic": "CC0"
+    },
+    {
+      "file": "2019 Rolls-Royce Cullinan V12 Automatic 6.75 Rear.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Cullinan was revealed in 2018 and named after the largest gem-quality diamond ever found.",
+    "It became the top-selling Rolls-Royce, and in some markets the Black Badge version makes up around half of sales.",
+    "A Series II update came in 2024."
+  ],
+  "engineering": [
+    "It shares its aluminium architecture and V12 with the Ghost and Phantom.",
+    "The Black Badge adds power, torque and a louder exhaust.",
+    "Top speed is limited to 250 km/h."
+  ],
+  "variants": [
+    {
+      "name": "Cullinan",
+      "years": "2018–2024",
+      "power": "571 PS",
+      "note": "Original"
+    },
+    {
+      "name": "Cullinan Black Badge",
+      "years": "2019–",
+      "power": "600 PS",
+      "note": "900 Nm, darker trim"
+    },
+    {
+      "name": "Cullinan Series II",
+      "years": "2024–",
+      "power": "571 PS",
+      "note": "Facelift"
+    },
+    {
+      "name": "Ghost (2nd gen)",
+      "years": "2020–",
+      "power": "571 PS",
+      "note": "The saloon sibling",
+      "link": "/rolls-royce/ghost-2/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Named after a diamond",
+      "text": "The Cullinan diamond was found in South Africa in 1905."
+    },
+    {
+      "title": "Best-seller",
+      "text": "It is the top-selling Rolls-Royce."
+    },
+    {
+      "title": "Black Badge",
+      "text": "The darker, more powerful version sells strongly."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ADAC: Rolls-Royce Cullinan Black Badge Series II data",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/rolls-royce/cullinan/series-ii-facelift/346691/"
+    },
+    {
+      "label": "CAR magazine: Cullinan Black Badge Series II review",
+      "url": "https://carmagazine.co.uk/car-reviews/rolls-royce/cullinan-black-badge"
+    },
+    {
+      "label": "Wikipedia: Rolls-Royce Cullinan",
+      "url": "https://en.wikipedia.org/wiki/Rolls-Royce_Cullinan"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

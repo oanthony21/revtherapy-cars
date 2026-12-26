@@ -1,0 +1,140 @@
+{
+  "make": "Chevrolet",
+  "model": "Corvette ZR1 (C7)",
+  "slug": "corvette-zr1-c7",
+  "generation": "C7",
+  "years": "2019",
+  "year_start": 2019,
+  "year_end": 2019,
+  "body": "Coupe / Convertible",
+  "origin": "USA",
+  "category": "Sports car",
+  "tags": [
+    "V8",
+    "Supercharged",
+    "RWD",
+    "Manual"
+  ],
+  "tagline": "The last front-engine Corvette king: 755 hp, 212 mph and a huge optional rear wing.",
+  "specs": {
+    "engine": "6.2 L supercharged V8 (LT5)",
+    "config": "V8",
+    "displacement_cc": 6162,
+    "power": {
+      "hp": 755,
+      "rpm": "6,300"
+    },
+    "torque": {
+      "lbft": 715,
+      "rpm": "4,400"
+    },
+    "transmission": "7-speed manual (8-speed automatic optional)",
+    "drivetrain": "RWD",
+    "layout": "Front engine",
+    "zero_to_60": 2.85,
+    "top_speed": {
+      "mph": 212
+    }
+  },
+  "spec_note": "Chevrolet's figures for the 2019 ZR1. 0–60 mph is with the automatic.",
+  "value": {
+    "eur": 120000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a C7 ZR1 in the US, converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Corvette ZR1 Roadster NYIAS 2018.jpg",
+    "by": "Aab254",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Corvette ZR1 at the New York International Auto Show NYIAS (27453368428).jpg",
+      "by": "Nan Palmero",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Corvette ZR1 at the New York International Auto Show NYIAS (27453369568).jpg",
+      "by": "Nan Palmero",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "2018Indy500PaceCar.jpg",
+      "by": "Doctorindy",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The ZR1 returned for 2019 as the most powerful production Corvette yet.",
+    "It was built for one model year only.",
+    "Chevrolet built 2,953: 2,441 coupés and 512 convertibles."
+  ],
+  "engineering": [
+    "The LT5's supercharger is 52% larger than the Z06's.",
+    "It was GM's first engine with both port and direct injection.",
+    "The optional High Wing can generate up to 950 lb of downforce."
+  ],
+  "variants": [
+    {
+      "name": "ZR1 coupé",
+      "years": "2019",
+      "power": "755 hp",
+      "note": "2,441 built"
+    },
+    {
+      "name": "ZR1 convertible",
+      "years": "2019",
+      "power": "755 hp",
+      "note": "512 built"
+    },
+    {
+      "name": "Corvette Z06 (C7)",
+      "years": "2015–2019",
+      "power": "650 hp",
+      "note": "The C7 below it"
+    },
+    {
+      "name": "Corvette Z06 (C6)",
+      "years": "2006–2013",
+      "power": "505 hp",
+      "note": "An earlier Z06",
+      "link": "/chevrolet/corvette-z06-c6/"
+    }
+  ],
+  "facts": [
+    {
+      "title": "212 mph",
+      "text": "The fastest production Corvette at the time."
+    },
+    {
+      "title": "One year only",
+      "text": "Built for 2019 only."
+    },
+    {
+      "title": "Dual injection",
+      "text": "A first for GM."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hagerty: Review, 2019 Corvette ZR1",
+      "url": "https://www.hagerty.com/media/?p=4444"
+    },
+    {
+      "label": "CarBuzz (via AOL): C7 ZR1 specs and production numbers",
+      "url": "https://www.aol.com/articles/c7-corvette-zr1-specs-most-143011884.html"
+    },
+    {
+      "label": "Wikipedia: Chevrolet Corvette (C7)",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C7)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

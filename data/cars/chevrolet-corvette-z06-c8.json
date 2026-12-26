@@ -1,0 +1,126 @@
+{
+  "make": "Chevrolet",
+  "model": "Corvette Z06 (C8)",
+  "slug": "corvette-z06-c8",
+  "generation": "C8",
+  "years": "2023–",
+  "year_start": 2023,
+  "year_end": null,
+  "body": "Coupe / Convertible",
+  "origin": "USA",
+  "category": "Sports car",
+  "tags": [
+    "V8",
+    "Naturally aspirated",
+    "Flat-plane crank",
+    "Mid-engine",
+    "RWD"
+  ],
+  "tagline": "A 5.5-litre flat-plane V8 that makes 670 hp at 8,400 rpm: GM calls it the most powerful naturally aspirated production V8 ever.",
+  "specs": {
+    "engine": "5.5 L naturally aspirated V8 (LT6), flat-plane crank",
+    "config": "V8",
+    "displacement_cc": 5463,
+    "power": {
+      "hp": 670,
+      "rpm": "8,400"
+    },
+    "torque": {
+      "lbft": 460,
+      "rpm": "6,300"
+    },
+    "redline": "8,600",
+    "transmission": "8-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_60": 2.6
+  },
+  "spec_note": "Chevrolet's US figures. 0–60 mph is with the Z07 package (2.7 s without).",
+  "value": {
+    "eur": 120000,
+    "as_of": "2026",
+    "note": "Rough market estimate, 2026. for a new Z06 in the US, converted to euros."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Chevrolet Corvette Z06.jpg",
+    "by": "UltraTech66",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2022 Cleveland Auto Show (51939507844).jpg",
+      "by": "Erik Drost",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "2023 Cleveland Auto Show (52789835071).jpg",
+      "by": "Erik Drost",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "2023 Cleveland Auto Show (52790233510).jpg",
+      "by": "Erik Drost",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The mid-engine Z06 arrived for 2023 with an engine related to the C8.R race car's.",
+    "Its track is 3.6 inches wider than the Stingray's to fit 345-section rear tyres.",
+    "The Z07 package adds aero and carbon-ceramic brakes, and optional carbon-fibre wheels."
+  ],
+  "engineering": [
+    "The LT6 has a flat-plane crankshaft and dual overhead cams, a first for a Corvette V8.",
+    "It revs to 8,600 rpm, 2,100 rpm higher than the Stingray.",
+    "Engineers spent two years tuning the exhaust note."
+  ],
+  "variants": [
+    {
+      "name": "Z06",
+      "years": "2023–",
+      "power": "670 hp",
+      "note": "0–60 mph in 2.7 s"
+    },
+    {
+      "name": "Z06 with Z07 package",
+      "years": "2023–",
+      "power": "670 hp",
+      "note": "Aero and carbon brakes, 0–60 mph in 2.6 s"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Flat-plane V8",
+      "text": "The first flat-plane-crank Corvette engine."
+    },
+    {
+      "title": "8,600 rpm",
+      "text": "It revs like a Ferrari V8."
+    },
+    {
+      "title": "Race-car roots",
+      "text": "Developed alongside the C8.R."
+    }
+  ],
+  "sources": [
+    {
+      "label": "GM News: 2023 Corvette Z06",
+      "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2021/oct/1026-corvette-z06.html"
+    },
+    {
+      "label": "Hagerty: 2023 Corvette Z06 arrives",
+      "url": "https://www.hagerty.com/media/?p=179871"
+    },
+    {
+      "label": "Wikipedia: Chevrolet Corvette (C8)",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}

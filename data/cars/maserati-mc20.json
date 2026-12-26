@@ -1,0 +1,138 @@
+{
+  "make": "Maserati",
+  "model": "MC20",
+  "slug": "mc20",
+  "generation": "M240",
+  "years": "2020–2025",
+  "year_start": 2020,
+  "year_end": 2025,
+  "body": "Coupe / Spider",
+  "origin": "Italy",
+  "category": "Supercar",
+  "tags": [
+    "V6",
+    "Twin-turbo",
+    "Mid-engine",
+    "RWD"
+  ],
+  "tagline": "Maserati's comeback supercar: a carbon tub and a 630 CV V6 with Formula 1-style pre-chamber ignition.",
+  "specs": {
+    "engine": "3.0 L twin-turbo V6 (Nettuno)",
+    "config": "V6",
+    "displacement_cc": 2992,
+    "power": {
+      "ps": 630,
+      "rpm": "7,500"
+    },
+    "torque": {
+      "nm": 730,
+      "rpm": "3,000–5,500"
+    },
+    "transmission": "8-speed dual-clutch",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 2.9,
+    "top_speed": {
+      "kmh": 325,
+      "plus": true
+    }
+  },
+  "spec_note": "Maserati's figures for the MC20 coupé (2020). From 2025 the car is sold as the MCPura, with the same 630 CV but 720 Nm quoted.",
+  "value": {
+    "eur": 240000,
+    "as_of": "2026",
+    "note": "Approximate new price of an MC20 in Italy before the 2025 rename."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Maserati MC20 in Digital Mint, front right.jpg",
+    "by": "Mr.choppers",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "Maserati MC20 (7BA-MC30) front.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2022 Maserati MC20.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2022 Maserati MC20 2.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "MC20 stands for Maserati Corse 2020. It was the brand's first new supercar since the MC12 and marked its return to racing.",
+    "It uses a carbon-fibre monocoque and weighs under 1,500 kg, giving Maserati a power-to-weight ratio of 2.33 kg per CV.",
+    "In July 2025 Maserati gave the car a light facelift and renamed it MCPura, keeping the engine unchanged."
+  ],
+  "engineering": [
+    "The Nettuno V6 was designed and built by Maserati in Modena. It has two spark plugs per cylinder: one fires inside a small pre-chamber, a solution taken from Formula 1.",
+    "The engine makes 210 CV per litre and revs to 8,000 rpm.",
+    "A front-axle lift raises the nose by 50 mm at up to 40 km/h."
+  ],
+  "variants": [
+    {
+      "name": "MC20 coupé",
+      "years": "2020–2025",
+      "power": "630 CV",
+      "note": "Butterfly doors, carbon tub"
+    },
+    {
+      "name": "MC20 Cielo",
+      "years": "2022–2025",
+      "power": "630 CV",
+      "note": "Spider with a glass roof that can turn opaque"
+    },
+    {
+      "name": "MCPura / MCPura Cielo",
+      "years": "2025–",
+      "power": "630 CV",
+      "note": "The renamed, lightly facelifted MC20"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Made in Modena",
+      "text": "Maserati designed, developed and builds the Nettuno V6 itself."
+    },
+    {
+      "title": "F1 ignition",
+      "text": "Pre-chamber combustion came from Formula 1 and was a first for a road engine."
+    },
+    {
+      "title": "Renamed, not replaced",
+      "text": "The 2025 MCPura is the same car under a new name."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Stellantis Media: Maserati MC20, the brand's new super sports car",
+      "url": "https://www.media.stellantis.com/uk-en/maserati/press/maserati-mc20-the-brands-new-super-sports-car"
+    },
+    {
+      "label": "Stellantis Media: Maserati presents Nettuno",
+      "url": "https://www.media.stellantis.com/uk-en/maserati-corse/press/maserati-presents-nettuno-the-new-100-maserati-engine-that-adopts-f1-technology-for-a-road-car"
+    },
+    {
+      "label": "Stellantis Media: Maserati MCPURA debuts at Goodwood",
+      "url": "https://www.media.stellantis.com/uk-en/maserati/press/maserati-mcpura-the-essence-of-performance-debuts-at-goodwood"
+    },
+    {
+      "label": "Wikipedia: Maserati MC20",
+      "url": "https://en.wikipedia.org/wiki/Maserati_MC20"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-26"
+}
