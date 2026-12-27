@@ -1,0 +1,147 @@
+{
+  "make": "Hyundai",
+  "model": "i20",
+  "slug": "i20",
+  "generation": "Third generation",
+  "years": "2020–",
+  "year_start": 2020,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "South Korea",
+  "category": "City car",
+  "tags": [
+    "Turbo",
+    "Three-cylinder",
+    "Mild hybrid",
+    "FWD"
+  ],
+  "tagline": "Hyundai's sharp-looking supermini, with a turbo three-cylinder.",
+  "specs": {
+    "engine": "1.0 L turbo three-cylinder, 48 V mild hybrid (T-GDi)",
+    "config": "Inline-3",
+    "displacement_cc": 998,
+    "power": {
+      "ps": 100
+    },
+    "torque": {
+      "nm": 172
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 10.4,
+    "top_speed": {
+      "kmh": 188
+    }
+  },
+  "spec_note": "Figures for the i20 1.0 T-GDi 100 PS manual (Hyundai, via Autotijd and Auto Express).",
+  "value": {
+    "eur": 15950,
+    "as_of": "2026",
+    "note": "French starting price for the 1.2 MPi 84 Intuitive, per euromotor.fr, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Hyundai i20 (BC3) IMG 3917.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Hyundai i20 (BC3) IMG 3541.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2020 Hyundai i20 1.2 MPI (BC3).jpg",
+      "by": "Rutger van der Maar",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Hyundai i20 (BC3) IMG 3911.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The third i20 launched in 2020 with a much bolder design.",
+    "A 2023 facelift brought new bumpers and more tech.",
+    "For 2026, Italy and Spain switched to a single 90 PS 1.0 turbo."
+  ],
+  "engineering": [
+    "The 1.0 T-GDi turbo three-cylinder makes 172 Nm.",
+    "A 48 V mild-hybrid system is offered on the turbo.",
+    "The i20 N hot hatch (204 PS) ended production in 2024."
+  ],
+  "variants": [
+    {
+      "name": "i20 1.2 MPi",
+      "years": "2020–",
+      "power": "84 PS",
+      "note": "Entry engine"
+    },
+    {
+      "name": "i20 1.0 T-GDi 90",
+      "years": "2026–",
+      "power": "90 PS",
+      "note": "Some markets"
+    },
+    {
+      "name": "i20 1.0 T-GDi 100",
+      "years": "2020–",
+      "power": "100 PS",
+      "note": "Manual or DCT"
+    },
+    {
+      "name": "i20 N Line S",
+      "years": "2023–",
+      "power": "120 PS",
+      "note": "Sportier trim"
+    },
+    {
+      "name": "i20 N",
+      "years": "2021–2024",
+      "power": "204 PS",
+      "note": "Hot hatch"
+    }
+  ],
+  "facts": [
+    {
+      "title": "172 Nm",
+      "text": "From the 1.0 turbo."
+    },
+    {
+      "title": "BOSE",
+      "text": "Optional eight-speaker sound."
+    },
+    {
+      "title": "2020 design",
+      "text": "Its zig-zag style still stands out."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Autotijd: Hyundai i20 2026",
+      "url": "https://autotijd.be/fr/fiches-techniques/hyundai/i20"
+    },
+    {
+      "label": "Euromotor: Hyundai i20 2026 prices",
+      "url": "https://euromotor.fr/blog/hyundai-i20-2026-prix-fiche-technique-avis/"
+    },
+    {
+      "label": "Motor.es: i20 2026 changes",
+      "url": "https://www.motor.es/noticias/precio-hyundai-i20-2026-2026111886.html"
+    },
+    {
+      "label": "Wikipedia: Hyundai i20",
+      "url": "https://en.wikipedia.org/wiki/Hyundai_i20"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

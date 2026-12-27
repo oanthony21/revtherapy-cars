@@ -1,0 +1,141 @@
+{
+  "make": "SEAT",
+  "model": "Arona",
+  "slug": "arona",
+  "generation": "First generation",
+  "years": "2017–",
+  "year_start": 2017,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "Spain",
+  "category": "Compact SUV",
+  "tags": [
+    "Turbo",
+    "Three-cylinder",
+    "FWD"
+  ],
+  "tagline": "The SUV version of the Ibiza, built in Martorell and refreshed for 2026.",
+  "specs": {
+    "engine": "1.0 L turbo three-cylinder (TSI 115)",
+    "config": "Inline-3",
+    "displacement_cc": 999,
+    "power": {
+      "ps": 115,
+      "rpm": "5,500"
+    },
+    "torque": {
+      "nm": 200
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 9.9,
+    "top_speed": {
+      "kmh": 195
+    }
+  },
+  "spec_note": "Figures for the Arona 1.0 TSI 115 manual (Auto Express, Auto-Data).",
+  "value": {
+    "eur": 23060,
+    "as_of": "2026",
+    "note": "Spanish list price for the 1.0 TSI 95 Arona+, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "SEAT Arona Facelift IMG 5641.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2021 Seat Arona FR.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2021 Seat Arona FR Red Edition.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2021 Seat Arona.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Arona launched in 2017 on the Ibiza's MQB-A0 platform.",
+    "SEAT designs, develops and builds it in Martorell, Spain.",
+    "The 2026 update brought LED lights across the range and new wheels and colours."
+  ],
+  "engineering": [
+    "Engines: 1.0 TSI 95, 1.0 TSI 115, and a four-cylinder 1.5 TSI 150.",
+    "The 1.0 TSI 115 with DSG reaches 100 km/h in 8.3 s, per SEAT Spain.",
+    "No hybrid or electric version is offered."
+  ],
+  "variants": [
+    {
+      "name": "Arona 1.0 TSI 95",
+      "years": "2017–",
+      "power": "95 PS",
+      "note": "Manual"
+    },
+    {
+      "name": "Arona 1.0 TSI 115",
+      "years": "2017–",
+      "power": "115 PS",
+      "note": "Manual or DSG"
+    },
+    {
+      "name": "Arona 1.5 TSI 150",
+      "years": "2017–",
+      "power": "150 PS",
+      "note": "DSG"
+    },
+    {
+      "name": "SEAT Ibiza",
+      "years": "2017–",
+      "power": "80–150 PS",
+      "note": "Hatchback sister"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Martorell",
+      "text": "Built near Barcelona."
+    },
+    {
+      "title": "400 litres",
+      "text": "Boot space."
+    },
+    {
+      "title": "4.16 m",
+      "text": "Compact SUV size."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Motor1 Spain: SEAT Arona 2026",
+      "url": "https://es.motor1.com/news/777525/seat-arona-2026-precios-equipamientos/"
+    },
+    {
+      "label": "Auto Express: Arona 1.0 TSI 115 FR",
+      "url": "https://www.autoexpress.co.uk/seat/arona/prices-specs/109996/1.0-tsi-115-fr-5dr"
+    },
+    {
+      "label": "km77: SEAT Arona 2026",
+      "url": "https://www.km77.com/coches/seat/arona/informacion"
+    },
+    {
+      "label": "Wikipedia: SEAT Arona",
+      "url": "https://en.wikipedia.org/wiki/SEAT_Arona"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

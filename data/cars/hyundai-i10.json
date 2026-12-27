@@ -1,0 +1,142 @@
+{
+  "make": "Hyundai",
+  "model": "i10",
+  "slug": "i10",
+  "generation": "Third generation",
+  "years": "2019–",
+  "year_start": 2019,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "South Korea",
+  "category": "City car",
+  "tags": [
+    "Three-cylinder",
+    "FWD",
+    "Budget"
+  ],
+  "tagline": "A tiny, sensible city car with an optional 90 PS turbo for the N Line.",
+  "specs": {
+    "engine": "1.0 L three-cylinder (1.0 MPi)",
+    "config": "Inline-3",
+    "displacement_cc": 998,
+    "power": {
+      "ps": 63,
+      "rpm": "5,500"
+    },
+    "torque": {
+      "nm": 93,
+      "rpm": "3,750"
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 15.6,
+    "top_speed": {
+      "mph": 88
+    }
+  },
+  "spec_note": "Hyundai UK's figures for the i10 1.0 63 PS manual (0–62 mph and top speed in mph).",
+  "value": {
+    "eur": 18600,
+    "as_of": "2026",
+    "note": "French list price for the 1.0 63 ECO Intuitive, April 2024 tariff."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2022 Hyundai i10 SE Connect MPi 1.0 Front.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Hyundai i10 (LA) Sindelfingen 2020 IMG 2375.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Hyundai i10 (LA) at IAA 2019 IMG 0687.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Hyundai i10 (48813787728).jpg",
+      "by": "Rutger van der Maar from Leiden, The Netherlands",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The third i10 arrived in 2019, designed and built in Europe.",
+    "It was updated in 2023 with new lights and more equipment.",
+    "It is one of the few A-segment cars still sold in Europe."
+  ],
+  "engineering": [
+    "The base engine is a 63 PS 1.0 three-cylinder; a 79 PS 1.2 four-cylinder is also offered.",
+    "The N Line gets a 90 PS 1.0 turbo with 171 Nm.",
+    "A five-speed automated manual is available."
+  ],
+  "variants": [
+    {
+      "name": "i10 1.0 MPi",
+      "years": "2019–",
+      "power": "63 PS",
+      "note": "Entry engine"
+    },
+    {
+      "name": "i10 1.2 MPi",
+      "years": "2019–",
+      "power": "79 PS",
+      "note": "Four-cylinder"
+    },
+    {
+      "name": "i10 N Line 1.0 T-GDi",
+      "years": "2020–",
+      "power": "90 PS",
+      "note": "0–100 km/h in 11.4 s"
+    },
+    {
+      "name": "Kia Picanto",
+      "years": "2017–",
+      "power": "68 PS",
+      "note": "Cousin"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Europe-built",
+      "text": "Made in Hyundai's Turkish plant for Europe."
+    },
+    {
+      "title": "Three engines",
+      "text": "Two NA, one turbo."
+    },
+    {
+      "title": "N Line",
+      "text": "Sporty look and turbo engine."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hyundai UK: i10 technical specification",
+      "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/i10_Tech_Specpdf"
+    },
+    {
+      "label": "Hyundai France: i10 equipment",
+      "url": "https://www.hyundai.com/fr/fr/modeles/i10/equipements.html"
+    },
+    {
+      "label": "L'argus: i10 1.0 63 ECO Intuitive",
+      "url": "https://www.largus.fr/fiche-technique/Hyundai/I10/III/2025/Berline+5+Portes/10+63ch+ECO+Intuitive-2859415.html"
+    },
+    {
+      "label": "Wikipedia: Hyundai i10",
+      "url": "https://en.wikipedia.org/wiki/Hyundai_i10"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,138 @@
+{
+  "make": "Nissan",
+  "model": "Juke",
+  "slug": "juke",
+  "generation": "Second generation (F16)",
+  "years": "2019–",
+  "year_start": 2019,
+  "year_end": null,
+  "body": "Crossover",
+  "origin": "Japan",
+  "category": "Compact SUV",
+  "tags": [
+    "Turbo",
+    "Three-cylinder",
+    "FWD",
+    "Full hybrid available"
+  ],
+  "tagline": "The funky-looking crossover that started the small-SUV boom, now in its second generation.",
+  "specs": {
+    "engine": "1.0 L DIG-T turbo three-cylinder",
+    "config": "Inline-3",
+    "displacement_cc": 999,
+    "power": {
+      "ps": 114
+    },
+    "transmission": "7-speed dual-clutch (DCT)",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 11.8,
+    "top_speed": {
+      "kmh": 180
+    }
+  },
+  "spec_note": "Figures for the Juke 1.0 DIG-T 114 DCT7 (2026).",
+  "value": {
+    "eur": 25750,
+    "as_of": "2026",
+    "note": "French list price for the DIG-T 114 Acenta, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2019 Nissan Juke Tekna+ 1.0 Front.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2020 Nissan Juke Tekna DIG-T - 999cc 1.0 (117PS) Petrol - Flame Red - 05-2024, Front.jpg",
+      "by": "Harvey Bold",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "Nissan Juke (F16) IMG 3330.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Nissan Juke (F16) IMG 4292.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second Juke arrived in 2019, bigger and more grown-up than the original.",
+    "It shares the CMF-B platform with the Renault Captur and Clio.",
+    "A full hybrid joined in 2022."
+  ],
+  "engineering": [
+    "The DIG-T 114 comes with a 6-speed manual or 7-speed DCT.",
+    "The Hybrid 143 uses Renault's E-Tech system with a 1.6 L engine.",
+    "The hybrid reaches 100 km/h in 10.1 s."
+  ],
+  "variants": [
+    {
+      "name": "Juke DIG-T 114",
+      "years": "2019–",
+      "power": "114 PS",
+      "note": "Manual or DCT"
+    },
+    {
+      "name": "Juke Hybrid 143",
+      "years": "2022–",
+      "power": "143 PS",
+      "note": "Full hybrid"
+    },
+    {
+      "name": "Juke (1st gen)",
+      "years": "2010–2019",
+      "power": "94–218 PS",
+      "note": "The original"
+    },
+    {
+      "name": "Renault Captur",
+      "years": "2019–",
+      "power": "90–160 PS",
+      "note": "Platform sister"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Trendsetter",
+      "text": "The first Juke kick-started the small-SUV class."
+    },
+    {
+      "title": "E-Tech inside",
+      "text": "The hybrid uses Renault hardware."
+    },
+    {
+      "title": "CMF-B",
+      "text": "Shared with Captur and Clio."
+    }
+  ],
+  "sources": [
+    {
+      "label": "L'argus: Nissan Juke new prices",
+      "url": "https://www.largus.fr/prix-du-neuf/nissan/juke.html"
+    },
+    {
+      "label": "Auto-Selection: Juke DIG-T 114 DCT7",
+      "url": "https://www.auto-selection.com/fiche-technique/nissan/juke/2025/10-dig-t-114ch-n-connecta-dct7-2026-2975524"
+    },
+    {
+      "label": "Motor1 Spain: Juke Hybrid 143",
+      "url": "https://es.motor1.com/news/784366/nissan-juke-hybrid-143cv-oferta/"
+    },
+    {
+      "label": "Wikipedia: Nissan Juke",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Juke"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

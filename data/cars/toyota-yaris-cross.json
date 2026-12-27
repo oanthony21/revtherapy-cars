@@ -1,0 +1,149 @@
+{
+  "make": "Toyota",
+  "model": "Yaris Cross",
+  "slug": "yaris-cross",
+  "generation": "First generation",
+  "years": "2021–",
+  "year_start": 2021,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "Japan",
+  "category": "Compact SUV",
+  "tags": [
+    "Full hybrid",
+    "FWD",
+    "AWD available",
+    "Made in France"
+  ],
+  "tagline": "Toyota's best-seller in Europe: a small hybrid SUV built in France.",
+  "specs": {
+    "engine": "1.5 L three-cylinder full hybrid (Hybrid 116)",
+    "config": "Inline-3",
+    "displacement_cc": 1490,
+    "power": {
+      "ps": 116
+    },
+    "torque": {
+      "nm": 141
+    },
+    "transmission": "e-CVT",
+    "drivetrain": "FWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Toyota France's figures for the 2026 Hybrid 116. Toyota quotes 0–100 km/h in 10.7–11.3 s across the range.",
+  "value": {
+    "eur": 29500,
+    "as_of": "2026",
+    "note": "French list price for the Hybrid 116 Dynamic after the 2026 facelift."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Toyota Yaris Cross Hybrid (XP210, 2026) IMG 8468.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Toyota Yaris Cross Hybrid (XP210, 2026) IMG 8446.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Toyota Yaris Cross 1.5 Hybrid 115 2WD (2025) (54732673610).jpg",
+      "by": "Charles from Port Chester, New York",
+      "lic": "CC0"
+    },
+    {
+      "file": "2024-2026 Toyota Yaris Cross Hybrid G.jpg",
+      "by": "TTTNIS",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Yaris Cross arrived in 2021 on the same TNGA-B base as the Yaris.",
+    "It quickly became Toyota's best-selling model in Europe.",
+    "A 2026 facelift brought a new face inspired by the latest RAV4 and better cabin materials."
+  ],
+  "engineering": [
+    "Both hybrids use a 1.5 L three-cylinder Atkinson-cycle engine with electric motors.",
+    "The Hybrid 130 makes 185 Nm and can have AWD-i, which adds a rear electric motor.",
+    "In the UK, the Hybrid 130 became the only engine for the 2027 model year."
+  ],
+  "variants": [
+    {
+      "name": "Yaris Cross Hybrid 116",
+      "years": "2021–",
+      "power": "116 PS",
+      "note": "FWD only"
+    },
+    {
+      "name": "Yaris Cross Hybrid 130",
+      "years": "2024–",
+      "power": "130 PS",
+      "note": "0–100 km/h in 10.7 s"
+    },
+    {
+      "name": "Yaris Cross Hybrid 130 AWD-i",
+      "years": "2024–",
+      "power": "130 PS",
+      "note": "Electric rear axle"
+    },
+    {
+      "name": "Yaris Cross GR Sport",
+      "years": "2023–",
+      "power": "116–130 PS",
+      "note": "Sportier set-up"
+    },
+    {
+      "name": "Yaris",
+      "years": "2020–",
+      "power": "116–130 PS",
+      "note": "Hatchback sister"
+    },
+    {
+      "name": "Aygo X Hybrid",
+      "years": "2026–",
+      "power": "116 PS",
+      "note": "Smaller sister"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Made in France",
+      "text": "Built at Toyota's French plant."
+    },
+    {
+      "title": "4.20 m",
+      "text": "Compact SUV size."
+    },
+    {
+      "title": "Best-seller",
+      "text": "Toyota's top model in Europe."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Automobile Propre: Yaris Cross 2026 prices",
+      "url": "https://www.automobile-propre.com/articles/toyota-yaris-cross-voici-les-tarifs-de-la-version-restylee-du-petit-suv-hybride-made-in-france/"
+    },
+    {
+      "label": "Toyota France: Yaris Cross",
+      "url": "https://www.toyota.fr/vehicules-neufs/nouvelle-yaris-cross"
+    },
+    {
+      "label": "Toyota UK: new Yaris Cross on sale",
+      "url": "https://media.toyota.co.uk/?p=69090"
+    },
+    {
+      "label": "Wikipedia: Toyota Yaris Cross",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Yaris_Cross"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

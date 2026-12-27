@@ -1,0 +1,136 @@
+{
+  "make": "Leapmotor",
+  "model": "T03",
+  "slug": "t03",
+  "generation": "T03",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "China",
+  "category": "Electric city car",
+  "tags": [
+    "Electric",
+    "LFP battery",
+    "FWD",
+    "Budget"
+  ],
+  "tagline": "A small Chinese electric city car sold through Stellantis dealers, with a big battery for its size.",
+  "specs": {
+    "engine": "Electric motor (permanent magnet)",
+    "config": "Electric",
+    "power": {
+      "ps": 95
+    },
+    "torque": {
+      "nm": 158
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "FWD",
+    "layout": "Front motor",
+    "zero_to_100": 12.7,
+    "top_speed": {
+      "kmh": 130
+    },
+    "weight_kg": 1175,
+    "weight_note": "Kerb weight"
+  },
+  "spec_note": "Leapmotor's figures for the T03 with the 37.3 kWh LFP battery: 265 km WLTP combined, 395 km city.",
+  "value": {
+    "eur": 19500,
+    "as_of": "2026",
+    "note": "French list price, 2026 (offered at €16,900 in promotions)."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Leapmotor T03 005.jpg",
+    "by": "Jengtingchen",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Leapmotor T03 004.jpg",
+      "by": "Jengtingchen",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Leapmotor T03 007.jpg",
+      "by": "Jengtingchen",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Leapmotor T03 003.jpg",
+      "by": "Jengtingchen",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The T03 reached Europe in 2024 through Leapmotor International, a joint venture with Stellantis.",
+    "It is sold in one well-equipped Design version.",
+    "At 3.62 m it is shorter than a Twingo but carries a bigger battery."
+  ],
+  "engineering": [
+    "The CATL LFP battery holds 37.3 kWh gross, 36 kWh usable.",
+    "AC charging is 6.6 kW and DC peaks at 48 kW.",
+    "The battery is guaranteed for 8 years or 150,000 km."
+  ],
+  "variants": [
+    {
+      "name": "T03 Design",
+      "years": "2024–",
+      "power": "95 PS",
+      "note": "Only version"
+    },
+    {
+      "name": "Dacia Spring",
+      "years": "2021–",
+      "power": "70–100 PS",
+      "note": "Rival"
+    },
+    {
+      "name": "Renault Twingo E-Tech",
+      "years": "2026–",
+      "power": "82 PS",
+      "note": "Rival"
+    }
+  ],
+  "facts": [
+    {
+      "title": "395 km",
+      "text": "WLTP city range."
+    },
+    {
+      "title": "Stellantis",
+      "text": "Sold through Stellantis dealers."
+    },
+    {
+      "title": "3.62 m",
+      "text": "Very compact."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Automobile Propre: Leapmotor T03",
+      "url": "https://www.automobile-propre.com/articles/un-jour-une-voiture-leapmotor-t03-la-citadine-electrique-au-prix-imbattable/"
+    },
+    {
+      "label": "L'argus: Leapmotor new prices",
+      "url": "https://www.largus.fr/prix-du-neuf/leapmotor.html"
+    },
+    {
+      "label": "Euromotor: Leapmotor T03 2026",
+      "url": "https://euromotor.fr/blog/leapmotor-t03-2026-prix-autonomie-avis/"
+    },
+    {
+      "label": "Wikipedia: Leapmotor T03",
+      "url": "https://en.wikipedia.org/wiki/Leapmotor_T03"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

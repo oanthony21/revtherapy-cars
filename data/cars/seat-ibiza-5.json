@@ -1,0 +1,146 @@
+{
+  "make": "SEAT",
+  "model": "Ibiza",
+  "slug": "ibiza",
+  "generation": "Fifth generation",
+  "years": "2017–",
+  "year_start": 2017,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "Spain",
+  "category": "City car",
+  "tags": [
+    "Turbo",
+    "Three-cylinder",
+    "FWD"
+  ],
+  "tagline": "SEAT's sporty supermini, refreshed for 2026 and still petrol-only.",
+  "specs": {
+    "engine": "1.0 L turbo three-cylinder (TSI 115)",
+    "config": "Inline-3",
+    "displacement_cc": 999,
+    "power": {
+      "ps": 115
+    },
+    "torque": {
+      "nm": 200
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 9.9,
+    "top_speed": {
+      "kmh": 200
+    }
+  },
+  "spec_note": "SEAT's figures for the 2026 Ibiza 1.0 TSI 115 manual.",
+  "value": {
+    "eur": 18520,
+    "as_of": "2026",
+    "note": "Spanish list price for the 1.0 MPI 80 Ibiza+, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2020 Seat Ibiza FR TSi.jpg",
+    "by": "Calreyn88",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Seat Ibiza 6F Facelift Auto Zuerich 2021 IMG 0195.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2021 Seat Ibiza FR.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Seat Ibiza FR 1.0 Eco TSI 2017.jpg",
+      "by": "Spielvogel",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The fifth Ibiza launched in 2017 as the first car on VW's MQB-A0 platform.",
+    "It was updated in 2021, and again for 2026 with a new face.",
+    "It is one of Spain's best-selling cars."
+  ],
+  "engineering": [
+    "Engines: 1.0 MPI 80, 1.0 TSI 95 and 115, and a 1.5 TSI 150 with cylinder deactivation.",
+    "There is no hybrid or electric version.",
+    "The 1.5 TSI comes only with the 7-speed DSG."
+  ],
+  "variants": [
+    {
+      "name": "Ibiza 1.0 MPI 80",
+      "years": "2017–",
+      "power": "80 PS",
+      "note": "Entry engine"
+    },
+    {
+      "name": "Ibiza 1.0 TSI 95",
+      "years": "2017–",
+      "power": "95 PS",
+      "note": "Manual"
+    },
+    {
+      "name": "Ibiza 1.0 TSI 115",
+      "years": "2017–",
+      "power": "115 PS",
+      "note": "Manual or DSG"
+    },
+    {
+      "name": "Ibiza 1.5 TSI 150 FR",
+      "years": "2021–",
+      "power": "150 PS",
+      "note": "DSG only"
+    },
+    {
+      "name": "SEAT Arona",
+      "years": "2017–",
+      "power": "95–150 PS",
+      "note": "SUV sister"
+    }
+  ],
+  "facts": [
+    {
+      "title": "MQB-A0 first",
+      "text": "It debuted VW's small-car platform."
+    },
+    {
+      "title": "4.07 m",
+      "text": "Supermini size."
+    },
+    {
+      "title": "No hybrid",
+      "text": "Petrol only."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Motor1 Spain: SEAT Ibiza 2026 prices",
+      "url": "https://es.motor1.com/news/777851/seat-ibiza-2026-precios-equipamientos/"
+    },
+    {
+      "label": "km77: SEAT Ibiza 2026",
+      "url": "https://www.km77.com/coches/seat/ibiza/2026/informacion?amp=1"
+    },
+    {
+      "label": "Highmotor: SEAT Ibiza price list",
+      "url": "https://www.highmotor.com/en/fichas-tecnicas/seat/ibiza/1-0-tsi-115-fr-5p-s-s"
+    },
+    {
+      "label": "Wikipedia: SEAT Ibiza",
+      "url": "https://en.wikipedia.org/wiki/SEAT_Ibiza"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

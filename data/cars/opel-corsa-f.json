@@ -1,0 +1,151 @@
+{
+  "make": "Opel",
+  "model": "Corsa",
+  "slug": "corsa",
+  "generation": "Sixth generation (F)",
+  "years": "2019–",
+  "year_start": 2019,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "Germany",
+  "category": "City car",
+  "tags": [
+    "Turbo",
+    "Three-cylinder",
+    "Mild hybrid",
+    "FWD",
+    "Electric available"
+  ],
+  "tagline": "Opel's best-seller, sharing its base with the Peugeot 208.",
+  "specs": {
+    "engine": "1.2 L turbo three-cylinder, 48 V hybrid",
+    "config": "Inline-3",
+    "displacement_cc": 1199,
+    "power": {
+      "ps": 145
+    },
+    "torque": {
+      "nm": 230
+    },
+    "transmission": "6-speed dual-clutch (e-DCT6)",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 7.9
+  },
+  "spec_note": "Figures for the Corsa Hybrid 145, GS trim.",
+  "value": {
+    "eur": 20890,
+    "as_of": "2026",
+    "note": "French list price for the 1.2 Turbo 100 Edition, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2023 Opel Corsa F IMG 8477.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2023 Opel Corsa F Auto Zuerich 2023 1X7A1113.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 Opel Corsa F 1X7A1542.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Opel Corsa 1.2 Edition 2023 (52863303749).jpg",
+      "by": "RL GNZLZ from Chile",
+      "lic": "CC BY-SA 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The sixth Corsa launched in 2019 as the first Opel built on PSA's CMP platform.",
+    "It is the technical twin of the Peugeot 208, with its own Opel styling.",
+    "A 2023 facelift added Opel's 'Vizor' face, and the range now includes 48 V hybrids."
+  ],
+  "engineering": [
+    "The hybrids put an electric motor inside the six-speed dual-clutch gearbox.",
+    "The Corsa Electric comes with 136 PS, or 156 PS with a 54 kWh battery for 424 km WLTP.",
+    "Opel announced a Corsa GSE with 281 PS for 2026."
+  ],
+  "variants": [
+    {
+      "name": "Corsa 1.2 Turbo 100",
+      "years": "2019–",
+      "power": "100 PS",
+      "note": "Manual"
+    },
+    {
+      "name": "Corsa Hybrid 110",
+      "years": "2024–",
+      "power": "110 PS",
+      "note": "48 V"
+    },
+    {
+      "name": "Corsa Hybrid 145",
+      "years": "2025–",
+      "power": "145 PS",
+      "note": "GS trim"
+    },
+    {
+      "name": "Corsa Electric",
+      "years": "2019–",
+      "power": "136–156 PS",
+      "note": "Up to 424 km WLTP"
+    },
+    {
+      "name": "Corsa GSE",
+      "years": "2026–",
+      "power": "281 PS",
+      "note": "0–100 km/h in 5.5 s"
+    },
+    {
+      "name": "Peugeot 208 (2nd gen)",
+      "years": "2019–",
+      "power": "100–156 PS",
+      "note": "Technical twin"
+    }
+  ],
+  "facts": [
+    {
+      "title": "208 twin",
+      "text": "Same platform and engines as the Peugeot 208."
+    },
+    {
+      "title": "7.9 s",
+      "text": "0–100 km/h for the Hybrid 145."
+    },
+    {
+      "title": "Since 1982",
+      "text": "The Corsa name is over 40 years old."
+    }
+  ],
+  "sources": [
+    {
+      "label": "L'argus: Opel Corsa new prices",
+      "url": "https://www.largus.fr/prix-du-neuf/opel/corsa.html"
+    },
+    {
+      "label": "Groupe Chopard: Opel Corsa 2026",
+      "url": "https://www.groupechopard.com/opel/vehicules-neufs/voitures/opel-corsa/"
+    },
+    {
+      "label": "Auto-Selection: Corsa Hybrid 145 GS",
+      "url": "https://www.auto-selection.com/fiche-technique/opel/corsa/2025/12-turbo-hybrid-145ch-gs-e-dct6-2939042"
+    },
+    {
+      "label": "Wikipedia: Opel Corsa",
+      "url": "https://en.wikipedia.org/wiki/Opel_Corsa"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

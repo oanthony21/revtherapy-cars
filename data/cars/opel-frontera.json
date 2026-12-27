@@ -1,0 +1,147 @@
+{
+  "make": "Opel",
+  "model": "Frontera",
+  "slug": "frontera",
+  "generation": "Frontera (2024)",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "Germany",
+  "category": "Compact SUV",
+  "tags": [
+    "Mild hybrid",
+    "FWD",
+    "Electric available",
+    "7 seats available"
+  ],
+  "tagline": "Opel's budget family SUV, offered as a hybrid or electric, with an optional third row.",
+  "specs": {
+    "engine": "1.2 L turbo three-cylinder, 48 V hybrid",
+    "config": "Inline-3",
+    "displacement_cc": 1199,
+    "power": {
+      "ps": 145
+    },
+    "torque": {
+      "nm": 230
+    },
+    "transmission": "6-speed dual-clutch (e-DCT6)",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 9.0,
+    "top_speed": {
+      "kmh": 190
+    }
+  },
+  "spec_note": "Figures for the Frontera Hybrid 145 from Opel Italy's price list.",
+  "value": {
+    "eur": 26990,
+    "as_of": "2026",
+    "note": "French list price for the Hybrid 110 Edition, August 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Opel Frontera 2024.jpg",
+    "by": "LudegoEV",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Opel Frontera C Electric Auto Zuerich 2024 DSC 6135.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Opel Frontera C Electric Auto Zuerich 2024 DSC 6229.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Opel Frontera C Electric Auto Zuerich 2024 DSC 6234.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Frontera name returned in 2024 on a family SUV instead of an off-roader.",
+    "It uses Stellantis's low-cost Smart Car platform, like the Citroën C3 Aircross.",
+    "The hybrid version can be ordered with seven seats."
+  ],
+  "engineering": [
+    "Two 48 V hybrids: 110 PS / 205 Nm and 145 PS / 230 Nm.",
+    "The Frontera Electric has 113 PS with a 44 or 54 kWh battery.",
+    "DC charging on the electric version reaches 100 kW."
+  ],
+  "variants": [
+    {
+      "name": "Frontera Hybrid 110",
+      "years": "2024–",
+      "power": "110 PS",
+      "note": "48 V"
+    },
+    {
+      "name": "Frontera Hybrid 145",
+      "years": "2024–",
+      "power": "145 PS",
+      "note": "48 V"
+    },
+    {
+      "name": "Frontera Electric",
+      "years": "2024–",
+      "power": "113 PS",
+      "note": "44 kWh"
+    },
+    {
+      "name": "Frontera Electric Long Range",
+      "years": "2025–",
+      "power": "113 PS",
+      "note": "54 kWh"
+    },
+    {
+      "name": "Citroën C3 Aircross",
+      "years": "2024–",
+      "power": "100–145 PS",
+      "note": "Platform sister"
+    }
+  ],
+  "facts": [
+    {
+      "title": "7 seats",
+      "text": "Optional on the hybrid."
+    },
+    {
+      "title": "4.38 m",
+      "text": "Compact SUV size."
+    },
+    {
+      "title": "Old name",
+      "text": "The first Frontera was a 1990s 4x4."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Groupe Chopard: Opel Frontera prices",
+      "url": "https://www.groupechopard.com/opel/vehicules-neufs/voitures/opel-frontera/"
+    },
+    {
+      "label": "Que Choisir: Opel Frontera 2026",
+      "url": "https://www.quechoisir.org/actualite-opel-frontera-2026-premieres-impressions-n173578/"
+    },
+    {
+      "label": "Patentati: Opel Frontera price list",
+      "url": "https://www.patentati.it/listini-auto/marca/Opel/frontera.html"
+    },
+    {
+      "label": "Wikipedia: Opel Frontera",
+      "url": "https://en.wikipedia.org/wiki/Opel_Frontera"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}
