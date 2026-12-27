@@ -1,0 +1,146 @@
+{
+  "make": "Dacia",
+  "model": "Bigster",
+  "slug": "bigster",
+  "generation": "Bigster",
+  "years": "2025–",
+  "year_start": 2025,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "Romania",
+  "category": "Family SUV",
+  "tags": [
+    "Full hybrid",
+    "FWD",
+    "4x4 available",
+    "Budget"
+  ],
+  "tagline": "Dacia's biggest SUV: 4.57 m long, a full hybrid, and priced below most compact rivals.",
+  "specs": {
+    "engine": "1.8 L four-cylinder full hybrid",
+    "config": "Inline-4",
+    "displacement_cc": 1793,
+    "power": {
+      "ps": 155
+    },
+    "transmission": "Multimode automatic",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 9.7,
+    "top_speed": {
+      "kmh": 180
+    },
+    "weight_kg": 1419,
+    "weight_note": "Kerb weight"
+  },
+  "spec_note": "Dacia's figures for the Bigster Hybrid 155.",
+  "value": {
+    "eur": 24990,
+    "as_of": "2026",
+    "note": "French starting price, 2026. The Hybrid 155 starts at €29,700."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Dacia Bigster DSC 8451.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Dacia Bigster 01.jpg",
+      "by": "Y.Leclercq",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Dacia Bigster hybrid 155 DSC 8350.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Dacia Bigster DSC 8454.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Bigster went on sale in January 2025 as a longer, roomier sister to the Duster.",
+    "It introduced the Hybrid 155 powertrain, which later spread to the Duster and Sandero.",
+    "The LPG version costs the same as the petrol mild hybrid."
+  ],
+  "engineering": [
+    "The Hybrid 155 pairs a 107 PS petrol engine with two electric motors.",
+    "Its 1.4 kWh battery lets it drive on electricity alone at low speed.",
+    "4x4 versions use the TCe 130 mild hybrid with a manual gearbox."
+  ],
+  "variants": [
+    {
+      "name": "Bigster TCe 130 4x4",
+      "years": "2025–",
+      "power": "130 PS",
+      "note": "Manual, 4x4"
+    },
+    {
+      "name": "Bigster Mild Hybrid 140",
+      "years": "2025–",
+      "power": "140 PS",
+      "note": "Petrol"
+    },
+    {
+      "name": "Bigster Eco-G 140",
+      "years": "2025–",
+      "power": "140 PS",
+      "note": "Petrol/LPG"
+    },
+    {
+      "name": "Bigster Hybrid 155",
+      "years": "2025–",
+      "power": "155 PS",
+      "note": "Full hybrid"
+    },
+    {
+      "name": "Duster (3rd gen)",
+      "years": "2024–",
+      "power": "120–155 PS",
+      "note": "Shorter sister"
+    }
+  ],
+  "facts": [
+    {
+      "title": "4.57 m",
+      "text": "Longer than the Duster, still Dacia-priced."
+    },
+    {
+      "title": "New hybrid",
+      "text": "The first car with the Hybrid 155."
+    },
+    {
+      "title": "Boot",
+      "text": "Up to 1,937 litres with the seats down (non-hybrid)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Automobile Propre: Bigster fiche technique",
+      "url": "https://www.automobile-propre.com/voitures/dacia-bigster/fiche-technique/"
+    },
+    {
+      "label": "Autotijd: Bigster Hybrid 155",
+      "url": "https://autotijd.be/fr/fiches-techniques/dacia/bigster/hybrid-155-4925"
+    },
+    {
+      "label": "L'argus: Bigster GPL",
+      "url": "https://www.largus.fr/actualite-automobile/essai-dacia-bigster-gpl-2025-meilleur-que-l-hybride-30043982.html"
+    },
+    {
+      "label": "Wikipedia: Dacia Bigster",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Bigster"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

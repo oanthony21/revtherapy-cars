@@ -1,0 +1,133 @@
+{
+  "make": "Hyundai",
+  "model": "Inster",
+  "slug": "inster",
+  "generation": "Inster",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "South Korea",
+  "category": "Electric city car",
+  "tags": [
+    "Electric",
+    "FWD",
+    "V2L"
+  ],
+  "tagline": "A tiny, boxy electric car with up to 370 km of range and a fold-flat cabin.",
+  "specs": {
+    "engine": "Electric motor (Long Range)",
+    "config": "Electric",
+    "power": {
+      "ps": 115
+    },
+    "torque": {
+      "nm": 147
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "FWD",
+    "layout": "Front motor",
+    "zero_to_100": 10.6,
+    "top_speed": {
+      "kmh": 150
+    }
+  },
+  "spec_note": "Hyundai's figures for the Inster Long Range with the 49 kWh battery.",
+  "value": {
+    "eur": 28250,
+    "as_of": "2026",
+    "note": "French list price for the 115 PS Long Range, per fiches-auto.fr. The 97 PS Standard Range costs less."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Hyundai INSTER Buttercream Yellow Pearl in Hyundai Minato-Mirai HQ Showroom front.jpg",
+    "by": "IXTA9839",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Hyundai Inster Auto Zuerich 2024 DSC 6286.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Hyundai Inster Auto Zuerich 2024 DSC 6263.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Hyundai Inster Auto Zuerich 2024 DSC 6291.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Inster went on sale in Europe in late 2024, based on the Korean Casper.",
+    "It is 3.82 m long, with four seats that can all fold flat.",
+    "An Inster Cross version adds rugged styling."
+  ],
+  "engineering": [
+    "Two batteries are offered: 42 kWh with 97 PS, and 49 kWh with 115 PS.",
+    "The Long Range reaches up to 370 km WLTP.",
+    "Vehicle-to-Load lets it power devices from the battery."
+  ],
+  "variants": [
+    {
+      "name": "Inster Standard Range",
+      "years": "2024–",
+      "power": "97 PS",
+      "note": "42 kWh, 0–100 km/h in 11.7 s"
+    },
+    {
+      "name": "Inster Long Range",
+      "years": "2024–",
+      "power": "115 PS",
+      "note": "49 kWh, up to 370 km"
+    },
+    {
+      "name": "Inster Cross",
+      "years": "2025–",
+      "power": "115 PS",
+      "note": "Rugged look"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Casper roots",
+      "text": "Based on a Korean city car."
+    },
+    {
+      "title": "370 km",
+      "text": "Best-in-class range at launch."
+    },
+    {
+      "title": "Award",
+      "text": "Hyundai cites TopGear.com Supermini of the Year 2026."
+    }
+  ],
+  "sources": [
+    {
+      "label": "fiches-auto.fr: Hyundai Inster",
+      "url": "https://www.fiches-auto.fr/fiche-technique-hyundai/specs-784-technique-hyundai-inster.php"
+    },
+    {
+      "label": "Hyundai Switzerland: Inster",
+      "url": "https://www.hyundai.com/ch/fr/modeles/inster-2026-test.html"
+    },
+    {
+      "label": "L'argus: Hyundai Inster test",
+      "url": "https://www.largus.fr/actualite-automobile/essai-hyundai-inster-2024-le-joker-coreen-30037461.html"
+    },
+    {
+      "label": "Wikipedia: Hyundai Inster",
+      "url": "https://en.wikipedia.org/wiki/Hyundai_Inster"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

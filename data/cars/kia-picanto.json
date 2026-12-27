@@ -1,0 +1,139 @@
+{
+  "make": "Kia",
+  "model": "Picanto",
+  "slug": "picanto",
+  "generation": "Third generation (JA)",
+  "years": "2017–",
+  "year_start": 2017,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "South Korea",
+  "category": "City car",
+  "tags": [
+    "Three-cylinder",
+    "FWD",
+    "Budget"
+  ],
+  "tagline": "One of the last true mini city cars, with a seven-year warranty.",
+  "specs": {
+    "engine": "1.0 L three-cylinder (1.0 GDi)",
+    "config": "Inline-3",
+    "power": {
+      "ps": 68
+    },
+    "torque": {
+      "nm": 96
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 14.7,
+    "top_speed": {
+      "kmh": 161
+    }
+  },
+  "spec_note": "Kia's figures for the 2026 Picanto 1.0 with the manual gearbox.",
+  "value": {
+    "eur": 17290,
+    "as_of": "2026",
+    "note": "French starting price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2025 Kia Picanto Sport front.jpg",
+    "by": "LuvsMG481",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2023 Kia Picanto 1.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 Kia Picanto (JA) Auto Zuerich 2024 DSC 6486.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 Kia Picanto (JA) Automesse Ludwigsburg 2024 IMG 1337.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The third Picanto arrived in 2017 and has been facelifted twice, most recently in 2023.",
+    "For 2026 Kia cut the range to a single 1.0 engine with 68 PS.",
+    "It is about 3.6 m long and rivals the Hyundai i10 and Toyota Aygo X."
+  ],
+  "engineering": [
+    "The 1.2 four-cylinder and the 1.0 turbo were dropped.",
+    "A five-speed manual or an automated manual is offered.",
+    "The GT-Line adds 16-inch wheels and LED lights."
+  ],
+  "variants": [
+    {
+      "name": "Picanto 1.0 (63–67 PS)",
+      "years": "2017–2025",
+      "power": "63–67 PS",
+      "note": "Earlier 1.0"
+    },
+    {
+      "name": "Picanto 1.2",
+      "years": "2017–2025",
+      "power": "79–84 PS",
+      "note": "Four-cylinder, dropped"
+    },
+    {
+      "name": "Picanto 1.0 GDi",
+      "years": "2026–",
+      "power": "68 PS",
+      "note": "Only engine from 2026"
+    },
+    {
+      "name": "Picanto GT-Line",
+      "years": "2017–",
+      "power": "68–100 PS",
+      "note": "Sporty trim"
+    }
+  ],
+  "facts": [
+    {
+      "title": "7 years",
+      "text": "Kia's warranty, up to 150,000 km."
+    },
+    {
+      "title": "One engine",
+      "text": "Since the 2026 update."
+    },
+    {
+      "title": "3.6 m",
+      "text": "A true A-segment car."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Kia France: Picanto",
+      "url": "https://www.kia.com/fr/modeles/picanto/"
+    },
+    {
+      "label": "Motor1 Spain: Kia Picanto 2026",
+      "url": "https://es.motor1.com/news/768595/kia-picanto-motor-68cv-precio/"
+    },
+    {
+      "label": "Caradisiac: new Kia Picanto",
+      "url": "https://www.caradisiac.com/retrouvez-nous-demain-pour-decouvrir-en-live-la-nouvelle-kia-picanto-209875.htm"
+    },
+    {
+      "label": "Wikipedia: Kia Picanto",
+      "url": "https://en.wikipedia.org/wiki/Kia_Picanto"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

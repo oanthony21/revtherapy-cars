@@ -1,0 +1,146 @@
+{
+  "make": "Suzuki",
+  "model": "Swift",
+  "slug": "swift",
+  "generation": "2024 generation",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "Japan",
+  "category": "City car",
+  "tags": [
+    "Three-cylinder",
+    "Mild hybrid",
+    "FWD",
+    "AWD available",
+    "Lightweight"
+  ],
+  "tagline": "A light, frugal supermini that still offers a manual gearbox and four-wheel drive.",
+  "specs": {
+    "engine": "1.2 L three-cylinder, 12 V mild hybrid (Z12E)",
+    "config": "Inline-3",
+    "displacement_cc": 1197,
+    "power": {
+      "ps": 82,
+      "rpm": "5,700"
+    },
+    "torque": {
+      "nm": 112,
+      "rpm": "4,500"
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 12.5,
+    "top_speed": {
+      "kmh": 165
+    },
+    "weight_kg": 949,
+    "weight_note": "Kerb weight"
+  },
+  "spec_note": "Figures for the Swift 1.2 Dualjet Hybrid manual from Touring and La Tribune Auto.",
+  "value": {
+    "eur": 19190,
+    "as_of": "2026",
+    "note": "French indicative price, per Que Choisir, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Suzuki SWIFT XG 2WD (5BA-ZCDDS-VBGE) front.jpg",
+    "by": "Tokumeigakarinoaoshima",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2025 Suzuki Swift hybrid in Flame Orange Metallic, front left, 06-06-2025.jpg",
+      "by": "Cutlass",
+      "lic": "CC0"
+    },
+    {
+      "file": "2024 Suzuki Swift Hybrid MX in Premium Silver, front right.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "Suzuki SWIFT HYBRID MZ (5AA-ZCEDS-VBZB-ZN) front.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The new Swift reached Europe in April 2024 with a single engine.",
+    "It is only 15 mm longer than the previous Swift and still weighs under a tonne.",
+    "It added new driver aids to meet the EU's GSR2 safety rules."
+  ],
+  "engineering": [
+    "The Z12E is a new naturally aspirated three-cylinder with more torque lower down.",
+    "Suzuki's SHVS 12 V system helps when pulling away and accelerating.",
+    "ALLGRIP four-wheel drive is still available, which is rare in this class."
+  ],
+  "variants": [
+    {
+      "name": "Swift 1.2 manual",
+      "years": "2024–",
+      "power": "82 PS",
+      "note": "0–100 km/h in 12.5 s"
+    },
+    {
+      "name": "Swift 1.2 CVT",
+      "years": "2024–",
+      "power": "82 PS",
+      "note": "0–100 km/h in 11.9 s"
+    },
+    {
+      "name": "Swift 1.2 ALLGRIP",
+      "years": "2024–",
+      "power": "82 PS",
+      "note": "Four-wheel drive"
+    },
+    {
+      "name": "Swift 1.2 Dualjet (previous)",
+      "years": "2017–2024",
+      "power": "83 PS",
+      "note": "Four-cylinder"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Under a tonne",
+      "text": "949 kg in Touring's test spec."
+    },
+    {
+      "title": "ALLGRIP",
+      "text": "4WD in a supermini."
+    },
+    {
+      "title": "4.4 l/100 km",
+      "text": "Combined WLTP figure."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Touring: Suzuki Swift test",
+      "url": "https://www.touring.be/fr/node/5138"
+    },
+    {
+      "label": "La Tribune Auto: Swift 2024 driving",
+      "url": "https://www.latribuneauto.com/evaluations-automobiles/SUZU-SWIF-BE-24-147490/comportement"
+    },
+    {
+      "label": "Motor1 France: Swift 2024 arrives in Europe",
+      "url": "https://fr.motor1.com/news/699316/suzuki-swift-2024-nouvelle-generation-europe/"
+    },
+    {
+      "label": "Wikipedia: Suzuki Swift",
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Swift"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

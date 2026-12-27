@@ -1,0 +1,138 @@
+{
+  "make": "Ford",
+  "model": "Puma",
+  "slug": "puma",
+  "generation": "Second generation (crossover)",
+  "years": "2019–",
+  "year_start": 2019,
+  "year_end": null,
+  "body": "Crossover",
+  "origin": "United States",
+  "category": "Compact SUV",
+  "tags": [
+    "Turbo",
+    "Three-cylinder",
+    "Mild hybrid",
+    "FWD"
+  ],
+  "tagline": "Ford's best-selling car in Europe: a sporty small crossover with a 48 V EcoBoost.",
+  "specs": {
+    "engine": "1.0 L EcoBoost turbo three-cylinder, 48 V mild hybrid",
+    "config": "Inline-3",
+    "displacement_cc": 999,
+    "power": {
+      "ps": 125
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 9.8,
+    "top_speed": {
+      "kmh": 191
+    }
+  },
+  "spec_note": "Ford's figures for the Puma 1.0 EcoBoost Hybrid 125 manual.",
+  "value": {
+    "eur": 27790,
+    "as_of": "2026",
+    "note": "French starting price for the 125 PS Titanium manual, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2025 Ford Puma in Cactus Grey, front left, 06-08-2025.jpg",
+    "by": "Cutlass",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "2024 Ford Puma ST-Line EcoBoost - 999cc 1.0 (125PS) Petrol - Cactus Grey - 08-2024, Front.jpg",
+      "by": "Harvey Bold",
+      "lic": "CC0"
+    },
+    {
+      "file": "2020 Ford Puma Titanium EcoBoost Hybrid 1.0 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2020 Ford Puma ST-Line EcoBoost in Race Red, front right.jpg",
+      "by": "Mr.choppers",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Puma name returned in 2019 on a small crossover based on the Fiesta.",
+    "It became Ford's best-seller in Europe after the Fiesta ended in 2023.",
+    "A 2024 facelift brought a new cabin and the electric Puma Gen-E."
+  ],
+  "engineering": [
+    "The 1.0 EcoBoost uses a belt-driven starter-generator and a 48 V battery.",
+    "The 'MegaBox' is a deep, washable well under the boot floor.",
+    "The Puma ST pushes the same engine to 170 PS."
+  ],
+  "variants": [
+    {
+      "name": "Puma 1.0 EcoBoost Hybrid 125",
+      "years": "2019–",
+      "power": "125 PS",
+      "note": "Manual or Powershift"
+    },
+    {
+      "name": "Puma 1.0 EcoBoost Hybrid 155",
+      "years": "2019–",
+      "power": "155 PS",
+      "note": "Powershift"
+    },
+    {
+      "name": "Puma ST",
+      "years": "2020–",
+      "power": "170–200 PS",
+      "note": "Hot version"
+    },
+    {
+      "name": "Puma Gen-E",
+      "years": "2025–",
+      "power": "168 PS",
+      "note": "Electric"
+    }
+  ],
+  "facts": [
+    {
+      "title": "MegaBox",
+      "text": "A washable well under the boot floor."
+    },
+    {
+      "title": "Fiesta base",
+      "text": "Shares its platform with the late Fiesta."
+    },
+    {
+      "title": "Best-seller",
+      "text": "Ford's top car in Europe."
+    }
+  ],
+  "sources": [
+    {
+      "label": "L'argus: Ford Puma new prices",
+      "url": "https://www.largus.fr/prix-du-neuf/ford/puma.html"
+    },
+    {
+      "label": "Motor1 Spain: Ford Puma 2026",
+      "url": "https://es.motor1.com/news/778788/ford-puma-eco-oferta-descuento/"
+    },
+    {
+      "label": "Ford Germany: Puma technical data",
+      "url": "https://www.ford.de/content/dam/guxeu/de/documents/price-list/cars/puma/Technische_Daten_Ford_Puma_MY26.75_zur_Preisliste_vom_11.02.2026_s.pdf"
+    },
+    {
+      "label": "Wikipedia: Ford Puma (crossover)",
+      "url": "https://en.wikipedia.org/wiki/Ford_Puma_(crossover)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

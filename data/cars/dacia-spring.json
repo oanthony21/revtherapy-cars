@@ -1,0 +1,142 @@
+{
+  "make": "Dacia",
+  "model": "Spring",
+  "slug": "spring",
+  "generation": "Spring",
+  "years": "2021–",
+  "year_start": 2021,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "Romania",
+  "category": "Electric city car",
+  "tags": [
+    "Electric",
+    "LFP battery",
+    "FWD",
+    "Budget"
+  ],
+  "tagline": "The car that made electric cars cheap in Europe, now with up to 100 PS.",
+  "specs": {
+    "engine": "Electric motor (Spring 100)",
+    "config": "Electric",
+    "power": {
+      "ps": 100
+    },
+    "torque": {
+      "nm": 137
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "FWD",
+    "layout": "Front motor",
+    "zero_to_100": 9.6,
+    "top_speed": {
+      "kmh": 125
+    },
+    "weight_kg": 1084,
+    "weight_note": "Kerb weight (Touring)"
+  },
+  "spec_note": "Dacia's figures for the 2026 model-year Spring Electric 100, with a 24.3 kWh battery and 225 km WLTP range.",
+  "value": {
+    "eur": 16900,
+    "as_of": "2026",
+    "note": "French starting price for the Spring 70, 2026. The Spring 100 costs €19,700."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2024 Dacia Spring GIMS 2024 1X7A2022.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2024 Dacia Spring Extreme GIMS 2024 1X7A2020.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 Dacia Spring Extreme DSC 6019.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Dacia Spring, Auto 2024, Zurich (PANA0752).jpg",
+      "by": "Matti Blume",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Spring arrived in 2021 with just 45 PS and a very low price.",
+    "For the 2026 model year it got a 24.3 kWh LFP battery, the first of its kind in the Renault group, plus 70 PS and 100 PS motors.",
+    "A later 2026 Spring tested by L'argus shares its hardware with the new Renault Twingo, including a 27.5 kWh LFP battery."
+  ],
+  "engineering": [
+    "The smaller LFP battery keeps the 225 km WLTP range thanks to better efficiency, about 12.4 kWh/100 km.",
+    "The battery sits under the floor in the middle of the car and stiffens the body.",
+    "DC charging peaks at 40 kW."
+  ],
+  "variants": [
+    {
+      "name": "Spring 45 / 65",
+      "years": "2021–2025",
+      "power": "45–65 PS",
+      "note": "Original versions"
+    },
+    {
+      "name": "Spring 70",
+      "years": "2025–",
+      "power": "70 PS",
+      "note": "0–100 km/h in 12.3 s"
+    },
+    {
+      "name": "Spring 100",
+      "years": "2025–",
+      "power": "100 PS",
+      "note": "0–100 km/h in 9.6 s"
+    },
+    {
+      "name": "Renault Twingo E-Tech",
+      "years": "2026–",
+      "power": "82 PS",
+      "note": "Shares parts with the newest Spring"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Started at 45 PS",
+      "text": "The first Spring needed almost 20 s to reach 100 km/h."
+    },
+    {
+      "title": "LFP first",
+      "text": "First LFP battery in the Renault group."
+    },
+    {
+      "title": "225 km",
+      "text": "WLTP range for both motors."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Touring: Dacia Spring 100 ch 2026",
+      "url": "https://www.touring.be/fr/node/6065"
+    },
+    {
+      "label": "L'argus: Dacia Spring 2025 performances",
+      "url": "https://www.largus.fr/actualite-automobile/dacia-spring-2025-performances-boostees-et-prix-reduits-pour-la-citadine-electrique-30043718.html"
+    },
+    {
+      "label": "Automobile Propre: Spring prices",
+      "url": "https://www.automobile-propre.com/articles/dacia-spring-electrique-de-grosses-ameliorations-techniques-sans-hausse-des-prix/"
+    },
+    {
+      "label": "Wikipedia: Dacia Spring",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Spring"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

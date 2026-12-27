@@ -1,0 +1,136 @@
+{
+  "make": "BYD",
+  "model": "Dolphin Surf",
+  "slug": "dolphin-surf",
+  "generation": "Dolphin Surf",
+  "years": "2025–",
+  "year_start": 2025,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "China",
+  "category": "Electric city car",
+  "tags": [
+    "Electric",
+    "LFP battery",
+    "Blade battery",
+    "FWD"
+  ],
+  "tagline": "BYD's cheapest car in Europe, sold as the Seagull in China.",
+  "specs": {
+    "engine": "Electric motor (Comfort)",
+    "config": "Electric",
+    "power": {
+      "ps": 156
+    },
+    "torque": {
+      "nm": 220
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "FWD",
+    "layout": "Front motor",
+    "zero_to_100": 9.1,
+    "top_speed": {
+      "kmh": 150
+    },
+    "weight_kg": 1390,
+    "weight_note": "Kerb weight"
+  },
+  "spec_note": "BYD's figures for the Dolphin Surf Comfort, with a 43.2 kWh Blade battery and 310 km WLTP.",
+  "value": {
+    "eur": 19990,
+    "as_of": "2026",
+    "note": "French starting price for the Active, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "BYD Dolphin Surf IMG 3880.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2025 BYD Dolphin Surf.jpg",
+      "by": "Pamsimhaho",
+      "lic": "CC0"
+    },
+    {
+      "file": "BYD Dolphin Surf IMG 3808.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "BYD Dolphin Surf 05.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Dolphin Surf arrived in Europe in 2025, based on the BYD Seagull.",
+    "In 2026 it gained a fifth seat.",
+    "With European production, it became the first BYD eligible for France's EV bonus."
+  ],
+  "engineering": [
+    "It sits on BYD's e-Platform 3.0 with the Blade LFP battery.",
+    "Two batteries: 30 kWh for 220 km and 43.2 kWh for up to 322 km.",
+    "DC charging peaks at about 85 kW."
+  ],
+  "variants": [
+    {
+      "name": "Dolphin Surf Active",
+      "years": "2025–",
+      "power": "88 PS",
+      "note": "30 kWh, 220 km"
+    },
+    {
+      "name": "Dolphin Surf Boost",
+      "years": "2025–",
+      "power": "88 PS",
+      "note": "43.2 kWh, 322 km"
+    },
+    {
+      "name": "Dolphin Surf Comfort",
+      "years": "2025–",
+      "power": "156 PS",
+      "note": "43.2 kWh, 310 km"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Seagull",
+      "text": "Its name in China."
+    },
+    {
+      "title": "3.99 m",
+      "text": "Just under four metres."
+    },
+    {
+      "title": "Blade",
+      "text": "BYD's own LFP cells."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BYD France: Dolphin Surf five seats",
+      "url": "https://www.byd.com/fr/news-list/la-byd-dolphin-surf-gagne-en-polyvalence-avec-cinq-places-et-de-nouvelles-technologies"
+    },
+    {
+      "label": "Mobilité Club: Dolphin Surf Comfort test",
+      "url": "https://mobiliteclub.fr/?p=47687"
+    },
+    {
+      "label": "Actu-Automobile: Dolphin Surf 2026",
+      "url": "https://www.actu-automobile.com/2026/10/27/byd-dolphin-surf-ce-qui-change-sur-la-citadine-electrique-en-2026/"
+    },
+    {
+      "label": "Wikipedia: BYD Seagull",
+      "url": "https://en.wikipedia.org/wiki/BYD_Seagull"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

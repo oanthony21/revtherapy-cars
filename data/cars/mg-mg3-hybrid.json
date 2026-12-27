@@ -1,0 +1,131 @@
+{
+  "make": "MG",
+  "model": "MG3 Hybrid+",
+  "slug": "mg3-hybrid",
+  "generation": "Second generation",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "China",
+  "category": "City car",
+  "tags": [
+    "Full hybrid",
+    "FWD",
+    "Budget"
+  ],
+  "tagline": "A supermini with 194 PS for under €20,000, faster than most hot hatches of the 2000s.",
+  "specs": {
+    "engine": "1.5 L four-cylinder full hybrid",
+    "config": "Inline-4",
+    "displacement_cc": 1498,
+    "power": {
+      "ps": 194
+    },
+    "transmission": "Automatic",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 8.0,
+    "top_speed": {
+      "kmh": 170
+    }
+  },
+  "spec_note": "MG's figures for the MG3 Hybrid+.",
+  "value": {
+    "eur": 19990,
+    "as_of": "2026",
+    "note": "French starting price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2024 MG 3 Trophy Hybrid+ - 1498cc 1.5 (194PS) Hybrid - Arctic White - 02-2025, Front.jpg",
+    "by": "Harvey Bold",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "2025 MG MG3 Excite front.jpg",
+      "by": "LuvsMG481",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 MG MG3 Excite front.jpg",
+      "by": "LuvsMG481",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "MG 3 (3rd generation) GIMS 2024 1X7A2339.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second MG3 arrived in 2024 with only a hybrid engine in France.",
+    "Its 194 PS beat the Clio E-Tech, Yaris and 208 by a wide margin.",
+    "A 2026 update refined the hybrid system and the cabin."
+  ],
+  "engineering": [
+    "The system pairs a 102 PS 1.5 L engine with a 136 PS electric motor.",
+    "The 1.83 kWh battery is the same size as in the ZS Hybrid+.",
+    "Some markets also get a 116 PS petrol-only MG3."
+  ],
+  "variants": [
+    {
+      "name": "MG3 1.5",
+      "years": "2024–",
+      "power": "116 PS",
+      "note": "Petrol, some markets"
+    },
+    {
+      "name": "MG3 Hybrid+",
+      "years": "2024–",
+      "power": "194 PS",
+      "note": "Full hybrid"
+    },
+    {
+      "name": "ZS Hybrid+",
+      "years": "2024–",
+      "power": "197 PS",
+      "note": "SUV sister"
+    }
+  ],
+  "facts": [
+    {
+      "title": "8.0 s",
+      "text": "0–100 km/h."
+    },
+    {
+      "title": "4.4 l/100 km",
+      "text": "Combined WLTP."
+    },
+    {
+      "title": "4.11 m",
+      "text": "Supermini size."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Automobile Propre: MG3 Hybrid+",
+      "url": "https://www.automobile-propre.com/articles/mg3-hybrid-plus-citadine-hybride-195-ch-prix-fiche-technique/"
+    },
+    {
+      "label": "L'argus: MG3 Hybrid+ test",
+      "url": "https://www.largus.fr/actualite-automobile/essai-mg-3-standard-notre-avis-sur-l-hybride-a-moins-de-20-000-e-30034708.html"
+    },
+    {
+      "label": "km77: MG3 2024",
+      "url": "https://www.km77.com/coches/mg/mg3/2024/estandar/informacion/listado-completo"
+    },
+    {
+      "label": "Wikipedia: MG3 (automobile)",
+      "url": "https://en.wikipedia.org/wiki/MG3_(automobile)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

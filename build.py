@@ -9,6 +9,7 @@ Rev.Therapy — The Car Vault: static site generator.
 Run:  python3 build.py        (writes everything into _site/)
 No extra packages needed — plain Python 3.8+.
 """
+import unicodedata
 import hashlib, html, json, os, re, shutil, sys
 from datetime import date
 from pathlib import Path
@@ -31,6 +32,7 @@ def e(s):
     return html.escape("" if s is None else str(s), quote=True)
 
 def slugify(s):
+    s = "".join(ch for ch in unicodedata.normalize("NFKD", s) if not unicodedata.combining(ch))
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 def fmt_int(n):

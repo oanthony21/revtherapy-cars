@@ -1,0 +1,141 @@
+{
+  "make": "Toyota",
+  "model": "Aygo X",
+  "slug": "aygo-x",
+  "generation": "Aygo X",
+  "years": "2022–",
+  "year_start": 2022,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "Japan",
+  "category": "City car",
+  "tags": [
+    "Full hybrid",
+    "FWD",
+    "Three-cylinder"
+  ],
+  "tagline": "Toyota's smallest car turned full hybrid in 2026, and nearly six seconds quicker.",
+  "specs": {
+    "engine": "1.5 L three-cylinder full hybrid",
+    "config": "Inline-3",
+    "displacement_cc": 1490,
+    "power": {
+      "ps": 116
+    },
+    "torque": {
+      "nm": 141,
+      "rpm": "3,800"
+    },
+    "transmission": "e-CVT",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 9.2,
+    "top_speed": {
+      "kmh": 172
+    }
+  },
+  "spec_note": "Toyota's figures for the Aygo X Hybrid 116.",
+  "value": {
+    "eur": 22200,
+    "as_of": "2026",
+    "note": "French starting price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Toyota Aygo X Hybrid Auto Zuerich 2025 DSC 3422.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Toyota Aygo X Hybrid IMG 4581 (cropped).jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Toyota Aygo X Hybrid IMG 5149 (cropped).jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Toyota Aygo X Hybrid Auto Zuerich 2025 DSC 3041.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Aygo X launched in 2022 as a crossover-styled city car, selling close to 300,000 in Europe.",
+    "The 2026 facelift dropped the 72 PS 1.0 and made the hybrid the only engine.",
+    "Length grew to 3.78 m with a new, SUV-like nose."
+  ],
+  "engineering": [
+    "The system is the Yaris hybrid: a 1.5 L Atkinson-cycle engine plus an 80 PS electric motor.",
+    "0–100 km/h dropped from 14.9 s to 9.2 s.",
+    "A GR Sport version gets chassis tweaks."
+  ],
+  "variants": [
+    {
+      "name": "Aygo X 1.0",
+      "years": "2022–2025",
+      "power": "72 PS",
+      "note": "Petrol only"
+    },
+    {
+      "name": "Aygo X Hybrid",
+      "years": "2026–",
+      "power": "116 PS",
+      "note": "Full hybrid"
+    },
+    {
+      "name": "Aygo X GR Sport",
+      "years": "2026–",
+      "power": "116 PS",
+      "note": "Sportier set-up"
+    },
+    {
+      "name": "Yaris",
+      "years": "2020–",
+      "power": "116–130 PS",
+      "note": "Bigger sister"
+    }
+  ],
+  "facts": [
+    {
+      "title": "+44 PS",
+      "text": "The hybrid's gain over the old engine."
+    },
+    {
+      "title": "Canvas roof",
+      "text": "Available on some trims."
+    },
+    {
+      "title": "3.78 m",
+      "text": "Still tiny."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Automobile Propre: Aygo X Hybride fiche technique",
+      "url": "https://www.automobile-propre.com/voitures/toyota-aygo-x-hybride/fiche-technique/"
+    },
+    {
+      "label": "Caradisiac: Aygo X 116h specs",
+      "url": "https://www.caradisiac.com/la-fiche-technique-du-toyota-aygo-x-116h-hybride-devient-beaucoup-plus-consistante-219419.htm"
+    },
+    {
+      "label": "Mondial de l'Auto: Toyota Aygo X 2026",
+      "url": "https://mondial.paris/actualites/auto-news/toyota-aygo-x-2026-la-nouvelle-citadine-hybride-aux-airs-de-suv-49651.html"
+    },
+    {
+      "label": "Wikipedia: Toyota Aygo X",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Aygo_X"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

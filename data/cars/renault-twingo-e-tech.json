@@ -1,0 +1,139 @@
+{
+  "make": "Renault",
+  "model": "Twingo E-Tech",
+  "slug": "twingo-e-tech",
+  "generation": "Fourth generation",
+  "years": "2026–",
+  "year_start": 2026,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "France",
+  "category": "Electric city car",
+  "tags": [
+    "Electric",
+    "LFP battery",
+    "FWD"
+  ],
+  "tagline": "The return of the Twingo as a cheeky electric city car, priced under €20,000.",
+  "specs": {
+    "engine": "Electric motor",
+    "config": "Electric",
+    "power": {
+      "ps": 82
+    },
+    "torque": {
+      "nm": 175
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "FWD",
+    "layout": "Front motor",
+    "zero_to_100": 12.1,
+    "top_speed": {
+      "kmh": 130
+    }
+  },
+  "spec_note": "Renault's figures for the Twingo E-Tech, with a 27.5 kWh LFP battery and up to 263 km WLTP range.",
+  "value": {
+    "eur": 19490,
+    "as_of": "2026",
+    "note": "French list price for the Evolution trim, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Renault Twingo E-Tech IMG 4935.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Renault Twingo E-Tech IMG 5910.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Renault Twingo E-Tech 80 Urban Range Techno (IV) – h 04042026.jpg",
+      "by": "M 93",
+      "lic": "CC BY-SA 3.0 de"
+    },
+    {
+      "file": "Renault Twingo E-Tech IMG 5774.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The new Twingo went on sale in spring 2026 in Techno trim at €21,090, with the cheaper Evolution following in June.",
+    "Renault developed it in about 21 months, partly with engineers in China.",
+    "Its retro face nods to the 1993 original."
+  ],
+  "engineering": [
+    "The front suspension comes from the Renault 5, while the rear uses a twist beam derived from the Captur.",
+    "The LFP battery is cheaper and longer-lasting than NMC, but stores less energy for its weight.",
+    "Fast charging takes it from 10 to 80% in about 30 minutes."
+  ],
+  "variants": [
+    {
+      "name": "Twingo E-Tech Evolution",
+      "years": "2026–",
+      "power": "82 PS",
+      "note": "Entry trim"
+    },
+    {
+      "name": "Twingo E-Tech Techno",
+      "years": "2026–",
+      "power": "82 PS",
+      "note": "Launch trim"
+    },
+    {
+      "name": "Renault 5 E-Tech",
+      "years": "2024–",
+      "power": "95–150 PS",
+      "note": "Bigger electric sister"
+    },
+    {
+      "name": "Dacia Spring",
+      "years": "2021–",
+      "power": "70–100 PS",
+      "note": "Shares parts"
+    }
+  ],
+  "facts": [
+    {
+      "title": "3.79 m",
+      "text": "Short enough for any city space."
+    },
+    {
+      "title": "263 km",
+      "text": "Max WLTP range."
+    },
+    {
+      "title": "Under €20k",
+      "text": "The promise Renault made, kept."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Que Choisir: Twingo E-Tech first impressions",
+      "url": "https://www.quechoisir.org/actualite-renault-twingo-e-tech-premieres-impressions-n177206/"
+    },
+    {
+      "label": "Automobile Propre: Twingo fiche technique",
+      "url": "https://www.automobile-propre.com/voitures/nouvelle-renault-twingo-electrique/fiche-technique/"
+    },
+    {
+      "label": "Journal de l'Automobile: Twingo prices",
+      "url": "https://journalauto.com/journal-des-flottes/renault-tient-sa-promesse-avec-une-twingo-e-tech-a-moins-de-20-000-euros/"
+    },
+    {
+      "label": "Wikipedia: Renault Twingo",
+      "url": "https://en.wikipedia.org/wiki/Renault_Twingo"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

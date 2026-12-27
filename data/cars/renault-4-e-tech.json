@@ -1,0 +1,134 @@
+{
+  "make": "Renault",
+  "model": "4 E-Tech",
+  "slug": "4-e-tech",
+  "generation": "Renault 4 E-Tech",
+  "years": "2025–",
+  "year_start": 2025,
+  "year_end": null,
+  "body": "Crossover",
+  "origin": "France",
+  "category": "Electric SUV",
+  "tags": [
+    "Electric",
+    "FWD",
+    "Retro"
+  ],
+  "tagline": "The 4L reborn as an electric crossover, on the same base as the Renault 5.",
+  "specs": {
+    "engine": "Electric motor (wound rotor)",
+    "config": "Electric",
+    "power": {
+      "ps": 150
+    },
+    "torque": {
+      "nm": 245
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "FWD",
+    "layout": "Front motor",
+    "zero_to_100": 8.2,
+    "top_speed": {
+      "kmh": 150,
+      "limited": true
+    }
+  },
+  "spec_note": "Renault's figures for the 4 E-Tech 150 with the 52 kWh battery and 409 km WLTP range.",
+  "value": {
+    "eur": 29990,
+    "as_of": "2026",
+    "note": "French list price for the 120 PS Urban Range, before incentives, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Renault 4 E-Tech Electric - 02.jpg",
+    "by": "Y.Leclercq",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Renault 4 E-Tech Electric - 01.jpg",
+      "by": "Y.Leclercq",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Renault 4 E-Tech Electric - 05.jpg",
+      "by": "Y.Leclercq",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Renault 4 E-Tech Electric - 03.jpg",
+      "by": "Y.Leclercq",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Renault 4 E-Tech was shown at the 2024 Paris Motor Show and is built in France.",
+    "It shares its platform and powertrains with the Renault 5, but is longer at 4.14 m with a bigger boot.",
+    "Its design borrows from the original 4L of 1961."
+  ],
+  "engineering": [
+    "The motor is an externally excited (wound-rotor) synchronous unit, so it avoids rare-earth magnets.",
+    "Two batteries: 40 kWh with 120 PS and 52 kWh with 150 PS.",
+    "AC charging runs at 11 kW with vehicle-to-grid, and DC peaks at 100 kW."
+  ],
+  "variants": [
+    {
+      "name": "4 E-Tech 120 Urban Range",
+      "years": "2025–",
+      "power": "120 PS",
+      "note": "40 kWh, 308 km WLTP"
+    },
+    {
+      "name": "4 E-Tech 150 Comfort Range",
+      "years": "2025–",
+      "power": "150 PS",
+      "note": "52 kWh, 409 km WLTP"
+    },
+    {
+      "name": "Renault 5 E-Tech",
+      "years": "2024–",
+      "power": "95–150 PS",
+      "note": "Hatchback sister"
+    }
+  ],
+  "facts": [
+    {
+      "title": "4.14 m",
+      "text": "Longer than the R5 for more boot space."
+    },
+    {
+      "title": "Made in France",
+      "text": "Built at Renault's Maubeuge plant."
+    },
+    {
+      "title": "No magnets",
+      "text": "Wound-rotor motor."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Automobile Propre: Renault 4 fiche technique",
+      "url": "https://www.automobile-propre.com/voitures/renault-4-electrique/fiche-technique/"
+    },
+    {
+      "label": "Renault Ireland: Renault 4 specifications",
+      "url": "https://www.renault.ie/electric-vehicles/r4-e-tech-electric/specifications.html"
+    },
+    {
+      "label": "Planète Renault: Renault 4 E-Tech prices",
+      "url": "https://www.planeterenault.com/1-gamme/8-futures/12354-renault-4-e-tech-2025/amp/"
+    },
+    {
+      "label": "Wikipedia: Renault 4 E-Tech",
+      "url": "https://en.wikipedia.org/wiki/Renault_4_E-Tech"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

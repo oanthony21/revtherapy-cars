@@ -1,0 +1,148 @@
+{
+  "make": "Dacia",
+  "model": "Duster",
+  "slug": "duster",
+  "generation": "Third generation",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "Romania",
+  "category": "Compact SUV",
+  "tags": [
+    "Turbo",
+    "Mild hybrid",
+    "FWD",
+    "4x4 available",
+    "Budget"
+  ],
+  "tagline": "A proper compact SUV, with a real 4x4 option, for the price of a supermini.",
+  "specs": {
+    "engine": "1.2 L turbo three-cylinder, 48 V mild hybrid",
+    "config": "Inline-3",
+    "power": {
+      "ps": 140
+    },
+    "torque": {
+      "nm": 230
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 9.4,
+    "top_speed": {
+      "kmh": 180,
+      "limited": true
+    }
+  },
+  "spec_note": "Dacia's figures for the 2026 Duster Mild Hybrid 140.",
+  "value": {
+    "eur": 19990,
+    "as_of": "2026",
+    "note": "Approx. French starting price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Dacia Duster 2025 Front 1 (cropped).jpg",
+    "by": "Mihnea Lazăr",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2024 Dacia Duster front.jpg",
+      "by": "Corvettec6r",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "Dacia Duster III GIMS 2024 1X7A2015.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Dacia Duster III GIMS 2024 1X7A2016.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The third Duster moved to the CMF-B platform shared with the Renault Captur and Dacia Jogger.",
+    "It launched in 2024 with a TCe 130 mild hybrid, an LPG version and Dacia's first full hybrid, the Hybrid 140.",
+    "For 2026 the range was reworked around a 140 PS mild hybrid and the 1.8 L Hybrid 155."
+  ],
+  "engineering": [
+    "The Hybrid 155 uses a 1.8 L petrol engine with an automatic gearbox and front-wheel drive.",
+    "The hybrid-G 150 4x4 combines an LPG-capable 1.2 L mild hybrid in front with an electric motor on the rear axle.",
+    "Ground clearance is 209 mm in front-drive form and 217 mm on the 4x4."
+  ],
+  "variants": [
+    {
+      "name": "Duster ECO-G 120",
+      "years": "2026–",
+      "power": "120 PS",
+      "note": "Petrol/LPG"
+    },
+    {
+      "name": "Duster Mild Hybrid 140",
+      "years": "2026–",
+      "power": "140 PS",
+      "note": "Replaced the TCe 130"
+    },
+    {
+      "name": "Duster Hybrid 155",
+      "years": "2026–",
+      "power": "155 PS",
+      "note": "1.8 L full hybrid, automatic"
+    },
+    {
+      "name": "Duster hybrid-G 150 4x4",
+      "years": "2025–",
+      "power": "150 PS",
+      "note": "LPG + rear e-motor"
+    },
+    {
+      "name": "Duster Hybrid 140",
+      "years": "2024–2026",
+      "power": "140 PS",
+      "note": "First Duster full hybrid"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Real 4x4",
+      "text": "Still offered at a budget price."
+    },
+    {
+      "title": "LPG",
+      "text": "Dacia keeps dual-fuel versions in the range."
+    },
+    {
+      "title": "CMF-B",
+      "text": "Shared Renault group platform."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Motor1 Spain: Dacia Duster 2026 engines",
+      "url": "https://es.motor1.com/news/775563/dacia-duster-2026-nuevos-motores/"
+    },
+    {
+      "label": "Vivacar: Dacia Duster 3e génération",
+      "url": "https://www.vivacar.fr/voitures/dacia/duster"
+    },
+    {
+      "label": "Touring: Dacia Duster Hybrid 140",
+      "url": "https://www.touring.be/fr/node/5134"
+    },
+    {
+      "label": "Wikipedia: Dacia Duster",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Duster"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

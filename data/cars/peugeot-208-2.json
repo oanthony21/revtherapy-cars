@@ -1,0 +1,147 @@
+{
+  "make": "Peugeot",
+  "model": "208",
+  "slug": "208",
+  "generation": "Second generation",
+  "years": "2019–",
+  "year_start": 2019,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "France",
+  "category": "City car",
+  "tags": [
+    "Turbo",
+    "Three-cylinder",
+    "Mild hybrid",
+    "FWD",
+    "Electric available"
+  ],
+  "tagline": "Peugeot's best-seller, offered as petrol, 48 V hybrid or fully electric.",
+  "specs": {
+    "engine": "1.2 L turbo three-cylinder, 48 V hybrid",
+    "config": "Inline-3",
+    "displacement_cc": 1199,
+    "power": {
+      "ps": 145,
+      "rpm": "5,500"
+    },
+    "torque": {
+      "nm": 230,
+      "rpm": "1,750"
+    },
+    "transmission": "6-speed dual-clutch (e-DCS6)",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 8.2
+  },
+  "spec_note": "Figures for the 208 Hybrid 145 e-DCS6 from Peugeot and Autotriti's test.",
+  "value": {
+    "eur": 20500,
+    "as_of": "2026",
+    "note": "French starting price for the Turbo 100 Style, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2024 Peugeot 208 GT PureTech - 1200cc 1.2 (100PS) Petrol - Agueda Yellow - 06-2024, Front.jpg",
+    "by": "Harvey Bold",
+    "lic": "CC BY 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2020 Peugeot 208 GT Line Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Peugeot 208 GT Line (3BA-P21HN05) front.jpg",
+      "by": "Tokumeigakarinoaoshima",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2019 Peugeot 208 GT Line PureTech Automatic 1.2 Front (1).jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second 208 launched in 2019 and was European Car of the Year in 2020.",
+    "A facelift in late 2023 brought a new face with three claw-like lights.",
+    "The Hybrid 145 is the fastest petrol 208 and can creep on electric power in town."
+  ],
+  "engineering": [
+    "The 48 V hybrid adds an electric motor inside the six-speed dual-clutch gearbox.",
+    "The e-208 comes with 136 PS and 50 kWh, or 156 PS and 54 kWh.",
+    "It uses Stellantis's CMP platform."
+  ],
+  "variants": [
+    {
+      "name": "208 Turbo 100",
+      "years": "2019–",
+      "power": "100 PS",
+      "note": "Manual"
+    },
+    {
+      "name": "208 Hybrid 110",
+      "years": "2024–",
+      "power": "110 PS",
+      "note": "48 V, e-DCS6"
+    },
+    {
+      "name": "208 Hybrid 145",
+      "years": "2024–",
+      "power": "145 PS",
+      "note": "48 V, e-DCS6"
+    },
+    {
+      "name": "e-208",
+      "years": "2019–",
+      "power": "136–156 PS",
+      "note": "Electric"
+    },
+    {
+      "name": "205 GTi",
+      "years": "1984–1994",
+      "power": "105–130 PS",
+      "note": "Peugeot's hot-hatch icon"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Car of the Year 2020",
+      "text": "European COTY winner."
+    },
+    {
+      "title": "i-Cockpit",
+      "text": "Small wheel with the dials above it."
+    },
+    {
+      "title": "Three powertrains",
+      "text": "Petrol, hybrid and electric in one body."
+    }
+  ],
+  "sources": [
+    {
+      "label": "L'argus: Peugeot 208 new prices",
+      "url": "https://www.largus.fr/prix-du-neuf/peugeot/208.html"
+    },
+    {
+      "label": "Autotriti: Peugeot 208 Hybrid 145 test",
+      "url": "https://www.autotriti.gr/data/news/preview_news/Dokimh-Peugeot-208-hybrid-145-PS-to-pio-grhgoro--oikonomiko-mikro_274463_90221.asp"
+    },
+    {
+      "label": "ADAC: Peugeot 208 1.2 Hybrid 145",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/208/2generation-facelift/353644/"
+    },
+    {
+      "label": "Wikipedia: Peugeot 208",
+      "url": "https://en.wikipedia.org/wiki/Peugeot_208"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

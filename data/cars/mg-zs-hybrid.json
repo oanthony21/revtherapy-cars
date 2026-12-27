@@ -1,0 +1,136 @@
+{
+  "make": "MG",
+  "model": "ZS Hybrid+",
+  "slug": "zs-hybrid",
+  "generation": "Second generation",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "China",
+  "category": "Compact SUV",
+  "tags": [
+    "Full hybrid",
+    "FWD",
+    "Budget"
+  ],
+  "tagline": "Nearly 200 PS of full hybrid in a family SUV that undercuts the Dacia Duster hybrid.",
+  "specs": {
+    "engine": "1.5 L four-cylinder full hybrid",
+    "config": "Inline-4",
+    "displacement_cc": 1498,
+    "power": {
+      "ps": 197
+    },
+    "torque": {
+      "nm": 465
+    },
+    "transmission": "3-speed automatic",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 8.7,
+    "top_speed": {
+      "kmh": 168
+    },
+    "weight_kg": 1380,
+    "weight_note": "Kerb weight"
+  },
+  "spec_note": "MG's figures for the ZS Hybrid+; 465 Nm is the combined torque.",
+  "value": {
+    "eur": 22490,
+    "as_of": "2026",
+    "note": "French starting price, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2024 MG ZS Hybrid+ (France) front view.png",
+    "by": "La Revue Automobile",
+    "lic": "CC BY 3.0"
+  },
+  "gallery": [
+    {
+      "file": "MG ZS Hybrid+ Luxury (II) – f 01012025.jpg",
+      "by": "M 93",
+      "lic": "CC BY-SA 3.0 de"
+    },
+    {
+      "file": "MG ZS (crossover, second generation) Auto Zuerich 2024 DSC 6111.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "MG ZS (crossover, second generation) DSC 7429.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second ZS went hybrid in 2024, using the system first seen in the MG3.",
+    "MG sells it with a seven-year warranty.",
+    "It is about 4.43 m long."
+  ],
+  "engineering": [
+    "A 102 PS Atkinson-cycle 1.5 L works with a 136 PS electric motor.",
+    "A 1.83 kWh battery stores energy for electric driving at low speed.",
+    "A three-speed automatic links engine and motor."
+  ],
+  "variants": [
+    {
+      "name": "ZS Hybrid+ Comfort",
+      "years": "2024–",
+      "power": "197 PS",
+      "note": "Base trim"
+    },
+    {
+      "name": "ZS Hybrid+ Luxury",
+      "years": "2024–",
+      "power": "197 PS",
+      "note": "18-inch wheels, 360° camera"
+    },
+    {
+      "name": "MG3 Hybrid+",
+      "years": "2024–",
+      "power": "194 PS",
+      "note": "Same system, smaller car"
+    }
+  ],
+  "facts": [
+    {
+      "title": "197 PS",
+      "text": "More than most rivals at the price."
+    },
+    {
+      "title": "7 years",
+      "text": "MG's warranty."
+    },
+    {
+      "title": "Cheaper than Duster",
+      "text": "When it launched."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Automobile Propre: MG ZS Hybrid+",
+      "url": "https://www.automobile-propre.com/articles/mg-zs-hybrid-plus-suv-hybride-197-ch-prix-fiche-technique/"
+    },
+    {
+      "label": "Autotijd: MG ZS Hybrid",
+      "url": "https://autotijd.be/fr/fiches-techniques/mg/zs/hybrid-4938"
+    },
+    {
+      "label": "Auto Express: MG ZS Hybrid+ SE",
+      "url": "https://www.autoexpress.co.uk/mg/zs/105749/suv/prices-specs/106599/1.5-hybrid-se-5dr-auto"
+    },
+    {
+      "label": "Wikipedia: MG ZS (crossover)",
+      "url": "https://en.wikipedia.org/wiki/MG_ZS_(crossover)"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

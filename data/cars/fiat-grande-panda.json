@@ -1,0 +1,141 @@
+{
+  "make": "Fiat",
+  "model": "Grande Panda",
+  "slug": "grande-panda",
+  "generation": "Grande Panda",
+  "years": "2025–",
+  "year_start": 2025,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "Italy",
+  "category": "City car",
+  "tags": [
+    "Mild hybrid",
+    "FWD",
+    "Electric available",
+    "Retro"
+  ],
+  "tagline": "Fiat's boxy, retro-styled Panda for the 2020s, as a hybrid or an electric car.",
+  "specs": {
+    "engine": "1.2 L turbo three-cylinder, 48 V hybrid (T-Gen3)",
+    "config": "Inline-3",
+    "power": {
+      "ps": 110
+    },
+    "torque": {
+      "nm": 205,
+      "rpm": "1,750"
+    },
+    "transmission": "6-speed dual-clutch (eDCT)",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 11.2,
+    "top_speed": {
+      "kmh": 160
+    }
+  },
+  "spec_note": "Fiat's figures for the Grande Panda Hybrid 110.",
+  "value": {
+    "eur": 18900,
+    "as_of": "2026",
+    "note": "French list price for the Hybrid Pop, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Fiat Grande Panda Hybrid 2025 Front 1 (cropped).jpg",
+    "by": "Mihnea Lazăr",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2026-05 Fiat Grande Panda Hybrid in Italy-Lake Como front.jpg",
+      "by": "Wikisympathisant",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Auto 2024, Zurich (PANA1024).jpg",
+      "by": "Matti Blume",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Auto 2024, Zurich (PANA1027).jpg",
+      "by": "Matti Blume",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Grande Panda was revealed in June 2024 and production began in spring 2025.",
+    "It is just under 4 m long, a size up from the classic Panda.",
+    "Its square shape and lights recall the 1980 Panda."
+  ],
+  "engineering": [
+    "The hybrid pairs a 100 PS engine with a 28 PS electric motor in the gearbox.",
+    "The electric version uses a 113 PS motor and a 44 kWh battery for 320 km WLTP.",
+    "A 100 PS turbo with a manual gearbox is also offered."
+  ],
+  "variants": [
+    {
+      "name": "Grande Panda Turbo 100",
+      "years": "2025–",
+      "power": "100 PS",
+      "note": "Manual"
+    },
+    {
+      "name": "Grande Panda Hybrid 110",
+      "years": "2025–",
+      "power": "110 PS",
+      "note": "48 V"
+    },
+    {
+      "name": "Grande Panda Electric",
+      "years": "2024–",
+      "power": "113 PS",
+      "note": "44 kWh, 320 km WLTP"
+    },
+    {
+      "name": "Citroën C3 (4th gen)",
+      "years": "2024–",
+      "power": "100–113 PS",
+      "note": "Platform cousin"
+    }
+  ],
+  "facts": [
+    {
+      "title": "3.99 m",
+      "text": "Just under four metres."
+    },
+    {
+      "title": "Panda DNA",
+      "text": "Styling nods to Giugiaro's 1980 Panda."
+    },
+    {
+      "title": "Electric 0–100",
+      "text": "About 11 seconds."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fiat France: Grande Panda Hybrid sheet",
+      "url": "https://www.fiat.fr/content/dam/fiat2023/fr/models/grande-panda-hybrid/pdf/Fiche_Comparative_Fiat_Grande_Panda_Hybrid_June.pdf"
+    },
+    {
+      "label": "Motor1 France: Grande Panda Hybrid prices",
+      "url": "https://fr.motor1.com/news/760280/fiat-grande-panda-hybride-2025/"
+    },
+    {
+      "label": "AutoScout24: Fiat Grande Panda test",
+      "url": "https://www.autoscout24.be/fr/informer/essai/fiat/grande-panda/essai-fiat-grande-panda-2025/"
+    },
+    {
+      "label": "Wikipedia: Fiat Grande Panda",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Grande_Panda"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

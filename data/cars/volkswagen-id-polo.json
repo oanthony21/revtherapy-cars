@@ -1,0 +1,133 @@
+{
+  "make": "Volkswagen",
+  "model": "ID. Polo",
+  "slug": "id-polo",
+  "generation": "ID. Polo",
+  "years": "2026–",
+  "year_start": 2026,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "Germany",
+  "category": "Electric city car",
+  "tags": [
+    "Electric",
+    "LFP battery",
+    "FWD",
+    "MEB+"
+  ],
+  "tagline": "VW's electric Polo, the brand's first electric car under €25,000.",
+  "specs": {
+    "engine": "Electric motor (Trend)",
+    "config": "Electric",
+    "power": {
+      "ps": 116
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "FWD",
+    "layout": "Front motor"
+  },
+  "spec_note": "Volkswagen's figures for the ID. Polo Trend, with a 37 kWh LFP battery and up to 334 km WLTP.",
+  "value": {
+    "eur": 24995,
+    "as_of": "2026",
+    "note": "French starting price for the Trend, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Volkswagen ID.Polo IMG 8246.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Volkswagen ID. Polo 2026-08-19 (1).jpg",
+      "by": "Brewster239",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Volkswagen ID. Polo IAA 2025 DSC 1387.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "VW ID.Polo Schwunkvoll.jpg",
+      "by": "Schwunkvoll",
+      "lic": "CC BY 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The ID. Polo was unveiled in April 2026, following the ID.2all concept.",
+    "Orders opened with the 211 PS version first; the €25,000 version followed in July 2026.",
+    "It rivals the Renault 5 head-on, starting at almost the same price."
+  ],
+  "engineering": [
+    "It is one of the first cars on Volkswagen's front-drive MEB+ platform.",
+    "Two batteries: 37 kWh LFP and 52 kWh NMC for up to 455 km.",
+    "DC charging reaches 90 kW on the small battery and 105 kW on the large one."
+  ],
+  "variants": [
+    {
+      "name": "ID. Polo 116 PS",
+      "years": "2026–",
+      "power": "116 PS",
+      "note": "37 kWh LFP"
+    },
+    {
+      "name": "ID. Polo 135 PS",
+      "years": "2026–",
+      "power": "135 PS",
+      "note": "52 kWh"
+    },
+    {
+      "name": "ID. Polo 211 PS",
+      "years": "2026–",
+      "power": "211 PS",
+      "note": "52 kWh, up to 455 km"
+    },
+    {
+      "name": "ID. Polo GTI",
+      "years": "2026–",
+      "power": "226 PS",
+      "note": "Electric GTI"
+    }
+  ],
+  "facts": [
+    {
+      "title": "€24,995",
+      "text": "VW kept its sub-€25k promise."
+    },
+    {
+      "title": "MEB+",
+      "text": "New front-drive platform."
+    },
+    {
+      "title": "440+ litres",
+      "text": "A big boot for its size."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Automobile Propre: ID. Polo 2026",
+      "url": "https://www.automobile-propre.com/articles/volkswagen-id-polo-2026-citadine-electrique-technique-prix-equipement/"
+    },
+    {
+      "label": "AutoScout24: ID. Polo under €25,000",
+      "url": "https://www.autoscout24.be/fr/informer/actualite/enfin-la-volkswagen-id-polo-debarque-a-moins-de-25000eur-2026/"
+    },
+    {
+      "label": "Journal de l'Automobile: ID. Polo",
+      "url": "https://journalauto.com/journal-des-flottes/volkswagen-revient-a-lessentiel-avec-son-id-polo/"
+    },
+    {
+      "label": "Wikipedia: Volkswagen ID. Polo",
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Polo"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,133 @@
+{
+  "make": "Citroën",
+  "model": "C3",
+  "slug": "c3",
+  "generation": "Fourth generation",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "France",
+  "category": "City car",
+  "tags": [
+    "Mild hybrid",
+    "FWD",
+    "Electric available",
+    "Budget"
+  ],
+  "tagline": "A tall, comfy supermini offered with petrol, 48 V hybrid or a low-cost electric drive.",
+  "specs": {
+    "engine": "1.2 L turbo three-cylinder, 48 V hybrid",
+    "config": "Inline-3",
+    "power": {
+      "ps": 110
+    },
+    "transmission": "6-speed dual-clutch",
+    "drivetrain": "FWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Citroën's figures for the C3 Hybrid 110 (101 PS from the engine, 110 PS combined).",
+  "value": {
+    "eur": 19290,
+    "as_of": "2026",
+    "note": "French list price for the Hybrid 110 YOU, October 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Citroën C3 (4th generation) DSC 7103.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Citroën C3 (4th generation) DSC 7961.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Citroën C3 (4th generation) DSC 8021.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Citroën C3 (4th generation) DSC 7106.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The fourth C3 arrived in 2024, taller and boxier, inspired by the Oli concept.",
+    "The electric ë-C3 was launched first, priced to make electric cars affordable.",
+    "It shares its low-cost platform with the Fiat Grande Panda."
+  ],
+  "engineering": [
+    "The ë-C3 uses a 113 PS motor and an LFP battery: 44 kWh in Comfort Range, about 30 kWh in Urban Range.",
+    "Citroën's Advanced Comfort suspension is fitted to most versions.",
+    "The petrol C3 offers a 100 PS turbo with a manual gearbox."
+  ],
+  "variants": [
+    {
+      "name": "C3 Turbo 100",
+      "years": "2024–",
+      "power": "100 PS",
+      "note": "Manual"
+    },
+    {
+      "name": "C3 Hybrid 110",
+      "years": "2024–",
+      "power": "110 PS",
+      "note": "48 V, automatic"
+    },
+    {
+      "name": "ë-C3 Urban Range",
+      "years": "2025–",
+      "power": "113 PS",
+      "note": "Smaller battery, about 215 km"
+    },
+    {
+      "name": "ë-C3 Comfort Range",
+      "years": "2024–",
+      "power": "113 PS",
+      "note": "44 kWh, about 320 km"
+    }
+  ],
+  "facts": [
+    {
+      "title": "LFP battery",
+      "text": "Cheaper chemistry for the ë-C3."
+    },
+    {
+      "title": "Oli concept",
+      "text": "Its styling came from the 2022 concept."
+    },
+    {
+      "title": "Panda cousin",
+      "text": "Same base as the Fiat Grande Panda."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Stellantis: Citroën C3 price list, October 2026",
+      "url": "https://www.media.stellantis.com/fr-fr/download-price-lists/188?v=1791357169"
+    },
+    {
+      "label": "Citroën Germany: C3 price list, July 2026",
+      "url": "https://www.citroen.de/content/dam/citroen/germany/b2c/pricelists/07-26/Preisliste_C3_01.07.2026.pdf"
+    },
+    {
+      "label": "L'argus: Citroën ë-C3 test",
+      "url": "https://www.largus.fr/actualite-automobile/essai-citroen-e-c3-2024-des-arguments-percutants-face-a-la-dacia-spring-30033989.html"
+    },
+    {
+      "label": "Wikipedia: Citroën C3",
+      "url": "https://en.wikipedia.org/wiki/Citroën_C3"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

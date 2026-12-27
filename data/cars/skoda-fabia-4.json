@@ -1,0 +1,144 @@
+{
+  "make": "Škoda",
+  "model": "Fabia",
+  "slug": "fabia",
+  "generation": "Fourth generation",
+  "years": "2021–",
+  "year_start": 2021,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "Czech Republic",
+  "category": "City car",
+  "tags": [
+    "Turbo",
+    "Three-cylinder",
+    "FWD"
+  ],
+  "tagline": "A roomy, sensible supermini that still skips electrification and keeps things simple.",
+  "specs": {
+    "engine": "1.0 L turbo three-cylinder (TSI 116)",
+    "config": "Inline-3",
+    "displacement_cc": 999,
+    "power": {
+      "ps": 116,
+      "rpm": "5,500"
+    },
+    "transmission": "7-speed dual-clutch (DSG)",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 9.7,
+    "top_speed": {
+      "kmh": 202
+    }
+  },
+  "spec_note": "Figures for the Fabia 1.0 TSI 116 DSG from km77.",
+  "value": {
+    "eur": 22900,
+    "as_of": "2026",
+    "note": "Spanish list price for the 1.0 MPI 80, 2026. The TSI 116 starts at €24,400."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Skoda Fabia IV IMG 5405.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Skoda Fabia IV Auto Zuerich 2021 IMG 0194.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Skoda Fabia IV IMG 5650.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Skoda Fabia IV - front.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The fourth Fabia moved to Volkswagen's MQB-A0 platform in 2021, shared with the VW Polo.",
+    "It grew longer and roomier, with a 380-litre boot.",
+    "Unlike most rivals it has no hybrid version."
+  ],
+  "engineering": [
+    "Engines run from a 1.0 MPI to a 1.5 TSI with 150 PS.",
+    "The Fabia 130 special used a 177 PS 1.5 TSI.",
+    "Škoda's 'Simply Clever' details include an umbrella in the door."
+  ],
+  "variants": [
+    {
+      "name": "Fabia 1.0 MPI 80",
+      "years": "2021–",
+      "power": "80 PS",
+      "note": "Entry engine"
+    },
+    {
+      "name": "Fabia 1.0 TSI 95",
+      "years": "2021–",
+      "power": "95 PS",
+      "note": "Manual"
+    },
+    {
+      "name": "Fabia 1.0 TSI 116",
+      "years": "2021–",
+      "power": "116 PS",
+      "note": "Manual or DSG"
+    },
+    {
+      "name": "Fabia 1.5 TSI 150",
+      "years": "2021–",
+      "power": "150 PS",
+      "note": "DSG, Monte Carlo"
+    },
+    {
+      "name": "Fabia 130",
+      "years": "2025–",
+      "power": "177 PS",
+      "note": "Special edition"
+    }
+  ],
+  "facts": [
+    {
+      "title": "380 litres",
+      "text": "A big boot for the class."
+    },
+    {
+      "title": "MQB-A0",
+      "text": "Shared with the Polo."
+    },
+    {
+      "title": "No hybrid",
+      "text": "Petrol only."
+    }
+  ],
+  "sources": [
+    {
+      "label": "km77: Fabia 1.0 TSI 116 DSG",
+      "url": "https://www.km77.com/coches/skoda/fabia/2022/5-puertas/estandar/fabia-10-tsi-116-cv-dsg-plus/datos"
+    },
+    {
+      "label": "Highmotor: Škoda Fabia prices",
+      "url": "https://www.highmotor.com/en/fichas-tecnicas/skoda/fabia/1-0-tsi-116-plus-5p-s-s-dsg"
+    },
+    {
+      "label": "Motor1 Spain: Fabia 2026 test",
+      "url": "https://es.motor1.com/reviews/788382/skoda-fabia-gasolina-opinion-precio/"
+    },
+    {
+      "label": "Wikipedia: Škoda Fabia",
+      "url": "https://en.wikipedia.org/wiki/Škoda_Fabia"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

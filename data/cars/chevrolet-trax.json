@@ -1,0 +1,134 @@
+{
+  "make": "Chevrolet",
+  "model": "Trax",
+  "slug": "trax",
+  "generation": "Second generation",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "Crossover",
+  "origin": "United States",
+  "category": "Compact SUV",
+  "tags": [
+    "Turbo",
+    "Three-cylinder",
+    "FWD",
+    "Budget"
+  ],
+  "tagline": "America's bargain crossover: lots of space and style from about $21,700.",
+  "specs": {
+    "engine": "1.2 L ECOTEC turbo three-cylinder",
+    "config": "Inline-3",
+    "power": {
+      "hp": 137,
+      "rpm": "5,000"
+    },
+    "torque": {
+      "lbft": 162,
+      "rpm": "2,500"
+    },
+    "transmission": "6-speed automatic",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_60": 8.8
+  },
+  "spec_note": "Chevrolet's figures for the 2026 Trax; 0–60 mph from Car and Driver's test.",
+  "value": {
+    "eur": 18600,
+    "usd": 21700,
+    "as_of": "2026",
+    "note": "US starting MSRP for the LS, $21,700; euro figure converted."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2024 Chevrolet Trax 1RS, front right, 05-18-2023.jpg",
+    "by": "MercurySable99",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2024 Chevrolet Trax 2RS, front left, 12-10-2023.jpg",
+      "by": "MercurySable99",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2024 Chevrolet Trax ACTIV, front left, 07-12-2023.jpg",
+      "by": "MercurySable99",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2026 Chevrolet Trax LT in Summit White, front left, 07-04-2026.jpg",
+      "by": "Cutlass",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second-generation Trax launched for 2024 as Chevrolet's cheapest model.",
+    "It is longer and lower than the first Trax, closer to a tall hatchback.",
+    "The 2026 model is a carryover with new colours."
+  ],
+  "engineering": [
+    "One engine: a 1.2 L turbo three-cylinder with a six-speed automatic.",
+    "All versions are front-wheel drive.",
+    "Rear seats fold 60/40 for up to 54.1 cu ft of cargo space."
+  ],
+  "variants": [
+    {
+      "name": "Trax LS",
+      "years": "2024–",
+      "power": "137 hp",
+      "note": "Base"
+    },
+    {
+      "name": "Trax 1RS / 2RS",
+      "years": "2024–",
+      "power": "137 hp",
+      "note": "Sporty styling"
+    },
+    {
+      "name": "Trax ACTIV",
+      "years": "2024–",
+      "power": "137 hp",
+      "note": "Rugged look, 11-inch screen"
+    }
+  ],
+  "facts": [
+    {
+      "title": "$21,700",
+      "text": "Starting MSRP for 2026."
+    },
+    {
+      "title": "30 mpg",
+      "text": "EPA combined estimate."
+    },
+    {
+      "title": "Five trims",
+      "text": "LS, 1RS, LT, 2RS and ACTIV."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Chevrolet: Trax",
+      "url": "https://www.chevrolet.com/suvs/trax"
+    },
+    {
+      "label": "Cars.com: 2026 Trax LS specs",
+      "url": "https://www.cars.com/research/chevrolet-trax-2026/specs/473573/"
+    },
+    {
+      "label": "Philadelphia Inquirer: 2026 Chevrolet Trax",
+      "url": "https://www.inquirer.com/cars/2026-chevrolet-trax-under-30000-efficiency-compact-acceleration-handling-comfort-20260702.html"
+    },
+    {
+      "label": "Wikipedia: Chevrolet Trax",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Trax"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}

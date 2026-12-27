@@ -1,0 +1,147 @@
+{
+  "make": "Dacia",
+  "model": "Sandero",
+  "slug": "sandero",
+  "generation": "Third generation",
+  "years": "2020–",
+  "year_start": 2020,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "Romania",
+  "category": "City car",
+  "tags": [
+    "Turbo",
+    "Three-cylinder",
+    "FWD",
+    "Budget"
+  ],
+  "tagline": "Europe's best-selling car to private buyers, and still one of the cheapest new cars you can buy.",
+  "specs": {
+    "engine": "Turbocharged three-cylinder (TCe 100)",
+    "config": "Inline-3",
+    "power": {
+      "ps": 100
+    },
+    "torque": {
+      "nm": 200
+    },
+    "transmission": "6-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 9.7,
+    "top_speed": {
+      "kmh": 180,
+      "limited": true
+    }
+  },
+  "spec_note": "Dacia's figures for the 2026 Sandero TCe 100.",
+  "value": {
+    "eur": 13290,
+    "as_of": "2026",
+    "note": "French starting price for the Essential SCe 65, 2026. The TCe 100 starts at €14,800."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Dacia Sandero III (France) front view.jpg",
+    "by": "crash71100",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "Dacia Sandero 2023 Front 1 (cropped).jpg",
+      "by": "Mihnea Lazăr",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Dacia Sandero III IMG 4216.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2021 Dacia Sandero Comfort TCe.jpg",
+      "by": "Calreyn88",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The third-generation Sandero arrived in 2020 on the Renault–Nissan CMF-B platform, the same base as the Renault Clio V.",
+    "A major facelift came in 2026 with a new nose, a new dashboard and a reworked engine range.",
+    "The facelift also brought Dacia's first LPG engine with an automatic gearbox, the ECO-G 120."
+  ],
+  "engineering": [
+    "The TCe 100 replaces the old TCe 90, adding 10 PS and reaching 200 Nm.",
+    "The 155 PS full hybrid from the Duster and Bigster joins the range from late 2026, the most powerful Sandero ever.",
+    "The Stepway version rides higher and starts with the 110 PS TCe 110."
+  ],
+  "variants": [
+    {
+      "name": "Sandero SCe 65",
+      "years": "2020–",
+      "power": "65 PS",
+      "note": "Entry engine, not sold in every market"
+    },
+    {
+      "name": "Sandero TCe 100",
+      "years": "2026–",
+      "power": "100 PS",
+      "note": "Replaces the TCe 90"
+    },
+    {
+      "name": "Sandero ECO-G 120",
+      "years": "2026–",
+      "power": "120 PS",
+      "note": "Petrol/LPG, automatic"
+    },
+    {
+      "name": "Sandero Hybrid 155",
+      "years": "2026–",
+      "power": "155 PS",
+      "note": "Full hybrid, 0–100 km/h in 8.3 s"
+    },
+    {
+      "name": "Sandero Stepway TCe 110",
+      "years": "2020–",
+      "power": "110 PS",
+      "note": "Raised crossover version"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Under €15,000",
+      "text": "A new car with 100 PS for less than many used ones."
+    },
+    {
+      "title": "LPG range",
+      "text": "Up to 1,590 km with both tanks full, per Dacia."
+    },
+    {
+      "title": "Clio underneath",
+      "text": "It shares its platform with the Renault Clio."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Vivacar: Dacia Sandero fiche technique",
+      "url": "https://www.vivacar.fr/voitures/dacia/sandero/fiche-technique"
+    },
+    {
+      "label": "ACL Autotouring: Dacia Sandero 2026",
+      "url": "https://autotouring.acl.lu/?p=7666"
+    },
+    {
+      "label": "Touring: Dacia Sandero Hybrid 2026",
+      "url": "https://www.touring.be/fr/node/5871"
+    },
+    {
+      "label": "Wikipedia: Dacia Sandero",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Sandero"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-27"
+}
