@@ -287,7 +287,7 @@ figcaption,.credits{font-size:12px;color:rgba(255,255,255,.45);margin-top:8px}
 @media(min-width:1181px){.menu{gap:19px;letter-spacing:.1em}}
 .g-n{display:inline-block;min-width:20px;margin-left:7px;padding:0 6px;border-radius:10px;background:var(--r);color:#fff;font:700 12px/20px Barlow,sans-serif;letter-spacing:0;text-align:center}
 .btn.added{background:#fff;border-color:#fff;color:var(--k)}
-.g-top{padding-bottom:30px}
+.g-top{padding-bottom:30px;overflow:hidden;overflow:clip}
 .g-top .wrap{position:relative;z-index:1}
 .g-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px}
 .g-head>div:first-child{flex:1 1 340px}
