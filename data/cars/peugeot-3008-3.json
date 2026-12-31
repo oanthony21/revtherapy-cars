@@ -1,0 +1,145 @@
+{
+  "make": "Peugeot",
+  "model": "3008",
+  "slug": "3008",
+  "generation": "Third generation (P64)",
+  "years": "2023–",
+  "year_start": 2023,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "France",
+  "category": "Family SUV",
+  "tags": [
+    "Mild hybrid",
+    "FWD",
+    "Electric available",
+    "Plug-in hybrid available"
+  ],
+  "tagline": "Peugeot's fastback family SUV, sold as a hybrid, plug-in or long-range electric.",
+  "specs": {
+    "engine": "1.2 L turbo three-cylinder, 48 V hybrid",
+    "config": "Inline-3",
+    "displacement_cc": 1199,
+    "power": {
+      "ps": 145
+    },
+    "torque": {
+      "nm": 230,
+      "rpm": "1,750"
+    },
+    "transmission": "6-speed dual-clutch (e-DCS6)",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 10.2
+  },
+  "spec_note": "Peugeot's figures for the 3008 Hybrid 145.",
+  "value": {
+    "eur": 40200,
+    "as_of": "2026",
+    "note": "French list price for the Hybrid 145 Allure, July 2025 tariff."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2024 Peugeot e-3008 Allure EV - 73kWh (210PS) Electric - Obsession Blue - 06-2024, Front.jpg",
+    "by": "Harvey Bold",
+    "lic": "CC BY 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Peugeot e-3008 Auto Zuerich 2023 1X7A1010.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Peugeot e-3008 Auto Zuerich 2023 1X7A1030.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Peugeot e-3008 Auto Zuerich 2023 1X7A1195.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The third 3008 launched in 2023 as a fastback SUV, the first car on Stellantis's STLA Medium platform.",
+    "It is 4.54 m long, and its curved Panoramic i-Cockpit screen dominates the cabin.",
+    "It was launched electric-first, as the E-3008."
+  ],
+  "engineering": [
+    "The Hybrid 145 can run on electric power in town at low speed.",
+    "The plug-in hybrid has 195 PS, a 17.8 kWh battery and up to 98 km of electric range.",
+    "The electric versions offer 210, 230 (97 kWh Long Range) or 320 PS dual-motor AWD."
+  ],
+  "variants": [
+    {
+      "name": "3008 Hybrid 145",
+      "years": "2024–",
+      "power": "145 PS",
+      "note": "0–100 km/h in 10.2 s"
+    },
+    {
+      "name": "3008 Plug-in Hybrid 195",
+      "years": "2024–",
+      "power": "195 PS",
+      "note": "0–100 km/h in 7.8 s"
+    },
+    {
+      "name": "E-3008 210",
+      "years": "2023–",
+      "power": "210 PS",
+      "note": "73 kWh"
+    },
+    {
+      "name": "E-3008 Long Range",
+      "years": "2024–",
+      "power": "230 PS",
+      "note": "97 kWh"
+    },
+    {
+      "name": "E-3008 Dual Motor",
+      "years": "2024–",
+      "power": "320 PS",
+      "note": "AWD, 0–100 km/h in 6.1 s"
+    }
+  ],
+  "facts": [
+    {
+      "title": "STLA Medium",
+      "text": "First car on Stellantis's new platform."
+    },
+    {
+      "title": "4.54 m",
+      "text": "A proper family SUV."
+    },
+    {
+      "title": "Curved screen",
+      "text": "The 21-inch Panoramic i-Cockpit."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Peugeot France: 3008 price list",
+      "url": "https://www.peugeot.fr/content/dam/peugeot/france/b2c/documentation/catalogues/brochure/ct-3008.pdf"
+    },
+    {
+      "label": "Sud Radio: 3008 hybrid prices and figures",
+      "url": "https://www.sudradio.fr/on-parle-auto/peugeot-3008-hybride-avis-prix-consommation"
+    },
+    {
+      "label": "Euromotor: Peugeot 3008 2026",
+      "url": "https://euromotor.fr/blog/peugeot-3008-2026-prix-fiche-technique-avis/"
+    },
+    {
+      "label": "Wikipedia: Peugeot 3008",
+      "url": "https://en.wikipedia.org/wiki/Peugeot_3008"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-31"
+}

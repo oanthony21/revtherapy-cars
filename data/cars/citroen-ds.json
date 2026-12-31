@@ -1,0 +1,143 @@
+{
+  "make": "Citroën",
+  "model": "DS",
+  "slug": "ds",
+  "generation": "DS / ID",
+  "years": "1955–1975",
+  "year_start": 1955,
+  "year_end": 1975,
+  "body": "4-door saloon",
+  "origin": "France",
+  "category": "Classic saloon",
+  "tags": [
+    "Classic",
+    "Hydropneumatic",
+    "FWD",
+    "Fuel injection"
+  ],
+  "tagline": "'La Déesse': the 1955 saloon so advanced it still wasn't outdated 20 years later.",
+  "specs": {
+    "engine": "2.3 L four-cylinder, fuel-injected (DS 23 Injection)",
+    "config": "Inline-4",
+    "displacement_cc": 2347,
+    "power": {
+      "ps": 130
+    },
+    "torque": {
+      "nm": 195
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Figures for the DS 23 Injection (1972–1975). Caradisiac quotes up to 190 km/h for the fuel-injected 21 and 23.",
+  "value": {
+    "eur": 40000,
+    "as_of": "2026",
+    "note": "Rough 2026 market estimate for a good example."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1973 Citroën DS 23 Injection front.jpg",
+    "by": "Rutger van der Maar",
+    "lic": "CC BY 2.0"
+  },
+  "gallery": [
+    {
+      "file": "Citroen DS blue.JPG",
+      "by": "Jlantzy (Jamie Lantzy)",
+      "lic": "CC BY 2.5"
+    },
+    {
+      "file": "1972 Citroen DS 23 EFi 2.3 Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Brun Scarabee Citroen DS23 Pallas.JPG",
+      "by": "PLawrence99cx",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The DS was launched in 1955 with hydropneumatic suspension, powered steering, a semi-automatic gearbox and front disc brakes.",
+    "Around 1.33 million DS and simpler ID models were built until 1975.",
+    "Production ended in April 1975 at Citroën's Quai de Javel plant in Paris."
+  ],
+  "engineering": [
+    "The hydropneumatic system levelled the car and gave it its famous ride.",
+    "Engines grew from the DS 19's 1.9 L to the DS 23's 2.3 L.",
+    "Bosch electronic fuel injection arrived on the DS 21 in 1969."
+  ],
+  "variants": [
+    {
+      "name": "DS 19",
+      "years": "1955–1968",
+      "power": "75–90 PS",
+      "note": "The original"
+    },
+    {
+      "name": "ID 19",
+      "years": "1957–1969",
+      "power": "66–75 PS",
+      "note": "Simpler version"
+    },
+    {
+      "name": "DS 21",
+      "years": "1965–1972",
+      "power": "100–125 PS",
+      "note": "Injection from 1969"
+    },
+    {
+      "name": "DS 23 Pallas",
+      "years": "1972–1975",
+      "power": "115 PS",
+      "note": "Carburettor, 178 km/h"
+    },
+    {
+      "name": "DS 23 Injection",
+      "years": "1972–1975",
+      "power": "130 PS",
+      "note": "Top version"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Déesse",
+      "text": "DS sounds like 'déesse', French for goddess."
+    },
+    {
+      "title": "1.33 million",
+      "text": "DS and ID built."
+    },
+    {
+      "title": "20 years",
+      "text": "1955 to 1975."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Caradisiac: Citroën DS 21/23",
+      "url": "https://www.caradisiac.com/citroen-ds-21-23-1965-1975-les-meilleures-des-ds-des-18-000-eur-208236.htm"
+    },
+    {
+      "label": "Car & Classic: Citroën DS models and specs",
+      "url": "https://www.carandclassic.com/buyer-guides/citroen-ds-models-and-specs"
+    },
+    {
+      "label": "Automobile-Sportive: DS 23 Pallas",
+      "url": "https://www.automobile-sportive.com/guide/citroen/ds23.php"
+    },
+    {
+      "label": "Wikipedia: Citroën DS",
+      "url": "https://en.wikipedia.org/wiki/Citroën_DS"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,143 @@
+{
+  "make": "Alpine",
+  "model": "A110 Berlinette",
+  "slug": "a110-berlinette",
+  "generation": "A110 (original)",
+  "years": "1961–1977",
+  "year_start": 1961,
+  "year_end": 1977,
+  "body": "2-door coupe",
+  "origin": "France",
+  "category": "Sports car",
+  "tags": [
+    "Classic",
+    "Rear engine",
+    "RWD",
+    "Lightweight"
+  ],
+  "tagline": "The little blue Berlinette that won the Monte Carlo Rally and the first World Rally Championship.",
+  "specs": {
+    "engine": "1.6 L four-cylinder (A110 1600S)",
+    "config": "Inline-4",
+    "displacement_cc": 1565,
+    "power": {
+      "ps": 125
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Rear engine",
+    "top_speed": {
+      "kmh": 205
+    }
+  },
+  "spec_note": "Figures for the A110 1600S (1970–1973), with a Renault 16 TS-based engine (125 PS DIN, 138 hp SAE).",
+  "value": {
+    "eur": 130000,
+    "as_of": "2026",
+    "note": "Rough 2026 market estimate for a good example."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1977 Alpine A110 Berlinette 1.6 Front.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Alpine-A110-Berlinette-avant.jpg",
+      "by": "Rundvald",
+      "lic": "Public domain"
+    },
+    {
+      "file": "Alpine A110 on grass.jpg",
+      "by": "Cjp24",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Alpine Renault A110 on MIAS 2012.jpg",
+      "by": "Kirill Borisenko",
+      "lic": "CC BY-SA 3.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Jean Rédélé's Alpine built the A110 in Dieppe with a steel backbone chassis and a fibreglass body.",
+    "It finished 1-2-3 at the Monte Carlo Rally in 1971 and 1973.",
+    "In 1973, after Renault took over Alpine, it won the first World Rally Championship for manufacturers."
+  ],
+  "engineering": [
+    "The engine hangs behind the rear axle, like a Porsche 911.",
+    "Engines grew from under 1.0 L to 1.6 L in road cars, and further in rally cars.",
+    "Ove Andersson won the 1971 Monte Carlo Rally in one."
+  ],
+  "variants": [
+    {
+      "name": "A110 1100",
+      "years": "1963–1969",
+      "power": "66–95 PS",
+      "note": "Early cars"
+    },
+    {
+      "name": "A110 1300",
+      "years": "1967–1976",
+      "power": "81–120 PS",
+      "note": "R8 Gordini engine"
+    },
+    {
+      "name": "A110 1600S",
+      "years": "1970–1975",
+      "power": "125–127 PS",
+      "note": "The famous one"
+    },
+    {
+      "name": "Alpine A110 (2017)",
+      "years": "2017–2026",
+      "power": "252–345 PS",
+      "note": "Modern reboot"
+    },
+    {
+      "name": "Alpine A290",
+      "years": "2024–",
+      "power": "180–220 PS",
+      "note": "Electric hot hatch"
+    }
+  ],
+  "facts": [
+    {
+      "title": "1973 champion",
+      "text": "Won the first WRC manufacturers' title."
+    },
+    {
+      "title": "Monte Carlo",
+      "text": "1-2-3 finishes in 1971 and 1973."
+    },
+    {
+      "title": "Fibreglass",
+      "text": "A light body over a steel backbone."
+    }
+  ],
+  "sources": [
+    {
+      "label": "WRC: Alpine Renault A110",
+      "url": "https://www.wrc.com/en/misc/alpine-renault-a110"
+    },
+    {
+      "label": "L'argus: A110 1600 SC test",
+      "url": "https://www.largus.fr/actualite-automobile/essai-alpine-berlinette-on-a-conduit-la110-1600-sc-depoque-6695384.html"
+    },
+    {
+      "label": "Gazette Drouot: A110 1600 S",
+      "url": "https://www.gazette-drouot.com/en/lots/14854988-alpine-a110-1600-s-1970"
+    },
+    {
+      "label": "Wikipedia: Alpine A110",
+      "url": "https://en.wikipedia.org/wiki/Alpine_A110"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-31"
+}

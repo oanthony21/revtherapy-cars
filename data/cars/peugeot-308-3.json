@@ -1,0 +1,143 @@
+{
+  "make": "Peugeot",
+  "model": "308",
+  "slug": "308",
+  "generation": "Third generation (P5)",
+  "years": "2021–",
+  "year_start": 2021,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "France",
+  "category": "Family car",
+  "tags": [
+    "Mild hybrid",
+    "FWD",
+    "Plug-in hybrid available",
+    "Electric available"
+  ],
+  "tagline": "Peugeot's Golf rival, facelifted for 2026 with a sharper light-bar face.",
+  "specs": {
+    "engine": "1.2 L turbo three-cylinder, 48 V hybrid",
+    "config": "Inline-3",
+    "displacement_cc": 1199,
+    "power": {
+      "ps": 145
+    },
+    "torque": {
+      "nm": 230
+    },
+    "transmission": "6-speed dual-clutch (e-DCS6)",
+    "drivetrain": "FWD",
+    "layout": "Front engine"
+  },
+  "spec_note": "Peugeot's figures for the 308 Hybrid 145.",
+  "value": {
+    "eur": 33400,
+    "as_of": "2026",
+    "note": "Starting French list price, per L'argus, 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2025 Peugeot 308 C IMG 5196.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2025 Peugeot 308 C IMG 5200.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023 Peugeot 308 1.2 PureTech GT (Front 1).jpg",
+      "by": "MoCars",
+      "lic": "CC0"
+    },
+    {
+      "file": "2023 Peugeot e-308 Hatchback GT in Obsession Blue (Front).png",
+      "by": "MoCars",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The third 308 launched in 2021 and debuted Peugeot's new shield badge.",
+    "A facelift for 2026 brought new lights, a lit-up badge and a bigger battery for the E-308.",
+    "It comes as a hatchback or SW estate."
+  ],
+  "engineering": [
+    "The plug-in hybrid has 195 PS and up to 85 km of electric range.",
+    "The E-308 has 156 PS and a 58 kWh battery for about 450 km WLTP.",
+    "A 1.5 BlueHDi 130 diesel is still offered."
+  ],
+  "variants": [
+    {
+      "name": "308 Hybrid 145",
+      "years": "2024–",
+      "power": "145 PS",
+      "note": "48 V"
+    },
+    {
+      "name": "308 Plug-in Hybrid 195",
+      "years": "2025–",
+      "power": "195 PS",
+      "note": "0–100 km/h in 7.6 s"
+    },
+    {
+      "name": "308 BlueHDi 130",
+      "years": "2021–",
+      "power": "130 PS",
+      "note": "Diesel, EAT8"
+    },
+    {
+      "name": "E-308",
+      "years": "2023–",
+      "power": "156 PS",
+      "note": "58 kWh after the facelift"
+    },
+    {
+      "name": "308 SW",
+      "years": "2021–",
+      "power": "Same",
+      "note": "Estate"
+    }
+  ],
+  "facts": [
+    {
+      "title": "New badge",
+      "text": "The 308 debuted Peugeot's 2021 shield logo."
+    },
+    {
+      "title": "Diesel too",
+      "text": "Rare in this class in 2026."
+    },
+    {
+      "title": "V2L",
+      "text": "The facelifted E-308 can power devices."
+    }
+  ],
+  "sources": [
+    {
+      "label": "L'argus: Peugeot 308 tests",
+      "url": "https://www.largus.fr/essais/peugeot_308.html"
+    },
+    {
+      "label": "Motor1 Spain: Peugeot 308 2026 prices",
+      "url": "https://es.motor1.com/news/773083/peugeot-308-2026-precios-oficiales/"
+    },
+    {
+      "label": "Honest John: 2026 Peugeot 308 and E-308",
+      "url": "https://www.honestjohn.co.uk/news/new-cars/2025-11/2026-peugeot-308-and-e-308"
+    },
+    {
+      "label": "Wikipedia: Peugeot 308",
+      "url": "https://en.wikipedia.org/wiki/Peugeot_308"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-31"
+}

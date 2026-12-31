@@ -1,0 +1,152 @@
+{
+  "make": "Alpine",
+  "model": "A290",
+  "slug": "a290",
+  "generation": "A290",
+  "years": "2024–",
+  "year_start": 2024,
+  "year_end": null,
+  "body": "5-door hatchback",
+  "origin": "France",
+  "category": "Hot hatch",
+  "tags": [
+    "Electric",
+    "FWD",
+    "Hot hatch"
+  ],
+  "tagline": "Alpine's first electric car: a Renault 5 turned into a 220 PS hot hatch.",
+  "specs": {
+    "engine": "Electric motor (wound rotor)",
+    "config": "Electric",
+    "power": {
+      "ps": 220
+    },
+    "torque": {
+      "nm": 300
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "FWD",
+    "layout": "Front motor",
+    "zero_to_100": 6.4,
+    "top_speed": {
+      "kmh": 170,
+      "limited": true
+    }
+  },
+  "spec_note": "Alpine's figures for the A290 GTS 220 PS with the 52 kWh battery.",
+  "value": {
+    "eur": 38700,
+    "as_of": "2026",
+    "note": "French list price for the 180 PS GT, before incentives."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Alpine A290 GTS – f 15022025.jpg",
+    "by": "M 93",
+    "lic": "CC BY-SA 3.0 de"
+  },
+  "gallery": [
+    {
+      "file": "Alpine A290 Premiere Edition (front three-quarter view) at EV LIFE KOBE 2026.jpg",
+      "by": "Aos.1905",
+      "lic": "CC BY 4.0"
+    },
+    {
+      "file": "Alpine A290 Auto Zuerich 2024 DSC 6414.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Alpine A290 - 03.jpg",
+      "by": "Y.Leclercq",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The A290 was revealed in 2024, based on the Renault 5 E-Tech's AmpR Small platform.",
+    "It uses the Mégane E-Tech's motor, tuned to 180 or 220 PS.",
+    "The launch Première Edition was limited to 1,955 cars, a nod to the brand's founding year."
+  ],
+  "engineering": [
+    "The 52 kWh NMC battery gives up to about 380 km WLTP.",
+    "Brembo four-piston front calipers and Michelin Pilot Sport tyres come on the 220 PS versions.",
+    "It has launch control and built-in telemetry."
+  ],
+  "variants": [
+    {
+      "name": "A290 GT",
+      "years": "2024–",
+      "power": "180 PS",
+      "note": "0–100 km/h in 7.4 s"
+    },
+    {
+      "name": "A290 GT Premium",
+      "years": "2024–",
+      "power": "180 PS",
+      "note": "Nappa leather"
+    },
+    {
+      "name": "A290 GT Performance",
+      "years": "2024–",
+      "power": "220 PS",
+      "note": "0–100 km/h in 6.4 s"
+    },
+    {
+      "name": "A290 GTS",
+      "years": "2024–",
+      "power": "220 PS",
+      "note": "Top trim"
+    },
+    {
+      "name": "Renault 5 E-Tech",
+      "years": "2024–",
+      "power": "95–150 PS",
+      "note": "The car it's based on"
+    },
+    {
+      "name": "Alpine A110",
+      "years": "2017–2026",
+      "power": "252–345 PS",
+      "note": "The sports car"
+    }
+  ],
+  "facts": [
+    {
+      "title": "1,955",
+      "text": "Première Edition cars, for the year Alpine was founded."
+    },
+    {
+      "title": "3.99 m",
+      "text": "Small and agile."
+    },
+    {
+      "title": "Mégane motor",
+      "text": "Shares its motor with the Mégane E-Tech."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Alpine France: A290 brochure",
+      "url": "https://cdn.group.renault.com/alp/fr/pdf/brochures/FR_Brochure_Alpine_A290.pdf.asset.pdf/8d8fba2648.pdf"
+    },
+    {
+      "label": "L'argus: Alpine A290 tests",
+      "url": "https://www.largus.fr/actualite-automobile/nouvelle-alpine-a290-suivez-notre-essai-video-30036820.html"
+    },
+    {
+      "label": "L'argus: A290 GT 180 test",
+      "url": "https://www.largus.fr/actualite-automobile/essai-alpine-a290-gt-180-ch-que-vaut-la-moins-chere-des-alpine-30039258.html"
+    },
+    {
+      "label": "Wikipedia: Renault 5 E-Tech",
+      "url": "https://en.wikipedia.org/wiki/Renault_5_E-Tech"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,144 @@
+{
+  "make": "Peugeot",
+  "model": "205 Turbo 16",
+  "slug": "205-turbo-16",
+  "generation": "Série 200",
+  "years": "1984–1985",
+  "year_start": 1984,
+  "year_end": 1985,
+  "body": "3-door hatchback",
+  "origin": "France",
+  "category": "Rally homologation special",
+  "tags": [
+    "Classic",
+    "Turbo",
+    "Mid-engine",
+    "AWD",
+    "Group B"
+  ],
+  "tagline": "The road car built so Peugeot could go rallying, and win the Group B titles.",
+  "specs": {
+    "engine": "1.8 L turbo four-cylinder, 16 valves (XU8T)",
+    "config": "Inline-4",
+    "displacement_cc": 1775,
+    "power": {
+      "ps": 200,
+      "rpm": "6,750"
+    },
+    "torque": {
+      "nm": 255,
+      "rpm": "4,000"
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "AWD",
+    "layout": "Mid engine",
+    "zero_to_100": 6.0,
+    "top_speed": {
+      "kmh": 210
+    }
+  },
+  "spec_note": "Peugeot's figures for the 205 Turbo 16 Série 200 road car.",
+  "value": {
+    "eur": 300000,
+    "as_of": "2026",
+    "note": "Rough 2026 market estimate for a good example."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Peugeot 205 Turbo 16 1X7A6557.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Peugeot 205 Turbo 16.JPG",
+      "by": "Louis.attene",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Peugeot 205 T16 Coventry Transport Museum.jpg",
+      "by": "Freggs",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "24 - Carlo Tozzi - Peugeot 205 Turbo 16 (1).jpg",
+      "by": "Lou6977",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Only 200 road cars were built, the minimum for Group B homologation.",
+    "It shares little with a normal 205 beyond the look: the engine sits behind the seats and drives all four wheels.",
+    "The rally car won the WRC drivers' and manufacturers' titles in 1985 and 1986."
+  ],
+  "engineering": [
+    "The transverse engine is mounted in the middle, behind the cabin.",
+    "The rally version won 16 of its 26 WRC starts.",
+    "After Group B ended, the T16 won the Paris–Dakar in 1987 and 1988."
+  ],
+  "variants": [
+    {
+      "name": "205 T16 Série 200",
+      "years": "1984–1985",
+      "power": "200 PS",
+      "note": "Road car"
+    },
+    {
+      "name": "205 T16 Evolution 1",
+      "years": "1984–1985",
+      "power": "Rally",
+      "note": "Group B"
+    },
+    {
+      "name": "205 T16 Evolution 2",
+      "years": "1985–1986",
+      "power": "Rally",
+      "note": "Group B"
+    },
+    {
+      "name": "205 GTI",
+      "years": "1984–1994",
+      "power": "105–130 PS",
+      "note": "The normal hot hatch"
+    }
+  ],
+  "facts": [
+    {
+      "title": "200 built",
+      "text": "The Group B minimum."
+    },
+    {
+      "title": "Two titles",
+      "text": "WRC champion in 1985 and 1986."
+    },
+    {
+      "title": "Dakar",
+      "text": "Won it twice after Group B."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Automobile-Sportive: 205 Turbo 16 Série 200",
+      "url": "https://www.automobile-sportive.com/guide/peugeot/205t16.php"
+    },
+    {
+      "label": "Autozine: Peugeot 205 T16",
+      "url": "https://autozine.org/Archive/Peugeot/classic/205T16.html"
+    },
+    {
+      "label": "Autofácil: Peugeot 205 T16",
+      "url": "https://www.autofacil.es/peugeot-205-t16-clasico/"
+    },
+    {
+      "label": "Wikipedia: Peugeot 205",
+      "url": "https://en.wikipedia.org/wiki/Peugeot_205"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-31"
+}

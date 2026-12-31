@@ -1,0 +1,152 @@
+{
+  "make": "Renault",
+  "model": "Clio Williams",
+  "slug": "clio-williams",
+  "generation": "Clio I",
+  "years": "1993–1996",
+  "year_start": 1993,
+  "year_end": 1996,
+  "body": "3-door hatchback",
+  "origin": "France",
+  "category": "Hot hatch",
+  "tags": [
+    "Classic",
+    "FWD",
+    "Hot hatch",
+    "Naturally aspirated"
+  ],
+  "tagline": "The blue-and-gold Clio built to homologate a rally car, now a collector's hot hatch.",
+  "specs": {
+    "engine": "2.0 L four-cylinder, 16 valves (F7R)",
+    "config": "Inline-4",
+    "displacement_cc": 1998,
+    "power": {
+      "ps": 150,
+      "rpm": "6,100"
+    },
+    "torque": {
+      "nm": 179,
+      "rpm": "4,500"
+    },
+    "redline": "6,500",
+    "transmission": "5-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 7.8,
+    "top_speed": {
+      "kmh": 216
+    },
+    "weight_kg": 990,
+    "weight_note": "Kerb weight"
+  },
+  "spec_note": "Renault's figures for the Clio Williams.",
+  "value": {
+    "eur": 35000,
+    "as_of": "2026",
+    "note": "Rough 2026 market estimate for a good example."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "1994 Renault Clio William Front.jpg",
+    "by": "Vauxford",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Cliowilliamsfront.jpg",
+      "by": "MARC912374",
+      "lic": "CC BY-SA 3.0"
+    },
+    {
+      "file": "1994 Renault Clio Williams 16V (9066809986).jpg",
+      "by": "Niels de Wit from Lunteren, The Netherlands",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "Renault Clio Williams (41362563211).jpg",
+      "by": "Guillaume Vachey from Chalon sur Saone, France",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "Named after the Williams F1 team, which Renault powered at the time.",
+    "Renault planned 3,800 numbered cars for homologation, but demand led to more series: about 12,100 in total.",
+    "It was based on the Clio 16S, with a bigger 2.0 L engine."
+  ],
+  "engineering": [
+    "The F7R 2.0 16V made 150 PS at 6,100 rpm.",
+    "Wider tracks, stiffer suspension and gold wheels set it apart.",
+    "At 990 kg it was quicker than many bigger GTIs."
+  ],
+  "variants": [
+    {
+      "name": "Clio Williams 1",
+      "years": "1993",
+      "power": "150 PS",
+      "note": "Numbered first series"
+    },
+    {
+      "name": "Clio Williams 2",
+      "years": "1994",
+      "power": "150 PS",
+      "note": "Second series"
+    },
+    {
+      "name": "Clio Williams 3",
+      "years": "1995–1996",
+      "power": "150 PS",
+      "note": "Final series"
+    },
+    {
+      "name": "Clio V6",
+      "years": "2001–2005",
+      "power": "230–255 PS",
+      "note": "Mid-engine Clio"
+    },
+    {
+      "name": "Mégane IV R.S.",
+      "years": "2018–2023",
+      "power": "280–300 PS",
+      "note": "Later Renault Sport hot hatch"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Williams F1",
+      "text": "Named for Renault's F1 partner."
+    },
+    {
+      "title": "990 kg",
+      "text": "Very light."
+    },
+    {
+      "title": "12,100",
+      "text": "Built over three series."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Planète Renault: Clio Williams secrets",
+      "url": "https://www.planeterenault.com/1-gamme/1713-anciennes-renault-sport/11109-decouvrez-secrets-la-clio-williams-origine-cet-article/"
+    },
+    {
+      "label": "Auto Bild: Clio Williams",
+      "url": "https://www.autobild.de/klassik/artikel/hot-hatch-legende-renault-clio-williams-15622121.html"
+    },
+    {
+      "label": "Zeperfs: Clio Williams",
+      "url": "https://zeperfs.com/fiche530-renault-clio-williams.htm"
+    },
+    {
+      "label": "Wikipedia: Renault Clio",
+      "url": "https://en.wikipedia.org/wiki/Renault_Clio"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-31"
+}

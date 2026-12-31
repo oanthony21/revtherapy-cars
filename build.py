@@ -619,7 +619,7 @@ CATEGORY_CLASS = {
     "muscle car": "muscle", "sports saloon": "saloon", "grand tourer": "gt", "super suv": "suv",
     "performance suv": "suv", "hot hatch": "hot-hatch", "performance estate": "estate", "electric grand tourer": "gt",
     "pickup truck": "pickup", "compact pickup truck": "pickup", "compact suv": "suv", "family suv": "suv", "electric suv": "suv",
-    "electric sports saloon": "saloon", "luxury saloon": "saloon", "racing sports car": "sports-car", "pre-war grand tourer": "gt", "classic cruiser": "classic", "family car": "family", "family saloon": "family", "city car": "city", "electric city car": "city",
+    "electric sports saloon": "saloon", "luxury saloon": "saloon", "racing sports car": "sports-car", "pre-war grand tourer": "gt", "classic cruiser": "classic", "classic economy car": "classic", "classic saloon": "classic", "rally homologation special": "sports-car", "family car": "family", "family saloon": "family", "city car": "city", "electric city car": "city",
 }
 _unmapped_cats = set()
 

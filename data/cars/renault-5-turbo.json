@@ -1,0 +1,151 @@
+{
+  "make": "Renault",
+  "model": "5 Turbo",
+  "slug": "5-turbo",
+  "generation": "Turbo 1 / Turbo 2",
+  "years": "1980–1986",
+  "year_start": 1980,
+  "year_end": 1986,
+  "body": "3-door hatchback",
+  "origin": "France",
+  "category": "Rally homologation special",
+  "tags": [
+    "Classic",
+    "Turbo",
+    "Mid-engine",
+    "RWD"
+  ],
+  "tagline": "A Renault 5 with its engine moved behind the seats and widebody arches: the 1980s rally icon.",
+  "specs": {
+    "engine": "1.4 L turbo four-cylinder (Garrett T3)",
+    "config": "Inline-4",
+    "displacement_cc": 1397,
+    "power": {
+      "ps": 160,
+      "rpm": "6,000"
+    },
+    "torque": {
+      "nm": 210,
+      "rpm": "3,250"
+    },
+    "transmission": "5-speed manual",
+    "drivetrain": "RWD",
+    "layout": "Mid engine",
+    "zero_to_100": 6.9,
+    "top_speed": {
+      "kmh": 200
+    },
+    "weight_kg": 970,
+    "weight_note": "Kerb weight"
+  },
+  "spec_note": "Figures for the 1980 Renault 5 Turbo (Turbo 1).",
+  "value": {
+    "eur": 120000,
+    "as_of": "2026",
+    "note": "Rough 2026 market estimate for a good example."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Nationale oldtimerdag Zandvoort 2010, 1981 RENAULT 5 TURBO, JH-VZ-86.JPG",
+    "by": "Alf van Beem",
+    "lic": "CC0"
+  },
+  "gallery": [
+    {
+      "file": "Nationale oldtimerdag Zandvoort 2010, 1981 RENAULT 5 TURBO, JH-VZ-86 pic2.JPG",
+      "by": "Alf van Beem",
+      "lic": "CC0"
+    },
+    {
+      "file": "Paris. Window shopping (14583587819).jpg",
+      "by": "Evgenii from London",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "1982 Renault 5 Turbo in Beverly Hills June 2023 front.jpg",
+      "by": "PLawrence99cx",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The R5 Turbo was shown as a concept at the 1978 Paris Motor Show and built from 1980 by Alpine in Dieppe.",
+    "Marc Deschamps styled it, with an interior by Marcello Gandini at Bertone.",
+    "The cheaper Turbo 2 followed, using more standard R5 parts."
+  ],
+  "engineering": [
+    "The engine is mounted lengthways in the middle, driving the rear wheels.",
+    "The 1985 Maxi 5 Turbo rally car made 350 PS from 1.5 L, with only 20 built.",
+    "Jean Ragnotti made it a rally legend."
+  ],
+  "variants": [
+    {
+      "name": "5 Turbo (Turbo 1)",
+      "years": "1980–1982",
+      "power": "160 PS",
+      "note": "Aluminium panels"
+    },
+    {
+      "name": "5 Turbo 2",
+      "years": "1983–1986",
+      "power": "160 PS",
+      "note": "More standard parts"
+    },
+    {
+      "name": "Maxi 5 Turbo",
+      "years": "1985",
+      "power": "350 PS",
+      "note": "Rally car, 20 built"
+    },
+    {
+      "name": "Renault 5 E-Tech",
+      "years": "2024–",
+      "power": "95–150 PS",
+      "note": "Today's R5"
+    },
+    {
+      "name": "Clio V6",
+      "years": "2001–2005",
+      "power": "230–255 PS",
+      "note": "Its mid-engine successor"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Built by Alpine",
+      "text": "Assembled in Dieppe."
+    },
+    {
+      "title": "Mid-engine",
+      "text": "Engine where the back seats were."
+    },
+    {
+      "title": "Ragnotti",
+      "text": "Its most famous driver."
+    }
+  ],
+  "sources": [
+    {
+      "label": "L'argus: Renault 5 Turbo, 30 years",
+      "url": "https://www.largus.fr/actualite-automobile/renault-5-turbo-30-ans-de-legende-183326.html"
+    },
+    {
+      "label": "L'argus: Renault's turbo years",
+      "url": "https://www.largus.fr/actualite-automobile/renault-retour-sur-les-annees-turbo-en-images-9888392.html"
+    },
+    {
+      "label": "Auto-Data: Renault 5 Turbo",
+      "url": "https://www.auto-data.net/en/renault-5-1.4-turbo-8220-160hp-10679"
+    },
+    {
+      "label": "Wikipedia: Renault 5 Turbo",
+      "url": "https://en.wikipedia.org/wiki/Renault_5_Turbo"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-31"
+}

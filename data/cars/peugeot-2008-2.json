@@ -1,0 +1,148 @@
+{
+  "make": "Peugeot",
+  "model": "2008",
+  "slug": "2008",
+  "generation": "Second generation",
+  "years": "2019–",
+  "year_start": 2019,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "France",
+  "category": "Compact SUV",
+  "tags": [
+    "Mild hybrid",
+    "FWD",
+    "Electric available"
+  ],
+  "tagline": "Peugeot's small SUV: the 208's taller sibling, with a punchy 48 V hybrid.",
+  "specs": {
+    "engine": "1.2 L turbo three-cylinder, 48 V hybrid",
+    "config": "Inline-3",
+    "displacement_cc": 1199,
+    "power": {
+      "ps": 145,
+      "rpm": "5,500"
+    },
+    "torque": {
+      "nm": 230,
+      "rpm": "1,750"
+    },
+    "transmission": "6-speed dual-clutch (e-DCS6)",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 8.3,
+    "top_speed": {
+      "kmh": 206
+    }
+  },
+  "spec_note": "Peugeot's figures for the 2008 Hybrid 145.",
+  "value": {
+    "eur": 32350,
+    "as_of": "2026",
+    "note": "French list price for the Hybrid 145 Style, March 2026 tariff."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Peugeot 2008 B Facelift IMG 1180.jpg",
+    "by": "Alexander-93",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "Peugeot 2008 B Facelift 1X7A0861.jpg",
+      "by": "Alexander-93",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Peugeot 2008 Allure 2024 (53479132501).jpg",
+      "by": "RL GNZLZ from Chile",
+      "lic": "CC BY-SA 2.0"
+    },
+    {
+      "file": "2023 Peugeot 2008 in Vertigo Blue, front left, 06-08-2025.jpg",
+      "by": "Cutlass",
+      "lic": "CC0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second 2008 launched in 2019 on the CMP platform shared with the 208.",
+    "A 2023 facelift added the claw-style lights and Peugeot's new badge.",
+    "The electric e-2008 is built in Vigo, Spain."
+  ],
+  "engineering": [
+    "The 48 V hybrid replaced the old 130 PS petrol automatic.",
+    "A 110 PS hybrid costs €1,000 less in Spain.",
+    "The e-2008 comes with 136 or 156 PS."
+  ],
+  "variants": [
+    {
+      "name": "2008 1.2 Turbo 100",
+      "years": "2019–",
+      "power": "100 PS",
+      "note": "Manual"
+    },
+    {
+      "name": "2008 Hybrid 110",
+      "years": "2025–",
+      "power": "110 PS",
+      "note": "48 V"
+    },
+    {
+      "name": "2008 Hybrid 145",
+      "years": "2024–",
+      "power": "145 PS",
+      "note": "48 V"
+    },
+    {
+      "name": "e-2008",
+      "years": "2019–",
+      "power": "136–156 PS",
+      "note": "Electric"
+    },
+    {
+      "name": "208 (2nd gen)",
+      "years": "2019–",
+      "power": "100–156 PS",
+      "note": "Hatchback sibling"
+    }
+  ],
+  "facts": [
+    {
+      "title": "8.3 s",
+      "text": "0–100 km/h for the Hybrid 145."
+    },
+    {
+      "title": "CMP",
+      "text": "Same platform as the 208."
+    },
+    {
+      "title": "434 litres",
+      "text": "Boot space."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Peugeot France: 2008 price list, March 2026",
+      "url": "https://www.peugeot.fr/content/dam/peugeot/france/b2c/documentation/catalogues/brochure/CT_2008.pdf"
+    },
+    {
+      "label": "Auto-Selection: 2008 Hybrid 145",
+      "url": "https://www.auto-selection.com/fiche-technique/peugeot/2008/2025/12-hybrid-145ch-business-e-dcs6-2949226"
+    },
+    {
+      "label": "Motor1 Spain: Peugeot 2008 Hybrid",
+      "url": "https://es.motor1.com/news/778028/peugeot-2008-2025-equipamientos-precios/"
+    },
+    {
+      "label": "Wikipedia: Peugeot 2008",
+      "url": "https://en.wikipedia.org/wiki/Peugeot_2008"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-31"
+}

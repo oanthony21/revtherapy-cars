@@ -1,0 +1,141 @@
+{
+  "make": "Renault",
+  "model": "Mégane E-Tech",
+  "slug": "megane-e-tech",
+  "generation": "Mégane E-Tech",
+  "years": "2022–",
+  "year_start": 2022,
+  "year_end": null,
+  "body": "Crossover",
+  "origin": "France",
+  "category": "Family car",
+  "tags": [
+    "Electric",
+    "FWD",
+    "LFP battery",
+    "Made in France"
+  ],
+  "tagline": "Renault's electric Mégane, updated in 2026 with a bigger LFP battery and up to 500 km.",
+  "specs": {
+    "engine": "Electric motor (wound rotor)",
+    "config": "Electric",
+    "power": {
+      "ps": 220
+    },
+    "torque": {
+      "nm": 300
+    },
+    "transmission": "Single-speed",
+    "drivetrain": "FWD",
+    "layout": "Front motor",
+    "zero_to_100": 7.6,
+    "top_speed": {
+      "kmh": 160,
+      "limited": true
+    }
+  },
+  "spec_note": "Renault's figures for the Mégane E-Tech 220 PS (67 kWh after the 2026 update).",
+  "value": {
+    "eur": 37500,
+    "as_of": "2026",
+    "note": "French list price for the techno 220 PS, before incentives, July 2026."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "2022 Renault Megane E-Tech Launch Edition - 60kWh (220PS) Electric - Shadow Grey - 05-2024, Front.jpg",
+    "by": "Harvey Bold",
+    "lic": "CC BY 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2022 Renault Megane E-Tech Techno EV Front.jpg",
+      "by": "Vauxford",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Renault Megane E-Tech IAA 2021 1X7A0084.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Renault Megane E-Tech - Front View.jpg",
+      "by": "(G)jabz",
+      "lic": "CC BY 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The Mégane E-Tech launched in 2022 as Renault's first car on the CMF-EV platform.",
+    "It is assembled in France, at Douai.",
+    "The 2026 facelift brought a new face and swapped the 60 kWh NMC battery for a 67 kWh LFP pack."
+  ],
+  "engineering": [
+    "The wound-rotor motor uses no rare-earth magnets.",
+    "Range rose to up to 500 km WLTP with the new battery.",
+    "Fast charging from 10 to 80% takes about 26 minutes in L'argus's test."
+  ],
+  "variants": [
+    {
+      "name": "Mégane E-Tech EV40",
+      "years": "2022–2024",
+      "power": "130 PS",
+      "note": "Smaller battery"
+    },
+    {
+      "name": "Mégane E-Tech EV60 220",
+      "years": "2022–2026",
+      "power": "220 PS",
+      "note": "60 kWh NMC"
+    },
+    {
+      "name": "Mégane E-Tech 220 (facelift)",
+      "years": "2026–",
+      "power": "220 PS",
+      "note": "67 kWh LFP, up to 500 km"
+    },
+    {
+      "name": "Mégane IV R.S.",
+      "years": "2018–2023",
+      "power": "280–300 PS",
+      "note": "The petrol hot hatch"
+    }
+  ],
+  "facts": [
+    {
+      "title": "300 Nm",
+      "text": "Instant torque."
+    },
+    {
+      "title": "Built in Douai",
+      "text": "Assembled in northern France."
+    },
+    {
+      "title": "440 litres",
+      "text": "Boot space."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Automobile Propre: Mégane électrique",
+      "url": "https://www.automobile-propre.com/voitures/renault-megane-electrique"
+    },
+    {
+      "label": "Renault France: Mégane E-Tech configurator",
+      "url": "https://www.renault.fr/vehicules-electriques/megane-e-tech-electrique/configurateur.html"
+    },
+    {
+      "label": "L'argus: Mégane E-Tech facelift test",
+      "url": "https://www.largus.fr/actualite-automobile/essai-renault-megane-e-tech-restylee-2027-une-nouvelle-batterie-qui-change-tout-40020959.html"
+    },
+    {
+      "label": "Wikipedia: Renault Megane E-Tech Electric",
+      "url": "https://en.wikipedia.org/wiki/Renault_Megane_E-Tech_Electric"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-31"
+}

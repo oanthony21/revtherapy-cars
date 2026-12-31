@@ -1,0 +1,143 @@
+{
+  "make": "Citroën",
+  "model": "2CV",
+  "slug": "2cv",
+  "generation": "2CV",
+  "years": "1948–1990",
+  "year_start": 1948,
+  "year_end": 1990,
+  "body": "4-door saloon",
+  "origin": "France",
+  "category": "Classic economy car",
+  "tags": [
+    "Classic",
+    "Air-cooled",
+    "Flat-twin",
+    "FWD"
+  ],
+  "tagline": "The 'deux chevaux': France's car for the people, built for 42 years.",
+  "specs": {
+    "engine": "602 cc air-cooled flat-twin (2CV 6)",
+    "config": "Flat-2",
+    "displacement_cc": 602,
+    "power": {
+      "ps": 29
+    },
+    "transmission": "4-speed manual",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "top_speed": {
+      "kmh": 113
+    }
+  },
+  "spec_note": "Figures for the late 2CV 6 (1970–1990). The first 1948 cars had 375 cc and 9 PS.",
+  "value": {
+    "eur": 15000,
+    "as_of": "2026",
+    "note": "Rough 2026 market estimate for a good example."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Citroen 2CV6 Charleston01.JPG",
+    "by": "Ekki01",
+    "lic": "CC BY-SA 3.0"
+  },
+  "gallery": [
+    {
+      "file": "Green Citroen 2CV.jpg",
+      "by": "PLawrence99cx",
+      "lic": "Public domain"
+    },
+    {
+      "file": "Citroen 2CV - Flickr - mick - Lumix.jpg",
+      "by": "Mick from Northamptonshire, England",
+      "lic": "CC BY 2.0"
+    },
+    {
+      "file": "1975 Citroën 2CV6 (6467964593).jpg",
+      "by": "Spanish Coches",
+      "lic": "CC BY 2.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The 2CV was shown at the 1948 Paris Motor Show after a project begun in the 1930s.",
+    "More than 5.1 million were built including vans, until the last one left the Mangualde plant in Portugal on 27 July 1990.",
+    "The name means 'two tax horsepower', its French fiscal rating."
+  ],
+  "engineering": [
+    "Its air-cooled flat-twin grew from 375 cc and 9 PS to 602 cc and 29 PS.",
+    "Soft, interconnected suspension let it cross a ploughed field without breaking its load.",
+    "The engine could be started with a hand crank."
+  ],
+  "variants": [
+    {
+      "name": "2CV A",
+      "years": "1948–1956",
+      "power": "9 PS",
+      "note": "375 cc, about 70 km/h"
+    },
+    {
+      "name": "2CV AZ / AZAM",
+      "years": "1954–1970",
+      "power": "12–18 PS",
+      "note": "425 cc"
+    },
+    {
+      "name": "2CV 4",
+      "years": "1970–1979",
+      "power": "24 PS",
+      "note": "435 cc"
+    },
+    {
+      "name": "2CV 6",
+      "years": "1970–1990",
+      "power": "29 PS",
+      "note": "602 cc"
+    },
+    {
+      "name": "2CV Charleston",
+      "years": "1980–1990",
+      "power": "29 PS",
+      "note": "Two-tone special"
+    }
+  ],
+  "facts": [
+    {
+      "title": "42 years",
+      "text": "Built from 1948 to 1990."
+    },
+    {
+      "title": "5.1 million+",
+      "text": "Including vans."
+    },
+    {
+      "title": "Hand crank",
+      "text": "Every 2CV could be cranked by hand."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Universalis: Citroën 2CV",
+      "url": "https://www.universalis.fr/encyclopedie/citroen-2-cv/"
+    },
+    {
+      "label": "BRF: 2CV history",
+      "url": "https://brf.be/kultur/1217360"
+    },
+    {
+      "label": "Wikipedia: 2CV production data",
+      "url": "https://en.wikipedia.org/wiki/Production_data_of_the_Citro%C3%ABn_2CV"
+    },
+    {
+      "label": "Wikipedia: Citroën 2CV",
+      "url": "https://en.wikipedia.org/wiki/Citroën_2CV"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-31"
+}

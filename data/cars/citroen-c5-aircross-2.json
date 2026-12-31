@@ -1,0 +1,148 @@
+{
+  "make": "Citroën",
+  "model": "C5 Aircross",
+  "slug": "c5-aircross",
+  "generation": "Second generation",
+  "years": "2025–",
+  "year_start": 2025,
+  "year_end": null,
+  "body": "SUV",
+  "origin": "France",
+  "category": "Family SUV",
+  "tags": [
+    "Mild hybrid",
+    "FWD",
+    "Electric available",
+    "Plug-in hybrid available"
+  ],
+  "tagline": "Citroën's comfy family SUV, now bigger and offered with up to 680 km of electric range.",
+  "specs": {
+    "engine": "1.2 L turbo three-cylinder, 48 V hybrid",
+    "config": "Inline-3",
+    "displacement_cc": 1199,
+    "power": {
+      "ps": 145
+    },
+    "torque": {
+      "nm": 230,
+      "rpm": "1,750"
+    },
+    "transmission": "6-speed dual-clutch (ë-DCS6)",
+    "drivetrain": "FWD",
+    "layout": "Front engine",
+    "zero_to_100": 10.2,
+    "top_speed": {
+      "kmh": 201
+    }
+  },
+  "spec_note": "Figures for the C5 Aircross Hybrid 145 from Actu-Automobile's test.",
+  "value": {
+    "eur": 34990,
+    "as_of": "2026",
+    "note": "French starting price for the Hybrid 145, per Journal de l'Automobile."
+  },
+  "quiz": {
+    "silhouette": "",
+    "closeup": "",
+    "sound": ""
+  },
+  "hero": {
+    "file": "Citroën C5 Aircross II IMG 8509.jpg",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0"
+  },
+  "gallery": [
+    {
+      "file": "2026 Citroën C5 Aircross IMG 4940.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2026 Citroën C5 Aircross IMG 4946.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    },
+    {
+      "file": "Citroën C5 Aircross II Ditzingen Mobil 2026 IMG 5445.jpg",
+      "by": "Alexander Migl",
+      "lic": "CC BY-SA 4.0"
+    }
+  ],
+  "videos": [],
+  "overview": [
+    "The second C5 Aircross went on sale in October 2025 on the STLA Medium platform.",
+    "It is still built in France, at Stellantis's Rennes-La Janais plant.",
+    "Citroën delivered about 560,000 first-generation C5 Aircross worldwide from 2018."
+  ],
+  "engineering": [
+    "The Hybrid 145 is expected to make up around 70% of sales.",
+    "A 195 PS plug-in hybrid sits in the middle of the range.",
+    "The ë-C5 Aircross offers 210 or 230 PS, with up to 680 km of range on the large battery."
+  ],
+  "variants": [
+    {
+      "name": "C5 Aircross Hybrid 145",
+      "years": "2025–",
+      "power": "145 PS",
+      "note": "48 V"
+    },
+    {
+      "name": "C5 Aircross Plug-in Hybrid",
+      "years": "2026–",
+      "power": "195 PS",
+      "note": "Plug-in"
+    },
+    {
+      "name": "ë-C5 Aircross Comfort Range",
+      "years": "2025–",
+      "power": "210 PS",
+      "note": "Electric"
+    },
+    {
+      "name": "ë-C5 Aircross Long Range",
+      "years": "2025–",
+      "power": "230 PS",
+      "note": "Electric, longest range"
+    },
+    {
+      "name": "C3 Aircross",
+      "years": "2024–",
+      "power": "100–145 PS",
+      "note": "Smaller sister"
+    }
+  ],
+  "facts": [
+    {
+      "title": "Made in Rennes",
+      "text": "Built in Brittany."
+    },
+    {
+      "title": "680 km",
+      "text": "Max electric range claimed."
+    },
+    {
+      "title": "565 litres",
+      "text": "Boot space on the hybrid."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Journal de l'Automobile: C5 Aircross test",
+      "url": "https://journalauto.com/constructeurs/essai-citroen-c5-aircross-entre-heritage-et-futur/"
+    },
+    {
+      "label": "Actu-Automobile: C5 Aircross 2026 test",
+      "url": "https://www.actu-automobile.com/?p=145277"
+    },
+    {
+      "label": "Motor1 Spain: C5 Aircross 2026",
+      "url": "https://es.motor1.com/news/767863/comprar-suv-precio-descuento-citroen-c5-aircross-2026/"
+    },
+    {
+      "label": "Wikipedia: Citroën C5 Aircross",
+      "url": "https://en.wikipedia.org/wiki/Citroën_C5_Aircross"
+    }
+  ],
+  "articles": [],
+  "updated": "2026-12-31"
+}
